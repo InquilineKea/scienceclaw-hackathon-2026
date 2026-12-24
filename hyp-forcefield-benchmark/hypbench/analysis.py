@@ -135,3 +135,14 @@ def hbond_occupancy(xyz, donors, acceptors, d_cut=0.35, angle_cut=140.0):
                     if np.degrees(np.arccos(np.clip(cosang, -1, 1))) > angle_cut:
                         occ[a, b] += 1
     return occ / len(xyz)
+
+
+# A two-state population is only an estimate once the ring has crossed at least twice (there and back again, pooled over
+# residues).  Below that the number mostly reports the starting structure.  This is a floor, not a convergence test.
+MIN_TRANSITIONS = 2
+
+
+def is_sampled(residue_stats):
+    """True when a residue class from md_summary.json reached MIN_TRANSITIONS pucker transitions."""
+    n = residue_stats.get("n_transitions")
+    return n is not None and n >= MIN_TRANSITIONS

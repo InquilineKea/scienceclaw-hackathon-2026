@@ -316,3 +316,17 @@ def test_md_trajectories_keep_stereochemistry_and_trans_amides():
         assert rec["chirality_retained"], key
         assert rec["cis_amide_frames"] == 0, key
         assert rec["min_image_distance_nm"] > 1.0, key
+
+
+def test_ranking_scores_only_sampled_puckers():
+    """A pucker criterion may be scored only if every force field flipped at least MIN_TRANSITIONS times."""
+    r = json.load(open(os.path.join(ROOT, "results", "ranking.json")))
+    m = json.load(open(os.path.join(ROOT, "results", "md_summary.json")))
+    where = {"hyp_endo_abs_err_dipeptide": ("dipeptide", "HYP"), "hyp_endo_abs_err_helix": ("helix", "HYP"),
+             "pro_endo_abs_err_helix": ("helix", "PRO")}
+    for c, (system, rn) in where.items():
+        ok = all(analysis.is_sampled(m["runs"][f"{system}_{ff}"]["residues"][rn]) for ff in FFS)
+        assert (c in r["scored_criteria"]) == ok
+    for ff in FFS:
+        assert r["mean_rank"][ff] == pytest.approx(np.mean([r["ranks"][c][ff] for c in r["scored_criteria"]]))
+    assert not analysis.is_sampled({"n_transitions": 1}) and not analysis.is_sampled({"n_transitions": None})

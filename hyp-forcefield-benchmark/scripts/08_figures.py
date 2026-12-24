@@ -9,6 +9,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
+from matplotlib.lines import Line2D  # noqa: E402
+from matplotlib.patches import Patch  # noqa: E402
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from hypbench import analysis as an  # noqa: E402
@@ -115,7 +117,10 @@ if have:
         a.set_xlabel("q·cos P  (≈ χ2, deg)")
         a.set_ylabel("q·sin P (deg)")
         e = M["runs"][f"dipeptide_{ff}"]["residues"]["HYP"]
-        a.text(0, -50, f"endo {100*e['endo']:.0f} ± {100*e['endo_se']:.0f} %", ha="center", fontsize=8, color=INK)
+        n = e["n_transitions"]
+        txt = (f"endo {100*e['endo']:.0f} ± {100*e['endo_se']:.0f} %  ({n} flips)" if an.is_sampled(e)
+               else f"{n} flips: endo population not sampled")
+        a.text(0, -50, txt, ha="center", fontsize=8, color=INK)
     for k in range(len(have), 5):
         axs[k].axis("off")
         axs[k].text(0.5, 0.5, "not run", ha="center", color=MUTED, transform=axs[k].transAxes)
@@ -138,29 +143,42 @@ if have:
 # ------------------------------------------------------------------ Fig 4: endo populations vs experiment
 groups = [("Hyp, Ace-Hyp-NMe", "dipeptide", "HYP", REF["hyp_endo_exp"]), ("Hyp (Y), triple helix", "helix", "HYP", REF["hyp_endo_exp"]),
           ("Pro (X), triple helix", "helix", "PRO", REF["pro_endo_exp"])]
-fig, axs = plt.subplots(1, 3, figsize=(11, 3.6), sharey=True)
+fig, axs = plt.subplots(1, 3, figsize=(11, 4.3), sharey=True, layout="constrained")
 for a, (title, system, rn, exp) in zip(axs, groups):
+    a.axhline(100 * exp, color=INK, lw=1.2, ls=(0, (5, 3)), zorder=3)
     for k, ff in enumerate(FFS):
         key = f"{system}_{ff}"
+        lit = REF["lit_md_endo"].get(ff) if system == "helix" else None
+        top = 0.0
         if key in M["runs"]:
             e = M["runs"][key]["residues"][rn]
-            a.bar(k, 100 * e["endo"], width=0.62, color=COL[ff], yerr=100 * (e["endo_se"] if np.isfinite(e["endo_se"]) else 0),
-                  error_kw=dict(ecolor=INK2, lw=1, capsize=2))
-            a.text(k, 100 * e["endo"] + 100 * (e["endo_se"] if np.isfinite(e["endo_se"]) else 0) + 2, f"{100*e['endo']:.0f}", ha="center", fontsize=8, color=INK)
+            y, n = 100 * e["endo"], e["n_transitions"]
+            if an.is_sampled(e):
+                se = 100 * e["endo_se"] if np.isfinite(e["endo_se"]) else 0
+                a.bar(k, y, width=0.62, color=COL[ff], yerr=se, error_kw=dict(ecolor=INK2, lw=1, capsize=2), zorder=2)
+                top, txt, col = y + se, f"{y:.0f}", INK
+            else:  # fewer than MIN_TRANSITIONS flips: outline only, no error bar
+                a.bar(k, max(y, 0.6), width=0.62, facecolor="none", edgecolor=COL[ff], hatch="////", lw=1, zorder=2)
+                top, txt, col = y, f"{y:.0f}\nnot sampled\n({n} flip{'' if n == 1 else 's'})", INK2
         else:
-            a.text(k, 3, "not\nrun", ha="center", fontsize=7, color=MUTED)
-        lit = REF["lit_md_endo"].get(ff)
-        if lit and system == "helix":
-            a.scatter(k, 100 * lit[rn], marker="D", s=30, facecolor=SURF, edgecolor=INK, zorder=6, label="published long MD" if k == 0 else None)
-    a.axhline(100 * exp, color=INK, lw=1.2, ls=(0, (5, 3)))
-    a.text(4.45, 100 * exp + 1.5, f"NMR reference {100*exp:.0f}% (triple helix)", ha="right", fontsize=7.5, color=INK)
+            txt, col = "not run", MUTED
+        if lit and abs(100 * lit[rn] - top) < 8:  # published marker sits on the bar top: clear it
+            top = max(top, 100 * lit[rn] + 1.5)
+        if top < 100 * exp < top + 14 or abs(top - 100 * exp) < 3:  # label would cross the NMR line: put it above
+            top = max(top, 100 * exp)
+        a.text(k, top + 2, txt, ha="center", va="bottom", fontsize=8 if "\n" not in txt else 6.8, color=col, linespacing=1.15, zorder=7)
+        if lit:
+            a.scatter(k, 100 * lit[rn], marker="D", s=30, facecolor=SURF, edgecolor=INK, zorder=6)
     a.set_xticks(range(5))
     a.set_xticklabels([LAB[f].replace("CHARMM", "C") for f in FFS], fontsize=7.5, rotation=20)
     a.set_title(title)
     a.set_ylim(0, 100)
     a.grid(axis="x", visible=False)
 axs[0].set_ylabel("Cγ-endo population (%)")
-axs[1].legend(fontsize=7.5, loc="upper left")
+fig.legend(handles=[Line2D([], [], color=INK, lw=1.2, ls=(0, (5, 3)), label="NMR reference, triple helix (Hyp 6%, Pro 58%)"),
+                    Line2D([], [], marker="D", ls="", mfc=SURF, mec=INK, ms=5.5, label="published 1.5 µs MD (CHARMM36 for C36m)"),
+                    Patch(facecolor="none", edgecolor=INK2, hatch="////", label=f"fewer than {an.MIN_TRANSITIONS} ring flips: not sampled")],
+           loc="outside lower center", ncol=3, fontsize=7.5)
 save(fig, "fig3_pucker_populations.png")
 
 # ------------------------------------------------------------------ Fig 5: residue interaction maps (helix)

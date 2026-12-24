@@ -8,6 +8,17 @@ Force fields: AMBER ff99SB, ff14SB, ff19SB, CHARMM36m, CHARMM36mGP (reconstructe
 **Write-up:** https://humanavianaisymbiosis.wordpress.com/2026/11/22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/
 **Everything in one PDF:** `hyp_benchmark_appendix.pdf` (all code and every text result; binaries listed with SHA-256).
 
+**Corrected 24 December 2026.** The first version (commit acfbfe1) scored the force fields on Hyp ring pucker although the
+CHARMM rings never flipped in the dipeptide runs, and ff19SB, CHARMM36m and CHARMM36mGP flipped once or not at all in the
+helix runs. `10_rank.py` now scores a pucker population only when every force field reached at least two flips
+(`analysis.MIN_TRANSITIONS`). That leaves four criteria: mean ranks are ff14SB 1.75, ff99SB 1.75, ff19SB 3.00,
+CHARMM36mGP 3.50, CHARMM36m 5.00, with the tie broken by dipeptide Hyp pucker (ff14SB 3% endo, ff99SB 63%, NMR 6%).
+Figures 3 and 4 mark unsampled populations. The old numbers are kept in `results/ranking.json` under
+`superseded_six_criteria`. No simulation or DFT result changed.
+
+**How this was made:** Claude, Anthropic's AI model, ran the calculations and wrote the code and text at the repository
+owner's request. Not peer reviewed.
+
 Status in one line: parameter audit, QM geometries and force-field energies complete; 37 of 73 planned DFT single points;
 MD is short exploratory sampling (40-300 ps per run on 2 CPU cores), not production length. See STATUS.md.
 
@@ -21,7 +32,7 @@ MD is short exploratory sampling (40-300 ps per run on 2 CPU cores), not product
 ## Layout
 
     hypbench/            library (registry, builders, audit, QM, MD, analysis)
-    scripts/01..08       pipeline steps, in order
+    scripts/01..11       pipeline steps, in order
     tests/               pytest suite (python -m pytest -q tests)
     ff/                  retrieved parameter files (+ ff/derived: generated files, never hand-edited)
     structures/          starting coordinates built from PDB 1CAG
@@ -64,6 +75,9 @@ To reach production length, rerun step 05 with e.g. `dipeptide 200` and `helix 5
 
 ## Known limits (see the report and STATUS.md)
 
+* The CHARMM Hyp pucker here (exo) contradicts published 1.5 µs CHARMM36 runs (77% endo, Pantelopulos & Best 2025).
+  Unresolved: do not read the CHARMM Hyp pucker in this folder as a result.
+* Two flips is a floor for calling a population sampled, not a convergence test.
 * 2 CPU cores, no GPU: MD is 200-300 ps (dipeptide) and 40 ps (triple helix) per force field. Populations with
   few pucker transitions are not converged; the helix runs are relaxation runs from the crystal structure.
 * DFT energies are single points on GFN2-xTB geometries, gas phase, with psi and the hydroxyl torsion constrained.
