@@ -77,6 +77,8 @@ Future atlas runs now create separate timestamped folders with source snapshots 
 
 See [audit remediation and validation gates](validation/piper-audit-20261031/REMEDIATION.md) for the reproduced cases, tested code changes, and remaining scientific acceptance criteria.
 
+**[Evidence and transfer audit](COLLAGEN_EVIDENCE_AND_TRANSFER.md)** — recalculated measured-field comparisons, numerical qualification, what transfers to experiment, and unresolved validation gates.
+
 ## Main findings (model outputs, not measurements)
 
 **Comparison qualification:** The historical ~51× local and ~259× cpu32 branching ratios use
