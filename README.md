@@ -1,5 +1,7 @@
 # ScienceClaw Hackathon 2026: Oxidative Tensegrity
 
+**[Collagen research pathway](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-pathway.html)**: read in scientific dependency order, from chemistry and the updated hydroxyproline benchmark through fibril topology, network mechanics, experimental validation, and tissue/cell hypotheses. The full original notebook follows below.
+
 **[Living Collagen Matter Notebook — full WordPress archive](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/)**: all 124 public posts, 13 pages, 191 original media files and public comments, preserved alongside the original research code.
 
 **Project website and full research write-ups: [Human–Avian–AI Symbiosis on WordPress](https://humanavianaisymbiosis.wordpress.com/)**
