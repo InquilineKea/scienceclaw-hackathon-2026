@@ -1,5 +1,7 @@
 # Collagen ScienceClaw · Oxidative Tensegrity
 
+**[Hackathon research program plot](https://inquilinekea.github.io/scienceclaw-hackathon-2026/program-plot.html)**: the original scientific chronology and dependency graph, with 31 turning points, 13 archived decision experiments and 20 historical research tracks. It preserves the failures and blocked transfers alongside the completed results.
+
 **[Collagen ScienceClaw research pathway](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-pathway.html)**: read in scientific dependency order, from chemistry and the updated hydroxyproline benchmark through fibril topology, network mechanics, experimental validation, and tissue/cell hypotheses. The full original notebook follows below.
 
 **[Living Collagen Matter Notebook — full WordPress archive](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/)**: all 124 public posts, 13 pages, 191 original media files and public comments, preserved alongside the original research code.
