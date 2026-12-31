@@ -1,5 +1,9 @@
 # Architected Flexible Networks & Collagen Mechanics — ScienceClaw
 
+## HPC evidence and transfer learning
+
+[Campaign-by-campaign HPC Transfer Atlas](https://inquilinekea.github.io/scienceclaw-hackathon-2026/hpc-transfer-atlas.html): 51 source-grounded dossiers, actual calibration and transfer attempts, numerical reuse, negative results and proposed matched-budget transfer-learning tests. [Machine-readable campaign inventory](docs/hpc-campaigns/campaigns.json).
+
 ## Original question, reframed: which material enables useful operators?
 
 **[Material architecture and operator design](https://inquilinekea.github.io/scienceclaw-hackathon-2026/operator-substrate.html)**. Spectral transfer, rotating dominance, sparse activation when needed, selective resonance and recovery motivate the project. Collagen is a biological benchmark and first test substrate, not the required material representation. The October 29 Computational Matter Zoo proposed controllable spring/beam, Kagome, tensegrity and resonator candidates. The new angular audit reconstructs signed modal response over 180 directions in 26 configurations. Temporal resonance and autonomous switching have not been established by these static tests.

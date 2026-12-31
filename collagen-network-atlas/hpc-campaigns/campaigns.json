@@ -1,0 +1,1098 @@
+{
+  "schema_version": 1,
+  "scope": "Source-grounded archived campaign inventory; overlapping jobs, local controls and followups are distinct dossiers, not independent specimens.",
+  "grade": {
+    "limited": {
+      "label": "Limited tested transfer / calibration",
+      "desc": "A source-to-target fit, held-out prediction or measured-data comparison was actually tested, but no proof of general transfer-learning benefit."
+    },
+    "conditional": {
+      "label": "Conditional mechanism / candidate features",
+      "desc": "A real controlled result suggests transferable representations; target-domain predictive advantage has not been established."
+    },
+    "blocked": {
+      "label": "Failed, blocked or no universal transfer",
+      "desc": "A transfer attempt or crucial control failed, was censored or invalidated; useful negative evidence, not a positive claim."
+    },
+    "numerical": {
+      "label": "Numerical or artifact reuse",
+      "desc": "Source, trajectories, checks or backend reuse are validated; no learned scientific generalization."
+    }
+  },
+  "groups": [
+    "Programmable materials",
+    "Mechanics",
+    "Molecular",
+    "Calibration",
+    "Mechanosignaling",
+    "Numerical",
+    "Infrastructure"
+  ],
+  "pathways": [
+    {
+      "title": "Actual molecular-to-coarse representation",
+      "ids": [
+        "ppg9-replicas",
+        "hydroxylation-prestress",
+        "atomistic-cg",
+        "dry-dityrosine",
+        "hydrated-coupled-law"
+      ],
+      "why": "Structural features and pose-specific local curvature genuinely supply candidate parameters, but hydrated mixed laws fail. This is fitting and conditional transfer, not trained generalization.",
+      "test": "Fit a transferable conditional prior on independent atomistic conformers; adapt to target-only calibration subsets; compare held-out mechanics."
+    },
+    {
+      "title": "Geometry & spectral response",
+      "ids": [
+        "matched-relaxation",
+        "periodic-3d-shear",
+        "gcp-memory-controls",
+        "crosslink-placement",
+        "operator-pilot"
+      ],
+      "why": "Density, directional fabric, topology and load-path descriptors are necessary distinctions. Adaptive sparsity did not rescue a fixed modal basis.",
+      "test": "Compare shared vs local adaptive reduction across entire held-out architecture, port and law classes."
+    },
+    {
+      "title": "Continuum fields and measured material laws",
+      "ids": [
+        "rheology-calibration",
+        "batch-transfer",
+        "batch-c-isolated",
+        "fluid-transfer",
+        "nonlinear-field"
+      ],
+      "why": "Real holdouts show good performance for particular observables and failed across-batch or model-class extrapolation. Boundary-conditioned field improvement is not prospective validation.",
+      "test": "Source prior and target-only models on independent specimen batches; paired few-shot adaptation curves; full-field held-out error."
+    },
+    {
+      "title": "Material design & search reuse",
+      "ids": [
+        "codesign-bistable",
+        "hydrogel-linear",
+        "hydrogel-nonlinear"
+      ],
+      "why": "Real compute identified optimizer and model-form tradeoffs, not a validated material winner.",
+      "test": "Pretrain design policies on simple response surfaces; measure evaluation budget to reach target success with new topology/stimulus; compare cold-start optimizer."
+    },
+    {
+      "title": "Coupled cell response, memory and autonomy",
+      "ids": [
+        "junction-angle",
+        "organoid-gene",
+        "feedback-memory",
+        "bioelectric"
+      ],
+      "why": "Assumed biological surrogates may compress mechanics into stiffness, and the bioelectric model failed to reproduce the full senescence signature. This is a valuable source of counterexamples.",
+      "test": "Test transfer to new spatial fields and coupling laws, then independent biological data. Require net repair above no-repair baseline and genuine interior stability."
+    }
+  ],
+  "campaigns": [
+    {
+      "slug": "matched-relaxation",
+      "title": "Matched initial stiffness, different relaxation",
+      "hardware": "H100 · Nebius/Brev",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "576 and 2,304-node paired periodic triangular networks; 1,600 saved trajectories, 1,394 full-path flags; 16 and 7 eligible high-bending pairs.",
+      "result": "At κ=.03, patchy density retained 64.40% vs 67.15% at 576 nodes; 63.04% vs 66.91% at 2,304. Homogeneous relaxation was an exact null. New mask audit: 81.6% vs 37.9% local bond occupancy but global fabric gap .0134.",
+      "transfer": "Transferable control: match initial response and independently change the time law. Selectively persistent bending produces an architecture-dependent relaxation contrast that persists over two sizes.",
+      "limit": "No calibrated collagen law, physical time, or universally ranked strength; paired seeds and complete-case exclusions. No trained model.",
+      "next": "Train a small regressor on normalized stress-time curves using graph/fabric, density correlation and axial/bending energy fractions; test entire unseen size and law classes, not random time points.",
+      "sources": [
+        {
+          "title": "Same Initial Stiffness, Different Collagen-Network Relaxation: H100 Study and Its Limits 2026-10-31",
+          "path": "notebook/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/index.html"
+        },
+        {
+          "title": "Reconstructed density and anisotropy audit",
+          "path": "cluster-density-audit.html"
+        }
+      ]
+    },
+    {
+      "slug": "transition-atlas",
+      "title": "Sliding, contact and the transition atlas",
+      "hardware": "H100 80 GB",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "One 36-junction periodic 2D seed; 398/400 accepted mechanical states, 34/36 complete paths.",
+      "result": "Same pre-hold stress with locking 0, .5, 1 retained 25.56%,86.41%,99.25%. Different dissipation and damage, three rupture ramps never reached endpoint.",
+      "transfer": "Separate stability, lock/mobility law and failure; preserve local state and history rather than use initial stiffness.",
+      "limit": "One seed; no validated collagen chemistry or critical phase transition. Failure endpoints censored.",
+      "next": "Use the state histories as simulation pretraining for a history-aware surrogate; hold out whole networks and locking law, compare simple internal-variable law.",
+      "sources": [
+        {
+          "title": "Collagen transition atlas: H100 results, sliding, contact and a stricter numerical audit 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-transition-atlas-h100-results-sliding-contact-feedback/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "periodic-3d-shear",
+      "title": "Periodic 3D connectivity and stiffening onset",
+      "hardware": "H100 · Nebius",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "10 seeds, 11 target connectivities, 21 positive shear strains plus controls; 2,351/2,420 accepted.",
+      "result": "Initial stiffness 0.00893 at z=3 and .07450 at z=4. Resolved modulus-doubling onset 14.43–26.86% (5/10) vs 4.16–5.68% (10/10).",
+      "transfer": "A regime-map representation and separate onset criterion can be reused. Higher connectivity and available fiber amount covary.",
+      "limit": "Finite branch-angular spring network; not a pure topology intervention or proof of critical scaling.",
+      "next": "Use held connectivity/size groups and matched fiber budgets; predictive uncertainty must include censored onsets and missing neighbors.",
+      "sources": [
+        {
+          "title": "H100 follow-up: 3D collagen-inspired mechanics, controlled junction angles and conditional YAP activity 2026-10-31",
+          "path": "notebook/2026/10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "junction-angle",
+      "title": "Junction-angle spread and conditional mechanosignaling",
+      "hardware": "H100 · Nebius",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "Initially 0/16 matching pairs; repaired generator 16/16. Broader vs narrower junction-angle distribution, paired force fields; 3D 126/144 accepted.",
+      "result": "2D broad angles lower interface force CV across all six size×law settings, reversing the unmatched pilot; 3D 11/12 setting means negative but mixed seed signs.",
+      "transfer": "Matched geometric moments and force heterogeneity are useful intermediate features; compare distribution and conditional sensitivity rather than gene labels.",
+      "limit": "3D sign instability; YAP/gene activity is an assumed readout, not transcript evidence.",
+      "next": "Predict spatial force covariance from angle histograms and topology; validate geometry-independent effects on unseen scaffold seeds, then fit mechanosignaling on real observations.",
+      "sources": [
+        {
+          "title": "Controlled H100 results: junction geometry reshapes force fields and conditional YAP/gene activity 2026-10-31",
+          "path": "notebook/2026/10/31/controlled-h100-results-junction-geometry-reshapes-force-fields-and-conditional-yap-gene-activity/index.html"
+        },
+        {
+          "title": "H100 follow-up: 3D collagen-inspired mechanics, controlled junction angles and conditional YAP activity 2026-10-31",
+          "path": "notebook/2026/10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "dry-dityrosine",
+      "title": "Dityrosine local axial and rotational mechanics",
+      "hardware": "H100 · ALCHEMI/full AIMNet2",
+      "group": "Molecular",
+      "grade": "conditional",
+      "ran": "672 dry local deformation states, 48 references, 72 tolerance checks; 94/96 fits accepted.",
+      "result": "Dry linked/unlinked ratios span roughly 0.27–2.42 axial and .47–4.50 rotational; chemical bond identity alone does not specify one stiffness multiplier.",
+      "transfer": "Coordinate-resolved local curvature, including rotation, can serve as a candidate material-law feature; retain pose and uncertainty.",
+      "limit": "Dry constrained energy, model-member and pose dependence. Neither force nor tissue-scale strength is calibrated.",
+      "next": "Learn a local response law across poses with matched chemistry, cross-coordinate derivatives and independent electronic-structure reference; evaluate unseen conformer and solvent.",
+      "sources": [
+        {
+          "title": "Dityrosine on the H100: separate stretching and rotation, then conditional 3D YAP 2026-10-31",
+          "path": "notebook/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "hydrated-coupled-law",
+      "title": "Explicit-water mixed stretch–rotation and 3D transfer",
+      "hardware": "H100 · Nebius",
+      "group": "Molecular",
+      "grade": "blocked",
+      "ran": "108 AIMNet dry states; 78 classical dry and 78 wet states; six thermal diagnostics, 60 ps total. 1,008 main 3D contractions (865 accepted) and 1,008 small probes (886 accepted).",
+      "result": "4/6 AIMNet vacuum, 1/3 classical dry paired laws admissible; 0/3 wet. Wet energy–force Hessian discrepancy 4.89–77.90 vs gate .25. No wet 3D transfer run.",
+      "transfer": "This is a real attempted molecular-to-network parameter transfer with explicit acceptance gates. Dry coupled and diagonal paths can be reused as hypotheses; retain blocked wet pairs as negative examples.",
+      "limit": "No identifiable hydrated material law, no inferred wet YAP result, no experimental validation.",
+      "next": "Benchmark solvent sampling, force/energy consistency and fit-window stability before using wet local tensors; fit probabilistic uncertainty rather than silently substitute dry coefficients.",
+      "sources": [
+        {
+          "title": "Coupled 3D collagen mechanics with explicit water: what survives, and what changes in the earlier runs? 2026-10-31",
+          "path": "notebook/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html"
+        },
+        {
+          "title": "Dityrosine on the H100: separate stretching and rotation, then conditional 3D YAP 2026-10-31",
+          "path": "notebook/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "alchemi-fragments",
+      "title": "Small-molecule geometry commissioning",
+      "hardware": "H100 · ALCHEMI/MACE-OFF",
+      "group": "Molecular",
+      "grade": "numerical",
+      "ran": "Eight neutral proxy conformers, two starting seeds per molecule; 36.687 s script, 40.796 s job.",
+      "result": "8/8 passed geometry/force/energy checks, maximum final force .01542 eV/Å.",
+      "transfer": "Verified geometry and force format, initial/final coordinates and model hashes can seed a reusable validated workflow.",
+      "limit": "Not reaction energetics, crosslink stiffness, or exhaustive conformational search.",
+      "next": "Use archived structures as reference seeds for matched higher-level conformer energetics, with genuine held-out chemistries rather than refitting these eight only.",
+      "sources": [
+        {
+          "title": "ScienceClaw collagen on Brev: completed ALCHEMI pilot and MACE-OFF/MACE-MP comparison 2026-10-31",
+          "path": "notebook/2026/10/31/scienceclaw-collagen-brev-alchemi-results/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "l4-proxy-scans",
+      "title": "L4 crosslink proxy and fragment–GAG comparisons",
+      "hardware": "NVIDIA L4 · MACE-OFF and MACE-MP",
+      "group": "Molecular",
+      "grade": "blocked",
+      "ran": "12 fragment–GAG scans; 8 crosslink proxies × 21 anchor distances per model.",
+      "result": "Substantial model-dependent curvature differences and boundary minima. Both model outputs retained.",
+      "transfer": "Model discrepancy is useful to train uncertainty estimation or cross-method corrections, not a universal chemical stiffness ranking.",
+      "limit": "Truncated motifs, rigid fragment geometries and non-comparable model domains.",
+      "next": "Create a matched reference set with consistent geometries, solvent and chemistry; calibrate both models against independent QM points and hold out entire motifs.",
+      "sources": [
+        {
+          "title": "ScienceClaw collagen on Brev: completed ALCHEMI pilot and MACE-OFF/MACE-MP comparison 2026-10-31",
+          "path": "notebook/2026/10/31/scienceclaw-collagen-brev-alchemi-results/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "pyd-dpd",
+      "title": "PYD and DPD native-link stability",
+      "hardware": "Brev L4",
+      "group": "Molecular",
+      "grade": "numerical",
+      "ran": "Six 20 ps explicit-water trajectories, three per native crosslink type; 120 ps total.",
+      "result": "All six runtime checks, wet CPU/CUDA comparisons and local geometry checks passed.",
+      "transfer": "Reusable force-field preparation and stereochemical validation receipts; possible initial conditions for later mechanical studies.",
+      "limit": "Short restrained stability tests; no equilibrium, free energy or crosslink strength comparison.",
+      "next": "Run matched conformer/force-extension controls with linked/unlinked contexts before any comparative mechanics surrogate.",
+      "sources": [
+        {
+          "title": "PYD and DPD in collagen: six explicit-solvent MD stability tests 2026-10-31",
+          "path": "notebook/2026/10/31/pyd-dpd-collagen-md-stability-pilot/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "glucosepane-dityrosine",
+      "title": "Paired glucosepane and dityrosine local MD",
+      "hardware": "CUDA MD · accelerator model not verified in cited report",
+      "group": "Molecular",
+      "grade": "numerical",
+      "ran": "Twelve 50 ps linked/control trajectories (600 ps total; 360 ps unrestrained tails), four models.",
+      "result": "All predefined runtime/geometry checks passed. Mean linked bond lengths 1.4931 Å glucosepane, 1.5090 Å dityrosine.",
+      "transfer": "Endpoint structures seeded later mixed-coordinate dityrosine simulations: concrete reuse of a simulation artifact, not learned potency.",
+      "limit": "Different peptide contexts, force fields, solvent models, charge and uncertain torsions. No cross-chemistry strength ranking.",
+      "next": "Reuse validated identical-context endpoints; compare force-extension and reversible free energies with independent conformers and matched solvent.",
+      "sources": [
+        {
+          "title": "Glucosepane and dityrosine: paired collagen-context MD pilot 2026-10-31",
+          "path": "notebook/2026/10/31/glucosepane-dityrosine-collagen-paired-md-pilot/index.html"
+        },
+        {
+          "title": "Coupled 3D collagen mechanics with explicit water: what survives, and what changes in the earlier runs? 2026-10-31",
+          "path": "notebook/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "ppg9-replicas",
+      "title": "Collagen-like PPG9 unmodified reference replicas",
+      "hardware": "GROMACS · hardware not attributed here",
+      "group": "Molecular",
+      "grade": "numerical",
+      "ran": "Three 1 ns unrestrained production replicas, 1,001 stored frames each.",
+      "result": "Across replica means backbone RMSD .1813 ± .0065 nm, native contacts 75.78 ± .98%, Rg 2.3284 ± .0080 nm.",
+      "transfer": "Baseline trajectory corpus, reference contacts, validated readback and comparison protocol for matched modified states.",
+      "limit": "Short, one initial structure with different velocity seeds, no hydroxyproline/AGE/HNE chemistry or equilibrium proof.",
+      "next": "Use independent initial conformers and longer trajectories as source; evaluate matched damaged arms on held-out molecular structures.",
+      "sources": [
+        {
+          "title": "Three complete 1 ns collagen-like baseline replicas: motion, chain contacts and spatial readouts 2026-10-31",
+          "path": "notebook/2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "hydroxylation-prestress",
+      "title": "Hydroxylation and prestress comparison",
+      "hardware": "Explicit-water MD + network calculations · hardware not assigned",
+      "group": "Molecular",
+      "grade": "conditional",
+      "ran": "12 explicit-water 20 ps trajectories; 216 normalized fiber-network conditions.",
+      "result": "Hyp altered local ring conformation while gross helix measures stayed similar; model prestress supplied transverse rigidity at fixed spring and connector count.",
+      "transfer": "Two separately reusable mechanisms (local stereochemistry and prestress-induced stiffness); no quantified bridge between them.",
+      "limit": "Molecular and network parameters were not calibrated to one another.",
+      "next": "Generate independent atomistic ensembles; infer explicit local elasticity and compare only compatible observables before applying network prestress hypotheses.",
+      "sources": [
+        {
+          "title": "Collagen hydroxylation and tensegrity: explicit-water MD and prestress tests 2026-10-31",
+          "path": "notebook/collagen-hydroxylation-tensegrity-prestress-pilot/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "atomistic-cg",
+      "title": "Atomistic-to-LAMMPS structural calibration",
+      "hardware": "CPU · no new GPU",
+      "group": "Molecular",
+      "grade": "limited",
+      "ran": "12 four-bead CG models from withheld-replica mapping, 200 ps nominal equilibration and 1 ns nominal production; 60 mechanical probes.",
+      "result": "Training structural means within .24 training SD, widths within ~8%; excluded atomistic replicas differ by up to 1.84 training SD.",
+      "transfer": "Actual fitted parameter transfer from mapped atomistic distributions to CG structure with replica holdout; closest to transfer learning in a physical sense, but no pretraining advantage test.",
+      "limit": "Structural fitting not validated fibril mechanics or physical CG timescale; 20 ps sources.",
+      "next": "Compare a transferable CG prior adapted to scarce independent target trajectories against target-only fitting; hold out composition and loading observables.",
+      "sources": [
+        {
+          "title": "Collagen hydroxylation and tensegrity: explicit-water MD and prestress tests 2026-10-31",
+          "path": "notebook/collagen-hydroxylation-tensegrity-prestress-pilot/index.html"
+        },
+        {
+          "title": "Collagen atomistic-to-LAMMPS calibration: executed transfer and replica checks 2026-10-31",
+          "path": "notebook/collagen-atomistic-lammps-calibration-pilot/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "martini-continuation",
+      "title": "Martini coarse-grained fibril continuation",
+      "hardware": "GROMACS; original CUDA build, exact device not attributed",
+      "group": "Molecular",
+      "grade": "numerical",
+      "ran": "One relative-protocol continuation to 1,000.005 ps; 657 coordinate frames and 658 energy samples.",
+      "result": "Finite energy/temperature, 303 K mean, no detected LINCS/fatal warnings; axial pressure equivalence remains blocked. Separate CPU LINCS diagnostic retained.",
+      "transfer": "Checkpoint restart, protocol and trajectory integrity can transfer across runs, not physical material parameters.",
+      "limit": "Relative pull is not absolute-reference reproduction. Pressure difference and unvalidated endpoints prevent a modulus claim.",
+      "next": "Use exact engine and protocol matching, compare pressure/stress and dynamics against published reference; test conditional coarse-graining only after equivalence.",
+      "sources": [
+        {
+          "title": "Martini collagen: 1 ns relative-protocol continuation and verified full scientific export 2026-10-31",
+          "path": "notebook/2026/10/31/martini-collagen-1-ns-relative-protocol-continuation-and-verified-full-scientific-export/index.html"
+        },
+        {
+          "title": "Martini LINCS diagnosis — bounded CPU test complete 2026-11-01",
+          "path": "notebook/collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/martini-lincs-diagnosis-20261031/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "hyp-forcefield",
+      "title": "Hydroxyproline force-field discrepancy",
+      "hardware": "Tesla T4 GPU 200 ns follow-up; earlier two-core CPU",
+      "group": "Molecular",
+      "grade": "limited",
+      "ran": "Five force fields; 200 ns explicit-water GPU MD, quantum references and later short triple-helix followups.",
+      "result": "Corrected NMR target is 6% endo for Hyp; ff14SB and ff19SB closer than ff99SB. Triple helix followup ff99SB ~30% endo, ff14SB 2.5%, ff19SB 1.2%; small explicit-water cluster favored exo by ~1.7 kcal/mol.",
+      "transfer": "Environment-conditioned force-field benchmark; explicit solvent and ring-pucker coordinates suggest data for correction or multi-fidelity learning.",
+      "limit": "DFT cluster energy ≠ free energy; finite ring-transition sampling, force-field and water dependence. Later extension separate from original hackathon.",
+      "next": "Learn residual corrections against credible quantum and experimental targets with conformation/solvent-conditioned holdouts; validate on unseen peptides rather than just dipeptides.",
+      "sources": [
+        {
+          "title": "Hydroxyproline in collagen: benchmarking AMBER and CHARMM force fields against DFT and NMR 2026-11-22",
+          "path": "notebook/2026/11/22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/index.html"
+        },
+        {
+          "title": "When Force Fields Freeze a Ring: What 200 Nanoseconds of Water Reveal About Hydroxyproline and Collagen Simulation 2026-12-13",
+          "path": "notebook/2026/12/13/when-force-fields-freeze-a-ring-what-200-nanoseconds-of-water-reveal-about-hydroxyproline-and-collagen-simulation/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "rheology-calibration",
+      "title": "Measured collagen rheology model calibration",
+      "hardware": "H100",
+      "group": "Calibration",
+      "grade": "limited",
+      "ran": "10 measured frequency sweeps, 210 rows; three passive constitutive laws, whole-sweep and concentration holdout.",
+      "result": "Primary normalized complex errors KV .498, SLS .536, fractional .528. High-frequency errors 1.251,.719,.697; fractional concentration-holdout .769.",
+      "transfer": "Actual parameter fitting with medium-specific held-out sweeps; model-form discrepancy and regime-specific accuracy transferable as conditional priors.",
+      "limit": "Same study; no independent batch validation; fractional model sometimes extrapolates poorly.",
+      "next": "Hierarchical material-law inference with batch-level holdouts and few-shot target adaptation compared against target-only calibration and KV baseline.",
+      "sources": [
+        {
+          "title": "Collagen matrix calibration on an H100: measured rheology, uncertainty, and model disagreement 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-matrix-calibration-h100-rheology-results/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "measured-3d",
+      "title": "Measured 3D displacement and bulk transfer",
+      "hardware": "Local offline CPU analysis",
+      "group": "Calibration",
+      "grade": "blocked",
+      "ran": "Saenopy measured collagen image-pair displacement benchmark and separate batch rheology; guarded interior predictions with supplied boundary motion.",
+      "result": "Earlier linear predictor lost to harmonic interpolation (1.174 vs 1.062 µm RMSE); bulk prediction bias substantial.",
+      "transfer": "Measured fields and exact spatial splits are useful target supervision for physics-informed learning; failure establishes simple baseline to beat.",
+      "limit": "Three positions, not new independent specimens; supplied boundaries, no reconstructed microscopic fiber graph.",
+      "next": "Hold out entirely new image volumes/specimens; compare learned and harmonic predictors using matching boundary data, source-only, target-only and small-target adaptation.",
+      "sources": [
+        {
+          "title": "Measured 3D collagen: held-out rheology and local-strain predictions reveal the model’s limits 2026-10-31",
+          "path": "notebook/2026/10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "nonlinear-field",
+      "title": "Buckling versus sliding on measured fields",
+      "hardware": "Local CPU / bounded field calculation",
+      "group": "Calibration",
+      "grade": "limited",
+      "ran": "Position007 selects models; adaptively reused Pos008 has 4,355 eligible measured vectors, eight correlated octants.",
+      "result": "Vector MSE harmonic 1.128, finite geometry 1.602, compression-softening .773, sliding 1.712, combined .806 (−28.6% vs harmonic).",
+      "transfer": "Conditional transfer of constitutive ingredient to a measured displacement field; compression softening merits new specimen test.",
+      "limit": "Pos008 previously examined, correlated points, assumed law; no blind physical validation or observed sliding.",
+      "next": "Train or fit on independent field sources, assess untouched specimen and geometry, test compression-softening and sliding ablations with unchanged boundary treatment.",
+      "sources": [
+        {
+          "title": "Nonlinear collagen benchmark: buckling lowers prediction error, sliding does not help 2026-10-31",
+          "path": "notebook/2026/10/31/nonlinear-collagen-benchmark-buckling-lowers-prediction-error-sliding-does-not-help/index.html"
+        },
+        {
+          "title": "Measured 3D collagen: held-out rheology and local-strain predictions reveal the model’s limits 2026-10-31",
+          "path": "notebook/2026/10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "batch-transfer",
+      "title": "Type I collagen across batch and concentration",
+      "hardware": "GCP CPU (two-core bounded worker)",
+      "group": "Calibration",
+      "grade": "blocked",
+      "ran": "Fit batch A end concentrations, hold out intermediate A and entire B/C curves.",
+      "result": "A 1.2 NRMSE 3.3% vs linear 18.7%; B curves 5.1–12.8%; C 26.9–34.2% all fail. Pore mean transfer to C within ~3–4%.",
+      "transfer": "Direct attempted domain generalization; architecture length-scale transfer succeeded narrowly while mechanical properties did not.",
+      "limit": "No individual specimen raw microscopy; aggregate curves only; batch identification incomplete.",
+      "next": "Few-shot batch calibration with new untouched C-like batches; compare hierarchical priors against target-only and simple scaling. Preserve stiffness and pore prediction as distinct tasks.",
+      "sources": [
+        {
+          "title": "Type I collagen calibration on GCP: within-batch prediction succeeds, batch transfer fails 2026-11-01",
+          "path": "notebook/2026/11/01/type-i-collagen-calibration-held-out-gcp-argon-review/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "batch-c-scale",
+      "title": "Batch C amplitude-only correction",
+      "hardware": "CPU follow-up · hardware not reattributed",
+      "group": "Calibration",
+      "grade": "blocked",
+      "ran": "Fit scalar on low-strain C0.6; evaluate other concentrations.",
+      "result": "NRMSE 26.90→6.01% at fit concentration; 29.08→21.11% and 34.21→35.65% at 1.2/2.4.",
+      "transfer": "A useful negative baseline for future few-shot transfer: one scale correction is insufficient.",
+      "limit": "Previously inspected C curves, not blind evaluation; fit concentration not held out.",
+      "next": "Keep scalar adaptation as low-parameter baseline before flexible shape or hierarchical models.",
+      "sources": [
+        {
+          "title": "Batch C collagen stiffness correction: scale alone does not explain transfer failure 2026-11-01",
+          "path": "notebook/2026/11/01/batch-c-collagen-stiffness-correction-scale-alone-does-not-explain-transfer-failure/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "batch-c-concentration",
+      "title": "Batch C stiffness and concentration exponent",
+      "hardware": "CPU follow-up · hardware not reattributed",
+      "group": "Calibration",
+      "grade": "blocked",
+      "ran": "Fit 30 low-strain points over three concentrations, hold higher strains out of fitting.",
+      "result": "High-strain NRMSE 7.81%, 50.19%,137.96%; endpoint at 2.4 ~3.89× measured.",
+      "transfer": "Separates low-to-high-strain extrapolation from amplitude matching; supplies failure cases.",
+      "limit": "All concentrations and curves previously examined; high-strain points correlated.",
+      "next": "Jointly infer shape only with sufficient measurements; hold out full concentrations and strain windows separately.",
+      "sources": [
+        {
+          "title": "Batch C collagen: fitting stiffness and concentration scaling still fails at higher strains 2026-11-01",
+          "path": "notebook/2026/11/01/batch-c-collagen-fitting-stiffness-and-concentration-scaling-still-fails-at-higher-strains/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "batch-c-shape",
+      "title": "Batch C nonlinear shape transfer",
+      "hardware": "CPU follow-up · hardware not reattributed",
+      "group": "Calibration",
+      "grade": "blocked",
+      "ran": "Shared and leave-one-concentration-out nonlinear shape fit with fixed low-strain parameters.",
+      "result": "Shape holdout errors 22.97%, 13.35%, 94.28%; all-C training high-concentration error 56.119%. Inactive-branch parameter ambiguity.",
+      "transfer": "Failure identifies nonidentifiability and a missing model mechanism; no transferable universal shape.",
+      "limit": "Excluded concentrations contribute low-strain calibration; exploratory, not fully isolated.",
+      "next": "Freeze both fitting stages inside each fold; avoid latent parameters whose activation branch is never observed.",
+      "sources": [
+        {
+          "title": "Batch C collagen nonlinear shape: shared fit and concentration-transfer failures 2026-11-01",
+          "path": "notebook/2026/11/01/batch-c-collagen-nonlinear-shape-shared-fit-and-concentration-transfer-failures/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "batch-c-isolated",
+      "title": "Batch C fold-isolated transfer",
+      "hardware": "CPU follow-up · hardware not reattributed",
+      "group": "Calibration",
+      "grade": "blocked",
+      "ran": "Both fitting stages isolated within each two-concentration train fold.",
+      "result": "Higher-strain NRMSE 25.01%,14.17%,70.93% across excluded 0.6,1.2,2.4 mg/mL.",
+      "transfer": "Cleanest documented concentration holdout of this sequence; endpoint extrapolation remains poor.",
+      "limit": "Historical model development had seen all C data; no prospective independent batch.",
+      "next": "Use completely new gel batch and train/adapt on a predetermined subset, retain extreme-concentration test.",
+      "sources": [
+        {
+          "title": "Batch C collagen: fully fold-isolated concentration tests still fail at the endpoints 2026-11-01",
+          "path": "notebook/2026/11/01/batch-c-collagen-fully-fold-isolated-concentration-tests-still-fail-at-the-endpoints/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "batch-c-simultaneous",
+      "title": "Simultaneous fit versus geometric baseline",
+      "hardware": "CPU follow-up · hardware not reattributed",
+      "group": "Calibration",
+      "grade": "blocked",
+      "ran": "Matched full-window fold fitting: four-parameter nonlinear shape versus two-parameter no-tensile-stiffening geometric baseline.",
+      "result": "Even simultaneous fit fails higher-strain screening at excluded 0.6 (21.72%); original report shows neither baseline uniformly accurate.",
+      "transfer": "Negative lesson: model selection must compare simpler physics before increasing parameter count.",
+      "limit": "Both are historically informed fits; no unseen batch or actual transfer-learning benchmark.",
+      "next": "Compare hierarchical shrinkage, simple geometric baseline and flexible law under independent batch holdout plus few-shot target-only control.",
+      "sources": [
+        {
+          "title": "Collagen model comparison: simultaneous fitting versus a no-stiffening geometric baseline 2026-11-01",
+          "path": "notebook/2026/11/01/collagen-model-comparison-simultaneous-fitting-versus-a-no-stiffening-geometric-baseline/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "codesign-bistable",
+      "title": "Programmable material co-design optimizer benchmark",
+      "hardware": "H100 · Nebius/Brev",
+      "group": "Programmable materials",
+      "grade": "conditional",
+      "ran": "20,480 dimensionless bistable-ring candidates; 4 methods × 5 seeds × 1,024 evaluations; 640 held-out perturbations.",
+      "result": "Sequential best combined score .03829; architecture-only best error .002664; joint design did not dominate. All 640 held-out perturbations passed illustrative threshold.",
+      "transfer": "Reusable candidate/target/reset trajectories and matched-budget optimizer protocol. Source prior for learning efficient search, not learned material transfer.",
+      "limit": "Schematic overdamped bistable sites, not a fabricated material. Same target/parameter regime; small seed count.",
+      "next": "Pretrain surrogate/search policy on source ring targets and compare sample efficiency on new graph topology, target pattern and stimulus regime versus cold-start optimization.",
+      "sources": [
+        {
+          "title": "Programmable materials on an H100: a co-design pipeline and its first 20,480 simulations 2026-10-31",
+          "path": "notebook/2026/10/31/programmable-materials-h100-codesign-pipeline-results/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "hydrogel-linear",
+      "title": "Measured-informed PNIPAM/PDMS hinge optimization",
+      "hardware": "H100 · Nebius/Brev",
+      "group": "Programmable materials",
+      "grade": "limited",
+      "ran": "1,681 geometries × 4,096 scenarios (6,950,912 predictions), 16,384 fresh scenarios for selected designs; four withheld same-study specimens.",
+      "result": "Selected design RMSE 16.79° vs nominal 19.37°; 22.4% within 55–65°. Four withheld specimens MAE 1.83°, RMSE 2.39°.",
+      "transfer": "Actual measured-data-informed model calibration then simulated design transfer. Source prior for another hinge geometry, materials and uncertainty.",
+      "limit": "Only five measured specimens, fitted effective length and assumed variability; no manufactured success rate.",
+      "next": "Validate new specimens/temperature cycles; compare empirical transfer prior vs target-only fitting with fixed target sample count.",
+      "sources": [
+        {
+          "title": "From toy model to measured hydrogel mechanics: an H100 design experiment 2026-10-31",
+          "path": "notebook/2026/10/31/pnipam-pdms-h100-literature-grounded-material-design/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "hydrogel-nonlinear",
+      "title": "Finite-strain hydrogel optimizer and model disagreement",
+      "hardware": "H100 · Nebius/Brev",
+      "group": "Programmable materials",
+      "grade": "limited",
+      "ran": "Nonlinear model over 1,575 sections and seven silicone formulations; fresh scenario evaluation of selected designs.",
+      "result": "54.0% predicted success vs 20.1% for prior design under same nonlinear model; robust choice 28.4% vs 27.7% across models. Withheld MAE worsened 1.83→3.00°.",
+      "transfer": "Shows model-form uncertainty matters more than nominal optimum. Linear-to-nonlinear transfer of design candidates tested, not transfer-trained.",
+      "limit": "Nonlinear model does not fit sparse measurements better; actual fabrication/yield unknown.",
+      "next": "Learn model-discrepancy ensemble using measured new hinge batches; test whether source design data reduce required target examples under matched budget.",
+      "sources": [
+        {
+          "title": "Nonlinear PNIPAM/PDMS co-design on H100: 54% simulated success, with a model-disagreement check 2026-10-31",
+          "path": "notebook/2026/10/31/nonlinear-pnipam-pdms-h100-codesign-results/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "bioelectric",
+      "title": "Bioelectric pattern transfer, persistence and repair",
+      "hardware": "H100 · Nebius",
+      "group": "Mechanosignaling",
+      "grade": "blocked",
+      "ran": "768 collagen networks, 197,376 cell conditions, 62,208 sheets; 162 aging comparisons and actual/shuffled/uniform field controls.",
+      "result": "101/162 increased voltage clustering; none matched all four measured keratinocyte aging features. MI stiffness↔voltage rises in 126; real maps more clustered than shuffled 78%. Only 10,245 sheets held written patterns.",
+      "transfer": "Most directly aligned with operator hypothesis: spatial structure transmits information, can dominate the coupled system, but does not automatically confer robust autonomy or repair.",
+      "limit": "Assumed tension/voltage coupling with no voltage→matrix feedback; negative biological comparison; information metrics sensitive to slowing down.",
+      "next": "Train response representation across separately held stiffness fields, junction laws and written patterns, evaluate net repair and information measures under unseen perturbations and compare physics baseline.",
+      "sources": [
+        {
+          "title": "Does aged collagen scramble the bioelectric pattern? An H100 test with Levin-lens AI critique 2026-11-01",
+          "path": "notebook/2026/11/01/collagen-stiffness-bioelectric-ageing-levin-lens-h100/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "organoid-gene",
+      "title": "156 gel mechanosignaling and decoding",
+      "hardware": "RTX A6000 GPU + 26-core CPU",
+      "group": "Mechanosignaling",
+      "grade": "limited",
+      "ran": "156 gels, 624 simulated networks, 7,020 cell conditions; 389 stiffness-matched pairs; seven model days.",
+      "result": "Size predicted by stiffness alone CV R²=.90; gene+size panel decodes stiffness R²=.79, dose .22. Nonlinear descriptors added little.",
+      "transfer": "Actual cross-validated prediction/decoding within simulation; identify sufficient simple representation. Transfer to true expression remains untested.",
+      "limit": "YAP/Wnt gains, transport and biology are imposed; same simulation model and limited seeds, no organoid gene data.",
+      "next": "Pretrain mechanosignaling features on synthetic fields, then compare against target-only fitting on held-out real organoid conditions and independent biological batches.",
+      "sources": [
+        {
+          "title": "Organoids read collagen stiffness, not crosslink identity: a 156-gel gene-expression simulation 2026-10-31",
+          "path": "notebook/2026/10/31/organoid-gene-expression-collagen-network-156-gel-simulation/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "organoid-design",
+      "title": "Scaffold search and strain transmission",
+      "hardware": "GCP 32-vCPU CPU",
+      "group": "Mechanosignaling",
+      "grade": "conditional",
+      "ran": "104 designs, then 14 rerun with 8 random realizations and larger box; matched stiffness design study.",
+      "result": "Aligned design transmitted ~3.5× more strain in a smaller box; ranking by strain transmission held at both sizes but stiffness-window qualification did not.",
+      "transfer": "Architecture response ranking can survive size change for a specific observable; qualification itself may not.",
+      "limit": "Synthetic 2D model, not toughness or biological sensing validation.",
+      "next": "Train a task-conditioned response predictor across layout and size; held larger sizes and stiffness window, test Pareto rank retention.",
+      "sources": [
+        {
+          "title": "Designing collagen scaffolds for organoids: aligned fibres help sensing, layout does not buy toughness 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-organoid-scaffold-topology-search-2d/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "cavity-damage",
+      "title": "Shell versus patch damage and finite attachment",
+      "hardware": "CPU local",
+      "group": "Mechanosignaling",
+      "grade": "conditional",
+      "ran": "3D cavity damage controls; 620 final finite-attachment states, 480 main common-graph states.",
+      "result": "At t/a=.325 shell/patch resistance 35.4/64.7% at weak K=1; 7.7/48.1% rigid. Thick-layer rigid ~59.4/59.8%; weak attachment can hide dispersed damage.",
+      "transfer": "Boundary attachment is a transferable latent confounder; local force variation and global stiffness differ.",
+      "limit": "Synthetic cavity with damage and prescribed attachment, not measured biological threshold.",
+      "next": "Add boundary compliance as a conditioning input; hold out attachment class and lesion morphology; validate local force field rather than only total reaction.",
+      "sources": [
+        {
+          "title": "Finite attachment springs: when shell-versus-patch damage differences survive 2026-10-31",
+          "path": "notebook/2026/10/31/organoid-finite-attachment-springs-shell-patch-followup/index.html"
+        },
+        {
+          "title": "Shell versus patch damage around an organoid-like cavity: bending, compression softening and attachment-layer sensitivity 2026-10-31",
+          "path": "notebook/2026/10/31/organoid-damage-shell-patch-bending-compression-attachment-followup/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "gcp-topology",
+      "title": "GCP matched-budget clustering and hubs",
+      "hardware": "GCP CPU",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "192 final graph variants, 48 four-way seed groups, 384 axial/shear channels.",
+      "result": "Hub-seeking improved both channels in all 48 paired starts; none of 192 passed whole-sample rigidity; many isolated nodes.",
+      "transfer": "Useful distinction between local load-bearing response and whole-graph integrity; preserve exact directional counts and topology matching.",
+      "limit": "Finite proposal ensemble, hub and fragmentation effects co-vary, no demonstrated equilibrium sampling.",
+      "next": "Use masked graph features to predict response and connectivity jointly, with holdout across topology intervention and occupancy, penalize fragmented solutions.",
+      "sources": [
+        {
+          "title": "Same material, different connections: clustering, hubs and uniform-degree scaffolds on GCP 2026-10-31",
+          "path": "notebook/2026/10/31/gcp-matched-budget-clustering-hubs-uniform-degree-reviewed/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "gcp-memory-controls",
+      "title": "GCP connectivity, triangle and hub relaxation controls",
+      "hardware": "GCP CPU",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "1,744 main/control mechanical cases plus 8 benchmark cases; graph follow-up 336 reconstructions, 384 rate/timestep cases.",
+      "result": "All graph hashes matched. Hub vs uniform retained-stress contrast survives refined time step; at z=3.2 κ=.003 −42.617 pp; severe isolation confounds. Nine variants with both winding flags lacked rank-two winding.",
+      "transfer": "Reproducible graph audit and conditional memory-law contrasts; graph rank and component metrics transfer better than coarse topology labels.",
+      "limit": "No isolated hub mechanism; small-strain model, four seed blocks; no new independent replication from repeats.",
+      "next": "Separate giant component, degree/closure and bending motifs with explicit interventions; train structural descriptors across independent graph ensembles.",
+      "sources": [
+        {
+          "title": "Controlled collagen-network CPU sweeps: connectivity, clustering, hub bias and Gemini 4 Argon review 2026-10-31",
+          "path": "notebook/2026/10/31/controlled-collagen-connectivity-clustering-hub-bias-cpu-sweeps/index.html"
+        },
+        {
+          "title": "Collagen-network graph audit and largest-size controls: Gemini 4 Argon reviewed findings 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-graph-audit-largest-size-time-step-rate-controls/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "fcc-percolation",
+      "title": "Graph spanning versus local and global rigidity",
+      "hardware": "GCP CPU",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "1,728 graph records, 128 designed mechanical states; 32–256 node FCC sizes.",
+      "result": "115 spanned; 77 central spring load-bearing, 97 with weak bending; global infinitesimal rigidity only 4 vs 32.",
+      "transfer": "Three distinct outputs for multi-task learning, not one percolation label. Bending can change mechanics without changing connectivity.",
+      "limit": "Nested correlated occupancy paths and finite sizes; no thermodynamic threshold.",
+      "next": "Train distinct graph/rigidity classifiers, group holdouts by entire dilution path and size; require mechanical proof on predictions.",
+      "sources": [
+        {
+          "title": "GCP percolation and linear-spring rigidity: reviewed finite-FCC results 2026-10-31",
+          "path": "notebook/2026/10/31/gcp-percolation-linear-spring-rigidity-reviewed-results/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "gcp-fiber-rigidity",
+      "title": "Nonlinear fiber-rigidity regime reproduction",
+      "hardware": "GCP existing e2-standard-32 CPU",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "2,178/2,178 expanded states converged, 16 tighter checks; 121 strain samples per path.",
+      "result": "Stiffness doubling and nonaffinity peak definitions disagree 3.35–14.96×. 100,000-node H100 configuration was not executed.",
+      "transfer": "Regime map with multiple labels and censoring; explicit onset definition transferable as protocol.",
+      "limit": "CPU JAX synthetic 2D model, not GPU speed result or unique critical point.",
+      "next": "Learn multi-observable regime maps across unseen geometry and bending; benchmark on new finite-size trajectories with explicit uncertainty.",
+      "sources": [
+        {
+          "title": "GCP fiber-rigidity reproduction: 2,178 converged states, but two onset definitions disagree 2026-11-01",
+          "path": "notebook/2026/11/01/gcp-fiber-rigidity-sweep-scienceclaw-onset-comparison/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "e2-curvature",
+      "title": "Normalization, stiffness matching and curvature",
+      "hardware": "GCP CPU",
+      "group": "Numerical",
+      "grade": "numerical",
+      "ran": "12 targeted tests; 13 scheduled curved-rod cases; six qualified endpoints, two equilibrium failures, five timeouts.",
+      "result": "Doubled stiffness achieved within .000624% after fresh relaxation; 12/16 segment convergence comparison not evaluable.",
+      "transfer": "Validated fail-closed scaler and fresh-mechanics matching usable in any later model where the same homogeneous scaling holds.",
+      "limit": "No mesh-converged ranking of curved networks; no new GPU job.",
+      "next": "Use numerical acceptance as a hard data quality label before model training; qualify curved geometries at several resolutions.",
+      "sources": [
+        {
+          "title": "GCP E2 normalization and curvature controls: reviewed results and quick toy experiments 2026-10-31",
+          "path": "notebook/2026/10/31/gcp-e2-curvature-resolution-argon-reviewed-controls/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "cuda-parity",
+      "title": "CUDA angular component and FCC3D solver commissioning",
+      "hardware": "H100 host · verified GPU kernels",
+      "group": "Numerical",
+      "grade": "numerical",
+      "ran": "20 parity groups, 24 CPU callback states, 23,330 angular evaluations; repaired final solver 166 checks.",
+      "result": "Largest scaled CPU/GPU angular per-term error 4.35e−15. 360-record production atlas not launched because geometry matching failed.",
+      "transfer": "Demonstrates numerical backend transfer and reusable solver verification, not scientific transfer learning.",
+      "limit": "Full-equilibrium/damage trajectory speedup unproven; production atlas remains blocked.",
+      "next": "Use verified kernels for high-resolution matched architecture runs after initialization and refinement gates; benchmark end-to-end, including transfer overhead.",
+      "sources": [
+        {
+          "title": "FCC3D normalization repair, full-solver commissioning and atlas preparation: full report 2026-10-31",
+          "path": "notebook/2026/10/31/fcc3d-normalization-full-solver-validation-architecture-atlas/index.html"
+        },
+        {
+          "title": "Collagen CUDA parity passed: normalization limits and a proposed 3D architecture atlas 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-cuda-parity-normalization-3d-architecture-atlas/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "crosslink-placement",
+      "title": "Density and placement response atlas",
+      "hardware": "CPU compute / archived atlas",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "6,300 configurations, 12,600 solves; 7 architectures × 3 seeds × 12 directions; original 450-test atlas separately retained.",
+      "result": "Selected 24-link X-load example: disordered clustered/distributed work .90/1.43; modular 2.32/1.72 relative to no-link control; topology reverses preference.",
+      "transfer": "Actual response vector, direction, local load fields and placement are candidate transferable descriptors; no single strength score.",
+      "limit": "Retrospective illustrative contrast; normalized synthetic stop-work not true toughness or aging.",
+      "next": "Use grouped unseen architecture/seed tests; learn from response surfaces across connector count/location, verify held-out failure and local force fields.",
+      "sources": [
+        {
+          "title": "Collagen Aging and Topology: Why Crosslink Placement Matters 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-aging-topology-crosslink-placement/index.html"
+        },
+        {
+          "title": "Fracture Atlas: 450 collagen-inspired network tests under tension, pressure and acceleration 2026-10-31",
+          "path": "notebook/2026/10/31/fracture-atlas-collagen-network-toughness-pressure-acceleration/index.html"
+        },
+        {
+          "title": "Transferable representations",
+          "path": "transferable-representations.html"
+        }
+      ]
+    },
+    {
+      "slug": "matched-2d-3d",
+      "title": "Matched axial stiffness in 2D and 3D",
+      "hardware": "CPU archive",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "Ten seeds each triangular 2D, FCC 3D, geometrically disordered FCC 3D; equal-budget and matched-stiffness arms.",
+      "result": "Matched intact tensile work .00270548, .01007491, .01057650; 3D intervals overlap; shear and damage response differ.",
+      "transfer": "Cross-dimensional control on preserved scalar stiffness, informative failure of scalar transfer.",
+      "limit": "Central-force trusses, fixed FCC topology in disordered geometry, censoring at strain cap.",
+      "next": "Match complete tangent and material/geometry descriptors, evaluate full field/load histories on unseen dimensional architectures.",
+      "sources": [
+        {
+          "title": "Matched stiffness, different architectures: controlled 2D/3D networks and the FEniCSx table 2026-11-01",
+          "path": "notebook/2026/11/01/controlled-2d-3d-networks-matched-stiffness-fenicsx-table/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "fluid-transfer",
+      "title": "Frequency response, poroelastic pressure and damage",
+      "hardware": "CPU · FEniCSx/SciPy",
+      "group": "Mechanics",
+      "grade": "limited",
+      "ran": "40 networks, two mobility values, x/y drive, before/after three-edge cut; 4,158/4,160 algebraic solutions, 1,341/1,600 mesh-qualified comparisons.",
+      "result": "At low mobility disordered distributed-link remote change switches from −4.018% drag-only to −.052% fluid-coupled; qualified seed signs mixed.",
+      "transfer": "Real numerical model transfer: same geometry and drives, richer fluid coupling changes damage observable. Mesh-qualified pairs can train multifidelity correction.",
+      "limit": "Dimensionless frequency/mobility, fixed post-cut permeability, failed mesh rows unresolved.",
+      "next": "Train correction from uniform drag to poroelastic response only on mesh-qualified pairs, hold out whole topology and mobility, compare direct reduced operator.",
+      "sources": [
+        {
+          "title": "Collagen Aging and Topology: Why Crosslink Placement Matters 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-aging-topology-crosslink-placement/index.html"
+        },
+        {
+          "title": "Matched stiffness, different architectures: controlled 2D/3D networks and the FEniCSx table 2026-11-01",
+          "path": "notebook/2026/11/01/controlled-2d-3d-networks-matched-stiffness-fenicsx-table/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "bonded-bundle",
+      "title": "Rotational bonded-particle bundle",
+      "hardware": "Nebius worker CPU (GPU not used)",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "Seven 36-particle LAMMPS trajectories, 33 backbone bonds, up to nine inter-fiber links; 40 checks.",
+      "result": "Strong vs weak links +25.2% peak grip force, −21.9% relative slip. Halving loading rate changes loop work −38.6%, peak force +6.27%.",
+      "transfer": "Preserve explicit rotational DOFs, slip and rate; usable qualitative contact/friction control.",
+      "limit": "Reduced-unit chosen laws, not true collagen fibrils or calibrated rupture thresholds.",
+      "next": "Use trajectories to test reduced dynamic operators against independent loading rate/geometry, not infer chemistry from model link strength.",
+      "sources": [
+        {
+          "title": "Nebius LAMMPS bonded-particle bundle pilot: contact, sliding and crosslink failure 2026-10-31",
+          "path": "notebook/2026/10/31/nebius-lammps-rotational-bonded-particle-bundle-pilot/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "two-network-coupling",
+      "title": "Collagen–elastin interface, parallel sharing and gripping",
+      "hardware": "Local CPU + GCP 720-case campaign",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "91-job CPU pilot; 120 LAMMPS loading/refinement cases; separate 720-case GCP campaign, all accepted, 36 censored load-loss outcomes.",
+      "result": "At 20% strain two-gripped traction 2.825 collagen alone, 3.150 uncoupled both, 3.165 coupled; interface increment only .49%. Collagen-only gripping isolates emergent elastin load; 720-case clustered example +2.32% peak, broad seed range.",
+      "transfer": "Counterfactual gripping protocol distinguishes actual interphase transfer from parallel load sharing. Paired interface cases are data for conditional surrogate.",
+      "limit": "Generic phase mechanics, arbitrary bonds and rupture, only five independent seeds in GCP campaign, no universal ranking.",
+      "next": "Model both phase loads and grip geometry; hold out interface law and grip protocol at fixed budget, benchmark target-only transfer.",
+      "sources": [
+        {
+          "title": "Collagen-only gripping reveals interface load transfer: a two-network LAMMPS pilot 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-only-gripping-interface-load-transfer-lammps-pilot/index.html"
+        },
+        {
+          "title": "Collagen and elastin: does coupling strengthen the network, or do two gripped networks simply share the load? 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/index.html"
+        },
+        {
+          "title": "720-case raw run evidence",
+          "path": "research-run-evidence.html#elastin"
+        }
+      ]
+    },
+    {
+      "slug": "adapter-refinement",
+      "title": "3D adapter architectures and continuous-fiber refinement",
+      "hardware": "Cloud and CPU model archive · exact hardware not attributed here",
+      "group": "Mechanics",
+      "grade": "blocked",
+      "ran": "1,088 attempts (64 scaffolds × 17 conditions), 1,082 accepted. Later continuous-fiber coarse/fine test blocked planned 160-case campaign.",
+      "result": "No major load-loss endpoint at 20%; true failure censored. Bending/buckling element checks pass, two qualified fine cases disagree in modulus 9.71%/10.46%, gate 5%.",
+      "transfer": "Mesh disagreement is a valuable no-go label; central-force adapter topology cannot safely train continuous-fiber strength predictions yet.",
+      "limit": "Two/four-arm proxy adapters are not decorin/fibronectin chemistry, fine-model transfer not resolved.",
+      "next": "Learn only numerically converged coarse-to-fine corrections from a matched design; qualify mesh and material law before assigning protein-specific labels.",
+      "sources": [
+        {
+          "title": "Collagen–decorin–fibronectin: bending passes, mesh refinement blocks the comparison 2026-11-01",
+          "path": "notebook/2026/11/01/collagen-decorin-fibronectin-continuous-fiber-pilot/index.html"
+        },
+        {
+          "title": "Recovered adapter run evidence",
+          "path": "research-run-evidence.html#adapters"
+        }
+      ]
+    },
+    {
+      "slug": "feedback-memory",
+      "title": "Negative feedback memory/setpoint check",
+      "hardware": "CPU model calculation",
+      "group": "Mechanosignaling",
+      "grade": "blocked",
+      "ran": "36 pulse/bounds conditions for 90 days and a 360-day check, zero-strain frozen-radius reduced assay.",
+      "result": "At dose 1 all hit upper bound; widening stiffness bound moves plateau, remodeling rate positive. No robust defended interior target.",
+      "transfer": "Negative proof-of-mechanism control for future memory models; distinguishes numerical clipping from an attractor.",
+      "limit": "Reduced assumed feedback, no true organoid dynamics or biological-memory verdict.",
+      "next": "Train/control a dynamical model only after identifying an interior stable attractor across bounds; test restoration and persistent perturbations out of sample.",
+      "sources": [
+        {
+          "title": "Negative model check: collagen stiffness “memory” follows a numerical bound 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-setpoint-scar-negative-model-check/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "local-dynamics",
+      "title": "Preliminary dynamics and ligand controls",
+      "hardware": "Local CPU; requested production GPU did not run",
+      "group": "Molecular",
+      "grade": "numerical",
+      "ran": "48 collagen-like Langevin and 8 isolated ligand trajectories; separate SNT-5382 36 ligand-only runs and 500 preliminary networks.",
+      "result": "SNT-5382 amine reach similar to matched fluorine→hydrogen control; charge/alkene geometry matter more; no protein or enzyme assay.",
+      "transfer": "Reusable trajectory/validation scaffolding and technique probes; not true biochemical transfer data.",
+      "limit": "No production GPU all-atom for this pilot. Isolated ligands cannot establish NQO1 rescue or LOXL2 potency.",
+      "next": "Use mapped protein/active-site and chemistry with controlled states, independent trajectories and direct functional target validation.",
+      "sources": [
+        {
+          "title": "SNT-5382 Molecular Dynamics Pilot: Ligand Geometry and Crosslink Inhibitor Modeling 2026-10-31",
+          "path": "notebook/snt5382-molecular-dynamics-pilot-crosslink-inhibitors/index.html"
+        },
+        {
+          "title": "Executed Dynamics Pilot: 48 Collagen-Like Langevin Runs and 8 NQO1-Candidate Ligand Trajectories 2026-10-31",
+          "path": "notebook/2026/10/31/executed-cpu-collagen-nqo1-dynamics-gpu-md-pending/index.html"
+        },
+        {
+          "title": "Collagen aging and network topology: 500 preliminary simulations of sliding, stiffness and damage 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-aging-topology-500-preliminary-simulations/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "collective-benchmark",
+      "title": "Four-worker scientific fault repair benchmark",
+      "hardware": "Local CPU · deterministic workers",
+      "group": "Infrastructure",
+      "grade": "numerical",
+      "ran": "Four deterministic workers, 12 faulty initial and 18 final challenge cases; nine timing summaries.",
+      "result": "All 12 faulty initial cases rejected and all 18 final cases verified; single worker achieved same outcomes, timing overlaps.",
+      "transfer": "Reusable provenance and fault-acceptance schema; no agent learning or demonstrated swarm speed advantage.",
+      "limit": "Zero runtime LLM calls, fixed challenge classes, not open-ended science.",
+      "next": "Evaluate unseen fault families, independent solvers and equal-budget generalist vs swarm with coordination cost and evidence recovery.",
+      "sources": [
+        {
+          "title": "Four-worker collagen collective: detecting faults, verifying repairs, and testing artifact exchange 2026-10-31",
+          "path": "notebook/2026/10/31/four-worker-collagen-collective-fault-repair-benchmark/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "operator-pilot",
+      "title": "New cheap frame and spring operator tests",
+      "hardware": "CPU-scale hosted JS; no rented GPU",
+      "group": "Mechanics",
+      "grade": "blocked",
+      "ran": "26 static angular audits, 12 spring-state patterns and 15 planar beam cases; 60 DOFs; explicit 15% stiffness perturbation.",
+      "result": "Hybrid median 8 active groups yet 93.5% joint held-out 30-mode error; unseen same-state ports 90.9%, familiar ports new state 46.7%.",
+      "transfer": "Actual reduced-order transfer test, identifies source domain shift: input location. Static spectral sparsity is not fixed-basis transfer.",
+      "limit": "Synthetic linear frames, not manufactured material, time-dependent switch behavior or transfer-trained ML.",
+      "next": "Learn local/adaptive bases across source ports and configurations; use blind joint holdouts, target-only adaptation and direct full solver benchmark.",
+      "sources": [
+        {
+          "title": "Beam lattice",
+          "path": "reconfigurable-beam-lattice.html"
+        },
+        {
+          "title": "Spring screen",
+          "path": "tunable-architecture-screen.html"
+        },
+        {
+          "title": "Static operator audit",
+          "path": "operator-substrate.html"
+        }
+      ]
+    },
+    {
+      "slug": "hierarchical-link-ownership",
+      "title": "Hierarchical link ownership across chain and fibril scales",
+      "hardware": "Local scalar network (not GPU)",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "720 scalar displacement nodes, two microfibril groups, 10 molecules, 3 chains each, 24 axial nodes/chain; 24 paired placement seeds and 8 added complexes per group.",
+      "result": "Within-chain additions increased chain-end stiffness 17.4% yet left modeled microfibril sliding resistance unchanged. Complex count is not a matched spring-arm budget for trivalent proxies.",
+      "transfer": "A hierarchical graph representation may distinguish which degrees of freedom a connection constrains. Pool by chain, molecule and bundle instead of counting crosslinks.",
+      "limit": "Only scalar displacement per node, chosen stiffnesses, trivalent topology proxy rather than genuine chemistry.",
+      "next": "Train graph reduction on hierarchy and connector ownership; predict multiple mechanical probes on unseen hierarchy sizes and matched mechanical bond budgets.",
+      "sources": [
+        {
+          "title": "Where collagen cross-links sit matters: a 720-node hierarchy, rupture and agent-handoff demo 2026-11-01",
+          "path": "notebook/2026/11/01/collagen-crosslink-location-hierarchy-720-node-toy-demo/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "rigidity-324",
+      "title": "Independent rigidity and singular buckling audit",
+      "hardware": "Local CPU commissioning",
+      "group": "Numerical",
+      "grade": "numerical",
+      "ran": "324 finite-network cases; 34 unit tests; 310 eligible, 14 rejected; eight paired connectivity controls.",
+      "result": "All 14 discrepancies at zero angular budget. A zero-angular FCC example matched linear Hessian to 1.39e−17 but nonlinear probes disagreed; compression displacement scales approximately with square root of strain.",
+      "transfer": "Load-path and tangent operators must be tested when there are floppy or nonanalytic branches; rejection labels can constrain surrogate training.",
+      "limit": "One singular branch analyzed; not all failures explained, not calibrated collagen.",
+      "next": "Use separate branch-aware regression and stability gates. Validate on independent geometry, loading and singular cases, compare linear and nonlinear physics.",
+      "sources": [
+        {
+          "title": "Collagen rigidity audit: 324 cases, independent load paths and a singular buckling branch 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-rigidity-audit-324-cases-independent-load-paths-buckling/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "fracture-atlas-450",
+      "title": "Fracture Atlas: tension, pressure and acceleration",
+      "hardware": "Archived network computation · exact hardware not assigned",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "450 original model tests across generic network designs; six seed-17 repeatability controls.",
+      "result": "Six same-source reruns matched archived outputs; constrained pulse energy balance error .03324%; free translation had negligible internal work and zero damage. Different protocols interrogate different response properties.",
+      "transfer": "Potential pretraining data for multi-load network prediction and physics symmetry checks, with complete raw paths and failures; no one-dimensional toughness target.",
+      "limit": "Synthetic network models, no independently validated solver or actual tissue strength; protocol-specific endpoint and censoring.",
+      "next": "Train across load types with held-out architecture/seed and verify physical constraints; use tests for free translation and energy balance as hard acceptance gates.",
+      "sources": [
+        {
+          "title": "Fracture Atlas: 450 collagen-inspired network tests under tension, pressure and acceleration 2026-10-31",
+          "path": "notebook/2026/10/31/fracture-atlas-collagen-network-toughness-pressure-acceleration/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "preliminary-500",
+      "title": "Preliminary sliding, stiffness and damage campaign",
+      "hardware": "Attached local CPU; no new Nebius/Brev instance",
+      "group": "Mechanics",
+      "grade": "conditional",
+      "ran": "500 cases across network architecture, sliding resistance and elastic stiffness.",
+      "result": "Peak force and later damage need not move together; the preliminary hypothesis was subsequently refined by the separate H100 transition and matched-stiffness experiments.",
+      "transfer": "An inexpensive hypothesis-generation corpus useful for selecting counterfactuals, not a labeled real-material dataset.",
+      "limit": "Preliminary synthetic beam-network assumptions, no calibrated molecular link law.",
+      "next": "Use preliminary cases only to select followup designs; evaluate learned or physics models on fresh topology, loading, rate and chemistry controls.",
+      "sources": [
+        {
+          "title": "Collagen aging and network topology: 500 preliminary simulations of sliding, stiffness and damage 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-aging-topology-500-preliminary-simulations/index.html"
+        },
+        {
+          "title": "Collagen transition atlas: H100 results, sliding, contact and a stricter numerical audit 2026-10-31",
+          "path": "notebook/2026/10/31/collagen-transition-atlas-h100-results-sliding-contact-feedback/index.html"
+        }
+      ]
+    }
+  ]
+}
