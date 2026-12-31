@@ -15,7 +15,7 @@ Needs Node and Python 3 with NumPy. From this folder:
     python3 push.py links.jsonl added-links-results.csv
     python3 summary.py per-network-results.csv added-links-results.csv
 
-It took about half a minute on 4 CPU cores. The network files (about 170 MB) are
+It took under a minute on 4 CPU cores. The network files (about 110 MB) are
 left out because `networks.cjs` rebuilds them.
 
 ## What came out
