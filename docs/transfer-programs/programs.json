@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "status": "Proposed protocols; no transfer-learning train/adapt run is claimed.",
+  "common": {
+    "source_group_id": "physical graph, conformer, specimen or optimization task; all correlated records stay grouped",
+    "target_group_id": "untouched domain group, with prespecified adaptation and test partitions",
+    "source_partition": "immutable train identifiers and checksums",
+    "target_adaptation_budgets": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "budget_note": "Illustrative independent unit counts, use only available counts and declare task-specific budgets before fitting.",
+    "models": [
+      "simple physics/control baseline",
+      "source-only/frozen",
+      "target-only same variant and sample count",
+      "source-initialized/adapted at matched target sample count"
+    ],
+    "primary": "holdout error or target evaluations to predeclared feasible criterion; report paired group-level uncertainty",
+    "secondary": [
+      "sample efficiency",
+      "negative transfer",
+      "compute wall time and cost",
+      "coverage, failures, and physical admissibility"
+    ],
+    "gain": "Delta(m)=E_target_only(m)-E_source_adapted(m), positive for lower-is-better error. Percentage improvement only when denominator nonzero and metric comparable.",
+    "acceptance": "No empirical transfer advantage is declared until an unseen target and matched controls show improvement with meaningful uncertainty; no physical validation inferred solely from synthetic targets.",
+    "source_catalog": "../recovered-data-catalog.json"
+  },
+  "programs": [
+    {
+      "slug": "molecular-to-coarse",
+      "title": "Molecular → coarse-grained mechanical laws",
+      "program": "Conditional constitutive transfer and multiscale learning",
+      "summary": "We actually transferred structural statistics into four-bead coarse-grained models. The strongest negative control is the inability to identify a stable hydrated stretch–rotation law. A credible transfer-learning program has to learn from conformers and solvent states while retaining physical units and uncertainty, not from the name of a crosslink.",
+      "source": [
+        {
+          "id": "ppg9-replicas",
+          "role": "Reference atomistic controls",
+          "records": "3 × 1 ns; 1,001 frames each",
+          "finding": "RMSD 0.1813±0.0065 nm; native interchain contacts 75.78±0.98% across replica means. Starting conformation shared; not 3,003 independent configurations."
+        },
+        {
+          "id": "hydroxylation-prestress",
+          "role": "Hydroxylation-conditioned structural source",
+          "records": "12 × 20 ps explicit-water trajectories; 216 separate network conditions",
+          "finding": "Local ring pucker changes; short gross helix similarity. Prestress supplied rigidity in a separate network model; no calibrated joint mapping."
+        },
+        {
+          "id": "atomistic-cg",
+          "role": "Executed coarse fit and holdout",
+          "records": "12 four-bead models; 60 mechanical probes",
+          "finding": "Fitted structural means within 0.24 training SD and widths ~8%; excluded replicas differ up to 1.84 SD. This is actual structural parameter transfer. It is not a verified mechanics law."
+        },
+        {
+          "id": "dry-dityrosine",
+          "role": "Matched local mechanics",
+          "records": "672 dry deformation states; 94/96 fits accepted",
+          "finding": "Linked/control axial ratios approximately .27–2.42, angular .47–4.50 over source poses. The same chemical name does not determine a scalar multiplier."
+        },
+        {
+          "id": "hydrated-coupled-law",
+          "role": "Rejected target transfer",
+          "records": "78 wet deformation records; 6×10 ps thermal diagnostic",
+          "finding": "0/3 wet paired laws pass; normalized force-vs-energy Hessian error 4.89–77.90 vs limit .25. No wet coefficients fed to the 3D network."
+        },
+        {
+          "id": "hyp-forcefield",
+          "role": "Independent conformational discrepancy",
+          "records": "200 ns GPU water MD plus corrected peptide NMR benchmark",
+          "finding": "ff99SB agrees poorly with triple-helix NMR endo population; ff14SB/ff19SB closer. Explicit-water cluster energies and population/free-energy estimates are different objects."
+        }
+      ],
+      "target": {
+        "unit": "One entire atomistic initial conformer + solvent build + chemistry/parameterization; nested frames are correlated.",
+        "x": "Mapped bead coordinates, composition and link ownership, protonation and environment, imposed displacement/rotation, force-field identity, temperature and salt. Retain coordinate transforms and exact units.",
+        "y": "Mean and covariance of mapped bond lengths/angles; local force/energy response and consistent Hessian; downstream held-out mechanical force/response after coarse graining.",
+        "target": "New independent conformers; a matched hydration condition and a separate collagen context not used to fit. Structural distribution transfer and constitutive transfer are scored separately. Do not extrapolate fragment models to whole tissue."
+      },
+      "tests": [
+        {
+          "name": "Structural prior on an unseen conformer",
+          "source": "Source mapping: fit CG bond/angle distributions on prior conformers.",
+          "adapt": "Hold one entire target conformer out. Fit with m whole short target trajectories, m=0,1,2,4 if available; compare source prior plus target data against same CG law fit on target only.",
+          "eval": "Held target mapped length/angle distributions, held mechanical perturbations; errors across independent replica/conformer blocks.",
+          "decision": "A source prior is useful only if it improves held-out structural AND separately measured mechanics at a fixed target budget. A tight fit to its own source is not success."
+        },
+        {
+          "name": "Hydrated tensor identification",
+          "source": "Dry linked/control stretch/rotation poses and valid independent solvent references, not failed wet curvature labels.",
+          "adapt": "Use a hierarchical or residual model to infer a wet local tangent from a small matched wet pose set; explicitly vary solvent equilibration and force/energy settings.",
+          "eval": "Same-coordinate derivative agreement, symmetry/positive-definiteness, fit-window sensitivity and held independent wet poses; compare dry prior vs wet-only.",
+          "decision": "If any basic gate fails, label unknown and abstain from tissue transfer. Do not clip eigenvalues to manufacture positive stiffness."
+        },
+        {
+          "name": "Conformer- and chemistry-held-out force correction",
+          "source": "L4/H100 proxy scans and T4 Hyp pucker controls with common coordinate and electronic references.",
+          "adapt": "Train residual correction E_target=E_source+δE(x,environment), with coordinate forces tied to energy gradients where the target is conservative. Neither force-field disagreement nor raw DFT is treated as ground truth by default.",
+          "eval": "Entire chemical motif and conformer holdout, common solvent/temperature, pucker populations with adequate transitions and appropriate NMR context.",
+          "decision": "Pass only if force and energy error improve on held-out target and uncertainty stays calibrated; explicit-water cluster energetics cannot substitute for free energies."
+        }
+      ],
+      "assets": [
+        {
+          "title": "11-crosslink-hydrated-pilots.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/11-crosslink-hydrated-pilots.zip",
+          "note": "93.3 MB; 420 archived files/records; SHA-256 in catalog. Glucosepane/dityrosine molecular candidate comparisons and MD follow-up. Retain the failure/validation evidence; this does not establish a hydrated constitutive law."
+        },
+        {
+          "title": "16-ppg9-three-replicas.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/16-ppg9-three-replicas.zip",
+          "note": "277.5 MB; 135 archived files/records; SHA-256 in catalog. Three complete approximately 1 ns PPG9 baseline replicas with actual restrained/unrestrained trajectory and energy/checkpoint arrays. This is a standard-residue molecular baseline, not native aged collagen."
+        },
+        {
+          "title": "17-hydrated-transfer-states.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/17-hydrated-transfer-states.zip",
+          "note": "237.9 MB; 310 archived files/records; SHA-256 in catalog. Retrieved dry and hydrated local deformation study across linked/control crosslink families. Contains coordinate arrays, systems, deformation and numerical gate results. Zero of three paired hydrated constitutive laws qualified."
+        },
+        {
+          "title": "12-decorin-gag-equilibration.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/12-decorin-gag-equilibration.zip",
+          "note": "203.5 MB; 52 archived files/records; SHA-256 in catalog. Completed explicit-solvent decorin/GAG/native-collagen 20 ps pilot, observed trajectory frames, state and positions, plus retrieved 200 ps continuation evidence. Completion of the continuation remains unverified."
+        },
+        {
+          "title": "Download its public code, trajectories and validation ZIP",
+          "href": "https://snt5382-research-downloads.stochasticcockatoo.chatgpt.site/collagen_lammps_calibration.zip",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        },
+        {
+          "title": "Data and code appendix (PDF, 90 pages)",
+          "href": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-forcefield-benchmark-appendix-corrected.pdf",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        }
+      ],
+      "method": [
+        "Project atomistic x→q using a documented mapping P, including mass and reference geometry. Estimate μq and Σq using whole-trajectory blocks; do not assume frame independence. A potential of mean force from adequate conditional sampling is not identical to a minimized potential-energy surface.",
+        "For a local two-coordinate stretch/rotation response, E≈E0+f0ᵀq+½qᵀHq. Fit joint force and energy derivatives and retain prestress f0. For conservative stable reference states, H=Hᵀ and admissibility must be checked; rotation, axial and mixed terms carry distinct units. Use a declared transform to dimensionless coordinates before comparing ratios.",
+        "At the network scale, each local map contributes JᵀHJ and geometric/prestress correction terms if the mapping is nonlinear. Propagate covariance or posterior samples rather than inserting an average link constant. Network geometry, hydration, and boundary conditions remain independent inputs.",
+        "Candidate learners: hierarchical Bayesian constitutive priors, Gaussian-process discrepancy over geometry/solvent features, and equivariant energy/force residuals. Start with fitted physical parameters and linear residual controls; only graduate to neural models if data and held-out gain justify them."
+      ],
+      "metrics": [
+        "Structural distribution: Wasserstein or standardized mean/width error per mapped coordinate; confidence across conformer blocks.",
+        "Mechanics: held-out force and energy errors in physical units; local Hessian discrepancy and fit-stability gates; target/downstream field error separately.",
+        "Transfer gain: target-only error minus source-adapted error at the same number of independent target conformers, with uncertainty. Record source-only performance and any negative gain."
+      ],
+      "stop": [
+        "Hydrated coupled-law qualification is a hard blocker for a numerical collagen-network material parameter. All three current wet pairs fail.",
+        "Native PYD/DPD, glucosepane and dityrosine contexts are not interchangeable model identities. Do not assign a target label from prior source chemistry or bridge a gap with an unvalidated average.",
+        "The recovered decorin/GAG continuation completion is unverified; the four native/crosslinked minimization archives are geometry/commissioning evidence, not tensile trajectories."
+      ],
+      "next": "First: use existing reference structures/failed wet receipts and the mapped CG data to construct a source-to-target manifest. Repeat at multiple independent target conformers on CPU for small probes; only then fund explicit-solvent equilibration and force-law identification. This makes H100 resources useful for the missing physical labels rather than more guessed gel stiffness.",
+      "related": [
+        "glucosepane-dityrosine",
+        "pyd-dpd",
+        "l4-proxy-scans",
+        "martini-continuation",
+        "adapter-refinement"
+      ]
+    },
+    {
+      "slug": "spectral-geometry",
+      "title": "Geometry → adaptive spectral representation",
+      "program": "Spectral transfer, modal selection, rotating dominance and sparse recruitment",
+      "summary": "The original objective becomes an actual information problem: can a learned, low-dimensional representation retain the ability to select the right modes when a material is driven from a new port or reconfigured? The cheap beam experiments and larger HPC mechanics data already falsify a universal fixed basis in the tested conditions.",
+      "source": [
+        {
+          "id": "matched-relaxation",
+          "role": "Density heterogeneity at matched scalar response",
+          "records": "576/2,304 nodes; 16/7 eligible high-κ pairs",
+          "finding": "Patchy group's local 81.6%/37.9% bond occupancy with fabric gap .0134, yet relaxation differs by −2.76 and −3.87 pp. Homogeneous relaxation exact null."
+        },
+        {
+          "id": "periodic-3d-shear",
+          "role": "Scale/graph regime variation",
+          "records": "2,351/2,420 states; 10 seeds and 11 connectivity values",
+          "finding": "Initial K 0.00893 at z=3, 0.07450 at z=4; modulus-doubling onset varies and is unresolved for some lower-connectivity seeds."
+        },
+        {
+          "id": "crosslink-placement",
+          "role": "Paired placement/load direction",
+          "records": "6,300 configs, 12,600 solves; 7 families ×3 seeds ×12 directions",
+          "finding": "Illustrative matched connector count: relative work reversed between disordered (.90/1.43) and modular (2.32/1.72) clustered/distributed. No universal placement advantage."
+        },
+        {
+          "id": "fluid-transfer",
+          "role": "Operator class change",
+          "records": "4,158/4,160 algebraic solutions; 1,341/1,600 mesh-qualified observed comparisons",
+          "finding": "At Ω=.1 disordered distributed remote response changes from −4.018% drag to −.052% fluid-coupled; direction varies across seeds."
+        },
+        {
+          "id": "operator-pilot",
+          "role": "Actual fixed-basis transfer failure",
+          "records": "26 static cases; 15 beam cases; 60 coordinate DOFs; 30-mode truncation",
+          "finding": "Hybrid median group k90=8 yet held new-port error 90.9%, new-state/same-port 46.7%, joint 93.5%. Adaptive sparsity is not universally portable compression."
+        }
+      ],
+      "target": {
+        "unit": "A physical graph realization (source seed + geometry + element law + support). All loads, frequencies, repeated conditions and refinements of that realization remain grouped; held-out reconfiguration states separate from held-out geometry.",
+        "x": "Node/edge geometry, local oriented frames, density field/correlation length, fabric eigenvalues, bending and stretch laws, support and actuation ports; mass and damping; active graph/damage state.",
+        "y": "Full complex or real displacement response, force fields, input-output transfer, modal-group weight vectors, response error vs retained rank, local energy and connectivity constraints.",
+        "target": "New port positions/directions, then held control state, entire topology/geometry family and law class. Test these domain shifts separately before joint transfer."
+      },
+      "tests": [
+        {
+          "name": "Learn a local mode dictionary instead of a fixed subspace",
+          "source": "Saved static Hessian overlaps and spring/beam harmonic response arrays; source geometry coordinates + complex response.",
+          "adapt": "Build source POD and local subspace dictionaries using training ports and frequencies. Freeze dictionary; select a local basis from target port/geometry metadata or use a few target response snapshots to adapt.",
+          "eval": "Compare uniform fixed eigenspace, source POD, local dictionary, target-only POD and full solver; same rank and 0/1/2/4/8 target snapshots. Hold out entire port neighborhoods and complete seeds/families.",
+          "decision": "A useful transferred basis should lower joint held-out complex error relative to target-only at matched rank/target samples; report if sparse local selection fails to generalize."
+        },
+        {
+          "name": "Train response features across architecture and law changes",
+          "source": "Paired multicampaign network geometries, saved stress/strain fields and damage trajectories, matched controls.",
+          "adapt": "Start with graph Laplacian/fabric and strain Gram features; compare graph neural or operator model only after baseline. Fit architecture-conditioned residuals, preserving boundary conditions and state-dependent tangent.",
+          "eval": "Group-held-out topology and law; compare port-specific response, field errors, operational stopping criterion and failure censoring. Separate stiffness, stress retention and damage labels.",
+          "decision": "Reject learned shortcuts that use correlation between topology and fiber amount, or predictions that break rigid translation/energy gates."
+        },
+        {
+          "name": "Measure real temporal dominance and recovery",
+          "source": "Linear harmonic beam cases establish phase and spectral weights, but not dynamic switching; archive has two-state control geometry and rate-dependent pathways.",
+          "adapt": "Specify time-varying K(t) with explicit actuator work, damping and pulse protocol, preserving positive stiffness and mass. Fit state-dependent reduced bases or switching operators using training switch trajectories.",
+          "eval": "New switch order, phase and pulse timing; measure projection change, net recovery, switching work and output leakage; compare fixed/tapered/static basis. A physical sample later supplies independent measured responses.",
+          "decision": "No temporal dominance claim until modes and their occupancy are tracked through an actual dynamic protocol. Compare switch energy, not just norm of K change."
+        }
+      ],
+      "assets": [
+        {
+          "title": "09-matched-stiffness.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/09-matched-stiffness.zip",
+          "note": "36.8 MB; 69 archived files/records; SHA-256 in catalog. H100 matched initial stiffness relaxation study: actual case summaries, trajectories, field exports and scientific code. Synthetic normalized units."
+        },
+        {
+          "title": "08-elastin-interface-network.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/08-elastin-interface-network.zip",
+          "note": "122.4 MB; 9627 archived files/records; SHA-256 in catalog. Recovered elastin/collagen proxy interface GCP campaign: run-level geometry, tensile, recoil, topology and damage outcomes, including refinement and failures. Synthetic mechanics, not protein-specific calibration."
+        },
+        {
+          "title": "13-protein-network-3d.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/13-protein-network-3d.zip",
+          "note": "649.2 MB; 6773 archived files/records; SHA-256 in catalog. 3D continuous-fiber and hypothetical protein-adapter network campaign, actual saved graph fields and failure/rejection records. Neither names nor adapter geometry validate a biological protein interaction."
+        },
+        {
+          "title": "14-calibration-and-network-controls.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/14-calibration-and-network-controls.zip",
+          "note": "24.9 MB; 1159 archived files/records; SHA-256 in catalog. Recovered network calibration, paired degree/placement controls, numerical audits and held-out comparisons; these are selected raw numerical and source records, not a blind validation."
+        },
+        {
+          "title": "Beam numeric audit",
+          "href": "../data/beam-audit.json",
+          "note": "Computed 15-case verification, matched 15% stiffness perturbation; individual phasor data are linked from beam viewer."
+        },
+        {
+          "title": "Beam solver",
+          "href": "../beam-lattice-solver.cjs",
+          "note": "Full-precision reproducible Node.js output; no rented GPU."
+        },
+        {
+          "title": "frozen raw data and code",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/tree/75a824cd68a0323863c873df796c9a2d73c3082a/datasets/20261101-controlled-networks-v1",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        },
+        {
+          "title": "Case-coordinate index",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/case-coordinate-index.json",
+          "note": "1,907 elastin/adapter records; includes prior commissioning and failures, not independent specimens."
+        }
+      ],
+      "method": [
+        "Use A(ω)=K−ω²M+iωC and H(ω)=A(ω)⁻¹ for fixed linear dynamics. For a source basis Φ, solve the projected operator ΦᴴAΦ, lifting back to full coordinates. A cheap basis trained on a source graph may have incompatible coordinates on a new graph: align physical ports and spatial interpolation, not unrelated eigenvalue indices.",
+        "Mass-normalize modes; group near-degenerate eigenvalues before assigning dominance. Use principal angles between subspaces/projectors for matched geometry and compare invariant input-output response when dimensions differ. k90 counts adaptive groups for 90% squared response and is not equivalent to ≤10% response error.",
+        "Explicitly factor physical graph topology, sparsity of control perturbation and response-activation sparsity. Desired transfer is a rich latent repertoire with context-specific small active subspace, not permanently pruning modes.",
+        "Candidate representations: projection onto a coarse strain-space operator, reduced local port basis, multiresolution graph features, frequency-conditional or region-conditional dictionary; compare to Krylov/physics-based reduced models. Hodge-based decomposition and Koopman operators require a declared chain complex or observed dynamics, not decorative labels."
+      ],
+      "metrics": [
+        "Normalized complex response error ‖u−û‖M/‖u‖M, per port/frequency; held-out response quantiles and errors in physical outputs.",
+        "Adaptive k90, entropy-effective rank, group occupancy, subspace overlap, desired-port energy and leakage. Pair a sparsity objective with reconstruction accuracy; mode indices alone cannot transfer across graphs.",
+        "For a real switch: recovery time and target pattern error, actuator work, passivity/energy balance, stability, computational cost. Pareto curves rather than a single arbitrary score."
+      ],
+      "stop": [
+        "Beam prototype states are static chosen configurations and harmonic phasors, not simulated physical switching or collagen tissues.",
+        "All observed fixed-basis transfer errors are too high to declare useful representation transfer; train from actual local response snapshots and compare held-out data budgets.",
+        "Poor graph geometry, weak transverse cuts, matched scalar stiffness hiding other differences and unresolved numerical states must be excluded or used only for failure prediction."
+      ],
+      "next": "Start with the saved 60-DOF beam phasors and complete local source–target port split. Implement source POD, local dictionaries and target-only baselines at fixed ranks; then use the expensive HPC trajectory sets to test held-out family and finite-size generalization. No H100 is needed for the first discriminating test.",
+      "related": [
+        "matched-2d-3d",
+        "gcp-memory-controls",
+        "fcc-percolation",
+        "gcp-fiber-rigidity",
+        "cuda-parity",
+        "rigidity-324"
+      ]
+    },
+    {
+      "slug": "measured-fields",
+      "title": "Measured fields → calibrated response",
+      "program": "Multi-fidelity learning and specimen-level prediction",
+      "summary": "This is the strongest empirical target: compare a simulator or learned representation against measured collagen rheology and spatial displacement rather than another toy. The archive shows useful interpolation in one regime, serious batch transfer failure and an improvement on an adaptively reused field. The scientific question is how to reach new specimens with fewer measured calibration points.",
+      "source": [
+        {
+          "id": "rheology-calibration",
+          "role": "Measured frequency-domain source",
+          "records": "10 frequency sweeps, 210 rows",
+          "finding": "Whole-sweep complex NRMSE KV .498, standard-linear-solid .536, fractional .528. High-frequency fractional .697 vs KV 1.251; concentration holdout worse, .769."
+        },
+        {
+          "id": "batch-transfer",
+          "role": "Independent batch/condition checks",
+          "records": "Fit A endpoints; A intermediate, B/C whole curves held",
+          "finding": "A1.2 NRMSE 3.3%, B 5.1–12.8%; C 26.9–34.2% all fail. Pore means near 3–4% errors but do not identify mechanics."
+        },
+        {
+          "id": "batch-c-isolated",
+          "role": "More careful concentration split",
+          "records": "Two-stage fold-isolated fits",
+          "finding": "Higher-strain held-out errors 25.01%,14.17%,70.93%. Simultaneous fitting likewise not a consistent winner over no-stiffening baseline."
+        },
+        {
+          "id": "measured-3d",
+          "role": "Boundary-supplied field benchmark",
+          "records": "Paired confocal volumes and displacement estimates, three positions",
+          "finding": "Previous linear predictor RMSE 1.174 µm vs harmonic 1.062. Data split and boundary observation explicit."
+        },
+        {
+          "id": "nonlinear-field",
+          "role": "Conditional model ingredient comparison",
+          "records": "Pos007 model selection; Pos008 reused; 4,355 eligible vectors; eight correlated octants",
+          "finding": "Harmonic 1.128 µm²; compression-softening .773; sliding only 1.712; combined .806, −28.6%. Combined prospectively primary; buckling-only descriptively better, not a fresh blind winner."
+        }
+      ],
+      "target": {
+        "unit": "Independent preparation batch/specimen/image volume, with concentration, gelation procedure and protocol metadata. Assign every correlated spatial voxel/curve and repeated deformation to that unit.",
+        "x": "Measured boundary motion, concentration/temperature/strain/frequency, fiber/porosity descriptors if measured, imaging masks and measured uncertainty. Separate source-simulation data from target-measured labels.",
+        "y": "Complex modulus G′/G″; stress–strain curve; vector displacement field and derived strain only when credible; separate pore descriptors and material parameters.",
+        "target": "A truly new batch or untreated position, not Pos008 or previously reviewed C curves; target adaptation using limited low-strain points or sparse internal measurements, independent final high-strain/field test."
+      },
+      "tests": [
+        {
+          "name": "Few-shot new-batch rheology",
+          "source": "Historical A/B measurements plus physically qualified simulator sweeps; C failures as development evidence only.",
+          "adapt": "Fix constitutive family selection before new batch. Compare source hierarchical prior adjusted by 0, m low-strain/frequency measurements against same target-only fit, amplitude-only rescale, KV/SLS/fractional baselines.",
+          "eval": "Fresh withheld concentrations, high strain and frequency bins from entirely new independent specimens; assess batch biases and coverage.",
+          "decision": "Require gain in measurement-domain error without sacrificing whole-batch uncertainty or hiding extrapolation at endpoints."
+        },
+        {
+          "name": "Sim-to-real field discrepancy learning",
+          "source": "Physical simulation response fields with varied compression-softening and sliding ingredients; prior measured calibration position(s).",
+          "adapt": "Predict u from known boundaries and structural fields using harmonic baseline, nonlinear mechanistic solver, or a residual corrector δu with physical boundary conditions. Fit only on training volume(s); target adaptation from limited interior points if protocol allows.",
+          "eval": "Predictions at unobserved points of a fresh volume, separately new boundary/loading and geometry; compare naive interpolation/harmonic, frozen mechanistic, target-only and source-adapted correction.",
+          "decision": "Only a fresh specimen-level gain supports transfer; correlated spatial vector improvement on reused Pos008 does not."
+        },
+        {
+          "name": "Cross-fidelity from drag to poroelastic field",
+          "source": "Same-network paired uniform drag and FEniCSx pressure-coupled responses, mesh-qualified rows only.",
+          "adapt": "Learn residual mapping conditioned on mobility, ω, topology and source response. Use target high-fidelity labels for limited adaptation across entirely held families.",
+          "eval": "Hold damage pattern and receiver coordinates fixed and hold out unseen topology/mobility; evaluate complex field and local/remote compliance separately.",
+          "decision": "If source-only transfer reverses response sign incorrectly, retain uncertainty rather than make a universal prediction."
+        }
+      ],
+      "assets": [
+        {
+          "title": "14-calibration-and-network-controls.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/14-calibration-and-network-controls.zip",
+          "note": "24.9 MB; 1159 archived files/records; SHA-256 in catalog. Recovered network calibration, paired degree/placement controls, numerical audits and held-out comparisons; these are selected raw numerical and source records, not a blind validation."
+        },
+        {
+          "title": "Download the complete calibration workbook",
+          "href": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-calibration-results.xlsx",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        },
+        {
+          "title": "Extended Data Figure 2 source workbook",
+          "href": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41567-024-02632-8/MediaObjects/41567_2024_2632_MOESM21_ESM.xlsx",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        },
+        {
+          "title": "Extended Data Figure 4 source workbook",
+          "href": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41567-024-02632-8/MediaObjects/41567_2024_2632_MOESM23_ESM.xlsx",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        },
+        {
+          "title": "Download bounded source, results and visualization package",
+          "href": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/nonlinear-3d/nonlinear-3d-results.zip",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        },
+        {
+          "title": "Frozen source, inputs, failed-attempt diagnostics and completed result archive",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/tree/aaf69867bf719bd15ced07b32442b222025db3bc/collagen-fenicsx-poroelastic",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        }
+      ],
+      "method": [
+        "A hierarchical measurement model y_i = F(x_i,θ_i) + δ(x_i,batch_i) + ε_i, with population prior over θ and a batch-level residual, is preferable to unconstrained curve fitting. Separate measurement error, specimen variability and simulator/model-form discrepancy; do not pretend aggregate SEM is a prediction interval.",
+        "For fields, u_pred=u_physics+δu; δu must respect the same supplied boundary observations and guard masks. A learning model that sees withheld vectors, fitted interior forces or derivatives of the target labels has leakage. Spatial correlation means octants are descriptive partitions, not independent replicates.",
+        "Distinguish interpolation within a batch from extrapolation across concentration, strain and sample preparation. Compare simple scaling and no-microscopic-stiffening geometric controls; new complexity must earn its data requirement.",
+        "Source arrays specify what to transfer; a batch calibration model cannot establish microstructural chemistry when microscopy/graph geometry is missing."
+      ],
+      "metrics": [
+        "Whole-curve NRMSE using declared denominator (fixed within each target comparison), complex G′ and G″ residuals, high/low strain separated; report bias and worst-batch error.",
+        "Vector RMSE/MSE in µm/µm² on valid independent fields, paired within same supplied boundary; report local and spatial-sector errors without pseudo-replication.",
+        "Target adaptation curves versus number of independent target measurements/specimens; source-only/target-only comparisons and uncertainty calibration. Preserve failed fits and acceptance coverage."
+      ],
+      "stop": [
+        "All C curves already inspected; additional fitting does not make them prospective. Need a new independent batch/volume.",
+        "Pore scaling agreement does not establish correct microstructural or constitutive parameters; no real 3D collagen skeleton was reconstructed from those fields.",
+        "The compression-softening improvement is on reused Pos008 and cannot be advertised as validated predictive transfer."
+      ],
+      "next": "Acquire or recover new specimen-level paired rheology/3D imaging. Fit simple baselines and carry forward only source laws that improve withheld new specimens at matched target budgets. Use HPC for expensive simulator labels or independent 3D field solves after the boundary and mesh controls pass.",
+      "related": [
+        "fluid-transfer",
+        "measured-3d",
+        "batch-c-scale",
+        "batch-c-concentration",
+        "batch-c-shape",
+        "batch-c-simultaneous"
+      ]
+    },
+    {
+      "slug": "design-search",
+      "title": "Programmable material search → new tasks",
+      "program": "Transfer of optimizer experience rather than claiming material equivalence",
+      "summary": "The archive contains a rare controlled optimizer comparison: 20,480 H100 candidates and a progression from generic bistable dynamics into literature-informed hydrogel hinge design. This is a candidate source corpus for learning how to search under constraints and model disagreement. It does not demonstrate a transferable material model or the superiority of a giant joint optimizer.",
+      "source": [
+        {
+          "id": "codesign-bistable",
+          "role": "Synthetic search source",
+          "records": "20,480 designs: 4 methods×5 seeds×1,024 evaluations; 640 perturbed checks",
+          "finding": "Sequential lowest mean scalar score .03829; architecture-only lowest target/reset error .002664; joint lowest dose, not dominant. All 640 passed illustrative endpoint criterion."
+        },
+        {
+          "id": "hydrogel-linear",
+          "role": "Measured-informed target optimization",
+          "records": "1,681 geometries×4,096 scenarios=6,950,912 predictions; selected designs tested on 16,384 fresh scenarios",
+          "finding": "RMSE 16.79° vs nominal 19.37° (−13.3%); only 22.4% inside 55–65° under scenario assumptions. Four withheld specimens, MAE 1.83°."
+        },
+        {
+          "id": "hydrogel-nonlinear",
+          "role": "Cross-model design stress test",
+          "records": "1,575 sections and seven silicone formulations; 8,192 fresh scenarios",
+          "finding": "Best nonlinear design 54.0% vs prior 20.1% in nonlinear model; cross-model robust selection 28.4% nonlinear/27.7% linear. Same-study validation MAE worsens to 3.00°."
+        },
+        {
+          "id": "organoid-design",
+          "role": "Different architecture target",
+          "records": "104 scaffold designs; 14 rerun across8 random builds and larger box",
+          "finding": "Strain transmission ranking held but stiffness qualification did not; explicit new target for testing whether optimizer priors transfer."
+        }
+      ],
+      "target": {
+        "unit": "One search-task identity (target spatial pattern, graph topology, control/stimulus protocol, constitutive model and uncertainty distribution). All candidates from one trajectory/seed are clustered, not independent tasks.",
+        "x": "Candidate vector, action/proposal history, normalized material/stimulus constraints, state trajectories and objective components, optimizer identity and budget; failed or infeasible candidates.",
+        "y": "Target/reset error or measured design response, actuator/stimulus dose proxy, material/complexity proxy, uncertainty and constraint violation; actual evaluation count/time for optimization.",
+        "target": "New spatial target, altered graph or control regime; next a different physically characterized architecture (e.g., beam activation or hydrogel hinge). Different objective and parameter semantics must be explicitly aligned."
+      },
+      "tests": [
+        {
+          "name": "Learn a search prior across bistable target patterns",
+          "source": "Original candidate workbooks and all perturbation outcomes; retain optimizer budget, target/reset errors and proposal sequence.",
+          "adapt": "Use multi-task surrogate or initialization policy pretrained only on source tasks. Evaluate random/LHS, frozen archived best, sequential, joint, target-only surrogate, and source-initialized Bayesian/search policy with equal evaluations.",
+          "eval": "New graph/topology plus new target patterns, seeds held out by whole task. Plot feasible best objective and Pareto hypervolume versus evaluation count; record source training cost separately.",
+          "decision": "Transfer only if source initialization saves target evaluations at fixed feasibility and error relative to both cold-start and sequential controls."
+        },
+        {
+          "name": "Model-disagreement-aware hydrogel design",
+          "source": "Linear and nonlinear hinge workbooks with same literature measurements and condition assumptions; existing candidate predictions.",
+          "adapt": "Build surrogate over thickness, passive formulation, active length and model identity. Treat model discrepancy explicitly as uncertainty; select candidate by worst-model objective or robust Pareto constraints rather than one optimistic success estimate.",
+          "eval": "New physical batch/temperature cycle with measured thickness, actual swelling and fold changes; compare source-prior adaptation to target-only optimization using same new observations.",
+          "decision": "Do not define success by a simulated scenario probability alone. Require physically measured yield and angle error across independent specimens."
+        },
+        {
+          "name": "Cross-platform transfer to modal selection",
+          "source": "Bistable/reset and beam routing/spectral datasets describe different state and control operators.",
+          "adapt": "Share abstract search features (budget, constraints, response diversity, switching/reset targets) while training platform-specific response heads; use a small target calibration set. No direct numerical weight/chemistry reuse without common units/semantics.",
+          "eval": "Held new beam topology and target port/routing pattern. Compare identical solver budgets, passive controls and optimizer variants on Pareto frontage of sparsity, routing, reset and control effort.",
+          "decision": "An optimizer that transfers because it finds better tradeoffs faster is meaningful; claiming the bistable ring itself predicts beam material behavior is not."
+        }
+      ],
+      "assets": [
+        {
+          "title": "Download the full H100 results workbook",
+          "href": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/programmable-materials-h100-results.xlsx",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        },
+        {
+          "title": "Download the complete results workbook",
+          "href": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pnipam-h100-experiment-results.xlsx",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        },
+        {
+          "title": "Download the complete results workbook",
+          "href": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pnipam-nonlinear-h100-results.xlsx",
+          "note": "Documented in original campaign report; not newly downloaded in this audit."
+        },
+        {
+          "title": "Reconfigurable modular beam lattice and saved controls",
+          "href": "../reconfigurable-beam-lattice.html",
+          "note": "Separate simulation target, not a material-design validation."
+        }
+      ],
+      "method": [
+        "Use the predeclared objective components, not just the archived weighted scalar: J_error, J_dose, J_material, recovery and constraints. Compare Pareto hypervolume under a fixed reference point and nondominated feasible set. Scalar weights are a secondary sensitivity study; do not alter them to favor one historical optimizer.",
+        "Optimization experience can be transferable even if response laws are not. A source prior can predict which region of a target search space is worth exploring, but target evaluation still uses the independent physical solver or measurement. Preserve comparable action semantics with task conditioning.",
+        "Separate an optimizer's training cost from evaluation-time budget. A source model with heavy pretraining can appear to save target evaluations without saving total computational cost; report both amortized and nonamortized cost.",
+        "Model-form robustness and expected evaluation effort are different objectives. Retain both optimistic single-model optimum and cross-model robust alternative; verify on new specimens before a claim of manufacturing success."
+      ],
+      "metrics": [
+        "Number of target evaluations/time to reach a predeclared feasible error; fraction of target tasks solved; across-task seed uncertainty.",
+        "Feasible Pareto hypervolume, regret versus best measured/validated reference at same budget, constraint violation; worst-case and mean model-disagreement error.",
+        "Measured physical angles, actual intervention work/response and recovery; compare simulated probabilities to observed independent-batch outcomes, with calibration error."
+      ],
+      "stop": [
+        "Only one bistable target family and five optimizer seeds in original campaign; no cross-task learned policy was tested.",
+        "Hydrogel 54% success is simulated, not fabrication yield, and nonlinear model that produced it fits withheld measurements worse.",
+        "No direct physical equivalence between bistable ring, hydrogel hinge, beam frame and collagen. Only defined objective/optimizer representations can legitimately transfer."
+      ],
+      "next": "First replay archived equal-budget candidate search with new target patterns and held task seeds, using CPU simple surrogate baselines. Then test source-informed search on the beam-lattice routing/recovery objective. Reserve HPC for expensive evaluations of the Pareto finalists under independent high-fidelity constitutive models or uncertainty scenarios.",
+      "related": [
+        "operator-pilot",
+        "junction-angle",
+        "hydrogel-linear"
+      ]
+    },
+    {
+      "slug": "bioelectric-patterns",
+      "title": "Mechanical substrate → bioelectric pattern autonomy",
+      "program": "Dynamical information transfer, representation and repair",
+      "summary": "Your H100 bioelectric run was already much closer to the mathematical motivation than many fracture sweeps: it asked when a spatial substrate constrains a coupled system's state, whether a stored pattern survives and whether it restores after perturbation. It was a negative match to the biological aging signature, with several useful internal diagnostics. A source-trained dynamical model must preserve the distinction between information propagation, common input, recovery and real task adaptation.",
+      "source": [
+        {
+          "id": "junction-angle",
+          "role": "Spatial mechanical inputs",
+          "records": "16/16 matched pairs after geometry correction; 126/144 3D mechanics accepted",
+          "finding": "Broader angle spread reduced mean force CV in 2D; 3D mixed seed signs. Force fields could be conditioned input but gene response assumptions not validated."
+        },
+        {
+          "id": "organoid-gene",
+          "role": "Readout compression",
+          "records": "156 simulated gels; 624 GPU networks; 7,020 cell conditions",
+          "finding": "Organoid size R² .90 from linear stiffness; size+gene panel decodes stiffness .79 but dose .22. Little gain from network descriptors in imposed YAP/Wnt model."
+        },
+        {
+          "id": "feedback-memory",
+          "role": "Memory negative control",
+          "records": "36 conditions; 90 days and 360-day checks",
+          "finding": "Upper-bound plateau shifts when allowed bound changes; remodeling rate remains positive. Not a defended internal setpoint."
+        },
+        {
+          "id": "bioelectric",
+          "role": "H100 spatial information, retention, repair",
+          "records": "768 networks; 197,376 cell conditions; 62,208 sheets; 162 contrasts",
+          "finding": "Clustering rises significantly in 101/162, falls in 9. None reproduce all four keratinocyte aging features. Stiffness-voltage MI rises in 126/162; actual stiffness field more clustered than shuffled 78% of 20,736 pairs."
+        }
+      ],
+      "target": {
+        "unit": "Initial graph and stiffness field + independent cell sheet initialization + junction law + stimulus/history. Hold entire network, parameter set, written pattern family and perturbation group together, not individual cells or time samples.",
+        "x": "Stiffness/traction fields, local physical geometry and gap-junction coupling operator, voltage dynamics variables, noise and externally written pattern; include true/shuffled/uniform field controls and whether a pattern was ever held.",
+        "y": "Spatiotemporal voltage, stimulus response and restoration error, pattern persistence probability, spatial clustering, conditional information measures, within/between-sheet variance; task outcome independent of pattern appearance.",
+        "target": "Unseen stiffness field and junction-law class, independent target patterns and flip/lesion types. Later independent experimental cell/voltage data with matched culture, state and measurements; no biological claim from synthetic cell equations."
+      },
+      "tests": [
+        {
+          "name": "Transfer a predictive dynamics representation across substrate landscapes",
+          "source": "H100 actual/shuffled/uniform stiffness fields, gap-junction conditions and stored state trajectories if raw arrays can be recovered.",
+          "adapt": "Fit graph dynamical predictor or reduced state-space/Koopman model on simulated source conditions, compare mechanistic solver, source-only, target-only and adapted residual at same target time trajectories. Condition on known external stimuli.",
+          "eval": "Hold out whole networks/junction-law classes, different written pattern and noise amplitude. Score state forecast at multiple horizons, recovery and stability, not only instantaneous MI.",
+          "decision": "Improvement on an OOD condition must survive a mechanistic baseline and source-only forecast. Keep errors near switching thresholds visible."
+        },
+        {
+          "name": "Separate recoverability from mere mechanical readout",
+          "source": "Existing written patterns, actual versus shuffled versus uniform substrate; 10%,25% cell-flip protocol; only 10,245 sheets could hold a pattern.",
+          "adapt": "First isolate pattern-holding eligibility. Compare net repair against unchanged flipped state and unperturbed drift, and test feedback bounds. Vary stiffness/coupling relationship at fixed marginal distributions.",
+          "eval": "Held lesion type and location; measure net pattern restoration and time, fraction of sheets previously holding pattern, leakage, sensitivity to field shuffle.",
+          "decision": "No repair claim when old pattern never held or apparent restoration is baseline artifact. Failure to restore a global target must remain failure rather than reweighting MI."
+        },
+        {
+          "name": "Biological transfer with independently measured voltage and mechanics",
+          "source": "Synthetic model offers a prior over transport/coupling mechanisms but failed the measured senescence-signature match.",
+          "adapt": "Collect new paired stiffness/traction/voltage trajectories under measured gap-junction and channel perturbations; calibrate on a small prespecified subset using physically meaningful parameters or residuals.",
+          "eval": "Unseen experimental preparation and perturbation: depolarization, within/between-dish variation, Moran’s I, repair. Compare target-only fit and no-matrix/alternative coupling baseline; no synthetic label treated as measured expression.",
+          "decision": "If source priors harm prediction, report negative transfer. A biological mechanism becomes plausible only when independent signatures survive control comparisons."
+        }
+      ],
+      "assets": [
+        {
+          "title": "10-organoid-contact.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/10-organoid-contact.zip",
+          "note": "5.8 MB; 65 archived files/records; SHA-256 in catalog. Local organoid damage experiments, finite-attachment and contact-grounded follow-ups. Data include rejected cases; no measured gene expression."
+        },
+        {
+          "title": "14-calibration-and-network-controls.zip",
+          "href": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/14-calibration-and-network-controls.zip",
+          "note": "24.9 MB; 1159 archived files/records; SHA-256 in catalog. Recovered network calibration, paired degree/placement controls, numerical audits and held-out comparisons; these are selected raw numerical and source records, not a blind validation."
+        },
+        {
+          "title": "Original H100 bioelectric campaign report",
+          "href": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/2026/11/01/collagen-stiffness-bioelectric-ageing-levin-lens-h100/index.html",
+          "note": "Run report states output files hash-checked. Raw voltage arrays were not independently located in recovered-data catalog for this audit; retrieve precise bundle and verify before training."
+        },
+        {
+          "title": "156-gel organoid explorer source report",
+          "href": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/2026/10/31/organoid-gene-expression-collagen-network-156-gel-simulation/index.html",
+          "note": "Saved model output explorer; no measured gene expression."
+        }
+      ],
+      "method": [
+        "Represent cell state z(t+Δ)=F(z(t),Kgraph,external drive,noise) plus explicit substrate S. An inferred Koopman approximation acts on declared observables and may be local to a dynamical regime; compare to the actual nonlinear simulator. Avoid conflating a symmetric mechanics Hessian and a nonnormal or state-dependent cell dynamics operator.",
+        "Spatial mutual information I(S;V) increasing can mean stronger common input or substrate tracking, not increased endogenous computation, which requires a task outcome/control. For directional lagged dependence, conditional information or transfer entropy must account for own history, common drive, nonstationarity, and adequate time samples; estimates are not proofs of causal control.",
+        "Moran’s I measures spatial correlation under an explicit neighborhood weighting. Match neighborhood geometry and field marginals across actual/shuffled/uniform controls; irregular graphs and sheet size may change estimator behavior. Near bistable transition, autocorrelation and slow switching can raise information metrics without adaptive intelligence.",
+        "Define normalized repair relative to the immediate perturbation and no-repair baseline; also require original pattern persisted before perturbation. Feedback restoring an interior target under different allowed ranges is a different claim from plateauing at an imposed numerical bound."
+      ],
+      "metrics": [
+        "Trajectory forecast error and pattern classification on held fields/laws; horizon-dependent errors, calibrated confidence and negative transfer.",
+        "Pattern retention fraction, net recovery from flips/lesion and recovery time; account for baseline drift and sheets that never held pattern.",
+        "Moran’s I, within/between-sheet variance, conditional MI/TE, robustness under matched shuffles, explicit estimator and uncertainty; no raw information score used as sole task-performance measure."
+      ],
+      "stop": [
+        "None of 162 comparisons reproduced all four experimentally observed features; do not claim collagen alone explains keratinocyte senescence.",
+        "Of 62,208 sheets, 10,245 held a written pattern, only 38% of those partly restored; average restoration approximately zero, actual/shuffled stiffness same. This is not robust self-repair.",
+        "Numerical setpoint was a bound. No actual feedback from voltage to substrate in this model; apparent autonomy interpretations remain hypotheses.",
+        "Recover and verify original voltage array/trajectory artifacts before modeling; avoid reconstruction from charts or unverified sample identities."
+      ],
+      "next": "First retrieve raw H100 voltage trajectories with their network/seed/law keys and actual/shuffled/uniform field counterparts. Benchmark simple dynamic predictor and mechanistic solver on new held tasks, including net repair controls. Add measured biological data only when targets and substrate/feedback conditions are independently identified.",
+      "related": [
+        "feedback-memory",
+        "organoid-design",
+        "cavity-damage",
+        "operator-pilot"
+      ]
+    }
+  ]
+}
