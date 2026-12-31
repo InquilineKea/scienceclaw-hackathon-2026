@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "note": "Selected short original scientific prompt excerpts, associated evidence and decision consequences. A research context index, not raw private session transcripts. Dates are reconstructed project stages.",
+  "decisions": [
+    {
+      "id": "D01",
+      "date": "2026-10-30/31",
+      "decision": "Start with topology, not a single stiffness",
+      "original_project_prompt_excerpt": "which collagen network connectivity/spectral statstics makes collagen the toughest under condiitons of extreme acceleration and pressure",
+      "operational_test": "Compare architecture, connectivity, material budget and loading; separate stress, work and actual damage.",
+      "observed_outcome_and_limit": "450 frozen 2D runs and subsequent directional, aging and density campaigns; normalized model, not calibrated tissue.",
+      "public_evidence": "notebook/2026/10/31/fracture-atlas-collagen-network-toughness-pressure-acceleration/index.html"
+    },
+    {
+      "id": "D02",
+      "date": "2026-10-31",
+      "decision": "Network-guided molecular experiment",
+      "original_project_prompt_excerpt": "ok do the cheap network sensitivity study while the H100 runs: see whether the uniform vs clustered adhesion effect survives plausible sliding and friction laws, then use that to decide what molecular physics we actually need to simulate",
+      "operational_test": "Use cheap network sensitivity to decide what local parameters merit physically expensive MD.",
+      "observed_outcome_and_limit": "Matched-stiffness selective relaxation produces a conditional architecture effect; homogeneous relaxation null removes it.",
+      "public_evidence": "notebook/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/index.html"
+    },
+    {
+      "id": "D03",
+      "date": "2026-10-31",
+      "decision": "Chemical identity and matched controls",
+      "original_project_prompt_excerpt": "What needs to happen to unblock the AGE/HNE arms? Prepare the smallest matched-control study that tests effects on collagen–integrin interactions, with parameter validation and security review before running it.",
+      "operational_test": "Do not treat an incomplete adduct template as an accepted molecular model. Validate identity, charge, parameter embedding and topology.",
+      "observed_outcome_and_limit": "Initial baseline and local linked/control runs succeeded numerically, but the chemical and transfer questions remain separate.",
+      "public_evidence": "notebook/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/index.html"
+    },
+    {
+      "id": "D04",
+      "date": "2026-10-31",
+      "decision": "Do not equate struts to collagen",
+      "original_project_prompt_excerpt": "but is this even realistic about collagen (collagen vibrates and moves a bit)",
+      "operational_test": "Represent additional mechanics with a rotational BPM bundle and inspect actual trajectories and link events.",
+      "observed_outcome_and_limit": "Seven 36-particle trajectories, 40 checks; strong links +25.2% peak grip force, −21.9% slip compared with weak links in this specific protocol.",
+      "public_evidence": "notebook/2026/10/31/collagen-only-gripping-interface-load-transfer-lammps-pilot/index.html"
+    },
+    {
+      "id": "D05",
+      "date": "2026-10-31",
+      "decision": "Geometry robustness and microrheology",
+      "original_project_prompt_excerpt": "Can you run that microrheology experiment on larger disordered and modular networks, compare clustered vs distributed crosslinks before and after local damage, and add the plots and animations to WordPress?",
+      "operational_test": "Check distribution-dependent response against other boundary, size and damage conditions.",
+      "observed_outcome_and_limit": "Architecture and local damage remain conditional; larger measured-data and solver-refinement studies expose transfer limits.",
+      "public_evidence": "notebook/2026/10/31/collagen-graph-audit-largest-size-time-step-rate-controls/index.html"
+    },
+    {
+      "id": "D06",
+      "date": "2026-10-31/11-01",
+      "decision": "Separate organization from protein interaction",
+      "original_project_prompt_excerpt": "yes add the 3D collagen–decorin–fibronectin study next, separate organization from interaction effects and show the failures too.",
+      "operational_test": "Factorize orientation and spatial organization separately from binding or locking law on matched graphs.",
+      "observed_outcome_and_limit": "1,088 planned attempts; 1,082 accepted, six rejected; orientation strongly affected baseline stress, law effect depended on organization.",
+      "public_evidence": "notebook/2026/11/01/collagen-decorin-fibronectin-continuous-fiber-pilot/index.html"
+    },
+    {
+      "id": "D07",
+      "date": "2026-10-31/11-01",
+      "decision": "Do not let robustness be a single seed",
+      "original_project_prompt_excerpt": "what is the network seed 23? how large and disorganized are those collagen networks/ what about collagen-other protein crosslinks? maybe discuss that",
+      "operational_test": "Retain seed-specific contrasts, censored outcomes and real topology; compare distributions instead of a favored geometry.",
+      "observed_outcome_and_limit": "Later GCP 720-case proxy elastin/collagen campaign completed; five independent geometry seeds, 36 load-loss censorings and 25 candidate nondominated groups.",
+      "public_evidence": "notebook/2026/10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/index.html"
+    },
+    {
+      "id": "D08",
+      "date": "2026-10-31",
+      "decision": "Local damage vs global tissue context",
+      "original_project_prompt_excerpt": "Can you run some preliminary simulations comparing dispersed damage, a damaged shell, and localized patches around an organoid, including extreme cases, and see which patterns matter most?",
+      "operational_test": "Vary lesion distribution at comparable damage and explicitly model finite attachment geometry.",
+      "observed_outcome_and_limit": "Deep-grip and surface-only assumptions changed the comparison; free-body motion and constraint failures explicitly retained.",
+      "public_evidence": "notebook/2026/10/31/organoid-finite-attachment-springs-shell-patch-followup/index.html"
+    },
+    {
+      "id": "D09",
+      "date": "2026-10-31/11-01",
+      "decision": "Reject false setpoint memory",
+      "original_project_prompt_excerpt": "check that any apparent memory isn’t just clipping or slow relaxation.",
+      "operational_test": "Test different bounds, trajectories and feedback gains rather than assert stable memory.",
+      "observed_outcome_and_limit": "Reduced model showed no defended interior stiffness setpoint; clipping bound moved apparent plateau.",
+      "public_evidence": "notebook/2026/10/31/collagen-setpoint-scar-negative-model-check/index.html"
+    },
+    {
+      "id": "D10",
+      "date": "2026-11-01",
+      "decision": "Bidirectional cross-scale renormalization",
+      "original_project_prompt_excerpt": "Um add the multiscale renormalization as an important part of the analysis?",
+      "operational_test": "Map local force/rotation/sliding parameters to larger-scale uncertainty, and let network distinguishability guide the next local experiment.",
+      "observed_outcome_and_limit": "0/36 apparent stiffness estimates passed transfer in separate hydrated sliding campaign; 216 graph/pair/rate/replica comparisons excluded.",
+      "public_evidence": "notebook/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/index.html"
+    },
+    {
+      "id": "D11",
+      "date": "2026-11-01",
+      "decision": "Parameterization and real physical validity",
+      "original_project_prompt_excerpt": "how to get an agent to do the wise experimental design so that i can run simulations that *won't* break",
+      "operational_test": "After the hackathon presentation, distinguish numerically failing force fields from smoothly running but physically wrong force fields. Qualify hydroxyproline dynamics.",
+      "observed_outcome_and_limit": "Subsequent 73 DFT calculations, 200 ns explicit-water dipeptide and separate helix comparisons; NMR context corrected later.",
+      "public_evidence": "notebook/2026/11/22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/index.html"
+    },
+    {
+      "id": "D12",
+      "date": "2026-11-19",
+      "decision": "Recovery under disturbance rather than static strength",
+      "original_project_prompt_excerpt": "How about next show how it affects \"recovery time after disruption\" [peter fedichev's model] (eg heart rate recovery after a sudden stress)",
+      "operational_test": "Keep simulated relaxation and transient recoil distinct from clinical physiology; visualizations should reveal underlying assumptions and saved states.",
+      "observed_outcome_and_limit": "Late studio and crimp comparisons, matched scaling, and mechanistic recovery hypotheses; clinical heart-rate recovery not validated.",
+      "public_evidence": "notebook/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/index.html"
+    }
+  ]
+}
