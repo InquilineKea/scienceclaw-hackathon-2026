@@ -14,6 +14,8 @@ The research question was which material representations support spectral transf
 
 **[Productive modal diversity versus indiscriminate complexity](https://inquilinekea.github.io/scienceclaw-hackathon-2026/productive-modal-diversity.html)**: 17 matched paired operator contrasts, angle-information vs within-angle spread, cross-geometry W₁ gain, group-count normalization, 16 common spectral-bin sensitivity settings and interactive energy heatmaps. Modular corrugation median ΔI positive for all bin settings; aligned negative for all; no new physical experiment.
 
+**[Beyond the highly anisotropic toy lattice](https://inquilinekea.github.io/scienceclaw-hackathon-2026/geometry-anisotropy-audit.html)**: 64 actual 3D graph tensors and all-axis cut audits, including 32 unaligned, near-isotropic 512/1024-node graphs and 569 accepted run records. Interactive actual 3D graph orientations and cuts; distinguish global fabric balance from local density/connectivity. 25/35 2D reference graphs have length-weighted fabric gap <0.1.
+
 ## HPC evidence and transfer learning
 
 [Campaign-by-campaign HPC Transfer Atlas](https://inquilinekea.github.io/scienceclaw-hackathon-2026/hpc-transfer-atlas.html): 51 source-grounded dossiers, actual calibration and transfer attempts, numerical reuse, negative results and proposed matched-budget transfer-learning tests. [Machine-readable campaign inventory](docs/hpc-campaigns/campaigns.json).
