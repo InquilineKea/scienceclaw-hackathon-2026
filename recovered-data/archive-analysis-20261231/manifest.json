@@ -1,0 +1,127 @@
+{
+  "asset": "archive-analysis-results.zip",
+  "bytes": 12101779,
+  "sha256": "8f446f0c0070db968689aceb42a99004cdacbb0e6a2b51d8db8255346ee9a65b",
+  "parts": [
+    {
+      "i": 0,
+      "bytes": 716800,
+      "sha256": "62bf69a940c8d6fd0ef5ea45acc6f2571531f178580d30c5372c5f2f4bbc9084",
+      "git": "f0df9f8a5b2d7addbc45d73ad986946a74ee84d0",
+      "file": "parts/part-000.bin"
+    },
+    {
+      "i": 1,
+      "bytes": 716800,
+      "sha256": "b12fb055954f0ee1a58793cd8bb7a083a83a8312253becd4212825fa1b3f8eb2",
+      "git": "ccc7c6c03a85bc51bbc9d47cda9c94fd20846fd8",
+      "file": "parts/part-001.bin"
+    },
+    {
+      "i": 2,
+      "bytes": 716800,
+      "sha256": "430b43fe85010063dc4b0fc7aad3c1eeb9d3cedd52af654d91fd92360264e802",
+      "git": "a8438a7a2fa17c9d44445637e4466ba5be65a6c1",
+      "file": "parts/part-002.bin"
+    },
+    {
+      "i": 3,
+      "bytes": 716800,
+      "sha256": "63dba58d4350de9ab4143036d0404509b114920ee2751b8f7543f23ab89b02d5",
+      "git": "ce2582bca0707cea660ad0a8eb2c9fdc76c33cd1",
+      "file": "parts/part-003.bin"
+    },
+    {
+      "i": 4,
+      "bytes": 716800,
+      "sha256": "e42d2a89c7ff193ba55178152002d4dfb3b010c44932bf1ea0630df6968ebaef",
+      "git": "5ba6cbf90fdccff1131211b2e00b4eb89dc0303c",
+      "file": "parts/part-004.bin"
+    },
+    {
+      "i": 5,
+      "bytes": 716800,
+      "sha256": "51b6f3f59ba4fc971d7a53dba64df1789178c4c1c97553e58dd4ec2914c42e2d",
+      "git": "cd2c2721156ffe07819a41733a028238730d74ec",
+      "file": "parts/part-005.bin"
+    },
+    {
+      "i": 6,
+      "bytes": 716800,
+      "sha256": "25f747372684be9d0e4d8cce4a8edce6038efe7f6cdee9e35cd4348fa6dca806",
+      "git": "a232dd8cddabbec4714019ad2c8845ff841bb8f1",
+      "file": "parts/part-006.bin"
+    },
+    {
+      "i": 7,
+      "bytes": 716800,
+      "sha256": "3ab4dc501e319736c9f6533f66d57dabb7b563a875b9c1ffb4c5fb631146a70d",
+      "git": "d4cca9570bc9e10fee3f23dc247109a15e0cddda",
+      "file": "parts/part-007.bin"
+    },
+    {
+      "i": 8,
+      "bytes": 716800,
+      "sha256": "657a7fea096bda3739575800f33bb26b217b433898af02a882e6b6a3c8716278",
+      "git": "12d6df1ba5cb4dee00fbb1127e19a8a2aa8ce2c2",
+      "file": "parts/part-008.bin"
+    },
+    {
+      "i": 9,
+      "bytes": 716800,
+      "sha256": "257c3b34ed09addbd87d55a3e1e63bfd961f8da0e6859fdf8170325ac09d3934",
+      "git": "dab1f82f5f546a0061369f5f42d987d5c6cd5aea",
+      "file": "parts/part-009.bin"
+    },
+    {
+      "i": 10,
+      "bytes": 716800,
+      "sha256": "a633ecad77fd23d3e548c0a63aa50b509dcfb468cb8354ff8a996e3de2c6c810",
+      "git": "2af20ffaf73b285b47383cf580585641332fe256",
+      "file": "parts/part-010.bin"
+    },
+    {
+      "i": 11,
+      "bytes": 716800,
+      "sha256": "e922b82ad70742b432cbece00f12a34e7277612c2df94d1494d48283f54b04e5",
+      "git": "79272330820986b26e17848955cbd4d56c55bb49",
+      "file": "parts/part-011.bin"
+    },
+    {
+      "i": 12,
+      "bytes": 716800,
+      "sha256": "35978093f47af87bf538a49e806987eccc49edd7d8a9267e593285f31050a6ef",
+      "git": "625d1d0905d02c5bec34c4cdf41551e8d0efb502",
+      "file": "parts/part-012.bin"
+    },
+    {
+      "i": 13,
+      "bytes": 716800,
+      "sha256": "6263857f65675d8cb46c3b94aa1ba3a53a72f146acbaab32748d4418812b7c65",
+      "git": "04b7d0da248e3cb63d24c1f796324d58c63750a5",
+      "file": "parts/part-013.bin"
+    },
+    {
+      "i": 14,
+      "bytes": 716800,
+      "sha256": "3f4f22c98b385609fa26f68cd83a02db9e23465fe63d876e8969fcf9d4a32794",
+      "git": "40688beb355c74eaa434ea6921c0fc31d1dd041f",
+      "file": "parts/part-014.bin"
+    },
+    {
+      "i": 15,
+      "bytes": 716800,
+      "sha256": "265006c45d9d0b67b0f1b6e8fbcd3129527604007e34f041d09727107c95541a",
+      "git": "bb627f1875f13d0e56f730ebf30d04e523d93ab7",
+      "file": "parts/part-015.bin"
+    },
+    {
+      "i": 16,
+      "bytes": 632979,
+      "sha256": "2c1bf059745d753310bfc44d171f6a07d0cd753afcfc0d317a30c70686e28946",
+      "git": "9547f3bd0cce637f68f1d8fb5632ebc44fdaba97",
+      "file": "parts/part-016.bin"
+    }
+  ],
+  "scope": "Derived analysis bundle for all 29 recovered scientific archives; not counted as additional raw scientific output."
+}

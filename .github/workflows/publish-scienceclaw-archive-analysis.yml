@@ -1,0 +1,21 @@
+name: Publish verified archive analysis results
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'recovered-data/archive-analysis-20261231/manifest.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify analysis ZIP
+        run: python3 recovered-data/archive-analysis-20261231/restore.py "$RUNNER_TEMP/archive-analysis-results.zip"
+      - name: Publish immutable derived-analysis asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload 'scienceclaw-recovered-run-data-20261231' "$RUNNER_TEMP/archive-analysis-results.zip" --repo "$GITHUB_REPOSITORY"

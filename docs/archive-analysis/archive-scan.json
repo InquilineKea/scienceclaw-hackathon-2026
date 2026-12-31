@@ -1,0 +1,2119 @@
+{
+  "archives": [
+    {
+      "archive": "01-native-minimization.zip",
+      "archive_bytes": 160250746,
+      "archived_record_count": 9,
+      "members_read": 11,
+      "unique_members_in_zip": 11,
+      "uncompressed_member_bytes": 466125589,
+      "extensions": {
+        ".edr": 1,
+        ".gro": 1,
+        ".log": 3,
+        ".tpr": 1,
+        ".trr": 1,
+        ".mdp": 1,
+        ".top": 1,
+        ".json": 1,
+        ".txt": 1
+      },
+      "profiled_counts": {},
+      "table_count": 0,
+      "table_rows": 0,
+      "profile_errors": [],
+      "group_counts": {
+        "em.edr": 1,
+        "em.gro": 1,
+        "em.log": 1,
+        "em.tpr": 1,
+        "em.trr": 1,
+        "minimize-console.log": 1,
+        "preprocess-console.log": 1,
+        "processed.mdp": 1,
+        "processed.top": 1,
+        "manifest.json": 1,
+        "readme.txt": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "02-five-clustered-minimization.zip",
+      "archive_bytes": 160234086,
+      "archived_record_count": 9,
+      "members_read": 11,
+      "unique_members_in_zip": 11,
+      "uncompressed_member_bytes": 466360607,
+      "extensions": {
+        ".edr": 1,
+        ".gro": 1,
+        ".log": 3,
+        ".tpr": 1,
+        ".trr": 1,
+        ".mdp": 1,
+        ".top": 1,
+        ".json": 1,
+        ".txt": 1
+      },
+      "profiled_counts": {},
+      "table_count": 0,
+      "table_rows": 0,
+      "profile_errors": [],
+      "group_counts": {
+        "em.edr": 1,
+        "em.gro": 1,
+        "em.log": 1,
+        "em.tpr": 1,
+        "em.trr": 1,
+        "minimize-console.log": 1,
+        "preprocess-console.log": 1,
+        "processed.mdp": 1,
+        "processed.top": 1,
+        "manifest.json": 1,
+        "readme.txt": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "03-five-dispersed-minimization.zip",
+      "archive_bytes": 160205420,
+      "archived_record_count": 9,
+      "members_read": 11,
+      "unique_members_in_zip": 11,
+      "uncompressed_member_bytes": 466222136,
+      "extensions": {
+        ".edr": 1,
+        ".gro": 1,
+        ".log": 3,
+        ".tpr": 1,
+        ".trr": 1,
+        ".mdp": 1,
+        ".top": 1,
+        ".json": 1,
+        ".txt": 1
+      },
+      "profiled_counts": {},
+      "table_count": 0,
+      "table_rows": 0,
+      "profile_errors": [],
+      "group_counts": {
+        "em.edr": 1,
+        "em.gro": 1,
+        "em.log": 1,
+        "em.tpr": 1,
+        "em.trr": 1,
+        "minimize-console.log": 1,
+        "preprocess-console.log": 1,
+        "processed.mdp": 1,
+        "processed.top": 1,
+        "manifest.json": 1,
+        "readme.txt": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "04-ten-link-minimization.zip",
+      "archive_bytes": 160135781,
+      "archived_record_count": 9,
+      "members_read": 11,
+      "unique_members_in_zip": 11,
+      "uncompressed_member_bytes": 466299491,
+      "extensions": {
+        ".edr": 1,
+        ".gro": 1,
+        ".log": 3,
+        ".tpr": 1,
+        ".trr": 1,
+        ".mdp": 1,
+        ".top": 1,
+        ".json": 1,
+        ".txt": 1
+      },
+      "profiled_counts": {},
+      "table_count": 0,
+      "table_rows": 0,
+      "profile_errors": [],
+      "group_counts": {
+        "em.edr": 1,
+        "em.gro": 1,
+        "em.log": 1,
+        "em.tpr": 1,
+        "em.trr": 1,
+        "minimize-console.log": 1,
+        "preprocess-console.log": 1,
+        "processed.mdp": 1,
+        "processed.top": 1,
+        "manifest.json": 1,
+        "readme.txt": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "05-martini-relative-control.zip",
+      "archive_bytes": 29032977,
+      "archived_record_count": 117,
+      "members_read": 119,
+      "unique_members_in_zip": 119,
+      "uncompressed_member_bytes": 77184629,
+      "extensions": {
+        ".log": 32,
+        ".mdp": 18,
+        ".tpr": 7,
+        ".json": 6,
+        ".xvg": 25,
+        ".edr": 7,
+        ".trr": 4,
+        ".gro": 5,
+        ".xtc": 3,
+        ".ndx": 2,
+        ".cpt": 1,
+        ".itp": 7,
+        ".top": 1,
+        ".txt": 1
+      },
+      "profiled_counts": {
+        ".json": 5,
+        ".xvg": 25
+      },
+      "table_count": 25,
+      "table_rows": 37,
+      "profile_errors": [],
+      "group_counts": {
+        "absolute-prep.log": 3,
+        "absolute-processed.mdp": 3,
+        "absolute.tpr": 3,
+        "relative-prep.log": 3,
+        "relative-processed.mdp": 3,
+        "relative-production.mdp": 3,
+        "relative.mdp": 3,
+        "results.json": 3,
+        "absolute.mdp": 2,
+        "geometry.json": 2,
+        "absolute-energy.log": 2,
+        "absolute-energy.xvg": 2,
+        "absolute-forces.xvg": 2,
+        "absolute-rerun.log": 2,
+        "absolute.edr": 2,
+        "absolute.log": 2,
+        "absolute_pullf.xvg": 2,
+        "absolute_pullx.xvg": 2,
+        "relative-energy.log": 2,
+        "relative-energy.xvg": 2
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "06-martini-one-nanosecond.zip",
+      "archive_bytes": 8111066,
+      "archived_record_count": 17,
+      "members_read": 19,
+      "unique_members_in_zip": 19,
+      "uncompressed_member_bytes": 20998907,
+      "extensions": {
+        ".log": 7,
+        ".json": 3,
+        ".cpt": 1,
+        ".edr": 1,
+        ".gro": 1,
+        ".xvg": 3,
+        ".tpr": 1,
+        ".txt": 2
+      },
+      "profiled_counts": {
+        ".json": 2,
+        ".xvg": 3
+      },
+      "table_count": 3,
+      "table_rows": 790,
+      "profile_errors": [],
+      "group_counts": {
+        "readme.txt": 2,
+        "checkpoint-inspect.log": 1,
+        "dynamics.log": 1,
+        "extend-input.log": 1,
+        "extension-result.json": 1,
+        "extension.cpt": 1,
+        "extension.part0002.edr": 1,
+        "extension.part0002.gro": 1,
+        "extension.part0002.log": 1,
+        "extension.part0002_pullf.xvg": 1,
+        "extension.part0002_pullx.xvg": 1,
+        "extension.tpr": 1,
+        "analysis-summary.json": 1,
+        "checkpoint-dump.log": 1,
+        "energies.log": 1,
+        "energy.xvg": 1,
+        "trajectory-check.log": 1,
+        "manifest.json": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "07-nebius-rotational-bundle.zip",
+      "archive_bytes": 621980,
+      "archived_record_count": 61,
+      "members_read": 63,
+      "unique_members_in_zip": 63,
+      "uncompressed_member_bytes": 3425340,
+      "extensions": {
+        ".json": 17,
+        ".md": 1,
+        ".csv": 16,
+        ".log": 21,
+        ".in": 6,
+        ".py": 1,
+        ".txt": 1
+      },
+      "profiled_counts": {
+        ".json": 13,
+        ".csv": 16
+      },
+      "table_count": 16,
+      "table_rows": 3420,
+      "profile_errors": [],
+      "group_counts": {
+        "lammps.log": 19,
+        "history.csv": 13,
+        "commands.in": 6,
+        "bond_snapshots.json": 6,
+        "discovery.log": 2,
+        "summary.json": 2,
+        "probe.csv": 2,
+        "analysis.json": 1,
+        "deliverable_hashes.json": 1,
+        "report.md": 1,
+        "results.csv": 1,
+        "viewer_data.json": 1,
+        "result_hashes.json": 1,
+        "source_hashes.json": 1,
+        "capabilities.json": 1,
+        "complete.json": 1,
+        "refinement.json": 1,
+        "analyze.py": 1,
+        "manifest.json": 1,
+        "readme.txt": 1
+      },
+      "observed_table_flags": [
+        {
+          "column": "finite",
+          "value": "true",
+          "rows": 7,
+          "tables": 1
+        },
+        {
+          "column": "bonds_monotone",
+          "value": "true",
+          "rows": 7,
+          "tables": 1
+        },
+        {
+          "column": "links",
+          "value": "true",
+          "rows": 5,
+          "tables": 1
+        },
+        {
+          "column": "weak_links",
+          "value": "true",
+          "rows": 4,
+          "tables": 1
+        },
+        {
+          "column": "weak_links",
+          "value": "false",
+          "rows": 3,
+          "tables": 1
+        },
+        {
+          "column": "links",
+          "value": "false",
+          "rows": 2,
+          "tables": 1
+        }
+      ]
+    },
+    {
+      "archive": "08-elastin-interface-network.zip",
+      "archive_bytes": 122394320,
+      "archived_record_count": 9627,
+      "members_read": 9629,
+      "unique_members_in_zip": 9629,
+      "uncompressed_member_bytes": 339752417,
+      "extensions": {
+        ".json": 2166,
+        ".py": 8,
+        ".txt": 4,
+        ".lammps": 1504,
+        ".data": 936,
+        ".csv": 2132,
+        ".npz": 682,
+        ".in": 1504,
+        ".npy": 692,
+        ".log": 1
+      },
+      "profiled_counts": {
+        ".json": 2165,
+        ".csv": 2132,
+        ".npz": 682,
+        ".npy": 692
+      },
+      "table_count": 2132,
+      "table_rows": 91843,
+      "profile_errors": [],
+      "group_counts": {
+        "log.lammps": 1504,
+        "setup.in": 1504,
+        "summary.json": 752,
+        "curve.csv": 736,
+        "damaged_network.data": 736,
+        "preload.csv": 720,
+        "topology.json": 720,
+        "final_positions.npy": 692,
+        "recoil_positions.npz": 682,
+        "events.json": 679,
+        "recoil.csv": 676,
+        "network.data": 200,
+        "status.json": 3,
+        "summaries.json": 3,
+        "design-720.json": 1,
+        "design-smoke.json": 1,
+        "base_engine.py": 1,
+        "compare_refinement.py": 1,
+        "design_validation.json": 1,
+        "environment.txt": 1
+      },
+      "observed_table_flags": [
+        {
+          "column": "accepted",
+          "value": "true",
+          "rows": 23567,
+          "tables": 1456
+        }
+      ]
+    },
+    {
+      "archive": "09-matched-stiffness.zip",
+      "archive_bytes": 36786358,
+      "archived_record_count": 69,
+      "members_read": 71,
+      "unique_members_in_zip": 71,
+      "uncompressed_member_bytes": 202139268,
+      "extensions": {
+        ".md": 4,
+        ".py": 8,
+        ".cu": 3,
+        ".csv": 31,
+        ".json": 21,
+        ".txt": 4
+      },
+      "profiled_counts": {
+        ".csv": 30,
+        ".json": 20
+      },
+      "table_count": 30,
+      "table_rows": 511049,
+      "profile_errors": [],
+      "group_counts": {
+        "execution.json": 13,
+        "trajectories.csv": 13,
+        "example-fields.csv": 9,
+        "geometry.csv": 5,
+        "figure.py": 2,
+        "make_workbook.py": 2,
+        "refinement.py": 2,
+        "execution.md": 1,
+        "protocol.md": 1,
+        "readme.md": 1,
+        "report.md": 1,
+        "analyze.py": 1,
+        "compare.py": 1,
+        "network-fire.cu": 1,
+        "network-lbfgs-primary.cu": 1,
+        "network.cu": 1,
+        "case-summary.csv": 1,
+        "gpu-validation.json": 1,
+        "selftest.json": 1,
+        "figure-facts.json": 1
+      },
+      "observed_table_flags": [
+        {
+          "column": "initial_state_converged",
+          "value": "true",
+          "rows": 1455,
+          "tables": 1
+        },
+        {
+          "column": "converged",
+          "value": "true",
+          "rows": 1394,
+          "tables": 1
+        },
+        {
+          "column": "first_damage_converged",
+          "value": "true",
+          "rows": 814,
+          "tables": 1
+        },
+        {
+          "column": "first_damage_converged",
+          "value": "false",
+          "rows": 786,
+          "tables": 1
+        },
+        {
+          "column": "converged",
+          "value": "false",
+          "rows": 206,
+          "tables": 1
+        },
+        {
+          "column": "initial_state_converged",
+          "value": "false",
+          "rows": 145,
+          "tables": 1
+        }
+      ]
+    },
+    {
+      "archive": "10-organoid-contact.zip",
+      "archive_bytes": 5778036,
+      "archived_record_count": 65,
+      "members_read": 67,
+      "unique_members_in_zip": 67,
+      "uncompressed_member_bytes": 30004860,
+      "extensions": {
+        ".txt": 7,
+        ".py": 11,
+        ".json": 42,
+        ".csv": 6,
+        ".md": 1
+      },
+      "profiled_counts": {
+        ".json": 41,
+        ".csv": 6
+      },
+      "table_count": 6,
+      "table_rows": 11769,
+      "profile_errors": [],
+      "group_counts": {
+        "readme.txt": 5,
+        "analyze.py": 4,
+        "artifact-checks.json": 4,
+        "protocol.json": 4,
+        "results.csv": 4,
+        "results.json": 4,
+        "summary.json": 4,
+        "validation.json": 3,
+        "finalize.py": 3,
+        "examples.json": 2,
+        "extract-supplement.py": 2,
+        "make-supplement.py": 2,
+        "results-initial.csv": 2,
+        "results-initial.json": 2,
+        "execution-record.json": 2,
+        "smoke-results.json": 2,
+        "execution-environment.json": 1,
+        "beam-damage-followup-full-source.txt": 1,
+        "endpoint-recheck.json": 1,
+        "assets-final.json": 1
+      },
+      "observed_table_flags": [
+        {
+          "column": "accepted",
+          "value": "true",
+          "rows": 11747,
+          "tables": 6
+        },
+        {
+          "column": "status",
+          "value": "converged",
+          "rows": 10843,
+          "tables": 5
+        },
+        {
+          "column": "pinnedBody",
+          "value": "false",
+          "rows": 887,
+          "tables": 1
+        },
+        {
+          "column": "accepted",
+          "value": "false",
+          "rows": 22,
+          "tables": 6
+        },
+        {
+          "column": "pinnedBody",
+          "value": "true",
+          "rows": 18,
+          "tables": 1
+        },
+        {
+          "column": "status",
+          "value": "max_newton",
+          "rows": 4,
+          "tables": 5
+        },
+        {
+          "column": "status",
+          "value": "line_search_failed",
+          "rows": 2,
+          "tables": 5
+        }
+      ]
+    },
+    {
+      "archive": "11-crosslink-hydrated-pilots.zip",
+      "archive_bytes": 93301796,
+      "archived_record_count": 420,
+      "members_read": 422,
+      "unique_members_in_zip": 422,
+      "uncompressed_member_bytes": 307636596,
+      "extensions": {
+        ".md": 15,
+        ".json": 123,
+        ".py": 10,
+        ".arn": 3,
+        ".tdb": 1,
+        ".hdb": 5,
+        ".r2b": 3,
+        ".rtp": 7,
+        ".itp": 19,
+        ".dat": 6,
+        ".xml": 55,
+        ".pdb": 7,
+        ".top": 4,
+        ".csv": 3,
+        ".log": 29,
+        ".npy": 69,
+        ".cif": 6,
+        ".chk": 6,
+        ".mdp": 10,
+        ".cpt": 4,
+        ".edr": 5,
+        ".gro": 8,
+        ".tpr": 5,
+        ".xtc": 4,
+        ".txt": 14,
+        ".trr": 1
+      },
+      "profiled_counts": {
+        ".json": 122,
+        ".csv": 3,
+        ".npy": 69
+      },
+      "table_count": 3,
+      "table_rows": 219,
+      "profile_errors": [],
+      "group_counts": {
+        "minimized_positions_nm.npy": 19,
+        "progress.json": 19,
+        "final_positions_nm.npy": 18,
+        "final_state.xml": 18,
+        "final_system.xml": 18,
+        "solute_frames_nm.npy": 18,
+        "result.json": 13,
+        "wet-platform-check.json": 13,
+        "local-independent-analysis.json": 12,
+        "solvated.cif": 6,
+        "solvation.json": 6,
+        "equilibration-result.json": 6,
+        "equilibration_system.xml": 6,
+        "latest.chk": 6,
+        "postrun-independent-geometry.json": 6,
+        "solvated-platform-check.json": 6,
+        "dry-check.json": 4,
+        "dry_positions_nm.npy": 4,
+        "dry_system.xml": 4,
+        "wet_positions_nm.npy": 4
+      },
+      "observed_table_flags": [
+        {
+          "column": "all_runtime_checks_pass",
+          "value": "true",
+          "rows": 18,
+          "tables": 2
+        }
+      ]
+    },
+    {
+      "archive": "12-decorin-gag-equilibration.zip",
+      "archive_bytes": 203474714,
+      "archived_record_count": 52,
+      "members_read": 54,
+      "unique_members_in_zip": 54,
+      "uncompressed_member_bytes": 579390000,
+      "extensions": {
+        ".json": 17,
+        ".log": 15,
+        ".npy": 5,
+        ".cif": 1,
+        ".xml": 2,
+        ".chk": 1,
+        ".xvg": 2,
+        ".gro": 2,
+        ".top": 1,
+        ".tpr": 2,
+        ".mdp": 3,
+        ".edr": 1,
+        ".trr": 1,
+        ".txt": 1
+      },
+      "profiled_counts": {
+        ".json": 16,
+        ".npy": 5,
+        ".xvg": 2
+      },
+      "table_count": 2,
+      "table_rows": 2,
+      "profile_errors": [],
+      "group_counts": {
+        "completion.json": 5,
+        "preparation.log": 5,
+        "mixed-engine-validation.json": 2,
+        "energy.log": 2,
+        "energy.xvg": 2,
+        "grompp.log": 2,
+        "mdrun.log": 2,
+        "mixed.tpr": 2,
+        "processed.mdp": 2,
+        "single.log": 2,
+        "install.log": 1,
+        "positions_nm.npy": 1,
+        "solvated.cif": 1,
+        "solvation.json": 1,
+        "water_atom_indices.npy": 1,
+        "equilibration-result.json": 1,
+        "final_positions_nm.npy": 1,
+        "final_state.xml": 1,
+        "final_system.xml": 1,
+        "latest.chk": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "13-protein-network-3d.zip",
+      "archive_bytes": 649187986,
+      "archived_record_count": 6773,
+      "members_read": 6775,
+      "unique_members_in_zip": 6775,
+      "uncompressed_member_bytes": 667622318,
+      "extensions": {
+        ".json": 2423,
+        ".txt": 7,
+        ".log": 5,
+        ".csv": 2605,
+        ".npz": 1727,
+        ".py": 5,
+        ".md": 3
+      },
+      "profiled_counts": {
+        ".json": 2421,
+        ".csv": 2605,
+        ".npz": 1727
+      },
+      "table_count": 2605,
+      "table_rows": 52640,
+      "profile_errors": [],
+      "group_counts": {
+        "summary.json": 1155,
+        "tensile.csv": 893,
+        "tensile-final.npz": 877,
+        "progress.json": 873,
+        "preload.csv": 857,
+        "recoil.csv": 853,
+        "recoil-frames.npz": 850,
+        "events.json": 305,
+        "status.json": 6,
+        "summaries.json": 4,
+        "protocol.txt": 3,
+        "commission.log": 3,
+        "study3d.py": 3,
+        "attempt-status.json": 2,
+        "commission-exit-code.txt": 2,
+        "design.json": 2,
+        "production-source-hashes.json": 1,
+        "remote-completion.json": 1,
+        "validate3d.py": 1,
+        "commissioning.json": 1
+      },
+      "observed_table_flags": [
+        {
+          "column": "accepted",
+          "value": "true",
+          "rows": 1082,
+          "tables": 1
+        },
+        {
+          "column": "load_loss_censored",
+          "value": "true",
+          "rows": 1082,
+          "tables": 1
+        },
+        {
+          "column": "collagen_damage_censored",
+          "value": "true",
+          "rows": 711,
+          "tables": 1
+        },
+        {
+          "column": "clustered",
+          "value": "false",
+          "rows": 576,
+          "tables": 2
+        },
+        {
+          "column": "clustered",
+          "value": "true",
+          "rows": 576,
+          "tables": 2
+        },
+        {
+          "column": "aligned",
+          "value": "false",
+          "rows": 576,
+          "tables": 2
+        },
+        {
+          "column": "aligned",
+          "value": "true",
+          "rows": 576,
+          "tables": 2
+        },
+        {
+          "column": "collagen_damage_censored",
+          "value": "false",
+          "rows": 371,
+          "tables": 1
+        },
+        {
+          "column": "accepted",
+          "value": "false",
+          "rows": 6,
+          "tables": 1
+        },
+        {
+          "column": "collagen_damage_censored",
+          "value": "nan",
+          "rows": 6,
+          "tables": 1
+        },
+        {
+          "column": "load_loss_censored",
+          "value": "nan",
+          "rows": 6,
+          "tables": 1
+        }
+      ]
+    },
+    {
+      "archive": "14-calibration-and-network-controls.zip",
+      "archive_bytes": 24896409,
+      "archived_record_count": 1159,
+      "members_read": 1161,
+      "unique_members_in_zip": 1161,
+      "uncompressed_member_bytes": 74688944,
+      "extensions": {
+        ".md": 42,
+        ".json": 1037,
+        ".csv": 14,
+        ".py": 47,
+        ".log": 17,
+        ".cu": 1,
+        ".txt": 3
+      },
+      "profiled_counts": {
+        ".json": 1026,
+        ".csv": 14
+      },
+      "table_count": 14,
+      "table_rows": 3288,
+      "profile_errors": [],
+      "group_counts": {
+        "run.json": 17,
+        "evidence.md": 12,
+        "report.md": 9,
+        "admission_final.json": 7,
+        "admission_plan.json": 7,
+        "source_check_notes.md": 6,
+        "review_hashes.json": 5,
+        "roles.json": 5,
+        "run.log": 5,
+        "post_params.json": 5,
+        "published.json": 5,
+        "summary.json": 4,
+        "analyze.py": 4,
+        "media.json": 4,
+        "preparation.json": 4,
+        "wordpress_params.json": 4,
+        "readme.md": 4,
+        "protocol.md": 3,
+        "swarm_findings.md": 3,
+        "specialist_reviews.json": 3
+      },
+      "observed_table_flags": [
+        {
+          "column": "converged",
+          "value": "true",
+          "rows": 2080,
+          "tables": 4
+        },
+        {
+          "column": "wrap_basis_2",
+          "value": "true",
+          "rows": 1041,
+          "tables": 3
+        },
+        {
+          "column": "wrap_basis_1",
+          "value": "true",
+          "rows": 1011,
+          "tables": 3
+        },
+        {
+          "column": "eligible_for_matched_comparison",
+          "value": "false",
+          "rows": 987,
+          "tables": 3
+        },
+        {
+          "column": "eligible_for_matched_comparison",
+          "value": "true",
+          "rows": 709,
+          "tables": 3
+        },
+        {
+          "column": "wrap_basis_1",
+          "value": "false",
+          "rows": 685,
+          "tables": 3
+        },
+        {
+          "column": "wrap_basis_2",
+          "value": "false",
+          "rows": 655,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "0",
+          "rows": 454,
+          "tables": 3
+        },
+        {
+          "column": "matched_pair_eligible",
+          "value": "false",
+          "rows": 318,
+          "tables": 1
+        },
+        {
+          "column": "matched_pair_eligible",
+          "value": "true",
+          "rows": 186,
+          "tables": 1
+        },
+        {
+          "column": "eligible",
+          "value": "true",
+          "rows": 96,
+          "tables": 1
+        },
+        {
+          "column": "meets_predeclared_0001",
+          "value": "true",
+          "rows": 96,
+          "tables": 1
+        },
+        {
+          "column": "qualified",
+          "value": "8",
+          "rows": 64,
+          "tables": 1
+        },
+        {
+          "column": "classification_changed",
+          "value": "false",
+          "rows": 64,
+          "tables": 1
+        },
+        {
+          "column": "control_qualified",
+          "value": "true",
+          "rows": 64,
+          "tables": 1
+        },
+        {
+          "column": "accepted",
+          "value": "27",
+          "rows": 20,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "28",
+          "rows": 15,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "50",
+          "rows": 15,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "215",
+          "rows": 15,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "21",
+          "rows": 15,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "150",
+          "rows": 15,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "7",
+          "rows": 10,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "197",
+          "rows": 10,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "747",
+          "rows": 10,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "270",
+          "rows": 10,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "64",
+          "rows": 10,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "266",
+          "rows": 2,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "226",
+          "rows": 2,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "767",
+          "rows": 2,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "124",
+          "rows": 2,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "123",
+          "rows": 2,
+          "tables": 3
+        },
+        {
+          "column": "accepted",
+          "value": "758",
+          "rows": 2,
+          "tables": 3
+        }
+      ]
+    },
+    {
+      "archive": "15-raw-nebius-martini-trajectories.zip",
+      "archive_bytes": 172083211,
+      "archived_record_count": 35,
+      "members_read": 37,
+      "unique_members_in_zip": 37,
+      "uncompressed_member_bytes": 174474021,
+      "extensions": {
+        ".xtc": 1,
+        ".csv": 16,
+        ".json": 7,
+        ".dump": 12,
+        ".txt": 1
+      },
+      "profiled_counts": {
+        ".csv": 16,
+        ".json": 6
+      },
+      "table_count": 16,
+      "table_rows": 3420,
+      "profile_errors": [],
+      "group_counts": {
+        "history.csv": 13,
+        "trajectory.dump": 7,
+        "bond_snapshots.json": 6,
+        "broken.dump": 5,
+        "probe.csv": 2,
+        "extension.part0002.xtc": 1,
+        "results.csv": 1,
+        "manifest.json": 1,
+        "readme.txt": 1
+      },
+      "observed_table_flags": [
+        {
+          "column": "finite",
+          "value": "true",
+          "rows": 7,
+          "tables": 1
+        },
+        {
+          "column": "bonds_monotone",
+          "value": "true",
+          "rows": 7,
+          "tables": 1
+        },
+        {
+          "column": "links",
+          "value": "true",
+          "rows": 5,
+          "tables": 1
+        },
+        {
+          "column": "weak_links",
+          "value": "true",
+          "rows": 4,
+          "tables": 1
+        },
+        {
+          "column": "weak_links",
+          "value": "false",
+          "rows": 3,
+          "tables": 1
+        },
+        {
+          "column": "links",
+          "value": "false",
+          "rows": 2,
+          "tables": 1
+        }
+      ]
+    },
+    {
+      "archive": "16-ppg9-three-replicas.zip",
+      "archive_bytes": 277511642,
+      "archived_record_count": 135,
+      "members_read": 137,
+      "unique_members_in_zip": 137,
+      "uncompressed_member_bytes": 458205484,
+      "extensions": {
+        ".xvg": 21,
+        ".gro": 13,
+        ".mdp": 18,
+        ".top": 9,
+        ".pdb": 5,
+        ".edr": 10,
+        ".tpr": 12,
+        ".trr": 1,
+        ".cpt": 18,
+        ".xtc": 12,
+        ".itp": 10,
+        ".json": 5,
+        ".py": 1,
+        ".md": 1,
+        ".txt": 1
+      },
+      "profiled_counts": {
+        ".xvg": 21,
+        ".json": 4
+      },
+      "table_count": 21,
+      "table_rows": 16200,
+      "profile_errors": [],
+      "group_counts": {
+        "backbone-rmsd.xvg": 3,
+        "em-actual.mdp": 3,
+        "em-potential-check.xvg": 3,
+        "em-processed.top": 3,
+        "em.tpr": 3,
+        "gyration.xvg": 3,
+        "npt-actual.mdp": 3,
+        "npt-potential-check.xvg": 3,
+        "npt-processed.top": 3,
+        "npt.cpt": 3,
+        "npt.edr": 3,
+        "npt.gro": 3,
+        "npt.tpr": 3,
+        "npt.xtc": 3,
+        "npt_prev.cpt": 3,
+        "nvt-actual.mdp": 3,
+        "nvt-potential-check.xvg": 3,
+        "nvt.cpt": 3,
+        "nvt.edr": 3,
+        "nvt.gro": 3
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "17-hydrated-transfer-states.zip",
+      "archive_bytes": 237868849,
+      "archived_record_count": 310,
+      "members_read": 312,
+      "unique_members_in_zip": 312,
+      "uncompressed_member_bytes": 447765820,
+      "extensions": {
+        ".json": 124,
+        ".npy": 52,
+        ".xml": 54,
+        ".log": 2,
+        ".csv": 37,
+        ".chk": 36,
+        ".cif": 6,
+        ".txt": 1
+      },
+      "profiled_counts": {
+        ".json": 123,
+        ".npy": 52,
+        ".csv": 37
+      },
+      "table_count": 37,
+      "table_rows": 7560,
+      "profile_errors": [],
+      "group_counts": {
+        "curve.csv": 36,
+        "final_state.xml": 36,
+        "progress.json": 36,
+        "restart.chk": 36,
+        "result.json": 36,
+        "solute_frames_nm.npy": 36,
+        "coordinate.json": 18,
+        "dry-check.json": 16,
+        "dry_positions_nm.npy": 10,
+        "final_system.xml": 7,
+        "solvated.cif": 6,
+        "solvation.json": 6,
+        "wet_positions_nm.npy": 6,
+        "wet_system.xml": 6,
+        "dry_system.xml": 5,
+        "summary.json": 4,
+        "completion.json": 3,
+        "install.log": 1,
+        "analysis.log": 1,
+        "molecular-summary.json": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "18-native-commissioning-checkpoint.zip",
+      "archive_bytes": 182723637,
+      "archived_record_count": 6,
+      "members_read": 8,
+      "unique_members_in_zip": 8,
+      "uncompressed_member_bytes": 298185321,
+      "extensions": {
+        ".tpr": 1,
+        ".mdp": 1,
+        ".json": 3,
+        ".cpt": 1,
+        ".txt": 2
+      },
+      "profiled_counts": {
+        ".json": 2
+      },
+      "table_count": 0,
+      "table_rows": 0,
+      "profile_errors": [],
+      "group_counts": {
+        "readme.txt": 2,
+        "run.tpr": 1,
+        "processed.mdp": 1,
+        "gpu100-gate.json": 1,
+        "run.cpt": 1,
+        "scientific-lineage.json": 1,
+        "manifest.json": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "19-4hne-reference-diagnostics.zip",
+      "archive_bytes": 126409447,
+      "archived_record_count": 541,
+      "members_read": 543,
+      "unique_members_in_zip": 543,
+      "uncompressed_member_bytes": 149945956,
+      "extensions": {
+        ".json": 33,
+        ".mdp": 40,
+        ".tpr": 31,
+        ".g96": 14,
+        ".edr": 38,
+        ".log": 145,
+        ".trr": 26,
+        ".txt": 31,
+        ".nc": 20,
+        ".rst7": 32,
+        ".xvg": 38,
+        ".in": 3,
+        ".csv": 8,
+        ".cpt": 18,
+        ".gro": 15,
+        ".top": 6,
+        ".xtc": 13,
+        ".ndx": 2,
+        ".pdb": 8,
+        ".prmtop": 4,
+        ".py": 18
+      },
+      "profiled_counts": {
+        ".json": 32,
+        ".xvg": 38,
+        ".csv": 8
+      },
+      "table_count": 46,
+      "table_rows": 6046,
+      "profile_errors": [],
+      "group_counts": {
+        "energy.log": 25,
+        "forces.trr": 24,
+        "forces.txt": 24,
+        "md.log": 24,
+        "ener.edr": 23,
+        "check.tpr": 18,
+        "grompp.log": 18,
+        "mdout.mdp": 18,
+        "potential.xvg": 18,
+        "conf.g96": 14,
+        "reference-forces.nc": 14,
+        "reference.rst7": 14,
+        "frame.rst7": 12,
+        "components.xvg": 8,
+        "amber-reference.json": 6,
+        "frame.nc": 6,
+        "metrics.json": 6,
+        "relax.cpt": 5,
+        "relax.edr": 5,
+        "relax.log": 5
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "bioelectric-h100-gpu2-recovered.zip",
+      "archive_bytes": 32869397,
+      "archived_record_count": 14,
+      "members_read": 14,
+      "unique_members_in_zip": 14,
+      "uncompressed_member_bytes": 79564827,
+      "extensions": {
+        ".md": 2,
+        ".csv": 5,
+        ".png": 2,
+        ".npz": 3,
+        ".json": 1,
+        ".log": 1
+      },
+      "profiled_counts": {
+        ".csv": 5,
+        ".npz": 3,
+        ".json": 1
+      },
+      "table_count": 5,
+      "table_rows": 65016,
+      "profile_errors": [],
+      "group_counts": {
+        "diagnostics.md": 1,
+        "summary.md": 1,
+        "ageing_contrasts.csv": 1,
+        "ageing_contrasts_default.csv": 1,
+        "ageing_significance.png": 1,
+        "bioelectric_maps.png": 1,
+        "bootstrap_contrasts.csv": 1,
+        "cells.npz": 1,
+        "conditions.csv": 1,
+        "local_maps.npz": 1,
+        "raw.json": 1,
+        "run.log": 1,
+        "sheets.csv": 1,
+        "vmem_rest_maps.npz": 1
+      },
+      "observed_table_flags": [
+        {
+          "column": "kerat_all4",
+          "value": "false",
+          "rows": 324,
+          "tables": 1
+        },
+        {
+          "column": "moran_down_sig",
+          "value": "false",
+          "rows": 293,
+          "tables": 1
+        },
+        {
+          "column": "moran_up_sig",
+          "value": "true",
+          "rows": 164,
+          "tables": 1
+        },
+        {
+          "column": "moran_up_sig",
+          "value": "false",
+          "rows": 160,
+          "tables": 1
+        },
+        {
+          "column": "moran_down_sig",
+          "value": "true",
+          "rows": 31,
+          "tables": 1
+        }
+      ]
+    },
+    {
+      "archive": "programmable-materials-pipeline-and-results.zip",
+      "archive_bytes": 8229832,
+      "archived_record_count": 217,
+      "members_read": 217,
+      "unique_members_in_zip": 206,
+      "uncompressed_member_bytes": 26266766,
+      "extensions": {
+        ".md": 4,
+        ".json": 43,
+        ".py": 3,
+        ".csv": 2,
+        ".cu": 1,
+        ".in": 81,
+        ".out": 81,
+        ".log": 1,
+        ".txt": 1
+      },
+      "profiled_counts": {
+        ".json": 41,
+        ".csv": 2
+      },
+      "table_count": 2,
+      "table_rows": 20736,
+      "profile_errors": [],
+      "group_counts": {
+        "candidates.csv": 2,
+        "candidates.json": 2,
+        "manifest.json": 2,
+        "pareto.json": 2,
+        "physics-checks.json": 2,
+        "summary.json": 2,
+        "trajectory-architecture_only-17.json": 2,
+        "trajectory-architecture_only-7.json": 2,
+        "trajectory-joint-17.json": 2,
+        "trajectory-joint-7.json": 2,
+        "trajectory-random-17.json": 2,
+        "trajectory-random-7.json": 2,
+        "trajectory-sequential-17.json": 2,
+        "trajectory-sequential-7.json": 2,
+        "validation.json": 2,
+        "execution.md": 1,
+        "readme.md": 1,
+        "results.md": 1,
+        "security_review.md": 1,
+        "aggregate.json": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "pnipam-materials-pipeline-and-results.zip",
+      "archive_bytes": 54710375,
+      "archived_record_count": 25,
+      "members_read": 25,
+      "unique_members_in_zip": 24,
+      "uncompressed_member_bytes": 64096056,
+      "extensions": {
+        ".md": 4,
+        ".json": 4,
+        ".log": 1,
+        ".cu": 1,
+        ".txt": 1,
+        ".py": 2,
+        ".csv": 7,
+        ".bin": 2,
+        ".in": 2,
+        ".sh": 1
+      },
+      "profiled_counts": {
+        ".json": 3,
+        ".csv": 7
+      },
+      "table_count": 7,
+      "table_rows": 87799,
+      "profile_errors": [],
+      "group_counts": {
+        "execution.md": 1,
+        "readme.md": 1,
+        "results.md": 1,
+        "security_review.md": 1,
+        "checks-before-run.json": 1,
+        "execution.log": 1,
+        "gpu.cu": 1,
+        "hardware.txt": 1,
+        "model.py": 1,
+        "all-designs.csv": 1,
+        "heldout-predictions.csv": 1,
+        "heldout-scenarios.csv": 1,
+        "heldout.bin": 1,
+        "heldout.in": 1,
+        "reference-checks.json": 1,
+        "reference-measurements.csv": 1,
+        "search-scenarios.csv": 1,
+        "search.bin": 1,
+        "search.in": 1,
+        "selected-designs.csv": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "pnipam-nonlinear-pipeline-and-results.zip",
+      "archive_bytes": 36085473,
+      "archived_record_count": 43,
+      "members_read": 43,
+      "unique_members_in_zip": 43,
+      "uncompressed_member_bytes": 94513493,
+      "extensions": {
+        ".md": 3,
+        ".json": 7,
+        ".cu": 1,
+        ".py": 3,
+        ".csv": 14,
+        ".bin": 6,
+        ".in": 6,
+        ".sh": 1,
+        ".tgz": 1,
+        ".log": 1
+      },
+      "profiled_counts": {
+        ".json": 5,
+        ".csv": 14
+      },
+      "table_count": 14,
+      "table_rows": 67500,
+      "profile_errors": [],
+      "group_counts": {
+        "execution.md": 1,
+        "readme.md": 1,
+        "security_review.md": 1,
+        "calibration.json": 1,
+        "gpu.cu": 1,
+        "nonlinear.py": 1,
+        "passive-strain-diagnostic.json": 1,
+        "prepare.py": 1,
+        "publication-manifest.json": 1,
+        "all-designs.csv": 1,
+        "geometry-mixture-diagnostic.csv": 1,
+        "mesh-refinement.csv": 1,
+        "reference-check.csv": 1,
+        "search-scenarios.csv": 1,
+        "search.bin": 1,
+        "search.in": 1,
+        "selected-before-validation.json": 1,
+        "selected-summary.csv": 1,
+        "sha256-manifest.json": 1,
+        "stress-passive_cv20-scenarios.csv": 1
+      },
+      "observed_table_flags": [
+        {
+          "column": "converged",
+          "value": "1",
+          "rows": 32864,
+          "tables": 2
+        },
+        {
+          "column": "success",
+          "value": "0.0",
+          "rows": 4,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.3954326923076923",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.1047561709813365",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.4213197969543147",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.0818858560794044",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.0655048076923077",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.5081276339554486",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.5936724565756824",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.0095294818344252",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.1357868020304568",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.5914234663490173",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "success",
+          "value": "0.9861529199277544",
+          "rows": 1,
+          "tables": 1
+        }
+      ]
+    },
+    {
+      "archive": "collagen-calibration-reproducibility-reviewed.zip",
+      "archive_bytes": 13147852,
+      "archived_record_count": 42,
+      "members_read": 42,
+      "unique_members_in_zip": 42,
+      "uncompressed_member_bytes": 54367889,
+      "extensions": {
+        ".md": 4,
+        ".xlsx": 1,
+        ".png": 3,
+        ".json": 12,
+        ".csv": 12,
+        ".bin": 1,
+        ".html": 1,
+        ".log": 1,
+        ".txt": 2,
+        ".py": 3,
+        ".cu": 1,
+        ".sh": 1
+      },
+      "profiled_counts": {
+        ".json": 11,
+        ".csv": 12
+      },
+      "table_count": 12,
+      "table_rows": 12601,
+      "profile_errors": [],
+      "group_counts": {
+        "execution.md": 1,
+        "protocol.md": 1,
+        "readme.md": 1,
+        "security_review.md": 1,
+        "collagen-calibration-results.xlsx": 1,
+        "concentration-calibration.png": 1,
+        "curves.json": 1,
+        "fit-plan.json": 1,
+        "frequency-measurements.csv": 1,
+        "moments.bin": 1,
+        "provenance.json": 1,
+        "shapes.json": 1,
+        "source-files.csv": 1,
+        "zenodo-metadata.json": 1,
+        "input-sha256.json": 1,
+        "publication.json": 1,
+        "published-article.html": 1,
+        "published-post.png": 1,
+        "bootstrap-parameter-intervals.csv": 1,
+        "calibration-contract.json": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "fiber-rigidity-gcp-public-supplement.zip",
+      "archive_bytes": 27652663,
+      "archived_record_count": 913,
+      "members_read": 913,
+      "unique_members_in_zip": 906,
+      "uncompressed_member_bytes": 50807394,
+      "extensions": {
+        ".md": 7,
+        ".json": 36,
+        ".csv": 2,
+        ".npz": 796,
+        ".lock": 2,
+        ".patch": 1,
+        "(none)": 4,
+        ".yaml": 2,
+        ".ini": 1,
+        ".txt": 3,
+        ".py": 36,
+        ".mjs": 1,
+        ".js": 2,
+        ".html": 1,
+        ".css": 1,
+        ".log": 18
+      },
+      "profiled_counts": {
+        ".json": 32,
+        ".csv": 2,
+        ".npz": 796
+      },
+      "table_count": 2,
+      "table_rows": 24,
+      "profile_errors": [],
+      "group_counts": {
+        "__init__.py": 4,
+        "z00_k00_g000.npz": 3,
+        "z00_k00_g001.npz": 3,
+        "z00_k00_g002.npz": 3,
+        "z00_k00_g003.npz": 3,
+        "z00_k01_g000.npz": 3,
+        "z00_k01_g001.npz": 3,
+        "z00_k01_g002.npz": 3,
+        "z00_k01_g003.npz": 3,
+        "z01_k00_g000.npz": 3,
+        "z01_k00_g001.npz": 3,
+        "z01_k00_g002.npz": 3,
+        "z01_k00_g003.npz": 3,
+        "z01_k01_g000.npz": 3,
+        "z01_k01_g001.npz": 3,
+        "z01_k01_g002.npz": 3,
+        "z01_k01_g003.npz": 3,
+        "independent-audit.json": 3,
+        "manifest.json": 3,
+        "network_z00_s00.npz": 3
+      },
+      "observed_table_flags": [
+        {
+          "column": "converged",
+          "value": "121",
+          "rows": 18,
+          "tables": 1
+        }
+      ]
+    },
+    {
+      "archive": "gcp-fiber-rigidity-additional-raw.zip",
+      "archive_bytes": 67478,
+      "archived_record_count": 42,
+      "members_read": 42,
+      "unique_members_in_zip": 39,
+      "uncompressed_member_bytes": 184154,
+      "extensions": {
+        ".json": 24,
+        ".py": 4,
+        ".log": 10,
+        ".txt": 4
+      },
+      "profiled_counts": {
+        ".json": 20
+      },
+      "table_count": 0,
+      "table_rows": 0,
+      "profile_errors": [],
+      "group_counts": {
+        "viewer-syntax-exit.json": 4,
+        "controller.log": 3,
+        "stage2-exit.txt": 3,
+        "viewer-tests-exit.json": 3,
+        "viewer-tests.log": 2,
+        "cpu-demo-independent-audit-exit.json": 2,
+        "expanded-exit.json": 2,
+        "sha256-manifest.json": 1,
+        "actual-solver-source-hashes.json": 1,
+        "container-exits.json": 1,
+        "audit.py": 1,
+        "integration.py": 1,
+        "stage1-manifest.json": 1,
+        "stage2.py": 1,
+        "summarize.py": 1,
+        "builtin-provenance.json": 1,
+        "provenance.json": 1,
+        "discovery.json": 1,
+        "executor-first.json": 1,
+        "integration.log": 1
+      },
+      "observed_table_flags": []
+    },
+    {
+      "archive": "core-network-supplement.zip",
+      "archive_bytes": 37588612,
+      "archived_record_count": 1314,
+      "members_read": 1315,
+      "unique_members_in_zip": 1315,
+      "uncompressed_member_bytes": 71379558,
+      "extensions": {
+        ".json": 554,
+        ".txt": 10,
+        ".md": 22,
+        ".log": 9,
+        ".py": 30,
+        ".csv": 210,
+        ".npz": 87,
+        ".jsonl": 20,
+        ".in": 128,
+        ".lammps": 128,
+        ".npy": 64,
+        ".svg": 24,
+        ".png": 29
+      },
+      "profiled_counts": {
+        ".json": 520,
+        ".csv": 210,
+        ".npz": 87,
+        ".jsonl": 20,
+        ".npy": 64
+      },
+      "table_count": 210,
+      "table_rows": 7405,
+      "profile_errors": [],
+      "group_counts": {
+        "setup.in": 128,
+        "log.lammps": 128,
+        "summary.json": 100,
+        "final_positions.npy": 64,
+        "curve.csv": 64,
+        "events.json": 64,
+        "preload.csv": 45,
+        "loading.csv": 37,
+        "recoil.csv": 32,
+        "recoil_positions.npz": 32,
+        "recovery.csv": 28,
+        "loaded.npz": 27,
+        "recovery-frames.npz": 25,
+        "topology.json": 16,
+        "continuation-attempts.jsonl": 15,
+        "manifest.json": 11,
+        "status.json": 8,
+        "readme.md": 8,
+        "sha256.json": 4,
+        "summaries.json": 4
+      },
+      "observed_table_flags": [
+        {
+          "column": "accepted",
+          "value": "true",
+          "rows": 1846,
+          "tables": 80
+        }
+      ]
+    },
+    {
+      "archive": "december-model-supplement.zip",
+      "archive_bytes": 85484087,
+      "archived_record_count": 254,
+      "members_read": 255,
+      "unique_members_in_zip": 255,
+      "uncompressed_member_bytes": 123248330,
+      "extensions": {
+        ".md": 23,
+        ".py": 39,
+        ".csv": 28,
+        ".png": 26,
+        ".json": 116,
+        ".log": 13,
+        ".svg": 3,
+        ".txt": 4,
+        ".in": 2,
+        ".ndjson": 1
+      },
+      "profiled_counts": {
+        ".csv": 28,
+        ".json": 104,
+        ".ndjson": 1
+      },
+      "table_count": 28,
+      "table_rows": 47813,
+      "profile_errors": [],
+      "group_counts": {
+        "readme.md": 9,
+        "manifest.json": 7,
+        "build.py": 7,
+        "numerical.json": 6,
+        "verify.py": 6,
+        "fields.json": 5,
+        "release.py": 5,
+        "checks.log": 4,
+        "literature.md": 4,
+        "three-states.png": 3,
+        "pilot.json": 2,
+        "size-check.json": 2,
+        "bridge-lab.png": 2,
+        "movie.json": 2,
+        "spring-audit.json": 2,
+        "spring-grid.json": 2,
+        "fiber-lab.png": 2,
+        "inputs.json": 2,
+        "literature-catalogue.csv": 2,
+        "run-inventory.csv": 2
+      },
+      "observed_table_flags": [
+        {
+          "column": "status",
+          "value": "completed",
+          "rows": 1116,
+          "tables": 4
+        },
+        {
+          "column": "status",
+          "value": "valid=true",
+          "rows": 900,
+          "tables": 4
+        },
+        {
+          "column": "peak_pre_loss",
+          "value": "true",
+          "rows": 578,
+          "tables": 1
+        },
+        {
+          "column": "terminals",
+          "value": "true",
+          "rows": 289,
+          "tables": 1
+        },
+        {
+          "column": "terminals",
+          "value": "false",
+          "rows": 289,
+          "tables": 1
+        },
+        {
+          "column": "status",
+          "value": "converged",
+          "rows": 160,
+          "tables": 4
+        },
+        {
+          "column": "peak_resolved",
+          "value": "false",
+          "rows": 131,
+          "tables": 1
+        },
+        {
+          "column": "peak_right_censored",
+          "value": "false",
+          "rows": 91,
+          "tables": 1
+        },
+        {
+          "column": "collagenInTitle",
+          "value": "true",
+          "rows": 82,
+          "tables": 2
+        },
+        {
+          "column": "later",
+          "value": "false",
+          "rows": 80,
+          "tables": 2
+        },
+        {
+          "column": "crossrefOrcidPresent",
+          "value": "false",
+          "rows": 78,
+          "tables": 2
+        },
+        {
+          "column": "peak_right_censored",
+          "value": "true",
+          "rows": 69,
+          "tables": 1
+        },
+        {
+          "column": "opposite",
+          "value": "false",
+          "rows": 63,
+          "tables": 1
+        },
+        {
+          "column": "status",
+          "value": "complete",
+          "rows": 44,
+          "tables": 4
+        },
+        {
+          "column": "accepted",
+          "value": "true",
+          "rows": 32,
+          "tables": 2
+        },
+        {
+          "column": "peak_resolved",
+          "value": "true",
+          "rows": 29,
+          "tables": 1
+        },
+        {
+          "column": "later",
+          "value": "true",
+          "rows": 23,
+          "tables": 2
+        },
+        {
+          "column": "crossrefOrcidPresent",
+          "value": "true",
+          "rows": 20,
+          "tables": 2
+        },
+        {
+          "column": "collagenInTitle",
+          "value": "false",
+          "rows": 16,
+          "tables": 2
+        },
+        {
+          "column": "rankQualified",
+          "value": "true",
+          "rows": 11,
+          "tables": 1
+        },
+        {
+          "column": "allow_loss",
+          "value": "false",
+          "rows": 8,
+          "tables": 1
+        },
+        {
+          "column": "allow_loss",
+          "value": "true",
+          "rows": 8,
+          "tables": 1
+        },
+        {
+          "column": "status",
+          "value": "nan",
+          "rows": 4,
+          "tables": 4
+        },
+        {
+          "column": "status",
+          "value": "preflight: no raw cases",
+          "rows": 2,
+          "tables": 4
+        },
+        {
+          "column": "rankQualified",
+          "value": "false",
+          "rows": 1,
+          "tables": 1
+        },
+        {
+          "column": "opposite",
+          "value": "true",
+          "rows": 1,
+          "tables": 1
+        }
+      ]
+    },
+    {
+      "archive": "gag-molecular-supplement.zip",
+      "archive_bytes": 29808191,
+      "archived_record_count": 327,
+      "members_read": 328,
+      "unique_members_in_zip": 328,
+      "uncompressed_member_bytes": 409755138,
+      "extensions": {
+        ".json": 194,
+        ".py": 53,
+        ".txt": 3,
+        ".xml": 6,
+        ".npy": 3,
+        ".dat": 5,
+        ".md": 16,
+        ".csv": 11,
+        ".svg": 1,
+        ".fasta": 4,
+        ".pdb": 14,
+        ".in": 1,
+        ".log": 17
+      },
+      "profiled_counts": {
+        ".json": 179,
+        ".npy": 3,
+        ".csv": 11
+      },
+      "table_count": 11,
+      "table_rows": 3504,
+      "profile_errors": [],
+      "group_counts": {
+        "validation.json": 13,
+        "container-config.json": 12,
+        "container-state.json": 12,
+        "container.log": 12,
+        "host-completion.json": 12,
+        "isolation.json": 11,
+        "completion.json": 6,
+        "solvated_pilot.py": 4,
+        "solvated-pilot-scope.json": 4,
+        "physical_system.xml": 4,
+        "preparation.log": 4,
+        "validate_target_on_brev.py": 4,
+        "prepared.json": 3,
+        "positions_nm.npy": 3,
+        "validate_mixed_gromacs.py": 3,
+        "provenance.json": 3,
+        "cleanup.json": 3,
+        "summary.json": 3,
+        "artifact_manifest.json": 3,
+        "prepared.pdb": 3
+      },
+      "observed_table_flags": [
+        {
+          "column": "status",
+          "value": "not_run",
+          "rows": 45,
+          "tables": 2
+        },
+        {
+          "column": "status",
+          "value": "geometric_candidate_only_no_bond_assigned",
+          "rows": 15,
+          "tables": 2
+        }
+      ]
+    }
+  ],
+  "member_occurrences": 22655,
+  "unique_member_hashes": 22597,
+  "repeated_member_occurrences": 58,
+  "scope": "Full reads and sha256 of all ZIP members; bounded structured numeric profiles <=40 MB members, array numerical stats <=5 million elements; no execution of archived source, binary trajectories not decoded."
+}

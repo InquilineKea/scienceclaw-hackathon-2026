@@ -1,0 +1,4090 @@
+{
+  "01-native-minimization.zip": [
+    {
+      "title": "Minimization is an admission gate, not molecular strength",
+      "source": [
+        "data/g00001/em.log"
+      ],
+      "metrics": {
+        "Potential energy (kJ/mol)": -55491632.0,
+        "Maximum force (kJ/mol/nm)": 259.10602,
+        "Force norm": 14.070526,
+        "Final minimizer steps": 1761.0,
+        "Predefined Fmax < 1000": true
+      },
+      "interpretation": "The requested maximum-force threshold was reached. No finite-temperature equilibration or tensile mechanics was established by minimization alone.",
+      "table": []
+    }
+  ],
+  "02-five-clustered-minimization.zip": [
+    {
+      "title": "Minimization is an admission gate, not molecular strength",
+      "source": [
+        "data/g00001/em.log"
+      ],
+      "metrics": {
+        "Potential energy (kJ/mol)": -55797504.0,
+        "Maximum force (kJ/mol/nm)": 913.65857,
+        "Force norm": 12.464768,
+        "Final minimizer steps": 2115.0,
+        "Predefined Fmax < 1000": true
+      },
+      "interpretation": "The requested maximum-force threshold was reached. No finite-temperature equilibration or tensile mechanics was established by minimization alone.",
+      "table": []
+    }
+  ],
+  "03-five-dispersed-minimization.zip": [
+    {
+      "title": "Minimization is an admission gate, not molecular strength",
+      "source": [
+        "data/g00001/em.log"
+      ],
+      "metrics": {
+        "Potential energy (kJ/mol)": -55585828.0,
+        "Maximum force (kJ/mol/nm)": 8814.8408,
+        "Force norm": 23.82605,
+        "Final minimizer steps": 1867.0,
+        "Predefined Fmax < 1000": false
+      },
+      "interpretation": "Do not compare total potential energies as binding or rupture energies across systems with differing topology and composition. The five-dispersed condition stops at machine precision without reaching the requested force gate; that arm cannot be treated as a matched production-ready experiment.",
+      "table": []
+    }
+  ],
+  "04-ten-link-minimization.zip": [
+    {
+      "title": "Minimization is an admission gate, not molecular strength",
+      "source": [
+        "data/g00001/em.log"
+      ],
+      "metrics": {
+        "Potential energy (kJ/mol)": -55630688.0,
+        "Maximum force (kJ/mol/nm)": 360.95993,
+        "Force norm": 13.242227,
+        "Final minimizer steps": 1940.0,
+        "Predefined Fmax < 1000": true
+      },
+      "interpretation": "The requested maximum-force threshold was reached. No finite-temperature equilibration or tensile mechanics was established by minimization alone.",
+      "table": []
+    }
+  ],
+  "05-martini-relative-control.zip": [
+    {
+      "title": "Absolute versus relative-coordinate force comparison 1",
+      "source": [
+        "data/g00002/absolute-forces.xvg",
+        "data/g00002/relative-forces.xvg"
+      ],
+      "metrics": {
+        "array_shape": [
+          1,
+          142933
+        ],
+        "max absolute difference": 0.0,
+        "RMS difference": 0.0
+      },
+      "interpretation": "Numerical equivalence of two coordinate formulations at saved matched states. This is not a new simulated fibril modulus.",
+      "table": []
+    },
+    {
+      "title": "Absolute versus relative-coordinate force comparison 2",
+      "source": [
+        "data/g00003/absolute-forces.xvg",
+        "data/g00003/relative-forces.xvg"
+      ],
+      "metrics": {
+        "array_shape": [
+          1,
+          142933
+        ],
+        "max absolute difference": 0.0,
+        "RMS difference": 0.0
+      },
+      "interpretation": "Numerical equivalence of two coordinate formulations at saved matched states. This is not a new simulated fibril modulus.",
+      "table": []
+    },
+    {
+      "title": "Attempt provenance",
+      "source": [
+        "data/g00001/results.json",
+        "data/g00002/results.json",
+        "data/g00003/results.json"
+      ],
+      "metrics": {
+        "preparation return codes": [
+          1,
+          0,
+          0
+        ],
+        "retry return codes": [
+          0
+        ]
+      },
+      "interpretation": "One failed setup and subsequent successful controls retained; a successful retry does not erase the failure.",
+      "table": []
+    }
+  ],
+  "06-martini-one-nanosecond.zip": [
+    {
+      "title": "Continuation and saved pull coordinates",
+      "source": [
+        "data/g00001/extension.part0002_pullx.xvg",
+        "data/g00001/extension.part0002_pullf.xvg",
+        "data/g00002/analysis-summary.json"
+      ],
+      "metrics": {
+        "engine target completed": true,
+        "checkpoint time ps": 1000.005,
+        "coordinate rows": 66,
+        "force rows": 66,
+        "coordinate time range ps": [
+          15.0,
+          990.0
+        ],
+        "force time range ps": [
+          15.0,
+          990.0
+        ],
+        "coordinate column 1": {
+          "n": 66,
+          "median": -36.22295,
+          "mean": -36.086546969696975,
+          "min": -36.4927,
+          "max": -34.5629
+        },
+        "force column 1": {
+          "n": 66,
+          "median": -541.8,
+          "mean": -541.8000000000002,
+          "min": -541.8,
+          "max": -541.8
+        }
+      },
+      "interpretation": "This validates a short trajectory continuation and saved observables, not an equilibrium modulus or a statistically replicated damage response.",
+      "table": []
+    }
+  ],
+  "07-nebius-rotational-bundle.zip": [
+    {
+      "title": "Actual bonded-particle pilot outcomes",
+      "source": [
+        "data/g00001/RESULTS.csv"
+      ],
+      "metrics": {
+        "case rows": 7,
+        "finite flags": {
+          "True": 7
+        },
+        "monotone bond flags": {
+          "True": 7
+        },
+        "crosslink losses": {
+          "n": 7,
+          "median": 6.0,
+          "mean": 3.4285714285714284,
+          "min": 0,
+          "max": 6
+        },
+        "backbone losses": {
+          "n": 7,
+          "median": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "work": {
+          "n": 7,
+          "median": 0.0429238935776339,
+          "mean": 0.04014249372305227,
+          "min": 0.0230298721771856,
+          "max": 0.0795664602968915
+        },
+        "peak relative slip": {
+          "n": 7,
+          "median": 0.1892559183714146,
+          "mean": 0.18537238538923234,
+          "min": 0.1477283301890697,
+          "max": 0.1964758531562322
+        }
+      },
+      "interpretation": "Numerical toy networks, not real collagen. The 07/15 results table is overlapping evidence, not an additional replicate.",
+      "table": [
+        {
+          "name": "no_links_no_friction",
+          "crosslink_loss": 0,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0230298721771856,
+          "peak_relative_slip": 0.1964186446218194,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "no_links_friction",
+          "crosslink_loss": 0,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0232600412310196,
+          "peak_relative_slip": 0.1964758531562322,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "weak_links",
+          "crosslink_loss": 6,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0429238935776339,
+          "peak_relative_slip": 0.1892485793160041,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "strong_links",
+          "crosslink_loss": 0,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0795664602968915,
+          "peak_relative_slip": 0.1477283301890697,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "weak_links_half_dt",
+          "crosslink_loss": 6,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0429250233424143,
+          "peak_relative_slip": 0.1892559183714146,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "weak_links_half_rate",
+          "crosslink_loss": 6,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0263495252211427,
+          "peak_relative_slip": 0.1892224189870628,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "weak_links_half_output",
+          "crosslink_loss": 6,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0429426402150783,
+          "peak_relative_slip": 0.1892569530830234,
+          "grip_return_error": 0.0
+        }
+      ]
+    }
+  ],
+  "08-elastin-interface-network.zip": [
+    {
+      "title": "All recovered case summaries, not just champions",
+      "source": [
+        "752 case-level summary.json members"
+      ],
+      "metrics": {
+        "observed summaries": 752,
+        "accepted": 752,
+        "not accepted": 0,
+        "accepted cases with censored load loss": 40,
+        "accepted recoil": {
+          "n": 752,
+          "median": 0.5692835760804855,
+          "mean": 0.5850506051033852,
+          "min": 0.3006265907936844,
+          "max": 0.8608872359785305
+        },
+        "accepted max residual": {
+          "n": 752,
+          "median": 4.437931862277811e-10,
+          "mean": 6.916264121353706e-09,
+          "min": 2.900783389533923e-10,
+          "max": 9.921762767543374e-08
+        }
+      },
+      "interpretation": "Group medians combine model conditions and are descriptive, not matched causal effects. Censored load-loss cases are not treated as observed failure strain. Compare paired seeds and budgets before making architecture claims.",
+      "table": [
+        {
+          "law": "none",
+          "n": 84,
+          "recoil_fraction_T_median": 0.5795837184998556,
+          "peak_force_observed_median": 24.02316333015264,
+          "first_damage_strain_median": 0.3499609375,
+          "work_to_last_strain_median": 34.435810421374086
+        },
+        {
+          "law": "permanent",
+          "n": 336,
+          "recoil_fraction_T_median": 0.5687087403595126,
+          "peak_force_observed_median": 24.63145797702828,
+          "first_damage_strain_median": 0.34171874999999996,
+          "work_to_last_strain_median": 35.89911849828796
+        },
+        {
+          "law": "reversible",
+          "n": 332,
+          "recoil_fraction_T_median": 0.5726612368399877,
+          "peak_force_observed_median": 24.24803395735229,
+          "first_damage_strain_median": 0.34187499999999993,
+          "work_to_last_strain_median": 34.490999543559816
+        }
+      ]
+    },
+    {
+      "title": "Within-condition comparison to saved no-link controls",
+      "source": [
+        "752 case summary records"
+      ],
+      "metrics": {
+        "matched treatment rows": 668,
+        "distinct matching condition keys": 80,
+        "recoil difference": {
+          "n": 668,
+          "median": -0.009907811678367184,
+          "mean": -0.011685315307071788,
+          "min": -0.04585164635047212,
+          "max": 0.02282837365316981
+        },
+        "fraction positive": 0.08532934131736528
+      },
+      "interpretation": "Same seed, collagen state, fragmentation, grip and original crosslinks; baseline is median if repeated. Treatment rows vary by law, count, stiffness and placement, so this is conditional descriptive contrast, not a trial estimate.",
+      "table": [
+        {
+          "law": "permanent",
+          "n": 336,
+          "recoil_delta_median": -0.011185665823324059
+        },
+        {
+          "law": "reversible",
+          "n": 332,
+          "recoil_delta_median": -0.009091459077311265
+        }
+      ]
+    }
+  ],
+  "09-matched-stiffness.zip": [
+    {
+      "title": "Matched initial stiffness, different relaxation law",
+      "source": [
+        "data/g00003/case-summary.csv",
+        "data/g00003/paired-contrasts.csv"
+      ],
+      "metrics": {
+        "case records": 1600,
+        "converged": 1394,
+        "nonconverged": 206,
+        "filtered paired comparison rows": 16
+      },
+      "interpretation": "Pairwise summaries from the original eligibility policy; distinguish the common scalar relaxation null from selectively persistent bending. Values are normalized model stress retention, not physical time or a real tissue law.",
+      "table": [
+        {
+          "batch": "lbfgs-large",
+          "L": 48.0,
+          "kappa": 0.003,
+          "r": 1.0,
+          "beta": 0.0,
+          "valid_pairs": 7,
+          "uniform_mean": 1.0,
+          "clustered_mean": 1.0,
+          "paired_mean_difference": 0.0,
+          "bootstrap_low": 0.0,
+          "bootstrap_high": 0.0
+        },
+        {
+          "batch": "lbfgs-large",
+          "L": 48.0,
+          "kappa": 0.003,
+          "r": 0.5,
+          "beta": 0.0,
+          "valid_pairs": 7,
+          "uniform_mean": 0.7314101228562457,
+          "clustered_mean": 0.6626312184511457,
+          "paired_mean_difference": -0.0687789044051,
+          "bootstrap_low": -0.0965574638715442,
+          "bootstrap_high": -0.0375647678112747
+        },
+        {
+          "batch": "lbfgs-large",
+          "L": 48.0,
+          "kappa": 0.003,
+          "r": 0.5,
+          "beta": 10.0,
+          "valid_pairs": 7,
+          "uniform_mean": 0.7308435309430641,
+          "clustered_mean": 0.6619570526700379,
+          "paired_mean_difference": -0.0688864782730261,
+          "bootstrap_low": -0.0967019815866558,
+          "bootstrap_high": -0.0388027343837329
+        },
+        {
+          "batch": "lbfgs-large",
+          "L": 48.0,
+          "kappa": 0.003,
+          "r": 0.8,
+          "beta": 10.0,
+          "valid_pairs": 7,
+          "uniform_mean": 0.9042881516417832,
+          "clustered_mean": 0.8753838607277903,
+          "paired_mean_difference": -0.0289042909139928,
+          "bootstrap_low": -0.0414887708159623,
+          "bootstrap_high": -0.0155766325651945
+        },
+        {
+          "batch": "lbfgs-large",
+          "L": 48.0,
+          "kappa": 0.03,
+          "r": 1.0,
+          "beta": 0.0,
+          "valid_pairs": 7,
+          "uniform_mean": 1.0,
+          "clustered_mean": 1.0,
+          "paired_mean_difference": 0.0,
+          "bootstrap_low": 0.0,
+          "bootstrap_high": 0.0
+        },
+        {
+          "batch": "lbfgs-large",
+          "L": 48.0,
+          "kappa": 0.03,
+          "r": 0.5,
+          "beta": 0.0,
+          "valid_pairs": 7,
+          "uniform_mean": 0.6700944355561798,
+          "clustered_mean": 0.6313851573907249,
+          "paired_mean_difference": -0.0387092781654548,
+          "bootstrap_low": -0.0529825941983792,
+          "bootstrap_high": -0.0224168270294738
+        },
+        {
+          "batch": "lbfgs-large",
+          "L": 48.0,
+          "kappa": 0.03,
+          "r": 0.5,
+          "beta": 10.0,
+          "valid_pairs": 7,
+          "uniform_mean": 0.6690934340397479,
+          "clustered_mean": 0.6304026445193721,
+          "paired_mean_difference": -0.0386907895203757,
+          "bootstrap_low": -0.0534301864880693,
+          "bootstrap_high": -0.0232800561078557
+        },
+        {
+          "batch": "lbfgs-large",
+          "L": 48.0,
+          "kappa": 0.03,
+          "r": 0.8,
+          "beta": 10.0,
+          "valid_pairs": 7,
+          "uniform_mean": 0.8810257736959367,
+          "clustered_mean": 0.8630866469079356,
+          "paired_mean_difference": -0.0179391267880011,
+          "bootstrap_low": -0.0248066202738553,
+          "bootstrap_high": -0.0104924414517515
+        },
+        {
+          "batch": "lbfgs-refined-hold",
+          "L": 24.0,
+          "kappa": 0.003,
+          "r": 1.0,
+          "beta": 0.0,
+          "valid_pairs": 4,
+          "uniform_mean": 1.0,
+          "clustered_mean": 1.0,
+          "paired_mean_difference": 0.0,
+          "bootstrap_low": 0.0,
+          "bootstrap_high": 0.0
+        },
+        {
+          "batch": "lbfgs-refined-hold",
+          "L": 24.0,
+          "kappa": 0.003,
+          "r": 0.5,
+          "beta": 0.0,
+          "valid_pairs": 4,
+          "uniform_mean": 0.7582085095917894,
+          "clustered_mean": 0.7070933514597404,
+          "paired_mean_difference": -0.051115158132049,
+          "bootstrap_low": -0.1264768663161987,
+          "bootstrap_high": 0.0536682856371112
+        },
+        {
+          "batch": "lbfgs-refined-hold",
+          "L": 24.0,
+          "kappa": 0.003,
+          "r": 0.5,
+          "beta": 10.0,
+          "valid_pairs": 4,
+          "uniform_mean": 0.757752897355322,
+          "clustered_mean": 0.706598323901222,
+          "paired_mean_difference": -0.0511545734540999,
+          "bootstrap_low": -0.1266645875890309,
+          "bootstrap_high": 0.0538543471062549
+        },
+        {
+          "batch": "lbfgs-refined-hold",
+          "L": 24.0,
+          "kappa": 0.003,
+          "r": 0.8,
+          "beta": 10.0,
+          "valid_pairs": 4,
+          "uniform_mean": 0.9165323343746548,
+          "clustered_mean": 0.8902431669954968,
+          "paired_mean_difference": -0.0262891673791579,
+          "bootstrap_low": -0.0588546919578115,
+          "bootstrap_high": 0.0146936660444599
+        },
+        {
+          "batch": "lbfgs-refined-hold",
+          "L": 24.0,
+          "kappa": 0.03,
+          "r": 1.0,
+          "beta": 0.0,
+          "valid_pairs": 4,
+          "uniform_mean": 1.0,
+          "clustered_mean": 1.0,
+          "paired_mean_difference": 0.0,
+          "bootstrap_low": 0.0,
+          "bootstrap_high": 0.0
+        },
+        {
+          "batch": "lbfgs-refined-hold",
+          "L": 24.0,
+          "kappa": 0.03,
+          "r": 0.5,
+          "beta": 0.0,
+          "valid_pairs": 4,
+          "uniform_mean": 0.6859956545875789,
+          "clustered_mean": 0.6443715574329385,
+          "paired_mean_difference": -0.0416240971546404,
+          "bootstrap_low": -0.0630810325156805,
+          "bootstrap_high": -0.0201671617936003
+        },
+        {
+          "batch": "lbfgs-refined-hold",
+          "L": 24.0,
+          "kappa": 0.03,
+          "r": 0.5,
+          "beta": 10.0,
+          "valid_pairs": 4,
+          "uniform_mean": 0.6850991068468907,
+          "clustered_mean": 0.6433956061902474,
+          "paired_mean_difference": -0.0417035006566433,
+          "bootstrap_low": -0.0631370317788568,
+          "bootstrap_high": -0.0202699695344297
+        },
+        {
+          "batch": "lbfgs-refined-hold",
+          "L": 24.0,
+          "kappa": 0.03,
+          "r": 0.8,
+          "beta": 10.0,
+          "valid_pairs": 4,
+          "uniform_mean": 0.8876960966241396,
+          "clustered_mean": 0.8700960180866445,
+          "paired_mean_difference": -0.0176000785374951,
+          "bootstrap_low": -0.0292420404885753,
+          "bootstrap_high": -0.005958116586415
+        }
+      ]
+    }
+  ],
+  "10-organoid-contact.zip": [
+    {
+      "title": "Contact or damage pattern comparison g00001",
+      "source": [
+        "data/g00001/results.csv"
+      ],
+      "metrics": {
+        "rows": 920,
+        "accepted": 920,
+        "failed/held": 0
+      },
+      "interpretation": "Within-run geometry and attachment state matter; resistance and spatial-force statistics are reports of a mechanical proxy, not measured gene expression. Compare main and sensitivity cohorts separately.",
+      "table": [
+        {
+          "series": "finer_spacing",
+          "pattern": "dispersed",
+          "n": 12,
+          "resistanceRatio_median": 0.5496835638382516,
+          "forceCV_median": 0.3755754281643514,
+          "lowReactionFraction_median": 0.0119047619047619,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "four_patches",
+          "n": 12,
+          "resistanceRatio_median": 0.45994251456033014,
+          "forceCV_median": 0.9368339441178222,
+          "lowReactionFraction_median": 0.3809523809523809,
+          "outerConnectedFraction_median": 0.7142857142857143
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "intact",
+          "n": 4,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2111876131566604,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "shell",
+          "n": 12,
+          "resistanceRatio_median": 0.0,
+          "forceCV_median": 0.38405750552648515,
+          "lowReactionFraction_median": 1.0,
+          "outerConnectedFraction_median": 0.0
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "single_patch",
+          "n": 12,
+          "resistanceRatio_median": 0.5059634204306163,
+          "forceCV_median": 0.9244098082973953,
+          "lowReactionFraction_median": 0.3928571428571428,
+          "outerConnectedFraction_median": 0.6071428571428572
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "single_patch_radial_null",
+          "n": 12,
+          "resistanceRatio_median": 0.4947358134396721,
+          "forceCV_median": 0.42188817417745095,
+          "lowReactionFraction_median": 0.0119047619047619,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "larger_outer_boundary",
+          "pattern": "dispersed",
+          "n": 12,
+          "resistanceRatio_median": 0.590510466911468,
+          "forceCV_median": 0.40380472733696504,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "larger_outer_boundary",
+          "pattern": "four_patches",
+          "n": 12,
+          "resistanceRatio_median": 0.4807983341148616,
+          "forceCV_median": 0.8810293203102102,
+          "lowReactionFraction_median": 0.34259259259259256,
+          "outerConnectedFraction_median": 0.75
+        },
+        {
+          "series": "larger_outer_boundary",
+          "pattern": "intact",
+          "n": 4,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.19757905265616896,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "larger_outer_boundary",
+          "pattern": "shell",
+          "n": 12,
+          "resistanceRatio_median": 0.09613080572936986,
+          "forceCV_median": 0.9149222062287267,
+          "lowReactionFraction_median": 0.6944444444444444,
+          "outerConnectedFraction_median": 0.3055555555555556
+        },
+        {
+          "series": "larger_outer_boundary",
+          "pattern": "single_patch",
+          "n": 12,
+          "resistanceRatio_median": 0.5227690363240765,
+          "forceCV_median": 0.9204179541765571,
+          "lowReactionFraction_median": 0.3888888888888889,
+          "outerConnectedFraction_median": 0.6388888888888888
+        },
+        {
+          "series": "larger_outer_boundary",
+          "pattern": "single_patch_radial_null",
+          "n": 12,
+          "resistanceRatio_median": 0.5520622828498178,
+          "forceCV_median": 0.4256478102640076,
+          "lowReactionFraction_median": 0.0185185185185185,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "dispersed",
+          "n": 12,
+          "resistanceRatio_median": 0.5729548650721408,
+          "forceCV_median": 0.45903455484320543,
+          "lowReactionFraction_median": 0.00925925925925925,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "four_patches",
+          "n": 12,
+          "resistanceRatio_median": 0.47366052712029016,
+          "forceCV_median": 0.9392132065447849,
+          "lowReactionFraction_median": 0.3055555555555556,
+          "outerConnectedFraction_median": 0.75
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "intact",
+          "n": 4,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2905760192401873,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "shell",
+          "n": 12,
+          "resistanceRatio_median": 0.0753281247295308,
+          "forceCV_median": 1.1798495022812931,
+          "lowReactionFraction_median": 0.8055555555555556,
+          "outerConnectedFraction_median": 0.1944444444444444
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "single_patch",
+          "n": 12,
+          "resistanceRatio_median": 0.5354832983119584,
+          "forceCV_median": 0.9756124607107786,
+          "lowReactionFraction_median": 0.4074074074074074,
+          "outerConnectedFraction_median": 0.6018518518518519
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "single_patch_radial_null",
+          "n": 12,
+          "resistanceRatio_median": 0.5232621822707277,
+          "forceCV_median": 0.5292079334917001,
+          "lowReactionFraction_median": 0.0555555555555555,
+          "outerConnectedFraction_median": 0.9814814814814816
+        },
+        {
+          "series": "main",
+          "pattern": "dispersed",
+          "n": 84,
+          "resistanceRatio_median": 0.5879413031387835,
+          "forceCV_median": 0.33516492137439813,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "four_patches",
+          "n": 84,
+          "resistanceRatio_median": 0.4950725306527331,
+          "forceCV_median": 0.7227690022022852,
+          "lowReactionFraction_median": 0.34259259259259256,
+          "outerConnectedFraction_median": 0.7314814814814814
+        },
+        {
+          "series": "main",
+          "pattern": "four_patches_radial_null",
+          "n": 84,
+          "resistanceRatio_median": 0.5024827340535929,
+          "forceCV_median": 0.3847741891507131,
+          "lowReactionFraction_median": 0.02777777777777775,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "intact",
+          "n": 12,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2133116262264103,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "shell",
+          "n": 84,
+          "resistanceRatio_median": 0.08312593068145485,
+          "forceCV_median": 0.49053596973136815,
+          "lowReactionFraction_median": 0.7222222222222222,
+          "outerConnectedFraction_median": 0.28703703703703703
+        },
+        {
+          "series": "main",
+          "pattern": "single_patch",
+          "n": 84,
+          "resistanceRatio_median": 0.532254130255591,
+          "forceCV_median": 0.7587499879178883,
+          "lowReactionFraction_median": 0.3888888888888889,
+          "outerConnectedFraction_median": 0.6296296296296297
+        },
+        {
+          "series": "main",
+          "pattern": "single_patch_radial_null",
+          "n": 84,
+          "resistanceRatio_median": 0.533255472553878,
+          "forceCV_median": 0.38095206894848677,
+          "lowReactionFraction_median": 0.0185185185185185,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "uniform_softening",
+          "n": 84,
+          "resistanceRatio_median": 0.6606972388099089,
+          "forceCV_median": 0.2116101594500417,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "polarized_contraction",
+          "pattern": "dispersed",
+          "n": 12,
+          "resistanceRatio_median": 0.5893785402620365,
+          "forceCV_median": 0.41819933855246705,
+          "lowReactionFraction_median": 0.0185185185185185,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "polarized_contraction",
+          "pattern": "four_patches",
+          "n": 12,
+          "resistanceRatio_median": 0.49869729686320663,
+          "forceCV_median": 0.9117294037498147,
+          "lowReactionFraction_median": 0.32407407407407407,
+          "outerConnectedFraction_median": 0.7592592592592593
+        },
+        {
+          "series": "polarized_contraction",
+          "pattern": "intact",
+          "n": 4,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2677313202980057,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "polarized_contraction",
+          "pattern": "shell",
+          "n": 12,
+          "resistanceRatio_median": 0.0817446926407977,
+          "forceCV_median": 0.9837582522459628,
+          "lowReactionFraction_median": 0.712962962962963,
+          "outerConnectedFraction_median": 0.28703703703703703
+        },
+        {
+          "series": "polarized_contraction",
+          "pattern": "single_patch",
+          "n": 12,
+          "resistanceRatio_median": 0.5297769324802755,
+          "forceCV_median": 0.9693889384284702,
+          "lowReactionFraction_median": 0.37037037037037035,
+          "outerConnectedFraction_median": 0.6296296296296297
+        },
+        {
+          "series": "polarized_contraction",
+          "pattern": "single_patch_radial_null",
+          "n": 12,
+          "resistanceRatio_median": 0.5280761581687876,
+          "forceCV_median": 0.4653343017705,
+          "lowReactionFraction_median": 0.0185185185185185,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "dispersed",
+          "n": 12,
+          "resistanceRatio_median": 0.5879413031387801,
+          "forceCV_median": 0.3807905307429652,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "four_patches",
+          "n": 12,
+          "resistanceRatio_median": 0.49432299724256057,
+          "forceCV_median": 0.8887962918845864,
+          "lowReactionFraction_median": 0.34259259259259256,
+          "outerConnectedFraction_median": 0.7592592592592593
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "intact",
+          "n": 4,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2056661677852696,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "shell",
+          "n": 12,
+          "resistanceRatio_median": 0.08586929750215169,
+          "forceCV_median": 0.9498596733728922,
+          "lowReactionFraction_median": 0.712962962962963,
+          "outerConnectedFraction_median": 0.28703703703703703
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "single_patch",
+          "n": 12,
+          "resistanceRatio_median": 0.5370365366453782,
+          "forceCV_median": 0.928595167254458,
+          "lowReactionFraction_median": 0.3796296296296296,
+          "outerConnectedFraction_median": 0.6296296296296297
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "single_patch_radial_null",
+          "n": 12,
+          "resistanceRatio_median": 0.5371055708385222,
+          "forceCV_median": 0.4261513112247375,
+          "lowReactionFraction_median": 0.00925925925925925,
+          "outerConnectedFraction_median": 1.0
+        }
+      ]
+    },
+    {
+      "title": "Contact or damage pattern comparison g00002",
+      "source": [
+        "data/g00002/results.csv"
+      ],
+      "metrics": {
+        "rows": 4352,
+        "accepted": 4352,
+        "failed/held": 0
+      },
+      "interpretation": "Within-run geometry and attachment state matter; resistance and spatial-force statistics are reports of a mechanical proxy, not measured gene expression. Compare main and sensitivity cohorts separately.",
+      "table": [
+        {
+          "series": "constitutive_sensitivity",
+          "pattern": "dispersed",
+          "n": 36,
+          "resistanceRatio_median": 0.6032025612700612,
+          "forceCV_median": 0.3780692429412392,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "constitutive_sensitivity",
+          "pattern": "four_patches",
+          "n": 36,
+          "resistanceRatio_median": 0.4830067308424558,
+          "forceCV_median": 0.9357354678341687,
+          "lowReactionFraction_median": 0.3518518518518518,
+          "outerConnectedFraction_median": 0.7314814814814814
+        },
+        {
+          "series": "constitutive_sensitivity",
+          "pattern": "intact",
+          "n": 12,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2535673342574117,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "constitutive_sensitivity",
+          "pattern": "shell",
+          "n": 36,
+          "resistanceRatio_median": 0.06677750612082095,
+          "forceCV_median": 1.0421233891151158,
+          "lowReactionFraction_median": 0.7222222222222222,
+          "outerConnectedFraction_median": 0.3055555555555556
+        },
+        {
+          "series": "constitutive_sensitivity",
+          "pattern": "single_patch",
+          "n": 36,
+          "resistanceRatio_median": 0.528662755662161,
+          "forceCV_median": 0.9561576816256105,
+          "lowReactionFraction_median": 0.39814814814814814,
+          "outerConnectedFraction_median": 0.6388888888888888
+        },
+        {
+          "series": "constitutive_sensitivity",
+          "pattern": "single_patch_radial_null",
+          "n": 36,
+          "resistanceRatio_median": 0.549288762124345,
+          "forceCV_median": 0.4738276355513441,
+          "lowReactionFraction_median": 0.0185185185185185,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "dispersed",
+          "n": 36,
+          "resistanceRatio_median": 0.6032571166268166,
+          "forceCV_median": 0.45673436223946196,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "four_patches",
+          "n": 36,
+          "resistanceRatio_median": 0.468935850221022,
+          "forceCV_median": 1.0114377805068844,
+          "lowReactionFraction_median": 0.3787878787878788,
+          "outerConnectedFraction_median": 0.6715686274509804
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "intact",
+          "n": 12,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.19840538684685105,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "shell",
+          "n": 36,
+          "resistanceRatio_median": 0.0,
+          "forceCV_median": 0.5813114803501372,
+          "lowReactionFraction_median": 1.0,
+          "outerConnectedFraction_median": 0.0
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "single_patch",
+          "n": 36,
+          "resistanceRatio_median": 0.5084933274457137,
+          "forceCV_median": 0.999256431861994,
+          "lowReactionFraction_median": 0.4176470588235294,
+          "outerConnectedFraction_median": 0.603030303030303
+        },
+        {
+          "series": "finer_spacing",
+          "pattern": "single_patch_radial_null",
+          "n": 36,
+          "resistanceRatio_median": 0.5342954312275483,
+          "forceCV_median": 0.46847743515004703,
+          "lowReactionFraction_median": 0.0058823529411764,
+          "outerConnectedFraction_median": 0.9970588235294118
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "dispersed",
+          "n": 36,
+          "resistanceRatio_median": 0.6058432415791764,
+          "forceCV_median": 0.5025063633354274,
+          "lowReactionFraction_median": 0.00925925925925925,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "four_patches",
+          "n": 36,
+          "resistanceRatio_median": 0.4768479173507745,
+          "forceCV_median": 0.988795513408832,
+          "lowReactionFraction_median": 0.3333333333333333,
+          "outerConnectedFraction_median": 0.7333333333333333
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "intact",
+          "n": 12,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.3172553905643058,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "shell",
+          "n": 36,
+          "resistanceRatio_median": 0.0741776073325931,
+          "forceCV_median": 1.0333062039132814,
+          "lowReactionFraction_median": 0.75,
+          "outerConnectedFraction_median": 0.24999999999999994
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "single_patch",
+          "n": 36,
+          "resistanceRatio_median": 0.5273716441942911,
+          "forceCV_median": 1.0236698485414801,
+          "lowReactionFraction_median": 0.3979166666666667,
+          "outerConnectedFraction_median": 0.6314814814814815
+        },
+        {
+          "series": "lower_connectivity",
+          "pattern": "single_patch_radial_null",
+          "n": 36,
+          "resistanceRatio_median": 0.5485852012400332,
+          "forceCV_median": 0.526833947612511,
+          "lowReactionFraction_median": 0.03518518518518515,
+          "outerConnectedFraction_median": 0.9907407407407408
+        },
+        {
+          "series": "main",
+          "pattern": "dispersed",
+          "n": 720,
+          "resistanceRatio_median": 0.38541714123472537,
+          "forceCV_median": 0.47983746830497687,
+          "lowReactionFraction_median": 0.0729166666666666,
+          "outerConnectedFraction_median": 0.9814814814814816
+        },
+        {
+          "series": "main",
+          "pattern": "four_patches",
+          "n": 720,
+          "resistanceRatio_median": 0.2738383928975162,
+          "forceCV_median": 1.0984400128381329,
+          "lowReactionFraction_median": 0.5104166666666666,
+          "outerConnectedFraction_median": 0.5393518518518519
+        },
+        {
+          "series": "main",
+          "pattern": "intact",
+          "n": 144,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2127464148264721,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "shell",
+          "n": 720,
+          "resistanceRatio_median": 0.0,
+          "forceCV_median": 1.2409011081807484,
+          "lowReactionFraction_median": 1.0,
+          "outerConnectedFraction_median": 0.0
+        },
+        {
+          "series": "main",
+          "pattern": "single_patch",
+          "n": 720,
+          "resistanceRatio_median": 0.3063434878413799,
+          "forceCV_median": 1.1685837077969055,
+          "lowReactionFraction_median": 0.6041666666666666,
+          "outerConnectedFraction_median": 0.41203703703703703
+        },
+        {
+          "series": "main",
+          "pattern": "single_patch_radial_null",
+          "n": 720,
+          "resistanceRatio_median": 0.30287998120309956,
+          "forceCV_median": 0.5504066209531155,
+          "lowReactionFraction_median": 0.1333333333333333,
+          "outerConnectedFraction_median": 0.9606481481481481
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "dispersed",
+          "n": 6,
+          "resistanceRatio_median": 0.6204934866300875,
+          "forceCV_median": 0.37033919722542297,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "four_patches",
+          "n": 6,
+          "resistanceRatio_median": 0.47967053740681487,
+          "forceCV_median": 0.9528716770798413,
+          "lowReactionFraction_median": 0.34259259259259256,
+          "outerConnectedFraction_median": 0.7592592592592593
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "intact",
+          "n": 2,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2663641026598845,
+          "lowReactionFraction_median": 0.0,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "shell",
+          "n": 6,
+          "resistanceRatio_median": 0.07176824723932325,
+          "forceCV_median": 0.9504746202430437,
+          "lowReactionFraction_median": 0.6666666666666666,
+          "outerConnectedFraction_median": 0.3333333333333333
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "single_patch",
+          "n": 6,
+          "resistanceRatio_median": 0.5266135913140955,
+          "forceCV_median": 0.9704255144048948,
+          "lowReactionFraction_median": 0.38888888888888884,
+          "outerConnectedFraction_median": 0.6388888888888888
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "single_patch_radial_null",
+          "n": 6,
+          "resistanceRatio_median": 0.5780896662111528,
+          "forceCV_median": 0.4603177950930277,
+          "lowReactionFraction_median": 0.00925925925925925,
+          "outerConnectedFraction_median": 1.0
+        }
+      ]
+    },
+    {
+      "title": "Contact or damage pattern comparison g00003",
+      "source": [
+        "data/g00003/results.csv"
+      ],
+      "metrics": {
+        "rows": 620,
+        "accepted": 620,
+        "failed/held": 0
+      },
+      "interpretation": "Within-run geometry and attachment state matter; resistance and spatial-force statistics are reports of a mechanical proxy, not measured gene expression. Compare main and sensitivity cohorts separately.",
+      "table": [
+        {
+          "series": "legacy_rigid",
+          "pattern": "dispersed",
+          "n": 24,
+          "resistanceRatio_median": 0.39779698482028725,
+          "forceCV_median": 0.6153470399662685,
+          "outerConnectedFraction_median": 0.9895833333333334
+        },
+        {
+          "series": "legacy_rigid",
+          "pattern": "full_cut",
+          "n": 12,
+          "resistanceRatio_median": 0.0,
+          "forceCV_median": null,
+          "outerConnectedFraction_median": 0.0
+        },
+        {
+          "series": "legacy_rigid",
+          "pattern": "intact",
+          "n": 12,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2254314125054605,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "legacy_rigid",
+          "pattern": "shell",
+          "n": 24,
+          "resistanceRatio_median": 0.0167622436108616,
+          "forceCV_median": 1.5154530354982347,
+          "outerConnectedFraction_median": 0.0625
+        },
+        {
+          "series": "legacy_rigid",
+          "pattern": "single_patch",
+          "n": 24,
+          "resistanceRatio_median": 0.331375573983203,
+          "forceCV_median": 1.6629533983616773,
+          "outerConnectedFraction_median": 0.409375
+        },
+        {
+          "series": "legacy_rigid",
+          "pattern": "single_patch_radial_null",
+          "n": 24,
+          "resistanceRatio_median": 0.3353987304568636,
+          "forceCV_median": 0.8239719838415173,
+          "outerConnectedFraction_median": 0.8229166666666667
+        },
+        {
+          "series": "main",
+          "pattern": "dispersed",
+          "n": 96,
+          "resistanceRatio_median": 0.6348219853994705,
+          "forceCV_median": 0.31529749066914364,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "full_cut",
+          "n": 48,
+          "resistanceRatio_median": 0.0,
+          "forceCV_median": null,
+          "outerConnectedFraction_median": 0.0
+        },
+        {
+          "series": "main",
+          "pattern": "intact",
+          "n": 48,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.10583334375409414,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "shell",
+          "n": 96,
+          "resistanceRatio_median": 0.02173794714711425,
+          "forceCV_median": 1.2799874699519167,
+          "outerConnectedFraction_median": 0.0833333333333333
+        },
+        {
+          "series": "main",
+          "pattern": "single_patch",
+          "n": 96,
+          "resistanceRatio_median": 0.3642180683004492,
+          "forceCV_median": 1.3626505433408778,
+          "outerConnectedFraction_median": 0.425
+        },
+        {
+          "series": "main",
+          "pattern": "single_patch_radial_null",
+          "n": 96,
+          "resistanceRatio_median": 0.49872594579123253,
+          "forceCV_median": 0.5620054935726383,
+          "outerConnectedFraction_median": 0.859375
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "dispersed",
+          "n": 1,
+          "resistanceRatio_median": 0.6100520915643682,
+          "forceCV_median": 0.3166059303843788,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "intact",
+          "n": 1,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.2611896554397526,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "shell",
+          "n": 1,
+          "resistanceRatio_median": 0.0818167883762296,
+          "forceCV_median": 1.2560669231996195,
+          "outerConnectedFraction_median": 0.3888888888888889
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "single_patch",
+          "n": 1,
+          "resistanceRatio_median": 0.5463912061980306,
+          "forceCV_median": 0.930845341107999,
+          "outerConnectedFraction_median": 0.6481481481481481
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "single_patch_radial_null",
+          "n": 1,
+          "resistanceRatio_median": 0.5938990280417058,
+          "forceCV_median": 0.4468654447106617,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "dispersed",
+          "n": 3,
+          "resistanceRatio_median": 0.8238703262802226,
+          "forceCV_median": 0.1149633511185129,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "intact",
+          "n": 3,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.0513257494323328,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "shell",
+          "n": 3,
+          "resistanceRatio_median": 0.1772802163441931,
+          "forceCV_median": 1.2548604894625874,
+          "outerConnectedFraction_median": 0.3888888888888889
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "single_patch",
+          "n": 3,
+          "resistanceRatio_median": 0.5805839941867794,
+          "forceCV_median": 0.7773747870820196,
+          "outerConnectedFraction_median": 0.6481481481481481
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "single_patch_radial_null",
+          "n": 3,
+          "resistanceRatio_median": 0.7919343141340098,
+          "forceCV_median": 0.1889448214216663,
+          "outerConnectedFraction_median": 1.0
+        }
+      ]
+    },
+    {
+      "title": "Contact or damage pattern comparison g00004",
+      "source": [
+        "data/g00004/results.csv"
+      ],
+      "metrics": {
+        "rows": 905,
+        "accepted": 889,
+        "failed/held": 16
+      },
+      "interpretation": "Within-run geometry and attachment state matter; resistance and spatial-force statistics are reports of a mechanical proxy, not measured gene expression. Compare main and sensitivity cohorts separately.",
+      "table": [
+        {
+          "series": "finer_bulk",
+          "pattern": "dispersed",
+          "n": 4,
+          "resistanceRatio_median": 0.8844825943588233,
+          "forceCV_median": 0.11170906231215835,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "finer_bulk",
+          "pattern": "full_cut",
+          "n": 2,
+          "resistanceRatio_median": 0.0,
+          "forceCV_median": null,
+          "outerConnectedFraction_median": 0.0
+        },
+        {
+          "series": "finer_bulk",
+          "pattern": "intact",
+          "n": 2,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.052581653763067296,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "finer_bulk",
+          "pattern": "shell",
+          "n": 4,
+          "resistanceRatio_median": 0.16653086977778084,
+          "forceCV_median": 0.8333351593481929,
+          "outerConnectedFraction_median": 0.2916666666666667
+        },
+        {
+          "series": "finer_bulk",
+          "pattern": "single_patch",
+          "n": 4,
+          "resistanceRatio_median": 0.5810443942531723,
+          "forceCV_median": 0.6970794416524221,
+          "outerConnectedFraction_median": 0.7333333333333334
+        },
+        {
+          "series": "finer_bulk",
+          "pattern": "single_patch_radial_null",
+          "n": 4,
+          "resistanceRatio_median": 0.808049101777462,
+          "forceCV_median": 0.20272395202446425,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "dispersed",
+          "n": 180,
+          "resistanceRatio_median": 0.7884560983896329,
+          "forceCV_median": 0.3596008253325368,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "full_cut",
+          "n": 60,
+          "resistanceRatio_median": 0.0,
+          "forceCV_median": null,
+          "outerConnectedFraction_median": 0.0
+        },
+        {
+          "series": "main",
+          "pattern": "intact",
+          "n": 60,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.10697989292955534,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "main",
+          "pattern": "shell",
+          "n": 180,
+          "resistanceRatio_median": 0.0,
+          "forceCV_median": 0.3424430312750846,
+          "outerConnectedFraction_median": 0.0
+        },
+        {
+          "series": "main",
+          "pattern": "single_patch",
+          "n": 165,
+          "resistanceRatio_median": 0.4403526842476757,
+          "forceCV_median": 0.8431623438746807,
+          "outerConnectedFraction_median": 0.6
+        },
+        {
+          "series": "main",
+          "pattern": "single_patch_radial_null",
+          "n": 179,
+          "resistanceRatio_median": 0.6721331195334322,
+          "forceCV_median": 0.4057994946838606,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "pinned_body",
+          "pattern": "dispersed",
+          "n": 4,
+          "resistanceRatio_median": 0.8408497587851544,
+          "forceCV_median": 0.17000338139915194,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "pinned_body",
+          "pattern": "intact",
+          "n": 2,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.0701530660092364,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "pinned_body",
+          "pattern": "shell",
+          "n": 4,
+          "resistanceRatio_median": 0.4237426461427749,
+          "forceCV_median": 0.1584634985789773,
+          "outerConnectedFraction_median": 0.5
+        },
+        {
+          "series": "pinned_body",
+          "pattern": "single_patch",
+          "n": 4,
+          "resistanceRatio_median": 0.6659644181156288,
+          "forceCV_median": 0.6537943906031055,
+          "outerConnectedFraction_median": 0.7416666666666667
+        },
+        {
+          "series": "pinned_body",
+          "pattern": "single_patch_radial_null",
+          "n": 4,
+          "resistanceRatio_median": 0.7885269535765768,
+          "forceCV_median": 0.2335487729684977,
+          "outerConnectedFraction_median": 0.9833333333333334
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "dispersed",
+          "n": 4,
+          "resistanceRatio_median": 0.7695114956837326,
+          "forceCV_median": 0.5371152852349598,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "intact",
+          "n": 2,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.40874101396222295,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "shell",
+          "n": 4,
+          "resistanceRatio_median": 0.6294036055181673,
+          "forceCV_median": 0.6758737222747083,
+          "outerConnectedFraction_median": 0.7058823529411764
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "single_patch",
+          "n": 4,
+          "resistanceRatio_median": 0.6433805634374126,
+          "forceCV_median": 0.9296701950398615,
+          "outerConnectedFraction_median": 0.7720588235294117
+        },
+        {
+          "series": "stiff_limit",
+          "pattern": "single_patch_radial_null",
+          "n": 4,
+          "resistanceRatio_median": 0.7468039658259837,
+          "forceCV_median": 0.5918034836104371,
+          "outerConnectedFraction_median": 0.9901960784313726
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "dispersed",
+          "n": 2,
+          "resistanceRatio_median": 0.8453443887248532,
+          "forceCV_median": 0.1656945795822231,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "intact",
+          "n": 1,
+          "resistanceRatio_median": 1.0,
+          "forceCV_median": 0.071595149950149,
+          "outerConnectedFraction_median": 1.0
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "shell",
+          "n": 2,
+          "resistanceRatio_median": 0.43063822744720137,
+          "forceCV_median": 0.1506456737233019,
+          "outerConnectedFraction_median": 0.5
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "single_patch",
+          "n": 2,
+          "resistanceRatio_median": 0.5963995954010114,
+          "forceCV_median": 0.6615463994122137,
+          "outerConnectedFraction_median": 0.75
+        },
+        {
+          "series": "tighter_solver",
+          "pattern": "single_patch_radial_null",
+          "n": 2,
+          "resistanceRatio_median": 0.7858721510001188,
+          "forceCV_median": 0.23056788840482967,
+          "outerConnectedFraction_median": 0.9833333333333334
+        }
+      ]
+    },
+    {
+      "title": "Within-seed, within-dose spatial damage contrast (new archive analysis)",
+      "source": [
+        "data/g00001/results.csv"
+      ],
+      "metrics": {
+        "matched pairs": 84,
+        "distinct seeds": 12
+      },
+      "interpretation": "Four-patch minus dispersed damage at same seed and nominal dose, main cohort only. Damage-model comparison, not cellular expression measurement. No pooled test of independent cells.",
+      "table": [
+        {
+          "dose": 0.05,
+          "metric": "resistanceRatio",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.046310869028061585,
+          "mean": -0.044103940086638004,
+          "min": -0.07462224721542887,
+          "max": -0.007527182787312459
+        },
+        {
+          "dose": 0.1,
+          "metric": "resistanceRatio",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.060794399686054545,
+          "mean": -0.06941475752908031,
+          "min": -0.1008424766589261,
+          "max": -0.044189728198282596
+        },
+        {
+          "dose": 0.2,
+          "metric": "resistanceRatio",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.07523823473397284,
+          "mean": -0.07241044306229098,
+          "min": -0.0964935438513207,
+          "max": -0.03533202115560363
+        },
+        {
+          "dose": 0.4,
+          "metric": "resistanceRatio",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.09164753237419873,
+          "mean": -0.09159479810570648,
+          "min": -0.11010305564430878,
+          "max": -0.07076122925287487
+        },
+        {
+          "dose": 0.6,
+          "metric": "resistanceRatio",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.08853862250987579,
+          "mean": -0.08972853443701512,
+          "min": -0.12524577920738483,
+          "max": -0.05458130394777416
+        },
+        {
+          "dose": 0.8,
+          "metric": "resistanceRatio",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.08180639774436335,
+          "mean": -0.07971890708501327,
+          "min": -0.1145577314844447,
+          "max": -0.030492674033375203
+        },
+        {
+          "dose": 1.0,
+          "metric": "resistanceRatio",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.0,
+          "mean": -4.036251425893201e-16,
+          "min": -4.8435017110718415e-15,
+          "max": 0.0
+        },
+        {
+          "dose": 0.05,
+          "metric": "forceCV",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.10297495401806608,
+          "mean": 0.099643706520528,
+          "min": 0.030172308170401285,
+          "max": 0.13594905902738738
+        },
+        {
+          "dose": 0.1,
+          "metric": "forceCV",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.184009016271092,
+          "mean": 0.18319800942226985,
+          "min": 0.12020771049890033,
+          "max": 0.2384331436244507
+        },
+        {
+          "dose": 0.2,
+          "metric": "forceCV",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.27935443767311896,
+          "mean": 0.2793705554415447,
+          "min": 0.20714201857817982,
+          "max": 0.34679784870314556
+        },
+        {
+          "dose": 0.4,
+          "metric": "forceCV",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.5062735057848571,
+          "mean": 0.506693162042621,
+          "min": 0.4491924034974579,
+          "max": 0.6002880220179153
+        },
+        {
+          "dose": 0.6,
+          "metric": "forceCV",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.7622565028732795,
+          "mean": 0.7573155229291441,
+          "min": 0.6794473085874223,
+          "max": 0.8411426638528078
+        },
+        {
+          "dose": 0.8,
+          "metric": "forceCV",
+          "pairs": 12,
+          "n": 12,
+          "median": 1.57027159964418,
+          "mean": 1.5987461151225941,
+          "min": 1.2331781022577748,
+          "max": 1.964862316622884
+        },
+        {
+          "dose": 1.0,
+          "metric": "forceCV",
+          "pairs": 12,
+          "n": 0,
+          "median": null,
+          "mean": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "dose": 0.05,
+          "metric": "lowReactionFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.0185185185185185,
+          "mean": 0.024691358024691332,
+          "min": 0.0,
+          "max": 0.0555555555555555
+        },
+        {
+          "dose": 0.1,
+          "metric": "lowReactionFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.074074074074074,
+          "mean": 0.06790123456790116,
+          "min": 0.037037037037037,
+          "max": 0.1111111111111111
+        },
+        {
+          "dose": 0.2,
+          "metric": "lowReactionFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.13888888888888884,
+          "mean": 0.14197530864197525,
+          "min": 0.0925925925925926,
+          "max": 0.1851851851851851
+        },
+        {
+          "dose": 0.4,
+          "metric": "lowReactionFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.3333333333333333,
+          "mean": 0.3333333333333333,
+          "min": 0.2592592592592593,
+          "max": 0.3888888888888889
+        },
+        {
+          "dose": 0.6,
+          "metric": "lowReactionFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.45370370370370383,
+          "mean": 0.45216049382716045,
+          "min": 0.3888888888888889,
+          "max": 0.5185185185185186
+        },
+        {
+          "dose": 0.8,
+          "metric": "lowReactionFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.39814814814814825,
+          "mean": 0.3888888888888889,
+          "min": 0.33333333333333337,
+          "max": 0.4444444444444445
+        },
+        {
+          "dose": 1.0,
+          "metric": "lowReactionFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        {
+          "dose": 0.05,
+          "metric": "outerConnectedFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.0,
+          "mean": -0.006172839506172793,
+          "min": -0.01851851851851838,
+          "max": 0.0
+        },
+        {
+          "dose": 0.1,
+          "metric": "outerConnectedFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.0370370370370372,
+          "mean": -0.03395061728395062,
+          "min": -0.05555555555555558,
+          "max": 0.0
+        },
+        {
+          "dose": 0.2,
+          "metric": "outerConnectedFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.10185185185185186,
+          "mean": -0.09722222222222221,
+          "min": -0.12962962962962965,
+          "max": -0.05555555555555558
+        },
+        {
+          "dose": 0.4,
+          "metric": "outerConnectedFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.26851851851851855,
+          "mean": -0.2546296296296296,
+          "min": -0.2962962962962963,
+          "max": -0.20370370370370372
+        },
+        {
+          "dose": 0.6,
+          "metric": "outerConnectedFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.4722222222222222,
+          "mean": -0.4660493827160494,
+          "min": -0.5,
+          "max": -0.4074074074074072
+        },
+        {
+          "dose": 0.8,
+          "metric": "outerConnectedFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": -0.6851851851851851,
+          "mean": -0.6712962962962963,
+          "min": -0.7592592592592593,
+          "max": -0.5740740740740741
+        },
+        {
+          "dose": 1.0,
+          "metric": "outerConnectedFraction",
+          "pairs": 12,
+          "n": 12,
+          "median": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      ]
+    }
+  ],
+  "11-crosslink-hydrated-pilots.zip": [
+    {
+      "title": "Replicate-stage numerical and chemical checks",
+      "source": [
+        "data/g00001/RESULT_SUMMARY.json"
+      ],
+      "metrics": {
+        "rows": 12,
+        "all complete": true,
+        "total ps": 600,
+        "runtime pass": 12,
+        "maximum constraint error nm": {
+          "n": 12,
+          "median": 5.6176312678013485e-08,
+          "mean": 1.6881465839344947e-07,
+          "min": 5.613585260522136e-08,
+          "max": 7.875404700874444e-07
+        },
+        "stereocenter inversions": {
+          "n": 12,
+          "median": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "interpretation": "Short solvated pilot and constraint checks validate that specific integration stages ran, not a hydrated constitutive law.",
+      "table": [
+        {
+          "model": "DITY_CONTROL",
+          "n": 3,
+          "final_temperature_K_median": 310.7207613800248,
+          "final_density_g_ml_median": 1.013962349335873,
+          "final_heavy_solute_displacement_A_median": 2.846521742588994,
+          "free_tail_CA_marker_mean_A_median": 7.159955532905116
+        },
+        {
+          "model": "DITY_LINKED",
+          "n": 3,
+          "final_temperature_K_median": 309.8564482189999,
+          "final_density_g_ml_median": 1.0140941018292247,
+          "final_heavy_solute_displacement_A_median": 3.104979088219986,
+          "free_tail_CA_marker_mean_A_median": 7.087219790074853
+        },
+        {
+          "model": "GLU_CONTROL",
+          "n": 3,
+          "final_temperature_K_median": 307.81749558804063,
+          "final_density_g_ml_median": 0.9955424396536963,
+          "final_heavy_solute_displacement_A_median": 3.0263290642918506,
+          "free_tail_CA_marker_mean_A_median": 11.9192321754364
+        },
+        {
+          "model": "GLU_LINKED",
+          "n": 3,
+          "final_temperature_K_median": 308.6064167034836,
+          "final_density_g_ml_median": 0.9966737795249465,
+          "final_heavy_solute_displacement_A_median": 2.8809279976016877,
+          "free_tail_CA_marker_mean_A_median": 11.42568451347787
+        }
+      ]
+    },
+    {
+      "title": "Replicate-stage numerical and chemical checks",
+      "source": [
+        "data/g00035/RESULT_SUMMARY.json"
+      ],
+      "metrics": {
+        "rows": 6,
+        "all complete": null,
+        "total ps": 120,
+        "runtime pass": 6,
+        "maximum constraint error nm": {
+          "n": 6,
+          "median": 5.615748555065636e-08,
+          "mean": 2.9557229979752336e-07,
+          "min": 5.605459285629166e-08,
+          "max": 7.761365786174146e-07
+        },
+        "stereocenter inversions": null
+      },
+      "interpretation": "Short solvated pilot and constraint checks validate that specific integration stages ran, not a hydrated constitutive law.",
+      "table": []
+    }
+  ],
+  "12-decorin-gag-equilibration.zip": [
+    {
+      "title": "Explicit-solvent decorin/GAG thermal and equilibration observations",
+      "source": [
+        "data/g00005/progress.json"
+      ],
+      "metrics": {
+        "saved observations": 20,
+        "last time ps": 20.0,
+        "temperature range K": {
+          "n": 20,
+          "median": 309.35185763829236,
+          "mean": 294.72352558520663,
+          "min": 151.17364673637275,
+          "max": 310.22424733060893
+        },
+        "final temperature K": 309.44477752492224,
+        "final density g/ml": 0.9856377351502638,
+        "max constraint error nm": {
+          "n": 20,
+          "median": 5.607462709444899e-08,
+          "mean": 5.603353900457408e-08,
+          "min": 5.571619177136e-08,
+          "max": 5.615219636490032e-08
+        },
+        "inversions": {
+          "n": 20,
+          "median": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "interpretation": "An actual short heat/NVT/NPT pilot with restrained stages. It does not establish completed 200 ps production or equilibrium.",
+      "table": []
+    }
+  ],
+  "13-protein-network-3d.zip": [
+    {
+      "title": "All recovered case summaries, not just champions",
+      "source": [
+        "1155 case-level summary.json members"
+      ],
+      "metrics": {
+        "observed summaries": 1155,
+        "accepted": 1130,
+        "not accepted": 25,
+        "accepted cases with censored load loss": 1130,
+        "accepted recoil": {
+          "n": 1130,
+          "median": 0.39636099292426263,
+          "mean": 0.4448909737653322,
+          "min": 0.1622687206019302,
+          "max": 0.7561214136780916
+        },
+        "accepted max residual": {
+          "n": 1130,
+          "median": 7.035298476229263e-07,
+          "mean": 6.68914463776512e-07,
+          "min": 4.1678784037680336e-08,
+          "max": 9.992281791021407e-07
+        }
+      },
+      "interpretation": "Group medians combine model conditions and are descriptive, not matched causal effects. Censored load-loss cases are not treated as observed failure strain. Compare paired seeds and budgets before making architecture claims.",
+      "table": [
+        {
+          "version": "3d-segment-scaffold-v1",
+          "role": "fibronectin_assembly",
+          "law": "locked",
+          "n": 1,
+          "recoil_fraction_median": 0.21960117990787376,
+          "peak_stress_median": 0.20239604747447817,
+          "initial_modulus_median": 0.18027299846345757,
+          "first_collagen_damage_median": 0.275078125,
+          "work_to_last_strain_median": 30.704395920692008
+        },
+        {
+          "version": "3d-segment-scaffold-v2-controlled-strain",
+          "role": "decorin_pair",
+          "law": "binding",
+          "n": 3,
+          "recoil_fraction_median": 0.24570399132594367,
+          "peak_stress_median": 0.07069718343782651,
+          "initial_modulus_median": 0.1576932394430743,
+          "first_collagen_damage_median": 0.19289062499999998,
+          "work_to_last_strain_median": 2.5998213357957636
+        },
+        {
+          "version": "3d-segment-scaffold-v2-controlled-strain",
+          "role": "decorin_pair",
+          "law": "locked",
+          "n": 3,
+          "recoil_fraction_median": 0.24775438332158145,
+          "peak_stress_median": 0.11762750911383142,
+          "initial_modulus_median": 0.2685773544555462,
+          "first_collagen_damage_median": null,
+          "work_to_last_strain_median": 9.330662572223739
+        },
+        {
+          "version": "3d-segment-scaffold-v2-controlled-strain",
+          "role": "fibronectin_assembly",
+          "law": "binding",
+          "n": 4,
+          "recoil_fraction_median": 0.4016847410090193,
+          "peak_stress_median": 0.22347519625324413,
+          "initial_modulus_median": 0.5646563952313999,
+          "first_collagen_damage_median": 0.19296875,
+          "work_to_last_strain_median": 11.162715882145957
+        },
+        {
+          "version": "3d-segment-scaffold-v2-controlled-strain",
+          "role": "fibronectin_assembly",
+          "law": "locked",
+          "n": 2,
+          "recoil_fraction_median": 0.40325476678132466,
+          "peak_stress_median": 0.2407375589404127,
+          "initial_modulus_median": 0.580536830627592,
+          "first_collagen_damage_median": 0.18570312499999997,
+          "work_to_last_strain_median": 18.205346686679533
+        },
+        {
+          "version": "3d-segment-scaffold-v2-controlled-strain",
+          "role": "none",
+          "law": "none",
+          "n": 3,
+          "recoil_fraction_median": 0.2763185164231382,
+          "peak_stress_median": 0.08779180181203851,
+          "initial_modulus_median": 0.21137055276869632,
+          "first_collagen_damage_median": null,
+          "work_to_last_strain_median": 3.4328442634240623
+        },
+        {
+          "version": "3d-segment-scaffold-v3-trust-fallback",
+          "role": "decorin_pair",
+          "law": "binding",
+          "n": 258,
+          "recoil_fraction_median": 0.5104348794811358,
+          "peak_stress_median": 0.28927637041853155,
+          "initial_modulus_median": 0.7252029632558672,
+          "first_collagen_damage_median": 0.1871875,
+          "work_to_last_strain_median": 12.12690708197786
+        },
+        {
+          "version": "3d-segment-scaffold-v3-trust-fallback",
+          "role": "decorin_pair",
+          "law": "locked",
+          "n": 261,
+          "recoil_fraction_median": 0.4049577555154807,
+          "peak_stress_median": 0.12303747282701175,
+          "initial_modulus_median": 0.3035646840481663,
+          "first_collagen_damage_median": 0.186328125,
+          "work_to_last_strain_median": 9.775526905403346
+        },
+        {
+          "version": "3d-segment-scaffold-v3-trust-fallback",
+          "role": "fibronectin_assembly",
+          "law": "binding",
+          "n": 261,
+          "recoil_fraction_median": 0.5052438418592639,
+          "peak_stress_median": 0.28958575944277215,
+          "initial_modulus_median": 0.7276894298886305,
+          "first_collagen_damage_median": 0.1863671875,
+          "work_to_last_strain_median": 12.158962762506757
+        },
+        {
+          "version": "3d-segment-scaffold-v3-trust-fallback",
+          "role": "fibronectin_assembly",
+          "law": "locked",
+          "n": 262,
+          "recoil_fraction_median": 0.3961862758711489,
+          "peak_stress_median": 0.13527950674629832,
+          "initial_modulus_median": 0.3199484720158218,
+          "first_collagen_damage_median": 0.18209589004516602,
+          "work_to_last_strain_median": 10.686470017399454
+        },
+        {
+          "version": "3d-segment-scaffold-v3-trust-fallback",
+          "role": "none",
+          "law": "none",
+          "n": 72,
+          "recoil_fraction_median": 0.4227690806120835,
+          "peak_stress_median": 0.1928959802962187,
+          "initial_modulus_median": 0.468972046105586,
+          "first_collagen_damage_median": 0.18546875,
+          "work_to_last_strain_median": 9.928402993233487
+        }
+      ]
+    },
+    {
+      "title": "Matched binding-versus-locked adapter controls (new archive analysis)",
+      "source": [
+        "v3 accepted case-level summary.json; exact graph and adapter hashes, k, D, strain window, stiffness/energy/mass budgets"
+      ],
+      "metrics": {
+        "eligible records before duplicate exclusion": 1042,
+        "ambiguous repeated rows excluded": 36,
+        "unambiguous matched pairs": 494,
+        "distinct graph blocks": 64
+      },
+      "interpretation": "Locked minus binding, aggregated within graph blocks to avoid treating several k/D cases as independent graph replicates. Ambiguous repeated keys excluded; all accepted load-loss endpoints are censored. Adapters are hypothetical engineering junctions, not validated fibronectin/decorin biology.",
+      "table": [
+        {
+          "role": "decorin_pair",
+          "metric": "recoil_fraction",
+          "paired cases": 245,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.001700211057011125,
+          "mean": 0.002772095946132726,
+          "min": 0.00013729012398119855,
+          "max": 0.012376522654545788,
+          "positive graph fraction": 1.0
+        },
+        {
+          "role": "fibronectin_assembly",
+          "metric": "recoil_fraction",
+          "paired cases": 249,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.00170437792772056,
+          "mean": 0.002876913430616393,
+          "min": -0.005998854188157349,
+          "max": 0.014337688547827576,
+          "positive graph fraction": 0.90625
+        },
+        {
+          "role": "decorin_pair",
+          "metric": "initial_modulus",
+          "paired cases": 245,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.00045162343689773843,
+          "mean": 0.0006030191495143109,
+          "min": -0.001977217051814223,
+          "max": 0.0035569894702187077,
+          "positive graph fraction": 0.84375
+        },
+        {
+          "role": "fibronectin_assembly",
+          "metric": "initial_modulus",
+          "paired cases": 249,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.0002754153168908445,
+          "mean": 0.0003397335805754248,
+          "min": -0.0016028672792347542,
+          "max": 0.0024451773566023516,
+          "positive graph fraction": 0.921875
+        },
+        {
+          "role": "decorin_pair",
+          "metric": "peak_stress",
+          "paired cases": 245,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.00339371106915103,
+          "mean": 0.00347199909493666,
+          "min": -0.0004732968639149099,
+          "max": 0.007861684470847041,
+          "positive graph fraction": 0.984375
+        },
+        {
+          "role": "fibronectin_assembly",
+          "metric": "peak_stress",
+          "paired cases": 249,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.005311910715204954,
+          "mean": 0.005342642860975676,
+          "min": -0.0008080157839464863,
+          "max": 0.011407218339630317,
+          "positive graph fraction": 0.984375
+        },
+        {
+          "role": "decorin_pair",
+          "metric": "stress_at_window_end",
+          "paired cases": 245,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.003343803772504996,
+          "mean": 0.003249753785414526,
+          "min": -0.005397435522644933,
+          "max": 0.007861684470847041,
+          "positive graph fraction": 0.96875
+        },
+        {
+          "role": "fibronectin_assembly",
+          "metric": "stress_at_window_end",
+          "paired cases": 249,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.0053037489750760326,
+          "mean": 0.005237555978196983,
+          "min": -0.0008080157839464863,
+          "max": 0.011407218339630317,
+          "positive graph fraction": 0.984375
+        },
+        {
+          "role": "decorin_pair",
+          "metric": "work_to_last_strain",
+          "paired cases": 245,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.14010240156661902,
+          "mean": 0.15163083571053743,
+          "min": 0.01083622527590622,
+          "max": 0.448794911668512,
+          "positive graph fraction": 1.0
+        },
+        {
+          "role": "fibronectin_assembly",
+          "metric": "work_to_last_strain",
+          "paired cases": 249,
+          "graph blocks": 64,
+          "n": 64,
+          "median": 0.17118697468293737,
+          "mean": 0.21937930066093175,
+          "min": 0.017097480828459077,
+          "max": 0.6477369595490501,
+          "positive graph fraction": 1.0
+        }
+      ]
+    }
+  ],
+  "14-calibration-and-network-controls.zip": [
+    {
+      "title": "Controlled graph pair contrasts",
+      "source": [
+        "data/g00002/paired-contrasts.csv"
+      ],
+      "metrics": {
+        "pair rows": 504,
+        "eligible": 186,
+        "retention delta": {
+          "n": 186,
+          "median": 0.0,
+          "mean": -0.05067050957570147,
+          "min": -0.4538653098338494,
+          "max": 0.0981381667559814
+        },
+        "matched stress difference": {
+          "n": 186,
+          "median": -1.494781382005428e-11,
+          "mean": -0.005067050973764095,
+          "min": -0.0453865296269478,
+          "max": 0.0098138166621013
+        }
+      },
+      "interpretation": "Graph statistics and matched mechanics are deliberately distinct. Pair eligibility, actual coordination and boundary spanning must not be conflated.",
+      "table": [
+        {
+          "contrast": "hub_minus_uniform",
+          "n": 90,
+          "delta_triangles_median": 198.5,
+          "delta_degree_variance_median": 5.121913580246914,
+          "delta_G0_median": 0.04367337755264905,
+          "delta_retention_median": -0.040898432763102746,
+          "delta_matched_final_stress_median": -0.004089843276337849
+        },
+        {
+          "contrast": "triangle_high_minus_low",
+          "n": 96,
+          "delta_triangles_median": 5.0,
+          "delta_degree_variance_median": 0.0,
+          "delta_G0_median": -0.0018671098474355,
+          "delta_retention_median": 0.0,
+          "delta_matched_final_stress_median": 6.67488980754527e-12
+        }
+      ]
+    },
+    {
+      "title": "Rigidity/percolation: accepted structures versus spanning",
+      "source": [
+        "data/g00040/MECHANICAL_SUMMARY.csv"
+      ],
+      "metrics": {
+        "pooled rows": 64,
+        "qualified counts (sum over settings)": 512,
+        "spanning counts (sum over settings)": 460,
+        "load-bearing counts (sum over settings)": 348
+      },
+      "interpretation": "Counts repeat geometry across settings; not independent samples. A spanning graph and a mechanically load-bearing structure are distinct predicates.",
+      "table": [
+        {
+          "W": 3,
+          "mode": "axial",
+          "n": 16,
+          "load_bearing_probability_median": 1.0,
+          "median_normalized_coefficient_median": 0.09854258508667846,
+          "near_zero_modes_median_median": 10.75
+        },
+        {
+          "W": 3,
+          "mode": "shear",
+          "n": 16,
+          "load_bearing_probability_median": 1.0,
+          "median_normalized_coefficient_median": 0.09160625828028314,
+          "near_zero_modes_median_median": 10.75
+        },
+        {
+          "W": 4,
+          "mode": "axial",
+          "n": 16,
+          "load_bearing_probability_median": 1.0,
+          "median_normalized_coefficient_median": 0.0789578504212754,
+          "near_zero_modes_median_median": 21.25
+        },
+        {
+          "W": 4,
+          "mode": "shear",
+          "n": 16,
+          "load_bearing_probability_median": 1.0,
+          "median_normalized_coefficient_median": 0.07567891217160935,
+          "near_zero_modes_median_median": 21.25
+        }
+      ]
+    }
+  ],
+  "15-raw-nebius-martini-trajectories.zip": [
+    {
+      "title": "Actual bonded-particle pilot outcomes",
+      "source": [
+        "data/g00002/RESULTS.csv"
+      ],
+      "metrics": {
+        "case rows": 7,
+        "finite flags": {
+          "True": 7
+        },
+        "monotone bond flags": {
+          "True": 7
+        },
+        "crosslink losses": {
+          "n": 7,
+          "median": 6.0,
+          "mean": 3.4285714285714284,
+          "min": 0,
+          "max": 6
+        },
+        "backbone losses": {
+          "n": 7,
+          "median": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "work": {
+          "n": 7,
+          "median": 0.0429238935776339,
+          "mean": 0.04014249372305227,
+          "min": 0.0230298721771856,
+          "max": 0.0795664602968915
+        },
+        "peak relative slip": {
+          "n": 7,
+          "median": 0.1892559183714146,
+          "mean": 0.18537238538923234,
+          "min": 0.1477283301890697,
+          "max": 0.1964758531562322
+        }
+      },
+      "interpretation": "Numerical toy networks, not real collagen. The 07/15 results table is overlapping evidence, not an additional replicate.",
+      "table": [
+        {
+          "name": "no_links_no_friction",
+          "crosslink_loss": 0,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0230298721771856,
+          "peak_relative_slip": 0.1964186446218194,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "no_links_friction",
+          "crosslink_loss": 0,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0232600412310196,
+          "peak_relative_slip": 0.1964758531562322,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "weak_links",
+          "crosslink_loss": 6,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0429238935776339,
+          "peak_relative_slip": 0.1892485793160041,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "strong_links",
+          "crosslink_loss": 0,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0795664602968915,
+          "peak_relative_slip": 0.1477283301890697,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "weak_links_half_dt",
+          "crosslink_loss": 6,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0429250233424143,
+          "peak_relative_slip": 0.1892559183714146,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "weak_links_half_rate",
+          "crosslink_loss": 6,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0263495252211427,
+          "peak_relative_slip": 0.1892224189870628,
+          "grip_return_error": 0.0
+        },
+        {
+          "name": "weak_links_half_output",
+          "crosslink_loss": 6,
+          "backbone_loss": 0,
+          "external_loop_work": 0.0429426402150783,
+          "peak_relative_slip": 0.1892569530830234,
+          "grip_return_error": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Raw LAMMPS time-axis check",
+      "source": [
+        "data/g00005/broken.dump",
+        "data/g00005/trajectory.dump",
+        "data/g00006/trajectory.dump",
+        "data/g00007/trajectory.dump",
+        "data/g00008/broken.dump",
+        "data/g00008/trajectory.dump",
+        "data/g00009/broken.dump",
+        "data/g00009/trajectory.dump",
+        "data/g00010/broken.dump",
+        "data/g00010/trajectory.dump",
+        "data/g00011/broken.dump",
+        "data/g00011/trajectory.dump"
+      ],
+      "metrics": {
+        "dump files": 12,
+        "frames total": 2212,
+        "monotone files": 12
+      },
+      "interpretation": "Reads actual dump headers; files may include overlapping protocols. XTC binary trajectory contents are not decoded here.",
+      "table": [
+        {
+          "member": "data/g00005/broken.dump",
+          "frames": 201,
+          "first": 2000,
+          "last": 10000,
+          "strictly_increasing": true,
+          "atom_count_range": null
+        },
+        {
+          "member": "data/g00005/trajectory.dump",
+          "frames": 101,
+          "first": 2000,
+          "last": 10000,
+          "strictly_increasing": true,
+          "atom_count_range": [
+            36,
+            36
+          ]
+        },
+        {
+          "member": "data/g00006/trajectory.dump",
+          "frames": 101,
+          "first": 2000,
+          "last": 10000,
+          "strictly_increasing": true,
+          "atom_count_range": [
+            36,
+            36
+          ]
+        },
+        {
+          "member": "data/g00007/trajectory.dump",
+          "frames": 101,
+          "first": 2000,
+          "last": 10000,
+          "strictly_increasing": true,
+          "atom_count_range": [
+            36,
+            36
+          ]
+        },
+        {
+          "member": "data/g00008/broken.dump",
+          "frames": 201,
+          "first": 2000,
+          "last": 10000,
+          "strictly_increasing": true,
+          "atom_count_range": null
+        },
+        {
+          "member": "data/g00008/trajectory.dump",
+          "frames": 101,
+          "first": 2000,
+          "last": 10000,
+          "strictly_increasing": true,
+          "atom_count_range": [
+            36,
+            36
+          ]
+        },
+        {
+          "member": "data/g00009/broken.dump",
+          "frames": 201,
+          "first": 4000,
+          "last": 20000,
+          "strictly_increasing": true,
+          "atom_count_range": null
+        },
+        {
+          "member": "data/g00009/trajectory.dump",
+          "frames": 101,
+          "first": 4000,
+          "last": 20000,
+          "strictly_increasing": true,
+          "atom_count_range": [
+            36,
+            36
+          ]
+        },
+        {
+          "member": "data/g00010/broken.dump",
+          "frames": 401,
+          "first": 2000,
+          "last": 10000,
+          "strictly_increasing": true,
+          "atom_count_range": null
+        },
+        {
+          "member": "data/g00010/trajectory.dump",
+          "frames": 101,
+          "first": 2000,
+          "last": 10000,
+          "strictly_increasing": true,
+          "atom_count_range": [
+            36,
+            36
+          ]
+        },
+        {
+          "member": "data/g00011/broken.dump",
+          "frames": 401,
+          "first": 2000,
+          "last": 18000,
+          "strictly_increasing": true,
+          "atom_count_range": null
+        },
+        {
+          "member": "data/g00011/trajectory.dump",
+          "frames": 201,
+          "first": 2000,
+          "last": 18000,
+          "strictly_increasing": true,
+          "atom_count_range": [
+            36,
+            36
+          ]
+        }
+      ]
+    }
+  ],
+  "16-ppg9-three-replicas.zip": [
+    {
+      "title": "Three short, separate PPG9 baseline replicas",
+      "source": [
+        "data/g00001/backbone-rmsd.xvg",
+        "data/g00002/backbone-rmsd.xvg",
+        "data/g00003/backbone-rmsd.xvg",
+        "data/g00001/gyration.xvg",
+        "data/g00002/gyration.xvg",
+        "data/g00003/gyration.xvg"
+      ],
+      "metrics": {
+        "replicas": 3,
+        "mean RMSD range nm": {
+          "n": 3,
+          "median": 0.17755968041958042,
+          "mean": 0.18127926133866135,
+          "min": 0.1774589824175824,
+          "max": 0.1888191211788212
+        },
+        "mean Rg range nm": {
+          "n": 3,
+          "median": 2.3266851408591407,
+          "mean": 2.328418959040959,
+          "min": 2.321445887112887,
+          "max": 2.337125849150849
+        }
+      },
+      "interpretation": "Within-replica frames are serially correlated. The three conventional-residue baselines do not validate native aged collagen or free-energy convergence.",
+      "table": [
+        {
+          "replica_index": 0,
+          "rmsd_member": "data/g00001/backbone-rmsd.xvg",
+          "gyration_member": "data/g00001/gyration.xvg",
+          "rmsd_rows": 1001,
+          "gyration_rows": 1001,
+          "time_last_ns": 1.0,
+          "rmsd_mean_nm": 0.17755968041958042,
+          "rmsd_last_nm": 0.120476,
+          "Rg_mean_nm": 2.337125849150849,
+          "Rg_last_nm": 2.303277
+        },
+        {
+          "replica_index": 1,
+          "rmsd_member": "data/g00002/backbone-rmsd.xvg",
+          "gyration_member": "data/g00002/gyration.xvg",
+          "rmsd_rows": 1001,
+          "gyration_rows": 1001,
+          "time_last_ns": 1.0,
+          "rmsd_mean_nm": 0.1888191211788212,
+          "rmsd_last_nm": 0.1881726,
+          "Rg_mean_nm": 2.3266851408591407,
+          "Rg_last_nm": 2.325504
+        },
+        {
+          "replica_index": 2,
+          "rmsd_member": "data/g00003/backbone-rmsd.xvg",
+          "gyration_member": "data/g00003/gyration.xvg",
+          "rmsd_rows": 1001,
+          "gyration_rows": 1001,
+          "time_last_ns": 1.0,
+          "rmsd_mean_nm": 0.1774589824175824,
+          "rmsd_last_nm": 0.2157044,
+          "Rg_mean_nm": 2.321445887112887,
+          "Rg_last_nm": 2.300145
+        }
+      ]
+    }
+  ],
+  "17-hydrated-transfer-states.zip": [
+    {
+      "title": "Hydrated response: direct count of failed transfer gates",
+      "source": [
+        "data/g00057/molecular-summary.json"
+      ],
+      "metrics": {
+        "records": 36,
+        "completed": 36,
+        "transfer gate passes": 0,
+        "median R\u00b2": {
+          "n": 36,
+          "median": 0.054739658842193506,
+          "mean": 0.12403727277723767,
+          "min": 0.00026149557398702505,
+          "max": 0.6849546729436058
+        },
+        "negative fitted slope": 23
+      },
+      "interpretation": "A successful integrator does not imply a stable local force law. Slopes change sign, ramp dependence and hysteresis remain; no equilibrium PMF or constitutive transfer claim.",
+      "table": [
+        {
+          "case": "DPD",
+          "ramp_ps": 40,
+          "n": 3,
+          "r_squared_median": 0.002024228112314619,
+          "slope_pN_nm_median": -406.19506839407603,
+          "actual_slip_span_nm_median": 0.08659558516025746,
+          "hold_forward_ratio_median": -0.48179831610483953
+        },
+        {
+          "case": "DPD",
+          "ramp_ps": 80,
+          "n": 3,
+          "r_squared_median": 0.21637174285449678,
+          "slope_pN_nm_median": -3234.907967988185,
+          "actual_slip_span_nm_median": 0.10603453724755205,
+          "hold_forward_ratio_median": 2.2875952160876114
+        },
+        {
+          "case": "DPD_LYS_CONTROL",
+          "ramp_ps": 40,
+          "n": 3,
+          "r_squared_median": 0.5539715390736608,
+          "slope_pN_nm_median": -1.660539067,
+          "actual_slip_span_nm_median": 0.08440665146532819,
+          "hold_forward_ratio_median": 0.5181181826135737
+        },
+        {
+          "case": "DPD_LYS_CONTROL",
+          "ramp_ps": 80,
+          "n": 3,
+          "r_squared_median": 0.10920336539752373,
+          "slope_pN_nm_median": -811.6288136543483,
+          "actual_slip_span_nm_median": 0.10465862003152493,
+          "hold_forward_ratio_median": 0.3662069696325127
+        },
+        {
+          "case": "GLU_CONTROL",
+          "ramp_ps": 40,
+          "n": 3,
+          "r_squared_median": 0.016609181799739692,
+          "slope_pN_nm_median": 2732.8145531193345,
+          "actual_slip_span_nm_median": 0.1010274782023004,
+          "hold_forward_ratio_median": 0.7610203185723039
+        },
+        {
+          "case": "GLU_CONTROL",
+          "ramp_ps": 80,
+          "n": 3,
+          "r_squared_median": 0.0825677725567261,
+          "slope_pN_nm_median": -2462.436942096277,
+          "actual_slip_span_nm_median": 0.12215502266207989,
+          "hold_forward_ratio_median": -0.29436927643598576
+        },
+        {
+          "case": "GLU_LINKED",
+          "ramp_ps": 40,
+          "n": 3,
+          "r_squared_median": 0.07713168356479272,
+          "slope_pN_nm_median": -2906.0317737052947,
+          "actual_slip_span_nm_median": 0.10773464262529701,
+          "hold_forward_ratio_median": 0.48703633571901095
+        },
+        {
+          "case": "GLU_LINKED",
+          "ramp_ps": 80,
+          "n": 3,
+          "r_squared_median": 0.0008057049399701199,
+          "slope_pN_nm_median": -268.302224940524,
+          "actual_slip_span_nm_median": 0.12692783176266773,
+          "hold_forward_ratio_median": -1.1811422653016557
+        },
+        {
+          "case": "PYD",
+          "ramp_ps": 40,
+          "n": 3,
+          "r_squared_median": 0.026531564981838285,
+          "slope_pN_nm_median": -1669.8719959775017,
+          "actual_slip_span_nm_median": 0.08592851866473368,
+          "hold_forward_ratio_median": -734.3738420285889
+        },
+        {
+          "case": "PYD",
+          "ramp_ps": 80,
+          "n": 3,
+          "r_squared_median": 0.07945368002950759,
+          "slope_pN_nm_median": 7578.473407414689,
+          "actual_slip_span_nm_median": 0.09183566014078924,
+          "hold_forward_ratio_median": 0.25614560262794456
+        },
+        {
+          "case": "PYD_LYS_CONTROL",
+          "ramp_ps": 40,
+          "n": 3,
+          "r_squared_median": 0.27933833408301145,
+          "slope_pN_nm_median": -3332.6549654459013,
+          "actual_slip_span_nm_median": 0.08849472032126728,
+          "hold_forward_ratio_median": -3.194033568081889
+        },
+        {
+          "case": "PYD_LYS_CONTROL",
+          "ramp_ps": 80,
+          "n": 3,
+          "r_squared_median": 0.025722590432617598,
+          "slope_pN_nm_median": 531.1392102079161,
+          "actual_slip_span_nm_median": 0.10754113520023337,
+          "hold_forward_ratio_median": 5.211135250390781
+        }
+      ]
+    }
+  ],
+  "18-native-commissioning-checkpoint.zip": [
+    {
+      "title": "Native-structure commissioning gate",
+      "source": [
+        "data/g00002/gpu100-gate.json"
+      ],
+      "metrics": {
+        "passed": true,
+        "elapsed ps": 0.1,
+        "recorded steps": [
+          0,
+          100
+        ],
+        "atom count": 3441850,
+        "projection maximum nm": 0.007925521064389885,
+        "projection threshold nm": 0.01
+      },
+      "interpretation": "Numerical commissioning alone: 100 integration steps and a checkpoint are not a completed production, pull or force-field validation.",
+      "table": []
+    }
+  ],
+  "19-4hne-reference-diagnostics.zip": [
+    {
+      "title": "Native/GROMACS numerical reference checks",
+      "source": [
+        "data/g00006/metrics.json",
+        "data/g00007/metrics.json",
+        "data/g00008/metrics.json",
+        "data/g00023/metrics.json",
+        "data/g00024/metrics.json",
+        "data/g00025/metrics.json"
+      ],
+      "metrics": {
+        "frames": 6,
+        "passed": 6,
+        "absolute energy error kJ/mol": {
+          "n": 6,
+          "median": 0.05022770000141463,
+          "mean": 0.050228899998425426,
+          "min": 0.031730599992442876,
+          "max": 0.06874759999482194
+        },
+        "force RMS error kJ/mol/nm": {
+          "n": 6,
+          "median": 0.0010567569574010042,
+          "mean": 0.0010640200208873896,
+          "min": 0.0009352069352987314,
+          "max": 0.0012122644723507213
+        }
+      },
+      "interpretation": "Reference-engine parity is not a chemically validated 4-HNE model or a collagen-specific damage law.",
+      "table": []
+    },
+    {
+      "title": "Descriptive short-window molecular observables",
+      "source": [
+        "data/g00005/observables.csv",
+        "data/g00013/observables.csv",
+        "data/g00030/observables.csv",
+        "data/g00033/observables.csv"
+      ],
+      "metrics": {
+        "tables": 4,
+        "frame rows": 804
+      },
+      "interpretation": "One or very few short trajectories per state and unequal conditioning; differences are descriptive conformer/hydration observations, not estimates of population effects.",
+      "table": [
+        {
+          "member": "data/g00005/observables.csv",
+          "frames": 201,
+          "shared_Rg_nm_mean": 0.3078878516433168,
+          "shared_RMSD_nm_mean": 0.05098957247896779,
+          "CA_NZ_distance_nm_mean": 0.6010775888945794,
+          "waters_within_0_35nm_of_NZ_mean": 1.63681592039801
+        },
+        {
+          "member": "data/g00013/observables.csv",
+          "frames": 201,
+          "shared_Rg_nm_mean": 0.32263404452501787,
+          "shared_RMSD_nm_mean": 0.03497228633624396,
+          "CA_NZ_distance_nm_mean": 0.6414250938033987,
+          "waters_within_0_35nm_of_NZ_mean": 1.5671641791044777
+        },
+        {
+          "member": "data/g00030/observables.csv",
+          "frames": 201,
+          "shared_Rg_nm_mean": 0.3017928206693758,
+          "shared_RMSD_nm_mean": 0.05738772431064537,
+          "CA_NZ_distance_nm_mean": 0.5652851560637839,
+          "waters_within_0_35nm_of_NZ_mean": 3.054726368159204
+        },
+        {
+          "member": "data/g00033/observables.csv",
+          "frames": 201,
+          "shared_Rg_nm_mean": 0.32075312541856793,
+          "shared_RMSD_nm_mean": 0.04379986509492338,
+          "CA_NZ_distance_nm_mean": 0.6339748201962798,
+          "waters_within_0_35nm_of_NZ_mean": 3.2786069651741294
+        }
+      ]
+    }
+  ],
+  "bioelectric-h100-gpu2-recovered.zip": [
+    {
+      "title": "Actual vs shuffled and uniform fields, matched by network and parameters",
+      "source": [
+        "sheets.csv",
+        "ageing_contrasts.csv",
+        "bootstrap_contrasts.csv"
+      ],
+      "metrics": {
+        "sheet rows": 62208,
+        "unique network IDs": 768,
+        "complete matched network/parameter blocks": 20736,
+        "actual bootstrap contrasts": 162,
+        "actual all-four signature flags": 0
+      },
+      "interpretation": "Average paired differences within each network across repeated parameter settings, rather than counting 62,208 rows as independent samples. Static or pattern-repair metrics are not a validated cell-level aging intervention.",
+      "table": [
+        {
+          "metric": "moran_V",
+          "comparison": "actual minus shuffled",
+          "n": 768,
+          "median": 0.06869855547269438,
+          "mean": 0.06750352603855138,
+          "min": -0.17340867978331745,
+          "max": 0.3118455031688723,
+          "positive fraction": 0.8020833333333334
+        },
+        {
+          "metric": "q_hold",
+          "comparison": "actual minus shuffled",
+          "n": 768,
+          "median": -0.0012359644712586024,
+          "mean": -0.0030485959816025188,
+          "min": -0.1282330596056086,
+          "max": 0.16666666666666666,
+          "positive fraction": 0.47265625
+        },
+        {
+          "metric": "q_hold",
+          "comparison": "actual minus uniform",
+          "n": 768,
+          "median": 0.00701078152058544,
+          "mean": 0.022335773548498222,
+          "min": -0.19367633093123293,
+          "max": 0.23931623931623933,
+          "positive fraction": 0.55859375
+        },
+        {
+          "metric": "net_heal_25",
+          "comparison": "actual minus shuffled",
+          "n": 768,
+          "median": -0.00015362270264229527,
+          "mean": -0.0005018559833715053,
+          "min": -0.11236802413273,
+          "max": 0.08734148930227363,
+          "positive fraction": 0.4908854166666667
+        },
+        {
+          "metric": "net_heal_25",
+          "comparison": "actual minus uniform",
+          "n": 768,
+          "median": 0.0013476900731802998,
+          "mean": 0.004863009573487515,
+          "min": -0.09806714708675492,
+          "max": 0.14084408692251826,
+          "positive fraction": 0.5182291666666666
+        },
+        {
+          "metric": "V_mean",
+          "comparison": "actual minus shuffled",
+          "n": 768,
+          "median": 6.064787296235476e-07,
+          "mean": 0.23766270763872877,
+          "min": -5.6287685960499445,
+          "max": 6.160592354836857,
+          "positive fraction": 0.515625
+        },
+        {
+          "metric": "V_mean",
+          "comparison": "actual minus uniform",
+          "n": 768,
+          "median": 0.4632443478239652,
+          "mean": 0.3874827133941267,
+          "min": -22.823478681278544,
+          "max": 19.07848758331089,
+          "positive fraction": 0.6432291666666666
+        }
+      ]
+    },
+    {
+      "title": "Actual saved resting-map arrays (not just manuscript summaries)",
+      "source": [
+        "vmem_rest_maps.npz"
+      ],
+      "metrics": {
+        "map fields": [
+          "actual",
+          "shuffled",
+          "uniform"
+        ],
+        "networks": 768
+      },
+      "interpretation": "The three 16\u00d716 map controls have model-defined voltages, not imaging of human tissue or complete per-condition trajectories. No unit assumptions beyond the source.",
+      "table": [
+        {
+          "field": "actual",
+          "shape": "(768, 16, 16)",
+          "mean map mean": -58.64462061856099,
+          "median within-map sd": 1.5669192153984748,
+          "mean within-map sd": 1.4453824246244
+        },
+        {
+          "field": "shuffled",
+          "shape": "(768, 16, 16)",
+          "mean map mean": -58.648121931430445,
+          "median within-map sd": 1.4611879344813576,
+          "mean within-map sd": 1.3441616634989886
+        },
+        {
+          "field": "uniform",
+          "shape": "(768, 16, 16)",
+          "mean map mean": -53.4305942734475,
+          "median within-map sd": 1.4210854715202004e-14,
+          "mean within-map sd": 1.1205151753475275e-14
+        }
+      ]
+    }
+  ],
+  "programmable-materials-pipeline-and-results.zip": [
+    {
+      "title": "Recompute best weighted objective from every candidate",
+      "source": [
+        "programmable-materials-pipeline/h100-experiment/candidates.csv",
+        "programmable-materials-pipeline/h100-experiment/summary.json"
+      ],
+      "metrics": {
+        "candidates": 20480,
+        "methods": 4,
+        "seeds": 5,
+        "selected per-method-seed": 20,
+        "recorded heldout passes": 20,
+        "max timestep refinement delta": 6.307268339543134e-05
+      },
+      "interpretation": "Score = shape/reset error + 0.025 dose + 0.03 material proxy. Ranking changes when only pure error is valued; heldouts are synthetic perturbations, not manufactured-material experiments.",
+      "table": [
+        {
+          "method": "architecture_only",
+          "score": 0.05340258513971633,
+          "error": 0.00266413425738996,
+          "dose": 0.7228125000000174,
+          "material_proxy": 1.0889379460775312
+        },
+        {
+          "method": "joint",
+          "score": 0.04142049272872133,
+          "error": 0.007285794220557499,
+          "dose": 0.5407436101458891,
+          "material_proxy": 0.6872036084838868
+        },
+        {
+          "method": "random",
+          "score": 0.04261037959002193,
+          "error": 0.006215712538779119,
+          "dose": 0.57857090180945,
+          "material_proxy": 0.7310131502002186
+        },
+        {
+          "method": "sequential",
+          "score": 0.038290447224576724,
+          "error": 0.00566421575729616,
+          "dose": 0.6045601198561703,
+          "material_proxy": 0.5837409490292103
+        }
+      ]
+    }
+  ],
+  "pnipam-materials-pipeline-and-results.zip": [
+    {
+      "title": "Linear hydrogel model: same-study angular holdout",
+      "source": [
+        "pnipam-materials-pipeline/results/reference-checks.json",
+        "pnipam-materials-pipeline/results/selected-designs.csv"
+      ],
+      "metrics": {
+        "holdout specimens": 4,
+        "MAE deg": 1.8301742025205119,
+        "RMSE deg": 2.3927616431968826,
+        "selected designs": 4
+      },
+      "interpretation": "Four held-out specimens from the same study are not prospective external validation. Search uncertainty is a modeled distribution.",
+      "table": [
+        {
+          "selection": "baseline",
+          "rmse_to_60_deg": 20.79179336464865,
+          "fraction_55_to_65": 0.14593505859375,
+          "q025_deg": 20.78172082844317,
+          "q975_deg": 81.64447830597919
+        },
+        {
+          "selection": "nominal_fit",
+          "rmse_to_60_deg": 19.36743982055766,
+          "fraction_55_to_65": 0.19384765625,
+          "q025_deg": 26.16942346705209,
+          "q975_deg": 100.9557119800953
+        },
+        {
+          "selection": "minimum_RMSE",
+          "rmse_to_60_deg": 16.7916755570035,
+          "fraction_55_to_65": 0.22357177734375,
+          "q025_deg": 28.876407579013456,
+          "q975_deg": 93.6754258584108
+        },
+        {
+          "selection": "material_saving",
+          "rmse_to_60_deg": 18.479458822259623,
+          "fraction_55_to_65": 0.19842529296875,
+          "q025_deg": 26.568556372505327,
+          "q975_deg": 97.74479464412806
+        }
+      ]
+    }
+  ],
+  "pnipam-nonlinear-pipeline-and-results.zip": [
+    {
+      "title": "Nonlinear model: independent arithmetic check against same specimens",
+      "source": [
+        "results/reference-check.csv",
+        "results/selected-summary.csv"
+      ],
+      "metrics": {
+        "holdout specimens": 4,
+        "MAE deg": 2.998567230577951,
+        "RMSE deg": 3.3407631294341615,
+        "selected designs": 4
+      },
+      "interpretation": "More elaborate constitutive assumptions may optimize predicted success while degrading same-study validation. Do not interpret the model-specific success fraction as observed device yield.",
+      "table": [
+        {
+          "selection": "previous_design",
+          "success_fraction": 0.20068359375,
+          "rmse_deg": 13.652698929888665,
+          "legacy_linear_success": 0.2198486328125,
+          "solver_failures": 0
+        },
+        {
+          "selection": "geometry_length",
+          "success_fraction": 0.3804931640625,
+          "rmse_deg": 12.600580340042624,
+          "legacy_linear_success": 0.1065673828125,
+          "solver_failures": 0
+        },
+        {
+          "selection": "nonlinear_codesign",
+          "success_fraction": 0.5401611328125,
+          "rmse_deg": 12.527080630383065,
+          "legacy_linear_success": 0.0028076171875,
+          "solver_failures": 0
+        },
+        {
+          "selection": "model_agreement",
+          "success_fraction": 0.2841796875,
+          "rmse_deg": 13.481474221363948,
+          "legacy_linear_success": 0.2767333984375,
+          "solver_failures": 0
+        }
+      ]
+    }
+  ],
+  "collagen-calibration-reproducibility-reviewed.zip": [
+    {
+      "title": "Rheology calibration holdout scores",
+      "source": [
+        "collagen-matrix-calibration/results/heldout-scores.csv"
+      ],
+      "metrics": {
+        "rows": 120,
+        "measurement curves represented": 10,
+        "mode values": {
+          "leave_file": 60,
+          "leave_concentration": 60
+        },
+        "models": {
+          "Kelvin_Voigt": 40,
+          "Standard_linear_solid": 40,
+          "Fractional_Kelvin_Voigt": 40
+        }
+      },
+      "interpretation": "Repeated bands and models are not distinct specimens; compare within holdout mode and frequency band. Source study raw measurement inputs are not redistributed here.",
+      "table": [
+        {
+          "mode": "leave_concentration",
+          "band": "high_frequency_challenge",
+          "model": "Fractional_Kelvin_Voigt",
+          "n": 10,
+          "complex_NRMSE_median": 0.7423891942048347,
+          "Gp_NRMSE_median": 0.7446054967022979,
+          "Gpp_NRMSE_median": 0.47476668503198827
+        },
+        {
+          "mode": "leave_concentration",
+          "band": "high_frequency_challenge",
+          "model": "Kelvin_Voigt",
+          "n": 10,
+          "complex_NRMSE_median": 1.1532301717380449,
+          "Gp_NRMSE_median": 0.6591847880721089,
+          "Gpp_NRMSE_median": 3.1102882992883916
+        },
+        {
+          "mode": "leave_concentration",
+          "band": "high_frequency_challenge",
+          "model": "Standard_linear_solid",
+          "n": 10,
+          "complex_NRMSE_median": 0.5726932671507703,
+          "Gp_NRMSE_median": 0.5585082940230512,
+          "Gpp_NRMSE_median": 0.8793145433582288
+        },
+        {
+          "mode": "leave_concentration",
+          "band": "plateau",
+          "model": "Fractional_Kelvin_Voigt",
+          "n": 10,
+          "complex_NRMSE_median": 0.49042603462439005,
+          "Gp_NRMSE_median": 0.5033225480769941,
+          "Gpp_NRMSE_median": 0.43141389020059884
+        },
+        {
+          "mode": "leave_concentration",
+          "band": "plateau",
+          "model": "Kelvin_Voigt",
+          "n": 10,
+          "complex_NRMSE_median": 0.4290456303200615,
+          "Gp_NRMSE_median": 0.4132153315542268,
+          "Gpp_NRMSE_median": 0.6322145530571747
+        },
+        {
+          "mode": "leave_concentration",
+          "band": "plateau",
+          "model": "Standard_linear_solid",
+          "n": 10,
+          "complex_NRMSE_median": 0.35239269080478,
+          "Gp_NRMSE_median": 0.3339365405128336,
+          "Gpp_NRMSE_median": 0.41792682186784236
+        },
+        {
+          "mode": "leave_file",
+          "band": "high_frequency_challenge",
+          "model": "Fractional_Kelvin_Voigt",
+          "n": 10,
+          "complex_NRMSE_median": 0.6928290037364329,
+          "Gp_NRMSE_median": 0.6940978035471719,
+          "Gpp_NRMSE_median": 0.7446891761046641
+        },
+        {
+          "mode": "leave_file",
+          "band": "high_frequency_challenge",
+          "model": "Kelvin_Voigt",
+          "n": 10,
+          "complex_NRMSE_median": 1.299248844245386,
+          "Gp_NRMSE_median": 0.7451038781861309,
+          "Gpp_NRMSE_median": 6.395567537073857
+        },
+        {
+          "mode": "leave_file",
+          "band": "high_frequency_challenge",
+          "model": "Standard_linear_solid",
+          "n": 10,
+          "complex_NRMSE_median": 0.7966057628159093,
+          "Gp_NRMSE_median": 0.7941220274772152,
+          "Gpp_NRMSE_median": 0.8664858456252912
+        },
+        {
+          "mode": "leave_file",
+          "band": "plateau",
+          "model": "Fractional_Kelvin_Voigt",
+          "n": 10,
+          "complex_NRMSE_median": 0.43048495451383273,
+          "Gp_NRMSE_median": 0.4446150597654647,
+          "Gpp_NRMSE_median": 0.3961198274782697
+        },
+        {
+          "mode": "leave_file",
+          "band": "plateau",
+          "model": "Kelvin_Voigt",
+          "n": 10,
+          "complex_NRMSE_median": 0.46455555668469034,
+          "Gp_NRMSE_median": 0.45737365382667494,
+          "Gpp_NRMSE_median": 0.5208291401388242
+        },
+        {
+          "mode": "leave_file",
+          "band": "plateau",
+          "model": "Standard_linear_solid",
+          "n": 10,
+          "complex_NRMSE_median": 0.45918764138034407,
+          "Gp_NRMSE_median": 0.468474709756935,
+          "Gpp_NRMSE_median": 0.3671862604377304
+        }
+      ]
+    }
+  ],
+  "fiber-rigidity-gcp-public-supplement.zip": [
+    {
+      "title": "Rigidity sweep convergence and incompatible onset definitions",
+      "source": [
+        "seed-summary.csv",
+        "curve-summary.csv"
+      ],
+      "metrics": {
+        "seed/parameter records": 18,
+        "converged strain states": 2178,
+        "total strain states": 2178,
+        "all displayed onset ratios K/nonaffinity": {
+          "n": 6,
+          "median": 5.809208943555909,
+          "mean": 7.309135092874101,
+          "min": 3.349654391578276,
+          "max": 14.962356560944327
+        },
+        "both onset estimates determined": 4,
+        "ratios where both determined": {
+          "n": 4,
+          "median": 5.160358389291304,
+          "mean": 7.158181932776302,
+          "min": 3.349654391578276,
+          "max": 14.962356560944327
+        }
+      },
+      "interpretation": "Both onset estimators come from the same saved numerical response. A disagreement cannot be reconciled by presenting just one onset as a unique transition.",
+      "table": [
+        {
+          "z_target": 3.2,
+          "kappa": 0.001,
+          "gamma_c_K": 0.0749894209332455,
+          "gamma_c_nonaffinity": 0.0223872113856834,
+          "onset_ratio": 3.349654391578276,
+          "gamma_c_K_status": "determined",
+          "gamma_c_nonaffinity_status": "determined"
+        },
+        {
+          "z_target": 3.2,
+          "kappa": 0.01,
+          "gamma_c_K": 0.2371373705661655,
+          "gamma_c_nonaffinity": 0.0375837404288444,
+          "onset_ratio": 6.309573444801933,
+          "gamma_c_K_status": "determined",
+          "gamma_c_nonaffinity_status": "not determined"
+        },
+        {
+          "z_target": 3.5,
+          "kappa": 0.001,
+          "gamma_c_K": 0.1,
+          "gamma_c_nonaffinity": 0.018836490894898,
+          "onset_ratio": 5.308844442309884,
+          "gamma_c_K_status": "determined",
+          "gamma_c_nonaffinity_status": "determined"
+        },
+        {
+          "z_target": 3.5,
+          "kappa": 0.01,
+          "gamma_c_K": 0.3349654391578276,
+          "gamma_c_nonaffinity": 0.0668343917568614,
+          "onset_ratio": 5.011872336272722,
+          "gamma_c_K_status": "determined",
+          "gamma_c_nonaffinity_status": "determined"
+        },
+        {
+          "z_target": 3.8,
+          "kappa": 0.001,
+          "gamma_c_K": 0.3349654391578276,
+          "gamma_c_nonaffinity": 0.0223872113856834,
+          "onset_ratio": 14.962356560944327,
+          "gamma_c_K_status": "determined",
+          "gamma_c_nonaffinity_status": "determined"
+        },
+        {
+          "z_target": 3.8,
+          "kappa": 0.01,
+          "gamma_c_K": 0.7943282347242814,
+          "gamma_c_nonaffinity": 0.0891250938133745,
+          "onset_ratio": 8.912509381337454,
+          "gamma_c_K_status": "not determined",
+          "gamma_c_nonaffinity_status": "determined"
+        }
+      ]
+    }
+  ],
+  "gcp-fiber-rigidity-additional-raw.zip": [
+    {
+      "title": "Job-attempt outcome from execution receipts",
+      "source": [
+        "results/container-exits.json"
+      ],
+      "metrics": {
+        "recorded container attempts": 7,
+        "exit codes": {
+          "1": 4,
+          "0": 3
+        }
+      },
+      "interpretation": "Exit status is an operational numerical record, not proof of scientific acceptance; failed commissioning and retry are preserved.",
+      "table": []
+    }
+  ],
+  "core-network-supplement.zip": [
+    {
+      "title": "Supplemental graph, rank and network raw records",
+      "source": [
+        "campaign-13/00956-records.jsonl",
+        "campaign-13/00957-CLAMPED_RANK_CONTROLS.jsonl",
+        "campaign-19/01006-graphs.jsonl",
+        "campaign-19/01007-mechanics.jsonl",
+        "campaign-20/01029-network_summary.csv",
+        "campaign-21/01062-records.jsonl"
+      ],
+      "metrics": {
+        "structured selected tables": 6,
+        "rows (not independent experiments)": 4152
+      },
+      "interpretation": "Deduplicated local output includes repeated calibration and partial histories; do not pool unrelated boundary conditions.",
+      "table": [
+        {
+          "member": "campaign-13/00956-records.jsonl",
+          "rows": 192,
+          "columns": 8,
+          "accepted": {
+            "True": 192
+          }
+        },
+        {
+          "member": "campaign-13/00957-CLAMPED_RANK_CONTROLS.jsonl",
+          "rows": 1536,
+          "columns": 10,
+          "accepted": {
+            "True": 1536
+          }
+        },
+        {
+          "member": "campaign-19/01006-graphs.jsonl",
+          "rows": 1728,
+          "columns": 19
+        },
+        {
+          "member": "campaign-19/01007-mechanics.jsonl",
+          "rows": 288,
+          "columns": 15,
+          "accepted": {
+            "True": 288
+          }
+        },
+        {
+          "member": "campaign-20/01029-network_summary.csv",
+          "rows": 216,
+          "columns": 14
+        },
+        {
+          "member": "campaign-21/01062-records.jsonl",
+          "rows": 192,
+          "columns": 12,
+          "accepted": {
+            "True": 192
+          }
+        }
+      ]
+    }
+  ],
+  "december-model-supplement.zip": [
+    {
+      "title": "Held-out tendon curve benchmark by test and model",
+      "source": [
+        "campaign-35/00156-summary.csv"
+      ],
+      "metrics": {
+        "score rows": 50,
+        "methods": {
+          "elastic": 10,
+          "sliding": 10,
+          "plateau": 10,
+          "scale": 10,
+          "median": 10
+        },
+        "test definitions": {
+          "2": 15,
+          "all": 15,
+          "1": 15,
+          "balanced": 5
+        }
+      },
+      "interpretation": "Compare within the same test/tendon grouping, rather than aggregate across correlated folds. Different curve windows and metrics can reverse a ranking.",
+      "table": [
+        {
+          "test": "1",
+          "method": "elastic",
+          "n": 3,
+          "curve_rmse_MPa_median": 101.88817073121578,
+          "peak_mae_MPa_median": 73.73970700704096,
+          "rupture_mae_pp_median": 7.475470588235293,
+          "work_mae_MJ_m3_median": 12.535363827061952
+        },
+        {
+          "test": "1",
+          "method": "median",
+          "n": 3,
+          "curve_rmse_MPa_median": 77.99419367437913,
+          "peak_mae_MPa_median": 44.988996010168776,
+          "rupture_mae_pp_median": 6.913235294117647,
+          "work_mae_MJ_m3_median": 11.97176948311224
+        },
+        {
+          "test": "1",
+          "method": "plateau",
+          "n": 3,
+          "curve_rmse_MPa_median": 78.0741086057803,
+          "peak_mae_MPa_median": 71.75534952508423,
+          "rupture_mae_pp_median": 7.148470588235295,
+          "work_mae_MJ_m3_median": 11.8984902547913
+        },
+        {
+          "test": "1",
+          "method": "scale",
+          "n": 3,
+          "curve_rmse_MPa_median": 87.73395769755415,
+          "peak_mae_MPa_median": 69.01702767360659,
+          "rupture_mae_pp_median": 9.03935294117647,
+          "work_mae_MJ_m3_median": 11.631148218658302
+        },
+        {
+          "test": "1",
+          "method": "sliding",
+          "n": 3,
+          "curve_rmse_MPa_median": 69.73435200852742,
+          "peak_mae_MPa_median": 52.272827633573314,
+          "rupture_mae_pp_median": 6.916117647058822,
+          "work_mae_MJ_m3_median": 10.861788387959406
+        },
+        {
+          "test": "2",
+          "method": "elastic",
+          "n": 3,
+          "curve_rmse_MPa_median": 116.66954973950264,
+          "peak_mae_MPa_median": 42.90825377169212,
+          "rupture_mae_pp_median": 6.341999999999999,
+          "work_mae_MJ_m3_median": 18.95941869014947
+        },
+        {
+          "test": "2",
+          "method": "median",
+          "n": 3,
+          "curve_rmse_MPa_median": 94.47187291607752,
+          "peak_mae_MPa_median": 49.57947467039709,
+          "rupture_mae_pp_median": 6.039285714285715,
+          "work_mae_MJ_m3_median": 13.360587695753985
+        },
+        {
+          "test": "2",
+          "method": "plateau",
+          "n": 3,
+          "curve_rmse_MPa_median": 89.9206428152472,
+          "peak_mae_MPa_median": 97.3650924714818,
+          "rupture_mae_pp_median": 5.039333333333333,
+          "work_mae_MJ_m3_median": 13.153522108481695
+        },
+        {
+          "test": "2",
+          "method": "scale",
+          "n": 3,
+          "curve_rmse_MPa_median": 108.24324089427049,
+          "peak_mae_MPa_median": 108.4283676221214,
+          "rupture_mae_pp_median": 8.819142857142856,
+          "work_mae_MJ_m3_median": 18.035768838252903
+        },
+        {
+          "test": "2",
+          "method": "sliding",
+          "n": 3,
+          "curve_rmse_MPa_median": 89.64530005142161,
+          "peak_mae_MPa_median": 61.77095756543881,
+          "rupture_mae_pp_median": 7.118571428571428,
+          "work_mae_MJ_m3_median": 12.68999201430156
+        },
+        {
+          "test": "all",
+          "method": "elastic",
+          "n": 3,
+          "curve_rmse_MPa_median": 110.05682755158485,
+          "peak_mae_MPa_median": 56.70127232434818,
+          "rupture_mae_pp_median": 6.84907894736842,
+          "work_mae_MJ_m3_median": 16.085499409294528
+        },
+        {
+          "test": "all",
+          "method": "median",
+          "n": 3,
+          "curve_rmse_MPa_median": 87.1002795711072,
+          "peak_mae_MPa_median": 47.52583948029495,
+          "rupture_mae_pp_median": 6.4302631578947365,
+          "work_mae_MJ_m3_median": 12.739274284835307
+        },
+        {
+          "test": "all",
+          "method": "plateau",
+          "n": 3,
+          "curve_rmse_MPa_median": 84.62087751101201,
+          "peak_mae_MPa_median": 85.90810220598814,
+          "rupture_mae_pp_median": 5.982894736842106,
+          "work_mae_MJ_m3_median": 12.592060489725466
+        },
+        {
+          "test": "all",
+          "method": "scale",
+          "n": 3,
+          "curve_rmse_MPa_median": 99.06803525363422,
+          "peak_mae_MPa_median": 90.79697869778585,
+          "rupture_mae_pp_median": 8.91765789473684,
+          "work_mae_MJ_m3_median": 15.170543824223742
+        },
+        {
+          "test": "all",
+          "method": "sliding",
+          "n": 3,
+          "curve_rmse_MPa_median": 80.73777066381105,
+          "peak_mae_MPa_median": 57.52179417486741,
+          "rupture_mae_pp_median": 7.028,
+          "work_mae_MJ_m3_median": 11.872111444622174
+        },
+        {
+          "test": "balanced",
+          "method": "elastic",
+          "n": 1,
+          "curve_rmse_MPa_median": 106.5030534770052,
+          "peak_mae_MPa_median": 52.58491333003718,
+          "rupture_mae_pp_median": 6.846761363636363,
+          "work_mae_MJ_m3_median": 14.75385801120916
+        },
+        {
+          "test": "balanced",
+          "method": "median",
+          "n": 1,
+          "curve_rmse_MPa_median": 80.68639601526844,
+          "peak_mae_MPa_median": 46.30381210717229,
+          "rupture_mae_pp_median": 6.518334090909091,
+          "work_mae_MJ_m3_median": 12.532473166815205
+        },
+        {
+          "test": "balanced",
+          "method": "plateau",
+          "n": 1,
+          "curve_rmse_MPa_median": 80.0766062896672,
+          "peak_mae_MPa_median": 87.60199337604348,
+          "rupture_mae_pp_median": 6.2951522727272735,
+          "work_mae_MJ_m3_median": 12.22313290876548
+        },
+        {
+          "test": "balanced",
+          "method": "scale",
+          "n": 1,
+          "curve_rmse_MPa_median": 98.76281845836382,
+          "peak_mae_MPa_median": 89.24432910103609,
+          "rupture_mae_pp_median": 9.600084090909087,
+          "work_mae_MJ_m3_median": 14.015252134682491
+        },
+        {
+          "test": "balanced",
+          "method": "sliding",
+          "n": 1,
+          "curve_rmse_MPa_median": 76.45427498612315,
+          "peak_mae_MPa_median": 57.75981476733969,
+          "rupture_mae_pp_median": 7.518220454545453,
+          "work_mae_MJ_m3_median": 11.568569092018151
+        }
+      ]
+    }
+  ],
+  "gag-molecular-supplement.zip": [
+    {
+      "title": "Commissioning and molecular-system diagnostics",
+      "source": [
+        "campaign-23/00013-validation.json",
+        "campaign-29/00169-completion.json",
+        "campaign-29/00173-host-completion.json",
+        "campaign-29/00177-completion.json",
+        "campaign-29/00181-host-completion.json",
+        "campaign-29/00198-host-completion.json",
+        "campaign-29/00204-host-completion.json",
+        "campaign-29/00212-host-completion.json",
+        "campaign-29/00220-host-completion.json",
+        "campaign-29/00224-host-completion.json",
+        "campaign-29/00229-host-completion.json",
+        "campaign-29/00239-completion.json",
+        "campaign-29/00243-host-completion.json",
+        "campaign-29/00248-completion.json",
+        "campaign-29/00252-host-completion.json",
+        "campaign-29/00255-validation.json",
+        "campaign-29/00256-validation.json",
+        "campaign-29/00257-validation.json",
+        "campaign-29/00258-validation.json",
+        "campaign-29/00259-validation.json",
+        "campaign-29/00262-completion.json",
+        "campaign-29/00266-host-completion.json",
+        "campaign-29/00269-validation.json",
+        "campaign-29/00270-validation.json",
+        "campaign-29/00271-validation.json",
+        "campaign-29/00272-validation.json",
+        "campaign-29/00273-validation.json",
+        "campaign-29/00277-completion.json",
+        "campaign-29/00281-host-completion.json",
+        "campaign-29/00291-validation.json",
+        "campaign-29/00297-validation.json"
+      ],
+      "metrics": {
+        "matching diagnostic records": 31,
+        "scalar gate records": 31
+      },
+      "interpretation": "Prepared systems and mixed-engine checks are saved, but do not imply production completion. The 20 ps actual progress lives separately in archive 12; avoid counting wrapper or preparation files as simulations.",
+      "table": [
+        {
+          "member": "campaign-23/00013-validation.json",
+          "numeric gates": {
+            "n_atoms": 9900,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 4.918366197009825e-05,
+            "reference_cuda_energy_difference_kJ_mol_per_atom": 3.7650578605914205e-07,
+            "all_preparation_checks_pass": true
+          }
+        },
+        {
+          "member": "campaign-29/00169-completion.json",
+          "numeric gates": {
+            "installer_timeout_s": 300,
+            "simulation_timeout_s": 600,
+            "completed_unix_s": 1793441634.8091984
+          }
+        },
+        {
+          "member": "campaign-29/00173-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793441635.0273402
+          }
+        },
+        {
+          "member": "campaign-29/00177-completion.json",
+          "numeric gates": {
+            "installer_timeout_s": 300,
+            "simulation_timeout_s": 600,
+            "completed_unix_s": 1793441743.406866
+          }
+        },
+        {
+          "member": "campaign-29/00181-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793441743.6622553
+          }
+        },
+        {
+          "member": "campaign-29/00198-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793446126.0143082
+          }
+        },
+        {
+          "member": "campaign-29/00204-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793446471.5530753
+          }
+        },
+        {
+          "member": "campaign-29/00212-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793448076.399767
+          }
+        },
+        {
+          "member": "campaign-29/00220-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793447226.6480222
+          }
+        },
+        {
+          "member": "campaign-29/00224-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793447331.034739
+          }
+        },
+        {
+          "member": "campaign-29/00229-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793447496.440952
+          }
+        },
+        {
+          "member": "campaign-29/00239-completion.json",
+          "numeric gates": {
+            "installer_timeout_s": 300,
+            "preparation_timeout_s": 1800,
+            "completed_unix_s": 1793443521.2253778
+          }
+        },
+        {
+          "member": "campaign-29/00243-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793443521.467632
+          }
+        },
+        {
+          "member": "campaign-29/00248-completion.json",
+          "numeric gates": {
+            "installer_timeout_s": 300,
+            "preparation_timeout_s": 1800,
+            "completed_unix_s": 1793443671.7097728
+          }
+        },
+        {
+          "member": "campaign-29/00252-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793443672.0607293
+          }
+        },
+        {
+          "member": "campaign-29/00255-validation.json",
+          "numeric gates": {
+            "n_atoms": 1792,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 0.10951351015994858,
+            "all_preparation_checks_pass": false
+          }
+        },
+        {
+          "member": "campaign-29/00256-validation.json",
+          "numeric gates": {
+            "n_atoms": 1793,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 2.1948726260115556e-06,
+            "all_preparation_checks_pass": false
+          }
+        },
+        {
+          "member": "campaign-29/00257-validation.json",
+          "numeric gates": {
+            "n_atoms": 9900,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 4.6500685478377184e-05,
+            "all_preparation_checks_pass": false
+          }
+        },
+        {
+          "member": "campaign-29/00258-validation.json",
+          "numeric gates": {
+            "n_atoms": 6343,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 5.216230344568319e-05,
+            "all_preparation_checks_pass": false
+          }
+        },
+        {
+          "member": "campaign-29/00259-validation.json",
+          "numeric gates": {
+            "n_atoms": 8107,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 4.8075644450453576e-05,
+            "all_preparation_checks_pass": false
+          }
+        },
+        {
+          "member": "campaign-29/00262-completion.json",
+          "numeric gates": {
+            "installer_timeout_s": 300,
+            "preparation_timeout_s": 1800,
+            "completed_unix_s": 1793444004.84655
+          }
+        },
+        {
+          "member": "campaign-29/00266-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793444005.0471668
+          }
+        },
+        {
+          "member": "campaign-29/00269-validation.json",
+          "numeric gates": {
+            "n_atoms": 1792,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 0.19904418541617425,
+            "reference_cuda_energy_difference_kJ_mol_per_atom": 0.017047162583496953,
+            "all_preparation_checks_pass": false
+          }
+        },
+        {
+          "member": "campaign-29/00270-validation.json",
+          "numeric gates": {
+            "n_atoms": 1793,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 2.3132911938686006e-06,
+            "reference_cuda_energy_difference_kJ_mol_per_atom": 1.0783779862043275e-06,
+            "all_preparation_checks_pass": true
+          }
+        },
+        {
+          "member": "campaign-29/00271-validation.json",
+          "numeric gates": {
+            "n_atoms": 9900,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 4.235958646115085e-05,
+            "reference_cuda_energy_difference_kJ_mol_per_atom": 3.7339323869379556e-07,
+            "all_preparation_checks_pass": true
+          }
+        },
+        {
+          "member": "campaign-29/00272-validation.json",
+          "numeric gates": {
+            "n_atoms": 6343,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 5.486343543085609e-05,
+            "reference_cuda_energy_difference_kJ_mol_per_atom": 3.6302960101149384e-07,
+            "all_preparation_checks_pass": true
+          }
+        },
+        {
+          "member": "campaign-29/00273-validation.json",
+          "numeric gates": {
+            "n_atoms": 8107,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 4.2342724607783195e-05,
+            "reference_cuda_energy_difference_kJ_mol_per_atom": 2.2130635607446794e-07,
+            "all_preparation_checks_pass": true
+          }
+        },
+        {
+          "member": "campaign-29/00277-completion.json",
+          "numeric gates": {
+            "installer_timeout_s": 300,
+            "preparation_timeout_s": 1800,
+            "completed_unix_s": 1793444323.7429013
+          }
+        },
+        {
+          "member": "campaign-29/00281-host-completion.json",
+          "numeric gates": {
+            "completed_unix_s": 1793444323.9813626
+          }
+        },
+        {
+          "member": "campaign-29/00291-validation.json",
+          "numeric gates": {
+            "n_atoms": 6343,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 5.228200232069123e-05,
+            "reference_cuda_energy_difference_kJ_mol_per_atom": 3.690253551452547e-07,
+            "all_preparation_checks_pass": true
+          }
+        },
+        {
+          "member": "campaign-29/00297-validation.json",
+          "numeric gates": {
+            "n_atoms": 8107,
+            "dynamics_steps": 0,
+            "time_ps": 0,
+            "binding_pose_validated": false,
+            "force_field_independently_engine_crossvalidated": false,
+            "cpu_cuda_energy_difference_kJ_mol_per_atom": 4.1204077782616225e-05,
+            "reference_cuda_energy_difference_kJ_mol_per_atom": 2.2884651522442884e-07,
+            "all_preparation_checks_pass": true
+          }
+        }
+      ]
+    }
+  ]
+}
