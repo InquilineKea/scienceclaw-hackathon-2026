@@ -1,8 +1,8 @@
 {
-  "archive_count": 20,
-  "records": 19437,
-  "archive_bytes": 2843877858,
-  "source_bytes": 5768901539,
+  "archive_count": 26,
+  "records": 20719,
+  "archive_bytes": 2983771531,
+  "source_bytes": 6059137291,
   "case_index": {
     "asset": "case-coordinate-index.json",
     "sha256": "dcc1f27ac6add4ca9e9a65b16848820d0ac7497bb30548c2894ed637f7d8c165",
@@ -308,10 +308,89 @@
       },
       "description": "Original larger bioelectric ageing GPU2 run: 768 network realizations, 197,376 cell conditions, 62,208 sheet summary records, actual/shuffled/uniform resting voltage maps, local and cell fields, exact raw tables, figures and run log. Saved representative maps, not complete time histories.",
       "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/bioelectric-h100-gpu2-recovered.zip"
+    },
+    {
+      "asset": "programmable-materials-pipeline-and-results.zip",
+      "bytes": 8229832,
+      "sha256": "371dbd0e123e41e730b25af9cf3da13181351d5b1a311d827b64e33a38eaf19c",
+      "records": 217,
+      "source_bytes": 26266766,
+      "counts": {
+        "exact": 217,
+        "held": 0
+      },
+      "description": "Complete H100 programmable-materials optimization and trajectories; 20,480 designs, CPU controls, original solver source and outputs.",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/programmable-materials-pipeline-and-results.zip"
+    },
+    {
+      "asset": "pnipam-materials-pipeline-and-results.zip",
+      "bytes": 54710375,
+      "sha256": "c1d6d674f7878651541085b518f09a5abc4ad6ba786fadb248101c9a989db262",
+      "records": 25,
+      "source_bytes": 64096056,
+      "counts": {
+        "exact": 25,
+        "held": 0
+      },
+      "description": "Complete linear PNIPAM/PDMS H100 design and held-out test: actual CSV/binary records, original CUDA/Python code and check receipts.",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/pnipam-materials-pipeline-and-results.zip"
+    },
+    {
+      "asset": "pnipam-nonlinear-pipeline-and-results.zip",
+      "bytes": 36085473,
+      "sha256": "d5274ffc10804c8dddf023b23de00eb827bda080c6f114066aef7367b0e89e4a",
+      "records": 43,
+      "source_bytes": 94513493,
+      "counts": {
+        "exact": 43,
+        "held": 0
+      },
+      "description": "Complete nonlinear PNIPAM/PDMS H100 pipeline and original input: source, search and validation arrays and results.",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/pnipam-nonlinear-pipeline-and-results.zip"
+    },
+    {
+      "asset": "collagen-calibration-reproducibility-reviewed.zip",
+      "bytes": 13147852,
+      "sha256": "6a0a7ee669a32482b01f12c3f11c4dddc28a191f3ae10f3d046e2de454be67e3",
+      "records": 42,
+      "source_bytes": 54367889,
+      "counts": {
+        "exact": 42,
+        "held": 21
+      },
+      "description": "Reviewed H100 rheology calibration science results and reproducibility files. Unverified third-party source inputs kept private.",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/collagen-calibration-reproducibility-reviewed.zip"
+    },
+    {
+      "asset": "fiber-rigidity-gcp-public-supplement.zip",
+      "bytes": 27652663,
+      "sha256": "eada739a2f188a6ca90b5ecc2685f2455adbaf5fbda24d1bd510e5515d25aa7a",
+      "records": 913,
+      "source_bytes": 50807394,
+      "counts": {
+        "exact": 913,
+        "held": 0
+      },
+      "description": "Reviewed GCP fiber-rigidity original checkpoints, sweep results and solver/provenance source.",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/fiber-rigidity-gcp-public-supplement.zip"
+    },
+    {
+      "asset": "gcp-fiber-rigidity-additional-raw.zip",
+      "bytes": 67478,
+      "sha256": "2eb009634cc2df3d61584130ca274cc7e905abb28d3c6d07115cf2731fef0ce2",
+      "records": 42,
+      "source_bytes": 184154,
+      "counts": {
+        "exact": 42,
+        "held": 11,
+        "duplicate": 853
+      },
+      "description": "Additional nonduplicate GCP raw scientific records not in reviewed supplement; machine-marker-bearing records held privately.",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/gcp-fiber-rigidity-additional-raw.zip"
     }
   ],
-  "exact_records": 19306,
+  "exact_records": 20588,
   "redacted_metadata_records": 131,
   "privacy_excluded": 109,
-  "method": "Source archives remain unchanged. Original file hashes preserved; machine-specific paths and operational metadata removed or excluded. Public group aliases replace original parent folders. Duplicate exact content within each package retained once and the case-coordinate index re-links duplicate data where identifiable. All archive entries were rescanned for machine-specific directory markers and credential-like values; no suspicious matches remained. Archive bytes are compressed. Source bytes sum selected source records and are not deduplicated across archives. The restored archive is not guaranteed to be an executable original run directory. December 31 supplement: original GPU2 archive added and all members independently verified by GitHub Actions; historical catalog attached to the original release remains immutable."
+  "method": "Source archives remain unchanged. Original file hashes preserved; machine-specific paths and operational metadata removed or excluded. Public group aliases replace original parent folders. Duplicate exact content within each package retained once and the case-coordinate index re-links duplicate data where identifiable. All archive entries were rescanned for machine-specific directory markers and credential-like values; no suspicious matches remained. Archive bytes are compressed. Source bytes sum selected source records and are not deduplicated across archives. The restored archive is not guaranteed to be an executable original run directory. December 31 supplement: original GPU2 archive added and all members independently verified by GitHub Actions; historical catalog attached to the original release remains immutable. Further supplement adds six original or reviewed H100/GCP run packs, 1,282 exact saved member records; 32 held records and 853 duplicate GCP original entries omitted. This does not imply cross-package uniqueness."
 }
