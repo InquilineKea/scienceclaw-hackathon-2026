@@ -1,0 +1,338 @@
+{
+  "schema": "talk-representations-v1",
+  "sourceNotes": "All rounded placement means are transcribed from archived slide 3 and corroborated by notebook. Event and onset values come from frozen published tables in linked original notebook; actual no new simulations. This selection does not imply cross-material validation.",
+  "sources": {
+    "placement": "notebook/2026/10/31/collagen-aging-topology-crosslink-placement/index.html",
+    "event": "notebook/2026/11/01/controlled-2d-3d-networks-matched-stiffness-fenicsx-table/index.html",
+    "onset": "notebook/2026/11/01/gcp-fiber-rigidity-sweep-scienceclaw-onset-comparison/index.html",
+    "gel": "research-run-evidence.html#validation",
+    "molecular": "research-run-evidence.html#molecular-mechanics-results",
+    "slides": "notebook/2026/11/01/multiscale-collagen-scienceclaw-hackathon-presentation/index.html"
+  },
+  "placement": [
+    {
+      "family": "Disordered",
+      "layout": "Clustered",
+      "K": 1.62,
+      "W": 0.9,
+      "stopStrain": 0.81,
+      "workRange": [
+        0.75,
+        1.04
+      ]
+    },
+    {
+      "family": "Disordered",
+      "layout": "Distributed",
+      "K": 3.05,
+      "W": 1.43,
+      "stopStrain": null
+    },
+    {
+      "family": "Modular",
+      "layout": "Clustered",
+      "K": 2.61,
+      "W": 2.32,
+      "stopStrain": 1.07
+    },
+    {
+      "family": "Modular",
+      "layout": "Distributed",
+      "K": 4.13,
+      "W": 1.72,
+      "stopStrain": null
+    }
+  ],
+  "event": [
+    {
+      "family": "Triangular 2D",
+      "mode": "tension",
+      "damage": "intact",
+      "mean": 0.00270548,
+      "lo": 0.00254406,
+      "hi": 0.00284747,
+      "caps": 0,
+      "seeds": 10
+    },
+    {
+      "family": "Triangular 2D",
+      "mode": "tension",
+      "damage": "clustered",
+      "mean": 0.00194123,
+      "lo": 0.00178072,
+      "hi": 0.00212773,
+      "caps": 0,
+      "seeds": 10
+    },
+    {
+      "family": "Triangular 2D",
+      "mode": "tension",
+      "damage": "distributed",
+      "mean": 0.00203285,
+      "lo": 0.0017552,
+      "hi": 0.00232923,
+      "caps": 0,
+      "seeds": 10
+    },
+    {
+      "family": "Triangular 2D",
+      "mode": "shear",
+      "damage": "intact",
+      "mean": 0.0023593,
+      "lo": 0.00222326,
+      "hi": 0.00249941,
+      "caps": 7,
+      "seeds": 10
+    },
+    {
+      "family": "Triangular 2D",
+      "mode": "shear",
+      "damage": "clustered",
+      "mean": 0.00204999,
+      "lo": 0.00193714,
+      "hi": 0.002161,
+      "caps": 10,
+      "seeds": 10
+    },
+    {
+      "family": "Triangular 2D",
+      "mode": "shear",
+      "damage": "distributed",
+      "mean": 0.00189532,
+      "lo": 0.00175933,
+      "hi": 0.00203188,
+      "caps": 9,
+      "seeds": 10
+    },
+    {
+      "family": "FCC 3D",
+      "mode": "tension",
+      "damage": "intact",
+      "mean": 0.01007491,
+      "lo": 0.00965061,
+      "hi": 0.01052935,
+      "caps": 0,
+      "seeds": 10
+    },
+    {
+      "family": "FCC 3D",
+      "mode": "tension",
+      "damage": "clustered",
+      "mean": 0.00823166,
+      "lo": 0.00788743,
+      "hi": 0.00863281,
+      "caps": 0,
+      "seeds": 10
+    },
+    {
+      "family": "FCC 3D",
+      "mode": "tension",
+      "damage": "distributed",
+      "mean": 0.0077627,
+      "lo": 0.00726602,
+      "hi": 0.00820151,
+      "caps": 0,
+      "seeds": 10
+    },
+    {
+      "family": "FCC 3D",
+      "mode": "shear",
+      "damage": "intact",
+      "mean": 0.00609203,
+      "lo": 0.00544035,
+      "hi": 0.00688103,
+      "caps": 2,
+      "seeds": 10
+    },
+    {
+      "family": "FCC 3D",
+      "mode": "shear",
+      "damage": "clustered",
+      "mean": 0.00578857,
+      "lo": 0.00543973,
+      "hi": 0.00615654,
+      "caps": 3,
+      "seeds": 10
+    },
+    {
+      "family": "FCC 3D",
+      "mode": "shear",
+      "damage": "distributed",
+      "mean": 0.00577795,
+      "lo": 0.00529694,
+      "hi": 0.00630696,
+      "caps": 5,
+      "seeds": 10
+    },
+    {
+      "family": "Disordered FCC 3D",
+      "mode": "tension",
+      "damage": "intact",
+      "mean": 0.0105765,
+      "lo": 0.01017165,
+      "hi": 0.01103482,
+      "caps": 0,
+      "seeds": 10
+    },
+    {
+      "family": "Disordered FCC 3D",
+      "mode": "tension",
+      "damage": "clustered",
+      "mean": 0.00883671,
+      "lo": 0.00811852,
+      "hi": 0.00954351,
+      "caps": 5,
+      "seeds": 10
+    },
+    {
+      "family": "Disordered FCC 3D",
+      "mode": "tension",
+      "damage": "distributed",
+      "mean": 0.00850479,
+      "lo": 0.00791268,
+      "hi": 0.00904111,
+      "caps": 3,
+      "seeds": 10
+    },
+    {
+      "family": "Disordered FCC 3D",
+      "mode": "shear",
+      "damage": "intact",
+      "mean": 0.00642161,
+      "lo": 0.0059943,
+      "hi": 0.00694128,
+      "caps": 2,
+      "seeds": 10
+    },
+    {
+      "family": "Disordered FCC 3D",
+      "mode": "shear",
+      "damage": "clustered",
+      "mean": 0.00610742,
+      "lo": 0.00571163,
+      "hi": 0.00654257,
+      "caps": 9,
+      "seeds": 10
+    },
+    {
+      "family": "Disordered FCC 3D",
+      "mode": "shear",
+      "damage": "distributed",
+      "mean": 0.00638153,
+      "lo": 0.00597943,
+      "hi": 0.00677375,
+      "caps": 9,
+      "seeds": 10
+    }
+  ],
+  "onset": [
+    {
+      "z": 3.2,
+      "k": 0.001,
+      "mod": 0.074989,
+      "non": 0.022387,
+      "f": 0.294
+    },
+    {
+      "z": 3.2,
+      "k": 0.01,
+      "mod": 0.23714,
+      "non": 0.037584,
+      "f": 0.181
+    },
+    {
+      "z": 3.5,
+      "k": 0.001,
+      "mod": 0.1,
+      "non": 0.018836,
+      "f": 0.158
+    },
+    {
+      "z": 3.5,
+      "k": 0.01,
+      "mod": 0.33497,
+      "non": 0.066834,
+      "f": 0.109
+    },
+    {
+      "z": 3.8,
+      "k": 0.001,
+      "mod": 0.33497,
+      "non": 0.022387,
+      "f": 0.073
+    },
+    {
+      "z": 3.8,
+      "k": 0.01,
+      "mod": 0.79433,
+      "non": 0.089125,
+      "f": null
+    }
+  ],
+  "field": [
+    {
+      "name": "Harmonic",
+      "mse": 1.128
+    },
+    {
+      "name": "Finite geometry",
+      "mse": 1.602
+    },
+    {
+      "name": "Compression softening",
+      "mse": 0.773
+    },
+    {
+      "name": "Sliding only",
+      "mse": 1.712
+    },
+    {
+      "name": "Combined (primary)",
+      "mse": 0.806
+    }
+  ],
+  "qc": [
+    {
+      "name": "Algebraic solves",
+      "pass": 4158,
+      "total": 4160
+    },
+    {
+      "name": "Mesh-qualified observables",
+      "pass": 1341,
+      "total": 1600
+    }
+  ],
+  "relaxation": {
+    "uniform": 67.15,
+    "clustered": 64.4,
+    "deltaPP": -2.76,
+    "pairs": 16,
+    "interval": [
+      -3.92,
+      -1.55
+    ]
+  },
+  "dryCoupling": [
+    [
+      -0.3342,
+      0.1909
+    ],
+    [
+      -0.2692,
+      0.17
+    ],
+    [
+      -0.2595,
+      0.4872
+    ],
+    [
+      -0.0504,
+      0.2101
+    ],
+    [
+      -0.1819,
+      0.3832
+    ]
+  ]
+}

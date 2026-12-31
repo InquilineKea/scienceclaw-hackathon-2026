@@ -6,6 +6,10 @@
 
 [Further mode, interaction and swarm analysis](https://inquilinekea.github.io/scienceclaw-hackathon-2026/evolving-mode-analysis.html).
 
+## Presentation-led research guide
+
+**[Transferable representations selected from the original talk](https://inquilinekea.github.io/scienceclaw-hackathon-2026/transferable-representations.html)**: paired response vectors and force paths, matched-stiffness 2D/3D comparisons, two-criterion rigidity regimes, local and global deformation operators, measured spatial residuals, and numerical qualification. This guide links the original public presentation and preserved numerical sources and foregrounds the useful information rather than the degenerate aligned limiting case.
+
 ## Shared research outline
 
 **[Architecture and mechanics of flexible networks — research report](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html)**: architecture → constitutive mechanics → independent measurement validation → biological transfer. The core engineering work is a family of dimensionless nonlinear damageable fibrous lattices, rotational-particle bundles, composite meshes, porous solid–fluid models and scaffold–inclusion contact systems. Most are not calibrated collagen networks. The central scientific gap is whether spectral/geometric descriptors predict mechanics across unseen flexible-network classes, loading conditions and constitutive laws. Molecular-to-network transfer is a later, stricter collagen validation stage.
