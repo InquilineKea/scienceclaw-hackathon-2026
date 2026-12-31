@@ -1,5 +1,7 @@
 # Collagen ScienceClaw · Oxidative Tensegrity
 
+**[From crosslinks to resilience: recovered run casebook](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html)** pairs the original research decisions with the saved Nebius particle trajectories, H100 matched-stiffness experiment, the completed 720-case collagen–elastin campaign and the 1,088-attempt 3D adapter study. It links to the recovered scientific datasets and distinguishes numerical checks from biological validation.
+
 **[Hackathon research program plot](https://inquilinekea.github.io/scienceclaw-hackathon-2026/program-plot.html)**: the original scientific chronology and dependency graph, with 31 turning points, 13 archived decision experiments and 20 historical research tracks. It preserves the failures and blocked transfers alongside the completed results.
 
 **[Collagen ScienceClaw research pathway](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-pathway.html)**: read in scientific dependency order, from chemistry and the updated hydroxyproline benchmark through fibril topology, network mechanics, experimental validation, and tissue/cell hypotheses. The full original notebook follows below.
