@@ -1,5 +1,15 @@
 # Architected Flexible Networks & Collagen Mechanics — ScienceClaw
 
+## Post-hackathon research update — December 31, 2026
+
+**[What actually transfers when the network changes?](https://inquilinekea.github.io/scienceclaw-hackathon-2026/nontrivial-transfer.html)** is the current writeup. [Project update for the ScienceClaw directory](https://inquilinekea.github.io/scienceclaw-hackathon-2026/submission-update.html) · [Which original compute runs contributed?](https://inquilinekea.github.io/scienceclaw-hackathon-2026/nontrivial-transfer.html#compute-provenance) · [Reproducible data and scripts](https://inquilinekea.github.io/scienceclaw-hackathon-2026/transfer-audit-results.zip).
+
+The research question was which material representations support spectral transfer, rotating modes of dominance and selective sparsity; collagen-inspired networks were a first controlled candidate substrate. The new retrospective identifies a conditional modular spectral fingerprint: all six corrugation comparisons improve against the stationary source, median Wasserstein error improvement **25.3%**. Aligned and rewired networks generally fail. Direction-adaptive rank-eight capture rises from 73.6% to 80.6% median; these are static Hessian modes, not verified time-varying actuation. Original H100 champions supply a separate equal-budget design-prior test under modified synthetic coupling laws. A new one-anchor measured tendon-shape test reduces normalized curve error by 52.3%; the hydrated molecular-to-network law remains unvalidated. These are **post-event findings**, not claims about what the November 1 judging materials contained.
+
+**[Interactive nonaffine mode explainer](https://inquilinekea.github.io/scienceclaw-hackathon-2026/nonaffine-mode-explainer.html):** derive why load overlap rather than soft-mode rank determines which modes are recruited, and inspect actual archived angle-dependent contributions.
+
+**Original project, November 1:** “How do crosslinks change how collagen tears?” (Alex K. Chen and Joshua Guo). [Original presentation and downloads](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/2026/11/01/multiscale-collagen-scienceclaw-hackathon-presentation/) · [Original operator motivation (October 29)](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/2026/10/29/computational-matter-zoo-modal-biodiversity/) · [Original honest audit](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/2026/11/01/hackathon-models-honest-audit-question-map/).
+
 ## HPC evidence and transfer learning
 
 [Campaign-by-campaign HPC Transfer Atlas](https://inquilinekea.github.io/scienceclaw-hackathon-2026/hpc-transfer-atlas.html): 51 source-grounded dossiers, actual calibration and transfer attempts, numerical reuse, negative results and proposed matched-budget transfer-learning tests. [Machine-readable campaign inventory](docs/hpc-campaigns/campaigns.json).
@@ -36,11 +46,11 @@
 
 **[Living Collagen Matter Notebook — full WordPress archive](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/)**: all 124 public posts, 13 pages, 191 original media files and public comments, preserved alongside the original research code.
 
-**Project website and full research write-ups: [Human–Avian–AI Symbiosis on WordPress](https://humanavianaisymbiosis.wordpress.com/)**
+**Current project website and future reports: [GitHub Pages](https://inquilinekea.github.io/scienceclaw-hackathon-2026/). [Human–Avian–AI Symbiosis on WordPress](https://humanavianaisymbiosis.wordpress.com/) remains the historical notebook.**
 
 [Collagen research hub](https://humanavianaisymbiosis.wordpress.com/scienceclaw-comparative-collagen-aging-research-hub/) · [All research visualizations, interactive explorers and figures](https://humanavianaisymbiosis.wordpress.com/2026/10/31/all-research-visualizations-interactive-explorers-animations-figures/)
 
-The WordPress site collects the project's research articles, results, scientific limitations and links to the public interactive applications. This repository holds the corresponding code, data and reproducibility records.
+The original WordPress research articles, results and figures are preserved unchanged in the GitHub notebook archive. The [pinned migration notice](https://humanavianaisymbiosis.wordpress.com/2026/12/31/scienceclaw-research-reports-have-moved-to-github/) directs future reports to this GitHub project. This repository holds current writeups, code, data and reproducibility records.
 
 ## High-resolution results and controls
 
