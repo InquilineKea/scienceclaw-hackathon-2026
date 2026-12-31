@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-31",
+  "archive_count": 3,
+  "records": 1895,
+  "bytes": 152880890,
+  "source_bytes": 603698830,
+  "archives": [
+    {
+      "asset": "core-network-supplement.zip",
+      "bytes": 37588612,
+      "sha256": "ba707e6b1f3e3985297e2545bded0cebaed82a0328daf510bd6c356e76cccba3",
+      "records": 1314,
+      "source_bytes": 70899929,
+      "member_manifest_sha256": "af0845facd91da4c4f7440e857bb5c34512cffd783a4cb855d639c066252b28b",
+      "manifest": "core-network-supplement/manifest.json",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/core-network-supplement.zip"
+    },
+    {
+      "asset": "december-model-supplement.zip",
+      "bytes": 85484087,
+      "sha256": "1f39a939ac9223025f80b09519a1936779dbaa4810326fdef53bce8287ba0942",
+      "records": 254,
+      "source_bytes": 123162557,
+      "member_manifest_sha256": "8c0eb48b545ffa8470830d473d8991d85b2b08c22e119e2126558b011a7e7d8c",
+      "manifest": "december-model-supplement/manifest.json",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/december-model-supplement.zip"
+    },
+    {
+      "asset": "gag-molecular-supplement.zip",
+      "bytes": 29808191,
+      "sha256": "f985145be147bc460f5e54a6e60e5430e34e9f1a20e9f4e7b93e482b3a7bf5bb",
+      "records": 327,
+      "source_bytes": 409636344,
+      "member_manifest_sha256": "d08a0a94961ef01c0312c34821cccf5eea763f57f340289cb8df6754a6b54254",
+      "manifest": "gag-molecular-supplement/manifest.json",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/gag-molecular-supplement.zip"
+    }
+  ],
+  "notes": "Deduplicated supplemental scientific files from 43 other local original archives (45 candidate bundles, two held for separate review). 22,194 member occurrences matched existing release/Git bytes; 553 duplicate-new occurrences omitted; 2,995 wrappers or held records and 28 marker-bearing files not published. Containers, images, and records are not independent experiments. Source originals remain unchanged."
+}

@@ -1,0 +1,469 @@
+{
+  "counts": {
+    "preserved": 1895,
+    "held-or-wrapper": 2995,
+    "already-public-exact": 22194,
+    "duplicate-new": 553,
+    "held-marker": 28
+  },
+  "campaigns": [
+    {
+      "alias": "campaign-00",
+      "archive": "collagen-elastin-reviewed-trial.zip",
+      "counts": {
+        "preserved": 13,
+        "held-or-wrapper": 4,
+        "already-public-exact": 8
+      },
+      "selected_bytes": 39332
+    },
+    {
+      "alias": "campaign-01",
+      "archive": "results.tar.gz",
+      "counts": {
+        "preserved": 253,
+        "duplicate-new": 48,
+        "held-marker": 4,
+        "held-or-wrapper": 5,
+        "already-public-exact": 3
+      },
+      "selected_bytes": 18583312
+    },
+    {
+      "alias": "campaign-02",
+      "archive": "results.tar.gz",
+      "counts": {
+        "already-public-exact": 9227,
+        "preserved": 8,
+        "held-marker": 6,
+        "held-or-wrapper": 8,
+        "duplicate-new": 2
+      },
+      "selected_bytes": 4461246
+    },
+    {
+      "alias": "campaign-03",
+      "archive": "collagen-protein-companion.zip",
+      "counts": {
+        "held-or-wrapper": 4,
+        "already-public-exact": 33,
+        "preserved": 1
+      },
+      "selected_bytes": 141
+    },
+    {
+      "alias": "campaign-04",
+      "archive": "collagen_elastin_pareto_nebius_ready_20261031.zip",
+      "counts": {
+        "preserved": 632,
+        "duplicate-new": 225,
+        "already-public-exact": 10,
+        "held-or-wrapper": 193
+      },
+      "selected_bytes": 20274443
+    },
+    {
+      "alias": "campaign-05",
+      "archive": "reviewed-source-bundle.tar.gz",
+      "reason": "mixed agent/software source or third-party rheology workbook; held for separate review"
+    },
+    {
+      "alias": "campaign-06",
+      "archive": "collagen-elastin-gcp-completed-study.zip",
+      "counts": {
+        "already-public-exact": 15,
+        "preserved": 3,
+        "held-or-wrapper": 8,
+        "held-marker": 2
+      },
+      "selected_bytes": 3942
+    },
+    {
+      "alias": "campaign-07",
+      "archive": "collagen-elastin-gcp-results.tar.gz",
+      "counts": {
+        "held-marker": 1,
+        "held-or-wrapper": 2262,
+        "already-public-exact": 9798,
+        "preserved": 2
+      },
+      "selected_bytes": 2564269
+    },
+    {
+      "alias": "campaign-08",
+      "archive": "scienceclaw-companion-starter.zip",
+      "counts": {
+        "already-public-exact": 17,
+        "held-or-wrapper": 4
+      },
+      "selected_bytes": 0
+    },
+    {
+      "alias": "campaign-09",
+      "archive": "saved-damage-models.zip",
+      "counts": {
+        "preserved": 9,
+        "held-or-wrapper": 3
+      },
+      "selected_bytes": 24221
+    },
+    {
+      "alias": "campaign-10",
+      "archive": "rheology.xlsx",
+      "reason": "mixed agent/software source or third-party rheology workbook; held for separate review"
+    },
+    {
+      "alias": "campaign-11",
+      "archive": "collagen-candidate-publication-20261031.zip",
+      "counts": {
+        "held-marker": 2,
+        "already-public-exact": 222,
+        "preserved": 17,
+        "held-or-wrapper": 32,
+        "duplicate-new": 1
+      },
+      "selected_bytes": 90186
+    },
+    {
+      "alias": "campaign-12",
+      "archive": "collagen-controlled-topology-publication-20261031.zip",
+      "counts": {
+        "already-public-exact": 104,
+        "preserved": 18,
+        "held-or-wrapper": 2,
+        "duplicate-new": 19
+      },
+      "selected_bytes": 119216
+    },
+    {
+      "alias": "campaign-13",
+      "archive": "RESULTS.zip",
+      "counts": {
+        "already-public-exact": 258,
+        "preserved": 7
+      },
+      "selected_bytes": 2211057
+    },
+    {
+      "alias": "campaign-14",
+      "archive": "collagen-glucosepane-dityrosine-20261031.zip",
+      "counts": {
+        "already-public-exact": 223,
+        "preserved": 4,
+        "duplicate-new": 20,
+        "held-or-wrapper": 35,
+        "held-marker": 3
+      },
+      "selected_bytes": 44032
+    },
+    {
+      "alias": "campaign-15",
+      "archive": "collagen-graph-audit-controls-publication-20261031.zip",
+      "counts": {
+        "already-public-exact": 80,
+        "preserved": 12,
+        "held-or-wrapper": 3,
+        "duplicate-new": 11
+      },
+      "selected_bytes": 39732
+    },
+    {
+      "alias": "campaign-16",
+      "archive": "collagen-md-followup-20261031.zip",
+      "counts": {
+        "preserved": 13,
+        "already-public-exact": 106,
+        "held-or-wrapper": 8,
+        "held-marker": 1,
+        "duplicate-new": 3
+      },
+      "selected_bytes": 45241
+    },
+    {
+      "alias": "campaign-17",
+      "archive": "RESULTS.zip",
+      "counts": {
+        "already-public-exact": 25,
+        "preserved": 8,
+        "duplicate-new": 1
+      },
+      "selected_bytes": 1935025
+    },
+    {
+      "alias": "campaign-18",
+      "archive": "GLOBAL_RANK.zip",
+      "counts": {
+        "already-public-exact": 259,
+        "preserved": 4
+      },
+      "selected_bytes": 292699
+    },
+    {
+      "alias": "campaign-19",
+      "archive": "RESULTS.zip",
+      "counts": {
+        "already-public-exact": 317,
+        "preserved": 11,
+        "duplicate-new": 1
+      },
+      "selected_bytes": 2463743
+    },
+    {
+      "alias": "campaign-20",
+      "archive": "collagen-publication-20261031.zip",
+      "counts": {
+        "preserved": 45,
+        "held-or-wrapper": 10,
+        "already-public-exact": 127,
+        "duplicate-new": 23,
+        "held-marker": 1
+      },
+      "selected_bytes": 405841
+    },
+    {
+      "alias": "campaign-21",
+      "archive": "RESULTS.zip",
+      "counts": {
+        "preserved": 211,
+        "already-public-exact": 3,
+        "duplicate-new": 6
+      },
+      "selected_bytes": 14234230
+    },
+    {
+      "alias": "campaign-22",
+      "archive": "payload.tar.gz",
+      "counts": {
+        "already-public-exact": 4,
+        "held-or-wrapper": 1,
+        "preserved": 8
+      },
+      "selected_bytes": 6043519
+    },
+    {
+      "alias": "campaign-23",
+      "archive": "build-payload-002.tar.gz",
+      "counts": {
+        "preserved": 6,
+        "duplicate-new": 3
+      },
+      "selected_bytes": 10751027
+    },
+    {
+      "alias": "campaign-24",
+      "archive": "build-payload.tar.gz",
+      "counts": {
+        "preserved": 1,
+        "duplicate-new": 8
+      },
+      "selected_bytes": 15651
+    },
+    {
+      "alias": "campaign-25",
+      "archive": "equilibrate-001-payload.tar.gz",
+      "counts": {
+        "preserved": 10,
+        "duplicate-new": 6
+      },
+      "selected_bytes": 40953
+    },
+    {
+      "alias": "campaign-26",
+      "archive": "native_validation-001-payload.tar.gz",
+      "counts": {
+        "duplicate-new": 14,
+        "preserved": 3
+      },
+      "selected_bytes": 4624
+    },
+    {
+      "alias": "campaign-27",
+      "archive": "native_validation-002-payload.tar.gz",
+      "counts": {
+        "duplicate-new": 16,
+        "preserved": 1
+      },
+      "selected_bytes": 9023
+    },
+    {
+      "alias": "campaign-28",
+      "archive": "native_validation-003-payload.tar.gz",
+      "counts": {
+        "preserved": 2,
+        "duplicate-new": 15
+      },
+      "selected_bytes": 26210
+    },
+    {
+      "alias": "campaign-29",
+      "archive": "collagen-gag-pipeline.zip",
+      "counts": {
+        "held-or-wrapper": 81,
+        "preserved": 296,
+        "duplicate-new": 30,
+        "already-public-exact": 76,
+        "held-marker": 6
+      },
+      "selected_bytes": 392745337
+    },
+    {
+      "alias": "campaign-30",
+      "archive": "collagen-demo.zip",
+      "counts": {
+        "held-or-wrapper": 12,
+        "already-public-exact": 2,
+        "preserved": 5
+      },
+      "selected_bytes": 110952
+    },
+    {
+      "alias": "campaign-31",
+      "archive": "research-pipeline.zip",
+      "counts": {
+        "preserved": 83,
+        "held-or-wrapper": 61,
+        "already-public-exact": 6,
+        "duplicate-new": 4
+      },
+      "selected_bytes": 3892727
+    },
+    {
+      "alias": "campaign-32",
+      "archive": "site-deployment.tar.gz",
+      "counts": {
+        "held-or-wrapper": 27,
+        "preserved": 2,
+        "already-public-exact": 2,
+        "duplicate-new": 2
+      },
+      "selected_bytes": 269
+    },
+    {
+      "alias": "campaign-33",
+      "archive": "collagen-bridge-lab-20261213.zip",
+      "counts": {
+        "held-or-wrapper": 41,
+        "preserved": 46,
+        "already-public-exact": 218
+      },
+      "selected_bytes": 57913492
+    },
+    {
+      "alias": "campaign-34",
+      "archive": "collagen-lab-20261213.zip",
+      "counts": {
+        "held-or-wrapper": 22,
+        "preserved": 8,
+        "duplicate-new": 14,
+        "already-public-exact": 218
+      },
+      "selected_bytes": 146042
+    },
+    {
+      "alias": "campaign-35",
+      "archive": "collagen-results-20261213.zip",
+      "counts": {
+        "preserved": 31,
+        "held-or-wrapper": 45,
+        "duplicate-new": 42
+      },
+      "selected_bytes": 13672389
+    },
+    {
+      "alias": "campaign-36",
+      "archive": "collagen-spring-lab-20261213.zip",
+      "counts": {
+        "held-or-wrapper": 31,
+        "preserved": 11,
+        "duplicate-new": 21,
+        "already-public-exact": 218
+      },
+      "selected_bytes": 415182
+    },
+    {
+      "alias": "campaign-37",
+      "archive": "collagen-studio-20261212.zip",
+      "counts": {
+        "held-or-wrapper": 17,
+        "duplicate-new": 11,
+        "preserved": 7,
+        "already-public-exact": 218
+      },
+      "selected_bytes": 103336
+    },
+    {
+      "alias": "campaign-38",
+      "archive": "collagen-studio-counterexamples.zip",
+      "counts": {
+        "held-or-wrapper": 18,
+        "duplicate-new": 6,
+        "preserved": 25,
+        "already-public-exact": 41
+      },
+      "selected_bytes": 31734908
+    },
+    {
+      "alias": "campaign-39",
+      "archive": "scienceclaw-brev-molecular-pilot.zip",
+      "counts": {
+        "held-or-wrapper": 7,
+        "already-public-exact": 139,
+        "held-marker": 1,
+        "preserved": 9
+      },
+      "selected_bytes": 24023
+    },
+    {
+      "alias": "campaign-40",
+      "archive": "strain-atlas-20261212.zip",
+      "counts": {
+        "preserved": 27,
+        "held-or-wrapper": 13,
+        "already-public-exact": 52,
+        "held-marker": 1,
+        "duplicate-new": 1
+      },
+      "selected_bytes": 15149237
+    },
+    {
+      "alias": "campaign-41",
+      "archive": "collagen-matched-stiffness-reproducibility.zip",
+      "counts": {
+        "already-public-exact": 116,
+        "preserved": 7,
+        "held-or-wrapper": 13
+      },
+      "selected_bytes": 264204
+    },
+    {
+      "alias": "campaign-42",
+      "archive": "organoid-damage-beam-followup.zip",
+      "counts": {
+        "already-public-exact": 16,
+        "held-or-wrapper": 11,
+        "preserved": 14
+      },
+      "selected_bytes": 1024390
+    },
+    {
+      "alias": "campaign-43",
+      "archive": "organoid-damage-pilot.zip",
+      "counts": {
+        "already-public-exact": 10,
+        "preserved": 9,
+        "held-or-wrapper": 3
+      },
+      "selected_bytes": 1068984
+    },
+    {
+      "alias": "campaign-44",
+      "archive": "organoid-finite-attachment-followup.zip",
+      "counts": {
+        "already-public-exact": 23,
+        "held-or-wrapper": 11,
+        "preserved": 13
+      },
+      "selected_bytes": 710443
+    }
+  ]
+}

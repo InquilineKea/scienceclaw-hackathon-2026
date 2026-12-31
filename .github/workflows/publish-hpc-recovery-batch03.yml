@@ -1,0 +1,33 @@
+name: Publish recovered HPC batch 03
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'recovered-data/hpc-batch-20261231-03/catalog.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble and verify scientific members
+        run: python3 recovered-data/hpc-batch-20261231-03/restore.py "$RUNNER_TEMP/hpc-recovered"
+      - name: Publish immutable data assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os,json,subprocess,pathlib
+          tag='scienceclaw-recovered-run-data-20261231'; repo=os.environ['GITHUB_REPOSITORY']
+          a=json.loads(pathlib.Path('recovered-data/hpc-batch-20261231-03/catalog.json').read_text())['archives']
+          existing=json.loads(subprocess.check_output(['gh','release','view',tag,'--repo',repo,'--json','assets']))['assets']
+          for x in a:
+           match=next((z for z in existing if z['name']==x['asset']),None)
+           if match:
+            assert match['size']==x['bytes'] and match['digest']=='sha256:'+x['sha256'],x['asset']
+           else:
+            subprocess.check_call(['gh','release','upload',tag,str(pathlib.Path(os.environ['RUNNER_TEMP'])/'hpc-recovered'/x['asset']),'--repo',repo])
+          PY
