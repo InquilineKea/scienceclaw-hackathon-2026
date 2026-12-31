@@ -1,5 +1,9 @@
 # Architected Flexible Networks & Collagen Mechanics — ScienceClaw
 
+## Initialization artifact audit and CPU-first restart
+
+[Open the project-wide audit and next experiment contract](https://inquilinekea.github.io/scienceclaw-hackathon-2026/initialization-artifact-audit.html). All 139 original non-notebook research pages have explicit initialization caveats or interpretation updates. The post-hackathon CPU reruns include 64 exact archived 3D graphs (254/256 supported initializations accepted) and a separate 252-case static support/law study. These expose boundary-support dependence and rank failures without buying new accelerator time. Full source hashes, exact graph inputs, support masks, executable preflight and proposed held-out controls are linked in the restart manifest.
+
 ## Post-hackathon research update — December 31, 2026
 
 **[What actually transfers when the network changes?](https://inquilinekea.github.io/scienceclaw-hackathon-2026/nontrivial-transfer.html)** is the current writeup. [Project update for the ScienceClaw directory](https://inquilinekea.github.io/scienceclaw-hackathon-2026/submission-update.html) · [Which original compute runs contributed?](https://inquilinekea.github.io/scienceclaw-hackathon-2026/nontrivial-transfer.html#compute-provenance) · [Reproducible data and scripts](https://inquilinekea.github.io/scienceclaw-hackathon-2026/transfer-audit-results.zip).
