@@ -1,5 +1,9 @@
 # Architected Flexible Networks & Collagen Mechanics — ScienceClaw
 
+## Geometry of contrasts: relative rotation and trajectory history
+
+[Read the prospective contrast-design report and prototype](https://inquilinekea.github.io/scienceclaw-hackathon-2026/geometry-contrast-design.html). It separates coordinate gauge rotation from physical rotation, matched geometry/topology/constitutive contrasts, forward/reverse history, sham controls, pulse conditioning and midpoint reconfiguration. An original illustrative two-channel viscoelastic prototype tracks input work, reconfiguration work, stored energy and dissipation separately; 576 energy-ledger checks pass. The full dynamic network experiment remains proposed.
+
 ## Initialization artifact audit and CPU-first restart
 
 [Open the project-wide audit and next experiment contract](https://inquilinekea.github.io/scienceclaw-hackathon-2026/initialization-artifact-audit.html). All 139 original non-notebook research pages have explicit initialization caveats or interpretation updates. The post-hackathon CPU reruns include 64 exact archived 3D graphs (254/256 supported initializations accepted) and a separate 252-case static support/law study. These expose boundary-support dependence and rank failures without buying new accelerator time. Full source hashes, exact graph inputs, support masks, executable preflight and proposed held-out controls are linked in the restart manifest.

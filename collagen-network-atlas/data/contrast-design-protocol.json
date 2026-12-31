@@ -1,0 +1,45 @@
+{
+  "title": "ScienceClaw geometry of contrasts, rotations, history and interventions",
+  "status": "prospective experiment; interactive reduced model is executed, full network history experiment is not run",
+  "source": {
+    "exact64GraphArchive": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/13-protein-network-3d.zip",
+    "sha256": "fd0ee2be845f8ebc4081fcf90991973693c2a6b82feea0f6c1572a9be701dab6",
+    "static3dPreflight": "cpu-3d-preflight-results.json",
+    "restartContract": "initialization-restart-manifest.json"
+  },
+  "contrastAxes": {
+    "geometry": ["fixed source/control", "density patch", "corrugation or module tilt", "matched edge length budget"],
+    "topology": ["original", "degree-preserving spatial rewire", "cross-module bridge relocation", "loop-rich versus bottleneck"],
+    "rotation": {
+      "phase": ["coordinate covariance co-rotate all", "load-only", "material-only fixed node support", "material-only external fixture reselected", "local module relative rotation"],
+      "angleDegrees": [0,15,30,45,60,90],
+      "axis": ["x","y","z","uniformly sampled axis; record seed"],
+      "relativeTransform": "R_target R_source^T; record full matrices and unit quaternions; geodesic angle and explicit symmetry; rotate supports/ports by declaration only",
+      "referenceComparison": "hold node/edge IDs for direct covariance; use declared common port basis or transport for unmatched topologies"
+    },
+    "restState": ["new rest lengths stress-free", "keep original rest lengths and account prestrain energy"],
+    "law": ["memoryless conservative control", "viscoelastic calibrated", "reversible occupancy", "calibrated damage if qualified"],
+    "support": ["same fixed IDs", "shell15", "shell30", "xfaces15", "zfaces15", "periodic separate cohort"],
+    "time": ["fast T/tau 0.1", "intermediate T/tau 1", "slow T/tau 10", "repeated cycles plus recovery holds"],
+    "history": ["time-matched sham", "pre-pulse then wait", "midpoint matched hold with unload-reload excursion", "reverse load path", "AB versus BA at matched endpoints"],
+    "intervention": ["none", "sham pause", "midpoint rotate", "equal-count randomized connector change", "targeted connector change", "unloaded intervention versus loaded intervention"]
+  },
+  "factorialCore": {
+    "pulse": [false,true],
+    "midpointRotation": [false,true],
+    "holdTiming": ["pre","mid"],
+    "control": "same checkpoint, same clock, same peak input; for mid pulse a two-time-unit hold, sham remains at peak while pulse temporarily unloads and reloads; energy and work must be reported, not assumed matched",
+    "initialCheckpointRequired": true
+  },
+  "metrics": ["full supported rank", "relative solver residual", "coordinate covariance residual", "edge/material budget", "signed port response", "relative spectral shape and rank", "common-port subspace principal angles", "task fidelity", "input and reconfiguration work", "stored-energy change", "nonnegative modeled dissipation", "energy ledger residual", "endpoint residual strain/stress", "recovery-time curve", "AB-BA endpoint and subsequent-response difference", "negative transfer against constant/affine/analytic and equal-budget cold baselines"],
+  "gates": {
+    "static": {"relativeMinEigenvalue":1e-9,"relativeResidual":1e-8,"energyIdentityTolerance":1e-8},
+    "dynamic": "demonstrate dt refinement, energy closure, no negative passive dissipation beyond numerical tolerance, gauge covariance under co-rotation; log all failed initializations",
+    "hysteresis": "loop area only equals passive dissipation after closing all state variables and excluding control work; freeze a real memory law with calibration before inference",
+    "transfer": "source-only vs matched-budget target-only; fresh held geometry/support/law; identical task definition; no prospective target leakage"
+  },
+  "developmentFreshSeeds": [113,131,151,173],
+  "sealedTestSeeds": [191,211,233,257],
+  "userGoal": "Preserve distinctions that permit insightful human comparisons and transfer of spectral/geometric patterns rather than optimizing trivial aligned response.",
+  "compute": {"newH100":0,"newA100":0,"policy":"CPU-first; no paid compute without explicit approval"}
+}
