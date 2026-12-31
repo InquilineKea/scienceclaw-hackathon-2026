@@ -1,0 +1,551 @@
+{
+  "schema": "geometry-initialization-preflight-v1",
+  "sourceCommit": "a4c357085e5f140a02b20ecfcbfff82de712e2a2",
+  "twoDimensional": {
+    "restart": "data/initialization-restart-2d.json",
+    "source": "model.js",
+    "sourceSHA256": "f0a5034f44aa7065c779f6e20209cd95ee13c7a3ffe6f3e40ae08172a7a489c1",
+    "referenceArchive": "data/directional.json",
+    "exactFrozenGraphCount": 35,
+    "degreeAudit": {
+      "groups": [
+        {
+          "f": "aligned",
+          "medCore": 5.4375,
+          "medPer": 3.85,
+          "coreAbove": 5
+        },
+        {
+          "f": "isotropic",
+          "medCore": 5.625,
+          "medPer": 3.7,
+          "coreAbove": 5
+        },
+        {
+          "f": "hierarchical",
+          "medCore": 6.1875,
+          "medPer": 3.25,
+          "coreAbove": 5
+        },
+        {
+          "f": "modular",
+          "medCore": 5.3125,
+          "medPer": 3.95,
+          "coreAbove": 5
+        },
+        {
+          "f": "loops",
+          "medCore": 6.1875,
+          "medPer": 3.25,
+          "coreAbove": 5
+        },
+        {
+          "f": "bottleneck",
+          "medCore": 5.5,
+          "medPer": 3.8,
+          "coreAbove": 5
+        },
+        {
+          "f": "heterogeneous",
+          "medCore": 6.75,
+          "medPer": 2.8,
+          "coreAbove": 5
+        }
+      ],
+      "graphs": [
+        {
+          "f": "aligned",
+          "seed": 17,
+          "core": 5.25,
+          "per": 4,
+          "coreMin": 3,
+          "perMin": 3,
+          "nEdges": 82
+        },
+        {
+          "f": "aligned",
+          "seed": 29,
+          "core": 5.4375,
+          "per": 3.85,
+          "coreMin": 3,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "aligned",
+          "seed": 43,
+          "core": 5.125,
+          "per": 4.1,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "aligned",
+          "seed": 71,
+          "core": 5.625,
+          "per": 3.7,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "aligned",
+          "seed": 101,
+          "core": 5.5,
+          "per": 3.8,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "isotropic",
+          "seed": 17,
+          "core": 5.875,
+          "per": 3.5,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "isotropic",
+          "seed": 29,
+          "core": 5.6875,
+          "per": 3.65,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "isotropic",
+          "seed": 43,
+          "core": 5.5,
+          "per": 3.8,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "isotropic",
+          "seed": 71,
+          "core": 5.625,
+          "per": 3.7,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "isotropic",
+          "seed": 101,
+          "core": 5.625,
+          "per": 3.7,
+          "coreMin": 3,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "hierarchical",
+          "seed": 17,
+          "core": 6.6875,
+          "per": 2.85,
+          "coreMin": 2,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "hierarchical",
+          "seed": 29,
+          "core": 6.0625,
+          "per": 3.35,
+          "coreMin": 1,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "hierarchical",
+          "seed": 43,
+          "core": 6.1875,
+          "per": 3.25,
+          "coreMin": 3,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "hierarchical",
+          "seed": 71,
+          "core": 5.875,
+          "per": 3.5,
+          "coreMin": 1,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "hierarchical",
+          "seed": 101,
+          "core": 6.6875,
+          "per": 2.85,
+          "coreMin": 3,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "modular",
+          "seed": 17,
+          "core": 5.3125,
+          "per": 3.95,
+          "coreMin": 3,
+          "perMin": 3,
+          "nEdges": 82
+        },
+        {
+          "f": "modular",
+          "seed": 29,
+          "core": 5.375,
+          "per": 3.9,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "modular",
+          "seed": 43,
+          "core": 5.25,
+          "per": 4,
+          "coreMin": 3,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "modular",
+          "seed": 71,
+          "core": 5.375,
+          "per": 3.9,
+          "coreMin": 3,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "modular",
+          "seed": 101,
+          "core": 5.3125,
+          "per": 3.95,
+          "coreMin": 3,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "loops",
+          "seed": 17,
+          "core": 6.125,
+          "per": 3.3,
+          "coreMin": 5,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "loops",
+          "seed": 29,
+          "core": 6.1875,
+          "per": 3.25,
+          "coreMin": 5,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "loops",
+          "seed": 43,
+          "core": 6.0625,
+          "per": 3.35,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "loops",
+          "seed": 71,
+          "core": 6.375,
+          "per": 3.1,
+          "coreMin": 4,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "loops",
+          "seed": 101,
+          "core": 6.75,
+          "per": 2.8,
+          "coreMin": 5,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "bottleneck",
+          "seed": 17,
+          "core": 5.5625,
+          "per": 3.75,
+          "coreMin": 4,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "bottleneck",
+          "seed": 29,
+          "core": 5.5,
+          "per": 3.8,
+          "coreMin": 3,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "bottleneck",
+          "seed": 43,
+          "core": 5.4375,
+          "per": 3.85,
+          "coreMin": 3,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "bottleneck",
+          "seed": 71,
+          "core": 5.625,
+          "per": 3.7,
+          "coreMin": 3,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "bottleneck",
+          "seed": 101,
+          "core": 5.4375,
+          "per": 3.85,
+          "coreMin": 3,
+          "perMin": 2,
+          "nEdges": 82
+        },
+        {
+          "f": "heterogeneous",
+          "seed": 17,
+          "core": 6.75,
+          "per": 2.8,
+          "coreMin": 2,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "heterogeneous",
+          "seed": 29,
+          "core": 6.5625,
+          "per": 2.95,
+          "coreMin": 2,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "heterogeneous",
+          "seed": 43,
+          "core": 6.6875,
+          "per": 2.85,
+          "coreMin": 2,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "heterogeneous",
+          "seed": 71,
+          "core": 6.75,
+          "per": 2.8,
+          "coreMin": 2,
+          "perMin": 1,
+          "nEdges": 82
+        },
+        {
+          "f": "heterogeneous",
+          "seed": 101,
+          "core": 7.1875,
+          "per": 2.45,
+          "coreMin": 2,
+          "perMin": 1,
+          "nEdges": 82
+        }
+      ]
+    },
+    "scope": "Indices define 20 perimeter and 16 interior nodes of the 6×6 grid, count all incident edges at each node. Graphs are paired synthetic reference seeds."
+  },
+  "springScreen": {
+    "caseData": "data/tunable-architecture-screen.json",
+    "solver": "tunable-architecture-screen.cjs",
+    "degreeAudit": [
+      {
+        "seed": 17,
+        "edge": 104,
+        "per": 5.375,
+        "core": 10,
+        "perMin": 3,
+        "perMax": 7,
+        "coreMin": 10,
+        "coreMax": 10,
+        "sat": 4,
+        "groups": {
+          "per": 16,
+          "core": 9,
+          "sat": 8
+        }
+      },
+      {
+        "seed": 29,
+        "edge": 104,
+        "per": 5.375,
+        "core": 10,
+        "perMin": 3,
+        "perMax": 7,
+        "coreMin": 10,
+        "coreMax": 10,
+        "sat": 4,
+        "groups": {
+          "per": 16,
+          "core": 9,
+          "sat": 8
+        }
+      },
+      {
+        "seed": 41,
+        "edge": 104,
+        "per": 5.375,
+        "core": 10,
+        "perMin": 3,
+        "perMax": 7,
+        "coreMin": 10,
+        "coreMax": 10,
+        "sat": 4,
+        "groups": {
+          "per": 16,
+          "core": 9,
+          "sat": 8
+        }
+      }
+    ]
+  },
+  "beamScreen": {
+    "caseData": [
+      "data/beam-uniform.json",
+      "data/beam-seam.json",
+      "data/beam-alternating.json",
+      "data/beam-satellite.json",
+      "data/beam-hybrid.json"
+    ],
+    "solver": "beam-lattice-solver.cjs",
+    "degreeAudit": [
+      {
+        "seed": 17,
+        "edge": 58,
+        "per": 5.333333333333333,
+        "core": 9,
+        "perMin": 4,
+        "perMax": 6,
+        "coreMin": 9,
+        "coreMax": 9,
+        "sat": 4,
+        "groups": {
+          "per": 12,
+          "core": 4,
+          "sat": 4
+        }
+      },
+      {
+        "seed": 29,
+        "edge": 58,
+        "per": 5.333333333333333,
+        "core": 9,
+        "perMin": 4,
+        "perMax": 6,
+        "coreMin": 9,
+        "coreMax": 9,
+        "sat": 4,
+        "groups": {
+          "per": 12,
+          "core": 4,
+          "sat": 4
+        }
+      },
+      {
+        "seed": 41,
+        "edge": 58,
+        "per": 5.333333333333333,
+        "core": 9,
+        "perMin": 4,
+        "perMax": 6,
+        "coreMin": 9,
+        "coreMax": 9,
+        "sat": 4,
+        "groups": {
+          "per": 12,
+          "core": 4,
+          "sat": 4
+        }
+      }
+    ]
+  },
+  "threeDimensional": {
+    "archive": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/13-protein-network-3d.zip",
+    "sha256": "fd0ee2be845f8ebc4081fcf90991973693c2a6b82feea0f6c1572a9be701dab6",
+    "audit": "data/geometry-fabric-audit.json",
+    "select": {
+      "aligned": false
+    },
+    "sourceGraphCount": 64,
+    "unalignedCount": 32,
+    "extractor": "geometry-restart-extract-3d.py"
+  },
+  "h100Density": {
+    "audit": "data/cluster-density-audit.json",
+    "sourceReconstructor": "cluster-density-reconstruction.py",
+    "L": [
+      24,
+      48
+    ],
+    "seedPhase": "same MT19937-64 stream: 71231+seed then 3*L² uniform candidate priorities then phase",
+    "directionVectors": [
+      [
+        1,
+        0
+      ],
+      [
+        0.5,
+        0.8660254037844386
+      ],
+      [
+        -0.5,
+        0.8660254037844386
+      ]
+    ],
+    "edgeCount": "floor(1.8*L²)",
+    "periodic": true
+  },
+  "nextTest": {
+    "status": "proposed; no response rerun claimed",
+    "seeds": {
+      "development": [
+        17,
+        29,
+        43
+      ],
+      "held2d": [
+        71,
+        101
+      ],
+      "held3d": [
+        79,
+        97
+      ]
+    },
+    "geometryAcceptance": [
+      "Freeze coordinates and edge identities/hashes before observing responses.",
+      "Report node counts, graph components, degree percentiles, core/perimeter degree gap, interfacial candidate degree, cut profile normalized by incident total degree, degree-corrected local fabric, F2 and F4, rest lengths and material ΣAL.",
+      "Mechanics must pass rank and residual gates under declared support; do not repair disconnected nodes with hidden regularizers.",
+      "For matched contrasts require equal nodes, edges, geometry if pure rewire, thickness or volume budget and threshold assignments on surviving edge identities; log failed matches, do not choose by outcomes.",
+      "Compare mirrored/orientation rotated load and support protocols, not geometry with fixed lab orientation; predeclare ports and boundary conditions.",
+      "Keep fixed deformation work separate from resolved-stop/censored outcome. Use only training families/seeds to select representations."
+    ]
+  }
+}
