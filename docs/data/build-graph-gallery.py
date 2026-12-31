@@ -1,7 +1,7 @@
 import json,numpy as np,scipy.stats as stats,math,pathlib,collections
 from PIL import Image,ImageDraw,ImageFont
 ROOT=pathlib.Path(__file__).parent
-j=json.load(open(ROOT/'graph-spectrum-3d-full.json'));pre=json.load(open(ROOT.parent/'cpu-3d-preflight-results.json'))
+j=json.load(open(ROOT/'graph-spectrum-3d-full.json'));pre=json.load(open((ROOT/'cpu-3d-preflight-results.json') if (ROOT/'cpu-3d-preflight-results.json').exists() else ROOT.parent/'cpu-3d-preflight-results.json'))
 pred={r['id']:next(v for v in r['variants'] if v['variant']=='shell30') for r in pre['graphs']}
 rows=j['rows'];summary=[]
 for r in rows:
