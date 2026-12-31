@@ -1,0 +1,11 @@
+# Controlled geometry, topology and modes, December 31 2026
+
+Research motivation: isolate the information in embedded geometry, graph connectivity, support-aware modes and material law. This was explicitly requested after the earlier 84-run degree-matched study. The four independent AI subagent assignments were: orientation-moment-matched rewiring, geometry-only perturbations, mechanical law and rupture assignment, and grouped prediction validation. A separate crossed factorial was run by the integrating agent. No paid compute or hardware provisioning.
+
+- Joint factorial: 72/72 valid, 24 configurations, 7,325 response states, 14 caps. Three graph seeds, two topology variants with orientation confounding, two fixed-perimeter geometries, two bending coefficients, three directions. 160 ramp increments to .64. Mode contributions and exact curves preserved.
+- Topology: 27 search requests, 81 restarts, 5 unique accepted modular contrasts. 32/32 nonlinear paths (eight no-rupture), 4,074 states. Rejected isotropic searches retained. Search metrics fixed before mechanics; no independent pure-graph claim.
+- Geometry: 54/54 paths, 5,694 states, three caps. Fixed graph/threshold/hinge identities, modified rest geometry at unchanged supports. 240 ramp steps to .85.
+- Law: 108/108 paths, 7,108 states, 24 caps, six further post-hoc 240-step refinement paths with 781 states, no caps. The base run protocol uses 120 steps to .85. Threshold permutation assignment and no-damage controls recorded; endpoint sensitivity is retained.
+- Historical prediction: 95 model evaluations, 23,130 out-of-fold predictions. New cross-arm validation: 141 paired contrasts, 54 evaluations, 7,614 predictions. Only three coordinate seeds; joint family/seed historical holdouts and source/condition/seed new-data holdouts distinct. Held-source tests fail. Do not count paired rows as independent samples.
+
+All 272 nonlinear paths valid; aggregate 24,982 recorded states, 49 caps. All source and data available in docs and source mirror. No private computer paths. Crossed factorial and paired analysis re-executable using existing frozen model.js/directional.js. Public report integrates the data according to causal question rather than chronology.

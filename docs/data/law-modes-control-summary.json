@@ -1,0 +1,5561 @@
+{
+  "schema": "frozen-geometry-law-modes-control-v1",
+  "date": "2026-12-31",
+  "source": {
+    "model": "model.js",
+    "modelBlob": "3f87ddd628eb9d04d93dc7007492950d15420fd9",
+    "directional": "directional.js",
+    "directionalBlob": "820df05e3bc7c8435113daca00d8e033135efaa7"
+  },
+  "design": {
+    "families": [
+      "aligned",
+      "modular"
+    ],
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "angles": [
+      0,
+      45,
+      90
+    ],
+    "conditions": [
+      "baseline",
+      "bend_low",
+      "recruit_late",
+      "bend_low_recruit_late",
+      "threshold_permute",
+      "no_damage"
+    ],
+    "options": {
+      "steps": 120,
+      "cap": 0.85,
+      "probe": 0.002,
+      "tol": 2e-9,
+      "maxIter": 4800,
+      "frames": false
+    },
+    "protocol": "Each arm shares frozen X, edge endpoints/order/L/A/sac and hinge tuples/angles; changing bend scales K, changing recruitment modifies crimp; same seeded threshold multiset shuffled across slots in permutation; no_damage sets threshold 1e6. Identical .08 toe and compression slope; directional protocol fixed perimeter and relaxed 32 interior coordinates. Factorial contrasts 20 vs 5 bend, .04 vs .08 recruitment. 120 ramp increments rather than archived 240; no claim of converged event discretization. Same protocol for all arms. No spatial frames saved; cannot establish collapse penalty inactivity in unrecorded equilibria. Modal projection uses analytic rest Hessian, eigenvectors of unconstrained free block, load overlaps; rest Hessian is not evolving finite-strain tangent. q=.085/.17/.255 summaries only if saved converged state reached; common strain work separate from work-to-stop with both operational endpoints resolved."
+  },
+  "summary": {
+    "attempts": 108,
+    "valid": 108,
+    "curveRows": 7108,
+    "counts": {
+      "baseline": {
+        "attempts": 18,
+        "valid": 18,
+        "censored": 1,
+        "damageStops": 8,
+        "reactionStops": 9,
+        "nonconverged": 0
+      },
+      "bend_low": {
+        "attempts": 18,
+        "valid": 18,
+        "censored": 1,
+        "damageStops": 8,
+        "reactionStops": 9,
+        "nonconverged": 0
+      },
+      "recruit_late": {
+        "attempts": 18,
+        "valid": 18,
+        "censored": 1,
+        "damageStops": 9,
+        "reactionStops": 8,
+        "nonconverged": 0
+      },
+      "bend_low_recruit_late": {
+        "attempts": 18,
+        "valid": 18,
+        "censored": 1,
+        "damageStops": 9,
+        "reactionStops": 8,
+        "nonconverged": 0
+      },
+      "threshold_permute": {
+        "attempts": 18,
+        "valid": 18,
+        "censored": 2,
+        "damageStops": 6,
+        "reactionStops": 10,
+        "nonconverged": 0
+      },
+      "no_damage": {
+        "attempts": 18,
+        "valid": 18,
+        "censored": 18,
+        "damageStops": 0,
+        "reactionStops": 0,
+        "nonconverged": 0
+      }
+    },
+    "tangentMedianRelativeError": 0.0010945939783226777,
+    "tangentMaxRelativeError": 0.008661469440956804,
+    "maxNoDamage": 0,
+    "ratios": [
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 0,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9670814613595035,
+        "tangent": 0.9644966701247031,
+        "born": 0.9998973299844788,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.030671197915371068,
+        "softestQuartileDelta": 0.11383968546002596,
+        "peak": 0.9453947503435823,
+        "workStop": 0.9875540903422213,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9946810285114353,
+          "0.17": 0.998924759414558,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 0,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7221088971174805,
+        "workStop": 0.616123656909258,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.2776428573984657,
+          "0.17": 0.5392093563398385,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 0,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9670814613595035,
+        "tangent": 0.9644966701247031,
+        "born": 0.9998973299844788,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.030671197915371068,
+        "softestQuartileDelta": 0.11383968546002596,
+        "peak": 0.7219998200593554,
+        "workStop": 0.6155164116945625,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.2753260465548089,
+          "0.17": 0.5383539955491106,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 0,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.8483112563768571,
+        "workStop": 0.928029781304059,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 1,
+          "0.17": 0.9710302577147912,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 0,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 23.065026137880235,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1.0341861900518257,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 45,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9625495270709078,
+        "tangent": 0.9612553466572348,
+        "born": 0.9999762358572308,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.03177022978891264,
+        "softestQuartileDelta": 0.05891721059496963,
+        "peak": 0.9961630654266069,
+        "workStop": 1.0214652333078171,
+        "stopQRatio": 1.0185185185185186,
+        "common": {
+          "0.085": 0.9723160387241414,
+          "0.17": 0.994694847134295,
+          "0.255": 0.9980866248284775
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 45,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7417395827273598,
+        "workStop": 0.6348894455253208,
+        "stopQRatio": 1.0185185185185186,
+        "common": {
+          "0.085": 0.7590242665535025,
+          "0.17": 0.29471862337230903,
+          "0.255": 0.4695254364807922
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 45,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9625495270709078,
+        "tangent": 0.9612553466572348,
+        "born": 0.9999762358572308,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.03177022978891264,
+        "softestQuartileDelta": 0.05891721059496963,
+        "peak": 0.7406707907623051,
+        "workStop": 0.6370245324866457,
+        "stopQRatio": 1.0185185185185186,
+        "common": {
+          "0.085": 0.7462396349729927,
+          "0.17": 0.2901558824986154,
+          "0.255": 0.46755702830848944
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 45,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.1089590997011807,
+        "workStop": 1.032131858742977,
+        "stopQRatio": 1.0185185185185186,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.0038263137902728
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 45,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 10.44293889035072,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.025663029340334
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 90,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.6784982942420843,
+        "tangent": 0.6739923320455581,
+        "born": 0.990785179704262,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.14121966598165425,
+        "softestQuartileDelta": -0.04184499360522269,
+        "peak": 0.9666131718623396,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 0.7045688220355131,
+          "0.17": 0.7271994386362742,
+          "0.255": 0.7511870772321998
+        },
+        "baselineStop": "strain cap reached",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 90,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.5917043522580974,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 0.9611634863008582
+        },
+        "baselineStop": "strain cap reached",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 90,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.6784982942420843,
+        "tangent": 0.6739923320455581,
+        "born": 0.990785179704262,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.14121966598165425,
+        "softestQuartileDelta": -0.04184499360522269,
+        "peak": 0.5534895117632735,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 0.7045688220355131,
+          "0.17": 0.7271994386362742,
+          "0.255": 0.7163191908975954
+        },
+        "baselineStop": "strain cap reached",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 90,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1
+        },
+        "baselineStop": "strain cap reached",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 90,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1
+        },
+        "baselineStop": "strain cap reached",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 0,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9837840131504985,
+        "tangent": 0.9827875495522226,
+        "born": 0.9999154212236957,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.014801917033268025,
+        "softestQuartileDelta": 0.030317086593302234,
+        "peak": 0.9997719299222052,
+        "workStop": 0.9992710706490218,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9979820262039584,
+          "0.17": 0.9994119888058085,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 0,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.8213892506419739,
+        "workStop": 0.6600076025512376,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.2777554326641887,
+          "0.17": 0.5437875497693815,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 0,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9837840131504985,
+        "tangent": 0.9827875495522226,
+        "born": 0.9999154212236957,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.014801917033268025,
+        "softestQuartileDelta": 0.030317086593302234,
+        "peak": 0.8212085767196914,
+        "workStop": 0.6594336973947064,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.27625568182651505,
+          "0.17": 0.5433610289888866,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 0,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.0873198848227186,
+        "workStop": 1.0256534073199475,
+        "stopQRatio": 0.9375,
+        "common": {
+          "0.085": 1,
+          "0.17": 0.9858527548042654,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 0,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 25.64675005534958,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1.0310498177653629,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 45,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9668159900270897,
+        "tangent": 0.9658167975591855,
+        "born": 0.9999968843764376,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.028230195166944638,
+        "softestQuartileDelta": 0.044232537721777335,
+        "peak": 0.9993254205173699,
+        "workStop": 0.9957302775178707,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9795751075027488,
+          "0.17": 0.995519445258717,
+          "0.255": 0.991140831700765
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 45,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7964445143066776,
+        "workStop": 0.589359800727239,
+        "stopQRatio": 0.8983050847457626,
+        "common": {
+          "0.085": 0.598378896712801,
+          "0.17": 0.34123084973811996,
+          "0.255": 0.49836372057434064
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 45,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9668159900270897,
+        "tangent": 0.9658167975591855,
+        "born": 0.9999968843764376,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.028230195166944638,
+        "softestQuartileDelta": 0.044232537721777335,
+        "peak": 0.8312064515592277,
+        "workStop": 0.5924959921513664,
+        "stopQRatio": 0.8983050847457626,
+        "common": {
+          "0.085": 0.5884870383759103,
+          "0.17": 0.33706920497496196,
+          "0.255": 0.4963884682235681
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 45,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.0643648437053381,
+        "workStop": 0.7050183868642292,
+        "stopQRatio": 0.7627118644067796,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.0247763062619855
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 45,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 11.168261146645259,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.043251859045684
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 90,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.8186615426536368,
+        "tangent": 0.8159219560666291,
+        "born": 0.9956849158181176,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.08779038707965603,
+        "softestQuartileDelta": -0.04884728379155506,
+        "peak": 0.9778244885607932,
+        "workStop": 0.9678329211263577,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.8338593299552933,
+          "0.17": 0.9337802111338511,
+          "0.255": 0.9540777059201734
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 90,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.6346829984473925,
+        "workStop": 0.5861061876159973,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9946382516057893,
+          "0.17": 0.42535943731541276,
+          "0.255": 0.4735393113762628
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 90,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.8186615426536368,
+        "tangent": 0.8159219560666291,
+        "born": 0.9956849158181176,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.08779038707965603,
+        "softestQuartileDelta": -0.04884728379155506,
+        "peak": 0.6167857394600674,
+        "workStop": 0.5601942377898209,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.8284975815610826,
+          "0.17": 0.3591508052503555,
+          "0.255": 0.4314891308771401
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 90,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.1693882173449544,
+        "workStop": 1.1408509465090604,
+        "stopQRatio": 1.0285714285714285,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 90,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 4.041542922265761,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 0,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9802747205607286,
+        "tangent": 0.9784937923050648,
+        "born": 0.9998473572628024,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.0185867163191194,
+        "softestQuartileDelta": 0.07193573114584545,
+        "peak": 0.999926146981974,
+        "workStop": 0.999782367008419,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9986466309421708,
+          "0.17": 0.9996723105180477,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 0,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7567341723685616,
+        "workStop": 0.6713026345534158,
+        "stopQRatio": 1.03125,
+        "common": {
+          "0.085": 0.2747732810909409,
+          "0.17": 0.5421441643350755,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 0,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9802747205607286,
+        "tangent": 0.9784937923050648,
+        "born": 0.9998473572628024,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.0185867163191194,
+        "softestQuartileDelta": 0.07193573114584545,
+        "peak": 0.7566696052438439,
+        "workStop": 0.6711176771184433,
+        "stopQRatio": 1.03125,
+        "common": {
+          "0.085": 0.2733717910747617,
+          "0.17": 0.5418971999562692,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 0,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.9706926659764188,
+        "workStop": 0.9484090701515621,
+        "stopQRatio": 0.96875,
+        "common": {
+          "0.085": 1,
+          "0.17": 0.9908677677268783,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 0,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 24.60136913173558,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1.0334898943474955,
+          "0.255": null
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 45,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.945297395323848,
+        "tangent": 0.943518030360524,
+        "born": 0.9999812820838405,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.043906706760321074,
+        "softestQuartileDelta": 0.038368034932911965,
+        "peak": 0.9986954718760545,
+        "workStop": 0.9936966925811364,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9723699281521083,
+          "0.17": 0.9943368532926133,
+          "0.255": 0.9974737449277371
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 45,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7496850783712278,
+        "workStop": 0.9020938588031918,
+        "stopQRatio": 1.3111111111111111,
+        "common": {
+          "0.085": 0.7096112514931688,
+          "0.17": 0.31109142690149866,
+          "0.255": 0.4922546543783097
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 45,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.945297395323848,
+        "tangent": 0.943518030360524,
+        "born": 0.9999812820838405,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.043906706760321074,
+        "softestQuartileDelta": 0.038368034932911965,
+        "peak": 0.7483712104673259,
+        "workStop": 0.9024518532975886,
+        "stopQRatio": 1.3111111111111111,
+        "common": {
+          "0.085": 0.6906504896829223,
+          "0.17": 0.3060414978271879,
+          "0.255": 0.49203091978276403
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 45,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.0455773447239618,
+        "workStop": 1.290601161811357,
+        "stopQRatio": 1.1777777777777778,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.0069706462512396
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 45,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 11.752700874262413,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.0317590104938177
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 90,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.7056373572034045,
+        "tangent": 0.7086285553443809,
+        "born": 0.9931179934184774,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.11968211571863485,
+        "softestQuartileDelta": -0.05560399272189258,
+        "peak": 0.9535752372533917,
+        "workStop": 0.9379075184005174,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.7261662989079594,
+          "0.17": 0.87595482783101,
+          "0.255": 0.9167639077659602
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 90,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.6816084902715356,
+        "workStop": 0.6466468021539252,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9875024598581249,
+          "0.17": 0.4789198069880289,
+          "0.255": 0.48606195095336024
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 90,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.7056373572034045,
+        "tangent": 0.7086285553443809,
+        "born": 0.9931179934184774,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.11968211571863485,
+        "softestQuartileDelta": -0.05560399272189258,
+        "peak": 0.6454934618555589,
+        "workStop": 0.6013518804001745,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.7136687587660845,
+          "0.17": 0.3548752487819987,
+          "0.255": 0.40646028679783736
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 90,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.1492482703213862,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 90,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 3.333126530778515,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 0,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9587493528785044,
+        "tangent": 0.9584227153668547,
+        "born": 0.9977734922459067,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.018253011783293416,
+        "softestQuartileDelta": -0.11069605081395162,
+        "peak": 0.9886522074933436,
+        "workStop": 0.9873542573815414,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9857339922357433,
+          "0.17": 0.986852908754173,
+          "0.255": 0.9873542573815414
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 0,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.6933361409219398,
+        "workStop": 0.6063383230579737,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.32289778526311885,
+          "0.17": 0.5074971931878202,
+          "0.255": 0.6063383230579737
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 0,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9587493528785044,
+        "tangent": 0.9584227153668547,
+        "born": 0.9977734922459067,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.018253011783293416,
+        "softestQuartileDelta": -0.11069605081395162,
+        "peak": 0.6835063375877551,
+        "workStop": 0.597015319021377,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.31084857438695157,
+          "0.17": 0.499962264146915,
+          "0.255": 0.597015319021377
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 0,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.1026283337815301,
+        "workStop": 1.1505486309159152,
+        "stopQRatio": 1.1111111111111112,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.0167292408804518
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 0,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 18.376575979657073,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.1974660584866499
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 45,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9445565738273268,
+        "tangent": 0.9436484824875688,
+        "born": 0.9998351088530235,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.03193581024019698,
+        "softestQuartileDelta": -0.19907417793827203,
+        "peak": 0.9895889371004241,
+        "workStop": 1.0002734105679336,
+        "stopQRatio": 1.0158730158730158,
+        "common": {
+          "0.085": 0.9140076154315313,
+          "0.17": 0.9535374581651045,
+          "0.255": 0.9752309418096724
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 45,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7394340392819098,
+        "workStop": 0.6588383835810511,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.6073342570417867,
+          "0.17": 0.3776048409605044,
+          "0.255": 0.528562849396263
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 45,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9445565738273268,
+        "tangent": 0.9436484824875688,
+        "born": 0.9998351088530235,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.03193581024019698,
+        "softestQuartileDelta": -0.19907417793827203,
+        "peak": 0.7283918461096834,
+        "workStop": 0.63799153523242,
+        "stopQRatio": 1.0158730158730158,
+        "common": {
+          "0.085": 0.575141264219666,
+          "0.17": 0.3491238115301615,
+          "0.255": 0.5087446965723432
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 45,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.9506326962301972,
+        "workStop": 0.36846538426922437,
+        "stopQRatio": 0.5714285714285715,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 0.9370328216334933
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 45,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 13.106389090321324,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.0320193063332068
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 90,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9309772107683539,
+        "tangent": 0.9312782979865816,
+        "born": 0.997517442595824,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.0505484420972033,
+        "softestQuartileDelta": -0.19668326308853679,
+        "peak": 0.9146811029061808,
+        "workStop": 1.1786327541970834,
+        "stopQRatio": 1.1142857142857143,
+        "common": {
+          "0.085": 0.9582781641275674,
+          "0.17": 0.9650282387482989,
+          "0.255": null
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 90,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.722549822172925,
+        "workStop": 0.7167641511548345,
+        "stopQRatio": 1.0571428571428572,
+        "common": {
+          "0.085": 0.3580905932293521,
+          "0.17": 0.5089645602596468,
+          "0.255": null
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 90,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9309772107683539,
+        "tangent": 0.9312782979865816,
+        "born": 0.997517442595824,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.0505484420972033,
+        "softestQuartileDelta": -0.19668326308853679,
+        "peak": 0.7007684306239095,
+        "workStop": 0.6613486273822731,
+        "stopQRatio": 1.0285714285714285,
+        "common": {
+          "0.085": 0.330220507950606,
+          "0.17": 0.4892573912135091,
+          "0.255": null
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 90,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7760701986319761,
+        "workStop": 1.144220431738771,
+        "stopQRatio": 1.1714285714285713,
+        "common": {
+          "0.085": 1,
+          "0.17": 0.9847047717050129,
+          "0.255": null
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 90,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 18.700525455988494,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": null
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 0,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9392278356151447,
+        "tangent": 0.9391312659821212,
+        "born": 0.9977880167310644,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.03405068126900457,
+        "softestQuartileDelta": -0.0849712937074848,
+        "peak": 0.9743456547324469,
+        "workStop": 0.9728989933324426,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9768172578965706,
+          "0.17": 0.9818287876555876,
+          "0.255": 0.9760807995579316
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 0,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7367880017098224,
+        "workStop": 0.3685501282461045,
+        "stopQRatio": 0.6440677966101696,
+        "common": {
+          "0.085": 0.3274792100550829,
+          "0.17": 0.5194454623368254,
+          "0.255": 0.6207489276991934
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 0,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9392278356151447,
+        "tangent": 0.9391312659821212,
+        "born": 0.9977880167310644,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.03405068126900457,
+        "softestQuartileDelta": -0.0849712937074848,
+        "peak": 0.7238283002292373,
+        "workStop": 0.3554817475580024,
+        "stopQRatio": 0.6440677966101696,
+        "common": {
+          "0.085": 0.30680171439922665,
+          "0.17": 0.5073658277336978,
+          "0.255": 0.6001419252919931
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 0,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.1518870964315997,
+        "workStop": 0.6217453779323627,
+        "stopQRatio": 0.6440677966101696,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.048529332040076
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 0,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 20.201981506417127,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.2708286538304718
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 45,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.8799623657034836,
+        "tangent": 0.8797479050690471,
+        "born": 0.9999141630255184,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.07363221675611292,
+        "softestQuartileDelta": -0.12676781640044021,
+        "peak": 0.9716533561776731,
+        "workStop": 0.968899880856377,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.8848262572277574,
+          "0.17": 0.932955416137464,
+          "0.255": 0.955822320197996
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 45,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7145128403305911,
+        "workStop": 0.672886591961649,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.5609042677404475,
+          "0.17": 0.4033905531411336,
+          "0.255": 0.5449960993053834
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 45,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.8799623657034836,
+        "tangent": 0.8797479050690471,
+        "born": 0.9999141630255184,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.07363221675611292,
+        "softestQuartileDelta": -0.12676781640044021,
+        "peak": 0.6854986265721296,
+        "workStop": 0.6434648790051197,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.49852164799397086,
+          "0.17": 0.3618611574940524,
+          "0.255": 0.5107822258187911
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 45,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.99820410660781,
+        "workStop": 1.0010026226531246,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 0.9680313965333748
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 45,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 12.088223079495675,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.0036444032975116
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 90,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9079365306283548,
+        "tangent": 0.9078369743932329,
+        "born": 0.9976206603673018,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.07163119278973926,
+        "softestQuartileDelta": -0.12236719049863032,
+        "peak": 1.032011454356395,
+        "workStop": 1.0072974925219569,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9442343643480873,
+          "0.17": 0.962448898811636,
+          "0.255": 1.007907859043423
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 90,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.770296335113917,
+        "workStop": 0.6509722372646394,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.3558040596331923,
+          "0.17": 0.5072290119319174,
+          "0.255": 0.6495033205311822
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 90,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9079365306283548,
+        "tangent": 0.9078369743932329,
+        "born": 0.9976206603673018,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.07163119278973926,
+        "softestQuartileDelta": -0.12236719049863032,
+        "peak": 0.746246565749162,
+        "workStop": 0.6307760817881721,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.3208202698157131,
+          "0.17": 0.48392697081557445,
+          "0.255": 0.6289503884166647
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 90,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.014744525953249,
+        "workStop": 1.0530031502775197,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.0539434054399004
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 90,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 19.34656158086784,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.4150380256380215
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 0,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9271613050718992,
+        "tangent": 0.9272120725329105,
+        "born": 0.9970579700714257,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.0432078591701186,
+        "softestQuartileDelta": -0.23716783653488072,
+        "peak": 0.9913358197129037,
+        "workStop": 0.9436282947274174,
+        "stopQRatio": 0.9555555555555556,
+        "common": {
+          "0.085": 0.9596209823128472,
+          "0.17": 0.9766299521812914,
+          "0.255": 0.9839489741302214
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 0,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7100602778888887,
+        "workStop": 0.5413497375397779,
+        "stopQRatio": 0.8666666666666667,
+        "common": {
+          "0.085": 0.35383899846356603,
+          "0.17": 0.497165198544341,
+          "0.255": 0.6161235156354163
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 0,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9271613050718992,
+        "tangent": 0.9272120725329105,
+        "born": 0.9970579700714257,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.0432078591701186,
+        "softestQuartileDelta": -0.23716783653488072,
+        "peak": 0.725807333969917,
+        "workStop": 0.5397129676611958,
+        "stopQRatio": 0.8666666666666667,
+        "common": {
+          "0.085": 0.3287418123760428,
+          "0.17": 0.4795243617474609,
+          "0.255": 0.6152611581356012
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 0,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.181681074928317,
+        "workStop": 1.386598150222691,
+        "stopQRatio": 1.2000000000000002,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.0302667865258661
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 0,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 20.552874945413592,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.2824999687934313
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 45,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9141316389636535,
+        "tangent": 0.9140741068239128,
+        "born": 0.9997201256068289,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.05218136025041359,
+        "softestQuartileDelta": -0.16624306787825693,
+        "peak": 0.9777244719529917,
+        "workStop": 0.9818486990813312,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.950320577317955,
+          "0.17": 0.9689730973797069,
+          "0.255": 0.9705492227592268
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 45,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.6776419615923989,
+        "workStop": 0.6522877371180545,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.47979770480836204,
+          "0.17": 0.4329483751935189,
+          "0.255": 0.5519619092799498
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 45,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9141316389636535,
+        "tangent": 0.9140741068239128,
+        "born": 0.9997201256068289,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.05218136025041359,
+        "softestQuartileDelta": -0.16624306787825693,
+        "peak": 0.7357279165102829,
+        "workStop": 0.6665348310553973,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.4432147056297406,
+          "0.17": 0.41456492423177865,
+          "0.255": 0.5242703932505085
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "20% fiber volume ruptured"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 45,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.2905749856650182,
+        "workStop": 0.579254591411123,
+        "stopQRatio": 0.6153846153846154,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.1608912002020573
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 45,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 17.58790937098634,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1,
+          "0.255": 1.1957293360362964
+        },
+        "baselineStop": "20% fiber volume ruptured",
+        "variantStop": "strain cap reached"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 90,
+        "condition": "bend_low",
+        "eligible": true,
+        "secant": 0.9422568238347273,
+        "tangent": 0.9416843517674031,
+        "born": 0.9970147060925786,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.032377290068949516,
+        "softestQuartileDelta": -0.10624938519507288,
+        "peak": 0.9886051546858852,
+        "workStop": 0.9832177782152784,
+        "stopQRatio": 1,
+        "common": {
+          "0.085": 0.9724983782226576,
+          "0.17": 0.9837103096332336,
+          "0.255": 0.9834951078052855
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 90,
+        "condition": "recruit_late",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 0.7814878679568599,
+        "workStop": 0.6015404065061026,
+        "stopQRatio": 0.972972972972973,
+        "common": {
+          "0.085": 0.3479455155737974,
+          "0.17": 0.510714896017308,
+          "0.255": 0.6189414605546417
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 90,
+        "condition": "bend_low_recruit_late",
+        "eligible": true,
+        "secant": 0.9422568238347273,
+        "tangent": 0.9416843517674031,
+        "born": 0.9970147060925786,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0.032377290068949516,
+        "softestQuartileDelta": -0.10624938519507288,
+        "peak": 0.7668153801394513,
+        "workStop": 0.588790091137909,
+        "stopQRatio": 0.972972972972973,
+        "common": {
+          "0.085": 0.3261012203030431,
+          "0.17": 0.49782148653696134,
+          "0.255": 0.6058223105670973
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 90,
+        "condition": "threshold_permute",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 1.3102105989843733,
+        "workStop": 0.9983801732840584,
+        "stopQRatio": 0.8918918918918919,
+        "common": {
+          "0.085": 1,
+          "0.17": 1.0189724925767223,
+          "0.255": null
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "reaction below 50% of running peak"
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 90,
+        "condition": "no_damage",
+        "eligible": true,
+        "secant": 1,
+        "tangent": 1,
+        "born": 1,
+        "affineAxial": 1,
+        "relaxFractionDelta": 0,
+        "softestQuartileDelta": 0,
+        "peak": 23.640569000943813,
+        "workStop": null,
+        "stopQRatio": null,
+        "common": {
+          "0.085": 1,
+          "0.17": 1.0189724925767223,
+          "0.255": 1.5535091149759446
+        },
+        "baselineStop": "reaction below 50% of running peak",
+        "variantStop": "strain cap reached"
+      }
+    ],
+    "grouped": [
+      {
+        "family": "aligned",
+        "angle": 0,
+        "condition": "bend_low",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9802747205607286,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9784937923050648,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9998973299844788,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.0185867163191194,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0.07193573114584545,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.9997719299222052,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.9992710706490218,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9979820262039584,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.9994119888058085,
+            "n": 3
+          },
+          "0.255": {
+            "median": null,
+            "n": 0
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "aligned",
+        "angle": 0,
+        "condition": "recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.7567341723685616,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.6600076025512376,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.2776428573984657,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.5421441643350755,
+            "n": 3
+          },
+          "0.255": {
+            "median": null,
+            "n": 0
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "aligned",
+        "angle": 0,
+        "condition": "bend_low_recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9802747205607286,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9784937923050648,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9998973299844788,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.0185867163191194,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0.07193573114584545,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.7566696052438439,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.6594336973947064,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.2753260465548089,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.5418971999562692,
+            "n": 3
+          },
+          "0.255": {
+            "median": null,
+            "n": 0
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "aligned",
+        "angle": 0,
+        "condition": "threshold_permute",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.9706926659764188,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.9484090701515621,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 0.96875,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.9858527548042654,
+            "n": 3
+          },
+          "0.255": {
+            "median": null,
+            "n": 0
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "aligned",
+        "angle": 0,
+        "condition": "no_damage",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 24.60136913173558,
+          "n": 3
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1.0334898943474955,
+            "n": 3
+          },
+          "0.255": {
+            "median": null,
+            "n": 0
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 3
+      },
+      {
+        "family": "aligned",
+        "angle": 45,
+        "condition": "bend_low",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9625495270709078,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9612553466572348,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9999812820838405,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.03177022978891264,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0.044232537721777335,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.9986954718760545,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.9957302775178707,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9723699281521083,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.994694847134295,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.9974737449277371,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "aligned",
+        "angle": 45,
+        "condition": "recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.7496850783712278,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.6348894455253208,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1.0185185185185186,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.7096112514931688,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.31109142690149866,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.4922546543783097,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "aligned",
+        "angle": 45,
+        "condition": "bend_low_recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9625495270709078,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9612553466572348,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9999812820838405,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.03177022978891264,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0.044232537721777335,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.7483712104673259,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.6370245324866457,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1.0185185185185186,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.6906504896829223,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.3060414978271879,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.49203091978276403,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "aligned",
+        "angle": 45,
+        "condition": "threshold_permute",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 1.0643648437053381,
+          "n": 3
+        },
+        "workStop": {
+          "median": 1.032131858742977,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1.0185185185185186,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 1.0069706462512396,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "aligned",
+        "angle": 45,
+        "condition": "no_damage",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 11.168261146645259,
+          "n": 3
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 1.0317590104938177,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 3
+      },
+      {
+        "family": "aligned",
+        "angle": 90,
+        "condition": "bend_low",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.7056373572034045,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.7086285553443809,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9931179934184774,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.11968211571863485,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": -0.04884728379155506,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.9666131718623396,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.9528702197634376,
+          "n": 2
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 2
+        },
+        "common": {
+          "0.085": {
+            "median": 0.7261662989079594,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.87595482783101,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.9167639077659602,
+            "n": 3
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "aligned",
+        "angle": 90,
+        "condition": "recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.6346829984473925,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.6163764948849613,
+          "n": 2
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 2
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9946382516057893,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.4789198069880289,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.48606195095336024,
+            "n": 3
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "aligned",
+        "angle": 90,
+        "condition": "bend_low_recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.7056373572034045,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.7086285553443809,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9931179934184774,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.11968211571863485,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": -0.04884728379155506,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.6167857394600674,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.5807730590949978,
+          "n": 2
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 2
+        },
+        "common": {
+          "0.085": {
+            "median": 0.7136687587660845,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.3591508052503555,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.4314891308771401,
+            "n": 3
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "aligned",
+        "angle": 90,
+        "condition": "threshold_permute",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 1.1492482703213862,
+          "n": 3
+        },
+        "workStop": {
+          "median": 1.1408509465090604,
+          "n": 1
+        },
+        "stopQRatio": {
+          "median": 1.0285714285714285,
+          "n": 1
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 1,
+            "n": 3
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 2
+      },
+      {
+        "family": "aligned",
+        "angle": 90,
+        "condition": "no_damage",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 3.333126530778515,
+          "n": 3
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 1,
+            "n": 3
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 3
+      },
+      {
+        "family": "aligned",
+        "angle": "all",
+        "condition": "bend_low",
+        "pairCount": 9,
+        "secant": {
+          "median": 0.9625495270709078,
+          "n": 9
+        },
+        "tangent": {
+          "median": 0.9612553466572348,
+          "n": 9
+        },
+        "born": {
+          "median": 0.9998973299844788,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0.03177022978891264,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": 0.038368034932911965,
+          "n": 9
+        },
+        "peak": {
+          "median": 0.9961630654266069,
+          "n": 9
+        },
+        "workStop": {
+          "median": 0.9947134850495035,
+          "n": 8
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 8
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9723699281521083,
+            "n": 9
+          },
+          "0.17": {
+            "median": 0.994694847134295,
+            "n": 9
+          },
+          "0.255": {
+            "median": 0.9726092688104692,
+            "n": 6
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "aligned",
+        "angle": "all",
+        "condition": "recruit_late",
+        "pairCount": 9,
+        "secant": {
+          "median": 1,
+          "n": 9
+        },
+        "tangent": {
+          "median": 1,
+          "n": 9
+        },
+        "born": {
+          "median": 1,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "peak": {
+          "median": 0.7417395827273598,
+          "n": 9
+        },
+        "workStop": {
+          "median": 0.640768123839623,
+          "n": 8
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 8
+        },
+        "common": {
+          "0.085": {
+            "median": 0.7096112514931688,
+            "n": 9
+          },
+          "0.17": {
+            "median": 0.4789198069880289,
+            "n": 9
+          },
+          "0.255": {
+            "median": 0.48915830266583493,
+            "n": 6
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "aligned",
+        "angle": "all",
+        "condition": "bend_low_recruit_late",
+        "pairCount": 9,
+        "secant": {
+          "median": 0.9625495270709078,
+          "n": 9
+        },
+        "tangent": {
+          "median": 0.9612553466572348,
+          "n": 9
+        },
+        "born": {
+          "median": 0.9998973299844788,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0.03177022978891264,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": 0.038368034932911965,
+          "n": 9
+        },
+        "peak": {
+          "median": 0.7406707907623051,
+          "n": 9
+        },
+        "workStop": {
+          "median": 0.626270472090604,
+          "n": 8
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 8
+        },
+        "common": {
+          "0.085": {
+            "median": 0.6906504896829223,
+            "n": 9
+          },
+          "0.17": {
+            "median": 0.3591508052503555,
+            "n": 9
+          },
+          "0.255": {
+            "median": 0.47979397404562674,
+            "n": 6
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "aligned",
+        "angle": "all",
+        "condition": "threshold_permute",
+        "pairCount": 9,
+        "secant": {
+          "median": 1,
+          "n": 9
+        },
+        "tangent": {
+          "median": 1,
+          "n": 9
+        },
+        "born": {
+          "median": 1,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "peak": {
+          "median": 1.0643648437053381,
+          "n": 9
+        },
+        "workStop": {
+          "median": 1.0256534073199475,
+          "n": 7
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 7
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 9
+          },
+          "0.17": {
+            "median": 1,
+            "n": 9
+          },
+          "0.255": {
+            "median": 1.0019131568951365,
+            "n": 6
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 2
+      },
+      {
+        "family": "aligned",
+        "angle": "all",
+        "condition": "no_damage",
+        "pairCount": 9,
+        "secant": {
+          "median": 1,
+          "n": 9
+        },
+        "tangent": {
+          "median": 1,
+          "n": 9
+        },
+        "born": {
+          "median": 1,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "peak": {
+          "median": 11.168261146645259,
+          "n": 9
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 9
+          },
+          "0.17": {
+            "median": 1,
+            "n": 9
+          },
+          "0.255": {
+            "median": 1.012831514670167,
+            "n": 6
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 9
+      },
+      {
+        "family": "modular",
+        "angle": 0,
+        "condition": "bend_low",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9392278356151447,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9391312659821212,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9977734922459067,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.03405068126900457,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": -0.11069605081395162,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.9886522074933436,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.9728989933324426,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9768172578965706,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.9818287876555876,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.9839489741302214,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 0,
+        "condition": "recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.7100602778888887,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.5413497375397779,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 0.8666666666666667,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.3274792100550829,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.5074971931878202,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.6161235156354163,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 0,
+        "condition": "bend_low_recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9392278356151447,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9391312659821212,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9977734922459067,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.03405068126900457,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": -0.11069605081395162,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.7238283002292373,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.5397129676611958,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 0.8666666666666667,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.31084857438695157,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.499962264146915,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.6001419252919931,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 0,
+        "condition": "threshold_permute",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 1.1518870964315997,
+          "n": 3
+        },
+        "workStop": {
+          "median": 1.1505486309159152,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1.1111111111111112,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 1.0302667865258661,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 0,
+        "condition": "no_damage",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 20.201981506417127,
+          "n": 3
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 1.2708286538304718,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 3
+      },
+      {
+        "family": "modular",
+        "angle": 45,
+        "condition": "bend_low",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9141316389636535,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9140741068239128,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9998351088530235,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.05218136025041359,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": -0.16624306787825693,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.9777244719529917,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.9818486990813312,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9140076154315313,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.9535374581651045,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.9705492227592268,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 45,
+        "condition": "recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.7145128403305911,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.6588383835810511,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.5609042677404475,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.4033905531411336,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.5449960993053834,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 45,
+        "condition": "bend_low_recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9141316389636535,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9140741068239128,
+          "n": 3
+        },
+        "born": {
+          "median": 0.9998351088530235,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.05218136025041359,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": -0.16624306787825693,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.7283918461096834,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.6434648790051197,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.49852164799397086,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.3618611574940524,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.5107822258187911,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 45,
+        "condition": "threshold_permute",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.99820410660781,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.579254591411123,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 0.6153846153846154,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.9680313965333748,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 45,
+        "condition": "no_damage",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 13.106389090321324,
+          "n": 3
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 1.0320193063332068,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 3
+      },
+      {
+        "family": "modular",
+        "angle": 90,
+        "condition": "bend_low",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9309772107683539,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9312782979865816,
+          "n": 3
+        },
+        "born": {
+          "median": 0.997517442595824,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.0505484420972033,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": -0.12236719049863032,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.9886051546858852,
+          "n": 3
+        },
+        "workStop": {
+          "median": 1.0072974925219569,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9582781641275674,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.9650282387482989,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.9957014834243543,
+            "n": 2
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 90,
+        "condition": "recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.770296335113917,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.6509722372646394,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.3558040596331923,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.5089645602596468,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.634222390542912,
+            "n": 2
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 90,
+        "condition": "bend_low_recruit_late",
+        "pairCount": 3,
+        "secant": {
+          "median": 0.9309772107683539,
+          "n": 3
+        },
+        "tangent": {
+          "median": 0.9312782979865816,
+          "n": 3
+        },
+        "born": {
+          "median": 0.997517442595824,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0.0505484420972033,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": -0.12236719049863032,
+          "n": 3
+        },
+        "peak": {
+          "median": 0.746246565749162,
+          "n": 3
+        },
+        "workStop": {
+          "median": 0.6307760817881721,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 0.3261012203030431,
+            "n": 3
+          },
+          "0.17": {
+            "median": 0.4892573912135091,
+            "n": 3
+          },
+          "0.255": {
+            "median": 0.617386349491881,
+            "n": 2
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 90,
+        "condition": "threshold_permute",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 1.014744525953249,
+          "n": 3
+        },
+        "workStop": {
+          "median": 1.0530031502775197,
+          "n": 3
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 3
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 1.0539434054399004,
+            "n": 1
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": 90,
+        "condition": "no_damage",
+        "pairCount": 3,
+        "secant": {
+          "median": 1,
+          "n": 3
+        },
+        "tangent": {
+          "median": 1,
+          "n": 3
+        },
+        "born": {
+          "median": 1,
+          "n": 3
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 3
+        },
+        "peak": {
+          "median": 19.34656158086784,
+          "n": 3
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 3
+          },
+          "0.17": {
+            "median": 1,
+            "n": 3
+          },
+          "0.255": {
+            "median": 1.484273570306983,
+            "n": 2
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 3
+      },
+      {
+        "family": "modular",
+        "angle": "all",
+        "condition": "bend_low",
+        "pairCount": 9,
+        "secant": {
+          "median": 0.9309772107683539,
+          "n": 9
+        },
+        "tangent": {
+          "median": 0.9312782979865816,
+          "n": 9
+        },
+        "born": {
+          "median": 0.9977734922459067,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0.0432078591701186,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": -0.12676781640044021,
+          "n": 9
+        },
+        "peak": {
+          "median": 0.9886051546858852,
+          "n": 9
+        },
+        "workStop": {
+          "median": 0.9832177782152784,
+          "n": 9
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 9
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9582781641275674,
+            "n": 9
+          },
+          "0.17": {
+            "median": 0.9689730973797069,
+            "n": 9
+          },
+          "0.255": {
+            "median": 0.9797879536816085,
+            "n": 8
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": "all",
+        "condition": "recruit_late",
+        "pairCount": 9,
+        "secant": {
+          "median": 1,
+          "n": 9
+        },
+        "tangent": {
+          "median": 1,
+          "n": 9
+        },
+        "born": {
+          "median": 1,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "peak": {
+          "median": 0.722549822172925,
+          "n": 9
+        },
+        "workStop": {
+          "median": 0.6509722372646394,
+          "n": 9
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 9
+        },
+        "common": {
+          "0.085": {
+            "median": 0.3558040596331923,
+            "n": 9
+          },
+          "0.17": {
+            "median": 0.5072290119319174,
+            "n": 9
+          },
+          "0.255": {
+            "median": 0.611230919346695,
+            "n": 8
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": "all",
+        "condition": "bend_low_recruit_late",
+        "pairCount": 9,
+        "secant": {
+          "median": 0.9309772107683539,
+          "n": 9
+        },
+        "tangent": {
+          "median": 0.9312782979865816,
+          "n": 9
+        },
+        "born": {
+          "median": 0.9977734922459067,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0.0432078591701186,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": -0.12676781640044021,
+          "n": 9
+        },
+        "peak": {
+          "median": 0.725807333969917,
+          "n": 9
+        },
+        "workStop": {
+          "median": 0.6307760817881721,
+          "n": 9
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 9
+        },
+        "common": {
+          "0.085": {
+            "median": 0.3287418123760428,
+            "n": 9
+          },
+          "0.17": {
+            "median": 0.48392697081557445,
+            "n": 9
+          },
+          "0.255": {
+            "median": 0.598578622156685,
+            "n": 8
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": "all",
+        "condition": "threshold_permute",
+        "pairCount": 9,
+        "secant": {
+          "median": 1,
+          "n": 9
+        },
+        "tangent": {
+          "median": 1,
+          "n": 9
+        },
+        "born": {
+          "median": 1,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "peak": {
+          "median": 1.1026283337815301,
+          "n": 9
+        },
+        "workStop": {
+          "median": 1.0010026226531246,
+          "n": 9
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 9
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 9
+          },
+          "0.17": {
+            "median": 1,
+            "n": 9
+          },
+          "0.255": {
+            "median": 1.0302667865258661,
+            "n": 7
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "modular",
+        "angle": "all",
+        "condition": "no_damage",
+        "pairCount": 9,
+        "secant": {
+          "median": 1,
+          "n": 9
+        },
+        "tangent": {
+          "median": 1,
+          "n": 9
+        },
+        "born": {
+          "median": 1,
+          "n": 9
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 9
+        },
+        "peak": {
+          "median": 18.700525455988494,
+          "n": 9
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 9
+          },
+          "0.17": {
+            "median": 1,
+            "n": 9
+          },
+          "0.255": {
+            "median": 1.234147356158561,
+            "n": 8
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 9
+      },
+      {
+        "family": "all",
+        "angle": 0,
+        "condition": "bend_low",
+        "pairCount": 6,
+        "secant": {
+          "median": 0.9629154071190039,
+          "n": 6
+        },
+        "tangent": {
+          "median": 0.9614596927457789,
+          "n": 6
+        },
+        "born": {
+          "median": 0.9988176869969334,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0.024628957117245234,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": -0.02732710355709128,
+          "n": 6
+        },
+        "peak": {
+          "median": 0.9899940136031237,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.9874541738618814,
+          "n": 6
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 6
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9902075103735892,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.9928888340843656,
+            "n": 6
+          },
+          "0.255": {
+            "median": 0.9839489741302214,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "all",
+        "angle": 0,
+        "condition": "recruit_late",
+        "pairCount": 6,
+        "secant": {
+          "median": 1,
+          "n": 6
+        },
+        "tangent": {
+          "median": 1,
+          "n": 6
+        },
+        "born": {
+          "median": 1,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "peak": {
+          "median": 0.7294484494136515,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.6112309899836159,
+          "n": 6
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 6
+        },
+        "common": {
+          "0.085": {
+            "median": 0.30032660896365376,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.529327409338332,
+            "n": 6
+          },
+          "0.255": {
+            "median": 0.6161235156354163,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "all",
+        "angle": 0,
+        "condition": "bend_low_recruit_late",
+        "pairCount": 6,
+        "secant": {
+          "median": 0.9629154071190039,
+          "n": 6
+        },
+        "tangent": {
+          "median": 0.9614596927457789,
+          "n": 6
+        },
+        "born": {
+          "median": 0.9988176869969334,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0.024628957117245234,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": -0.02732710355709128,
+          "n": 6
+        },
+        "peak": {
+          "median": 0.7248178170995772,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.6062658653579698,
+          "n": 6
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 6
+        },
+        "common": {
+          "0.085": {
+            "median": 0.29152869811287085,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.5228599116414041,
+            "n": 6
+          },
+          "0.255": {
+            "median": 0.6001419252919931,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "all",
+        "angle": 0,
+        "condition": "threshold_permute",
+        "pairCount": 6,
+        "secant": {
+          "median": 1,
+          "n": 6
+        },
+        "tangent": {
+          "median": 1,
+          "n": 6
+        },
+        "born": {
+          "median": 1,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "peak": {
+          "median": 1.0949741093021244,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.9870312387357547,
+          "n": 6
+        },
+        "stopQRatio": {
+          "median": 0.984375,
+          "n": 6
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.9954338838634391,
+            "n": 6
+          },
+          "0.255": {
+            "median": 1.0302667865258661,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "all",
+        "angle": 0,
+        "condition": "no_damage",
+        "pairCount": 6,
+        "secant": {
+          "median": 1,
+          "n": 6
+        },
+        "tangent": {
+          "median": 1,
+          "n": 6
+        },
+        "born": {
+          "median": 1,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "peak": {
+          "median": 21.808950541646915,
+          "n": 6
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 6
+          },
+          "0.17": {
+            "median": 1.0155249088826814,
+            "n": 6
+          },
+          "0.255": {
+            "median": 1.2708286538304718,
+            "n": 3
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 6
+      },
+      {
+        "family": "all",
+        "angle": 45,
+        "condition": "bend_low",
+        "pairCount": 6,
+        "secant": {
+          "median": 0.9449269845755874,
+          "n": 6
+        },
+        "tangent": {
+          "median": 0.9435832564240464,
+          "n": 6
+        },
+        "born": {
+          "median": 0.9999451994413746,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0.03792125850025903,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": -0.044199890733764124,
+          "n": 6
+        },
+        "peak": {
+          "median": 0.9928760012635155,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.9947134850495035,
+          "n": 6
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 6
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9613183080210482,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.9816549753361601,
+            "n": 6
+          },
+          "0.255": {
+            "median": 0.9831858867552187,
+            "n": 6
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "all",
+        "angle": 45,
+        "condition": "recruit_late",
+        "pairCount": 6,
+        "secant": {
+          "median": 1,
+          "n": 6
+        },
+        "tangent": {
+          "median": 1,
+          "n": 6
+        },
+        "born": {
+          "median": 1,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "peak": {
+          "median": 0.7405868110046347,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.6555630603495528,
+          "n": 6
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 6
+        },
+        "common": {
+          "0.085": {
+            "median": 0.6028565768772938,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.3594178453493122,
+            "n": 6
+          },
+          "0.255": {
+            "median": 0.5134632849853018,
+            "n": 6
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "all",
+        "angle": 45,
+        "condition": "bend_low_recruit_late",
+        "pairCount": 6,
+        "secant": {
+          "median": 0.9449269845755874,
+          "n": 6
+        },
+        "tangent": {
+          "median": 0.9435832564240464,
+          "n": 6
+        },
+        "born": {
+          "median": 0.9999451994413746,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0.03792125850025903,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": -0.044199890733764124,
+          "n": 6
+        },
+        "peak": {
+          "median": 0.7381993536362941,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.6407282071187699,
+          "n": 6
+        },
+        "stopQRatio": {
+          "median": 1.007936507936508,
+          "n": 6
+        },
+        "common": {
+          "0.085": {
+            "median": 0.5818141512977881,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.3430965082525617,
+            "n": 6
+          },
+          "0.255": {
+            "median": 0.5025665823979557,
+            "n": 6
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "all",
+        "angle": 45,
+        "condition": "threshold_permute",
+        "pairCount": 6,
+        "secant": {
+          "median": 1,
+          "n": 6
+        },
+        "tangent": {
+          "median": 1,
+          "n": 6
+        },
+        "born": {
+          "median": 1,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "peak": {
+          "median": 1.05497109421465,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.8530105047586769,
+          "n": 6
+        },
+        "stopQRatio": {
+          "median": 0.8813559322033898,
+          "n": 6
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 6
+          },
+          "0.17": {
+            "median": 1,
+            "n": 6
+          },
+          "0.255": {
+            "median": 1.005398480020756,
+            "n": 6
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 0
+      },
+      {
+        "family": "all",
+        "angle": 45,
+        "condition": "no_damage",
+        "pairCount": 6,
+        "secant": {
+          "median": 1,
+          "n": 6
+        },
+        "tangent": {
+          "median": 1,
+          "n": 6
+        },
+        "born": {
+          "median": 1,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "peak": {
+          "median": 11.920461976879043,
+          "n": 6
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 6
+          },
+          "0.17": {
+            "median": 1,
+            "n": 6
+          },
+          "0.255": {
+            "median": 1.0318891584135121,
+            "n": 6
+          }
+        },
+        "baselineCensor": 0,
+        "variantCensor": 6
+      },
+      {
+        "family": "all",
+        "angle": 90,
+        "condition": "bend_low",
+        "pairCount": 6,
+        "secant": {
+          "median": 0.8632990366409958,
+          "n": 6
+        },
+        "tangent": {
+          "median": 0.861879465229931,
+          "n": 6
+        },
+        "born": {
+          "median": 0.9963498109553481,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0.07971078993469764,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": -0.08092668895848273,
+          "n": 6
+        },
+        "peak": {
+          "median": 0.9722188302115664,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.9832177782152784,
+          "n": 5
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 5
+        },
+        "common": {
+          "0.085": {
+            "median": 0.8890468471516904,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.9481145549727436,
+            "n": 6
+          },
+          "0.255": {
+            "median": 0.9540777059201734,
+            "n": 5
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "all",
+        "angle": 90,
+        "condition": "recruit_late",
+        "pairCount": 6,
+        "secant": {
+          "median": 1,
+          "n": 6
+        },
+        "tangent": {
+          "median": 1,
+          "n": 6
+        },
+        "born": {
+          "median": 1,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "peak": {
+          "median": 0.7020791562222303,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.6466468021539252,
+          "n": 5
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 5
+        },
+        "common": {
+          "0.085": {
+            "median": 0.6727965265437386,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.5080967860957821,
+            "n": 6
+          },
+          "0.255": {
+            "median": 0.6189414605546417,
+            "n": 5
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "all",
+        "angle": 90,
+        "condition": "bend_low_recruit_late",
+        "pairCount": 6,
+        "secant": {
+          "median": 0.8632990366409958,
+          "n": 6
+        },
+        "tangent": {
+          "median": 0.861879465229931,
+          "n": 6
+        },
+        "born": {
+          "median": 0.9963498109553481,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0.07971078993469764,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": -0.08092668895848273,
+          "n": 6
+        },
+        "peak": {
+          "median": 0.6731309462397341,
+          "n": 6
+        },
+        "workStop": {
+          "median": 0.6013518804001745,
+          "n": 5
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 5
+        },
+        "common": {
+          "0.085": {
+            "median": 0.5173946649930595,
+            "n": 6
+          },
+          "0.17": {
+            "median": 0.48659218101454177,
+            "n": 6
+          },
+          "0.255": {
+            "median": 0.6058223105670973,
+            "n": 5
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "all",
+        "angle": 90,
+        "condition": "threshold_permute",
+        "pairCount": 6,
+        "secant": {
+          "median": 1,
+          "n": 6
+        },
+        "tangent": {
+          "median": 1,
+          "n": 6
+        },
+        "born": {
+          "median": 1,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "peak": {
+          "median": 1.0819963981373175,
+          "n": 6
+        },
+        "workStop": {
+          "median": 1.09692704839329,
+          "n": 4
+        },
+        "stopQRatio": {
+          "median": 1.0142857142857142,
+          "n": 4
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 6
+          },
+          "0.17": {
+            "median": 1,
+            "n": 6
+          },
+          "0.255": {
+            "median": 1,
+            "n": 4
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 2
+      },
+      {
+        "family": "all",
+        "angle": 90,
+        "condition": "no_damage",
+        "pairCount": 6,
+        "secant": {
+          "median": 1,
+          "n": 6
+        },
+        "tangent": {
+          "median": 1,
+          "n": 6
+        },
+        "born": {
+          "median": 1,
+          "n": 6
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 6
+        },
+        "peak": {
+          "median": 11.371034189127128,
+          "n": 6
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 6
+          },
+          "0.17": {
+            "median": 1,
+            "n": 6
+          },
+          "0.255": {
+            "median": 1,
+            "n": 5
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 6
+      },
+      {
+        "family": "all",
+        "angle": "all",
+        "condition": "bend_low",
+        "pairCount": 18,
+        "secant": {
+          "median": 0.940742329724936,
+          "n": 18
+        },
+        "tangent": {
+          "median": 0.940407808874762,
+          "n": 18
+        },
+        "born": {
+          "median": 0.9987540711689467,
+          "n": 18
+        },
+        "relaxFractionDelta": {
+          "median": 0.038629270219561584,
+          "n": 18
+        },
+        "softestQuartileDelta": {
+          "median": -0.0702876432146887,
+          "n": 18
+        },
+        "peak": {
+          "median": 0.9886286810896143,
+          "n": 18
+        },
+        "workStop": {
+          "median": 0.9875540903422213,
+          "n": 17
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 17
+        },
+        "common": {
+          "0.085": {
+            "median": 0.9659685105184943,
+            "n": 18
+          },
+          "0.17": {
+            "median": 0.9792293699184396,
+            "n": 18
+          },
+          "0.255": {
+            "median": 0.9797879536816085,
+            "n": 14
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "all",
+        "angle": "all",
+        "condition": "recruit_late",
+        "pairCount": 18,
+        "secant": {
+          "median": 1,
+          "n": 18
+        },
+        "tangent": {
+          "median": 1,
+          "n": 18
+        },
+        "born": {
+          "median": 1,
+          "n": 18
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 18
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 18
+        },
+        "peak": {
+          "median": 0.7296689119413737,
+          "n": 18
+        },
+        "workStop": {
+          "median": 0.6466468021539252,
+          "n": 17
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 17
+        },
+        "common": {
+          "0.085": {
+            "median": 0.41894414901885707,
+            "n": 18
+          },
+          "0.17": {
+            "median": 0.5021971052381292,
+            "n": 18
+          },
+          "0.255": {
+            "median": 0.5484790042926666,
+            "n": 14
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "all",
+        "angle": "all",
+        "condition": "bend_low_recruit_late",
+        "pairCount": 18,
+        "secant": {
+          "median": 0.940742329724936,
+          "n": 18
+        },
+        "tangent": {
+          "median": 0.940407808874762,
+          "n": 18
+        },
+        "born": {
+          "median": 0.9987540711689467,
+          "n": 18
+        },
+        "relaxFractionDelta": {
+          "median": 0.038629270219561584,
+          "n": 18
+        },
+        "softestQuartileDelta": {
+          "median": -0.0702876432146887,
+          "n": 18
+        },
+        "peak": {
+          "median": 0.7270995900398003,
+          "n": 18
+        },
+        "workStop": {
+          "median": 0.6307760817881721,
+          "n": 17
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 17
+        },
+        "common": {
+          "0.085": {
+            "median": 0.3867176067901733,
+            "n": 18
+          },
+          "0.17": {
+            "median": 0.4817256662815177,
+            "n": 18
+          },
+          "0.255": {
+            "median": 0.5175263095346498,
+            "n": 14
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 1
+      },
+      {
+        "family": "all",
+        "angle": "all",
+        "condition": "threshold_permute",
+        "pairCount": 18,
+        "secant": {
+          "median": 1,
+          "n": 18
+        },
+        "tangent": {
+          "median": 1,
+          "n": 18
+        },
+        "born": {
+          "median": 1,
+          "n": 18
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 18
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 18
+        },
+        "peak": {
+          "median": 1.0758423642640285,
+          "n": 18
+        },
+        "workStop": {
+          "median": 1.013328014986536,
+          "n": 16
+        },
+        "stopQRatio": {
+          "median": 1,
+          "n": 16
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 18
+          },
+          "0.17": {
+            "median": 1,
+            "n": 18
+          },
+          "0.255": {
+            "median": 1.0069706462512396,
+            "n": 13
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 2
+      },
+      {
+        "family": "all",
+        "angle": "all",
+        "condition": "no_damage",
+        "pairCount": 18,
+        "secant": {
+          "median": 1,
+          "n": 18
+        },
+        "tangent": {
+          "median": 1,
+          "n": 18
+        },
+        "born": {
+          "median": 1,
+          "n": 18
+        },
+        "relaxFractionDelta": {
+          "median": 0,
+          "n": 18
+        },
+        "softestQuartileDelta": {
+          "median": 0,
+          "n": 18
+        },
+        "peak": {
+          "median": 17.982242675321707,
+          "n": 18
+        },
+        "workStop": {
+          "median": null,
+          "n": 0
+        },
+        "stopQRatio": {
+          "median": null,
+          "n": 0
+        },
+        "common": {
+          "0.085": {
+            "median": 1,
+            "n": 18
+          },
+          "0.17": {
+            "median": 1,
+            "n": 18
+          },
+          "0.255": {
+            "median": 1.0376355826894454,
+            "n": 14
+          }
+        },
+        "baselineCensor": 1,
+        "variantCensor": 18
+      }
+    ],
+    "interaction": [
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 0,
+        "0.085": -0.00304641537339509,
+        "0.17": -0.0005117645614915803,
+        "0.255": null
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 45,
+        "0.085": 0.011087411147462775,
+        "0.17": -0.010283502506891565,
+        "0.255": -0.002285940000805796
+      },
+      {
+        "family": "aligned",
+        "seed": 17,
+        "angle": 90,
+        "0.085": 0,
+        "0.17": 0,
+        "0.255": -0.00791809648788504
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 0,
+        "0.085": -0.003394154908720764,
+        "0.17": -0.00019647549236442846,
+        "0.255": null
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 45,
+        "0.085": 0.003967106864283747,
+        "0.17": -0.007780339151745346,
+        "0.255": 0.004927293259000061
+      },
+      {
+        "family": "aligned",
+        "seed": 29,
+        "angle": 90,
+        "0.085": -0.0010746270539289157,
+        "0.17": -0.10067798730275435,
+        "0.255": -0.045982452999927516
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 0,
+        "0.085": -0.003759298802838512,
+        "0.17": -0.00012789327283216597,
+        "0.255": null
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 45,
+        "0.085": 0.0009355675940251897,
+        "0.17": -0.010686896457275632,
+        "0.255": 0.0020748382550049645
+      },
+      {
+        "family": "aligned",
+        "seed": 43,
+        "angle": 90,
+        "0.085": -0.004783827839357729,
+        "0.17": -0.16732609422111205,
+        "0.255": -0.09194455669650105
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 0,
+        "0.085": -0.023661178789897465,
+        "0.17": -0.001724277095982846,
+        "0.255": -0.0027689655322162723
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 45,
+        "0.085": 0.035452753032561804,
+        "0.17": -0.030845064608684938,
+        "0.255": -0.01313443366124305
+      },
+      {
+        "family": "modular",
+        "seed": 17,
+        "angle": 90,
+        "0.085": -0.03840818693722386,
+        "0.17": -0.0038917594032726356,
+        "0.255": null
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 0,
+        "0.085": -0.04176722627986385,
+        "0.17": -0.00519119036698831,
+        "0.255": -0.009550617997855266
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 45,
+        "0.085": 0.004460742267703912,
+        "0.17": -0.039246746965286405,
+        "0.255": -0.019652069861537325
+      },
+      {
+        "family": "modular",
+        "seed": 29,
+        "angle": 90,
+        "0.085": -0.04611824950139575,
+        "0.17": -0.008754286707582265,
+        "0.255": -0.04003232448330644
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 0,
+        "0.085": -0.03235244264691452,
+        "0.17": -0.01248020473824059,
+        "0.255": 0.014780608048694466
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 45,
+        "0.085": -0.02835434979403408,
+        "0.17": -0.011870469298921153,
+        "0.255": -0.021578311394731795
+      },
+      {
+        "family": "modular",
+        "seed": 43,
+        "angle": 90,
+        "0.085": -0.03695120704432255,
+        "0.17": -0.009146123024391054,
+        "0.255": -0.004781355595933308
+      }
+    ]
+  }
+}
