@@ -1,5 +1,9 @@
 # Architected Flexible Networks & Collagen Mechanics — ScienceClaw
 
+## Graph spectra, stiffness, resonance and connectivity transfer
+
+[Exact 64-network 3D graph and mechanical response atlas](https://inquilinekea.github.io/scienceclaw-hackathon-2026/graph-spectrum-3d.html) · [Planar graph spectrum](https://inquilinekea.github.io/scienceclaw-hackathon-2026/planar-graph-spectrum-atlas.html) · [Beam graph resonance](https://inquilinekea.github.io/scienceclaw-hackathon-2026/beam-graph-resonance-atlas.html) · [229 additional recovered graphs](https://inquilinekea.github.io/scienceclaw-hackathon-2026/recovered-graph-topologies.html). The [degree-preserving connectivity rewire experiment](https://inquilinekea.github.io/scienceclaw-hackathon-2026/connectivity-spectral-transfer.html) controls exact coordinates, degree, port and support identity, length and fabric tolerances while comparing frozen frequency responses and modal subspaces. Source raw complex response matrices and exact edge lists provided. No new accelerator runs.
+
 ## Geometry of contrasts: relative rotation and trajectory history
 
 [Read the prospective contrast-design report and prototype](https://inquilinekea.github.io/scienceclaw-hackathon-2026/geometry-contrast-design.html). It separates coordinate gauge rotation from physical rotation, matched geometry/topology/constitutive contrasts, forward/reverse history, sham controls, pulse conditioning and midpoint reconfiguration. An original illustrative two-channel viscoelastic prototype tracks input work, reconfiguration work, stored energy and dissipation separately; 576 energy-ledger checks pass. The full dynamic network experiment remains proposed.
