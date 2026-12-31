@@ -44,7 +44,8 @@ stable networks (95% interval from resampling seeds):
   modes than a stretch too. A push needs fewer again in every row above.
 - Keeping all 200 networks and leaving out only the pushes that move a loose part
   gives the same whole-perimeter values: 2.5, 9.8 and 19.5.
-- Weighting nodes by fibre instead of equally changes these by less than 1 point.
+- Weighting nodes by fibre instead of equally changes those three by less than 1 point
+  (by up to about 1.1 with two faces fixed).
 
 Adding links between the rows of aligned 14 x 14 networks, with total fibre fixed:
 
