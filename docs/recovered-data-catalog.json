@@ -1,8 +1,8 @@
 {
-  "archive_count": 19,
-  "records": 19423,
-  "archive_bytes": 2811008461,
-  "source_bytes": 5689336712,
+  "archive_count": 20,
+  "records": 19437,
+  "archive_bytes": 2843877858,
+  "source_bytes": 5768901539,
   "case_index": {
     "asset": "case-coordinate-index.json",
     "sha256": "dcc1f27ac6add4ca9e9a65b16848820d0ac7497bb30548c2894ed637f7d8c165",
@@ -296,10 +296,22 @@
       },
       "description": "Carbonyl adduct reference and matched-control numerical/force-field diagnostics from the overlapping research program. Diagnostic runs, not validated collagen chemical mechanics.",
       "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/19-4hne-reference-diagnostics.zip"
+    },
+    {
+      "asset": "bioelectric-h100-gpu2-recovered.zip",
+      "bytes": 32869397,
+      "sha256": "a6667c16cec65171ce21d96f6beae9fb2419c4f2ee116a3462970e6a62c0749c",
+      "records": 14,
+      "source_bytes": 79564827,
+      "counts": {
+        "exact": 14
+      },
+      "description": "Original larger bioelectric ageing GPU2 run: 768 network realizations, 197,376 cell conditions, 62,208 sheet summary records, actual/shuffled/uniform resting voltage maps, local and cell fields, exact raw tables, figures and run log. Saved representative maps, not complete time histories.",
+      "download_url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/bioelectric-h100-gpu2-recovered.zip"
     }
   ],
-  "exact_records": 19292,
+  "exact_records": 19306,
   "redacted_metadata_records": 131,
   "privacy_excluded": 109,
-  "method": "Source archives remain unchanged. Original file hashes preserved; machine-specific paths and operational metadata removed or excluded. Public group aliases replace original parent folders. Duplicate exact content within each package retained once and the case-coordinate index re-links duplicate data where identifiable. All archive entries were rescanned for machine-specific directory markers and credential-like values; no suspicious matches remained. Archive bytes are compressed. Source bytes sum selected source records and are not deduplicated across archives. The restored archive is not guaranteed to be an executable original run directory."
+  "method": "Source archives remain unchanged. Original file hashes preserved; machine-specific paths and operational metadata removed or excluded. Public group aliases replace original parent folders. Duplicate exact content within each package retained once and the case-coordinate index re-links duplicate data where identifiable. All archive entries were rescanned for machine-specific directory markers and credential-like values; no suspicious matches remained. Archive bytes are compressed. Source bytes sum selected source records and are not deduplicated across archives. The restored archive is not guaranteed to be an executable original run directory. December 31 supplement: original GPU2 archive added and all members independently verified by GitHub Actions; historical catalog attached to the original release remains immutable."
 }
