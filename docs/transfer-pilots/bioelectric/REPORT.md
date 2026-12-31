@@ -1,5 +1,8 @@
 # Bioelectric pattern transfer: first bounded synthetic pilot
 
+**Archive recovery update (2026-12-31):** [Original saved GPU2 outputs and exact member checksums](https://github.com/InquilineKea/scienceclaw-hackathon-2026/tree/main/recovered-data/bioelectric-h100-gpu2) are now available. 768 networks, 62,208 summary records, actual/shuffled/uniform resting maps of shape 768 × 16 × 16. These are saved fields rather than full time histories for all conditions. The following report describes the earlier surrogate pilot and has not been recomputed.
+
+
 **Outcome: no distinct learned cross-domain transfer advantage established.** Strong regularization makes a sensible source prior look advantageous; a near-unregularized target-only fit narrows that gain substantially. A prior derived from the exact source equations works essentially as well as the data-learned source prior. This is a new, dimensionless mechanistic surrogate, not a reconstruction of the historical H100 simulation, a new experimental biology dataset, or an inference about human senescence.
 
 ## 1. The actual H100 transfer blocker remains
