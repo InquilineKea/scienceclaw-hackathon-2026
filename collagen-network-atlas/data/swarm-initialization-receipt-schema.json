@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "status": "proposed workflow, not executed",
+  "hypothesis": "Useful modal representation survives held geometry/topology/support/law changes with task fidelity, beyond shared orientation or prescribed boundary artifacts",
+  "roles": [
+    "geometry",
+    "topology",
+    "constitutive",
+    "port-support",
+    "adversarial-auditor",
+    "design-selector"
+  ],
+  "phase1": {
+    "freshDevSeeds": [
+      113,
+      131,
+      151,
+      173
+    ],
+    "sealedTestSeeds": [
+      191,
+      211,
+      233,
+      257
+    ],
+    "sizes": [
+      512,
+      1024
+    ],
+    "density": [
+      "uniform",
+      "patchy"
+    ],
+    "orientation": [
+      "balanced",
+      "aligned"
+    ],
+    "connector": [
+      "central-biased",
+      "degree-balanced"
+    ],
+    "support": [
+      "shell15",
+      "shell30",
+      "xfaces15",
+      "zfaces15"
+    ],
+    "axialLaw": [
+      "equal EA k=EA/L",
+      "equal k, declare normalization"
+    ],
+    "developmentGraphCount": 64,
+    "staticAttemptCount": 512,
+    "gpuBudget": 0,
+    "periodic": "separate cohort; save wrap vectors, use periodic affine boundary conditions"
+  },
+  "receiptRequired": {
+    "identity": [
+      "generator name/version",
+      "agent proposal role",
+      "seed",
+      "RNG/version",
+      "parentGraphHash if perturbing",
+      "graphHash",
+      "declared varied factor",
+      "declared matched factors"
+    ],
+    "geometry": [
+      "coordinate units",
+      "box extents",
+      "full precision node coordinates",
+      "node IDs",
+      "periodic wrap vectors if applicable",
+      "edge endpoints and order",
+      "rest lengths and directions",
+      "cross section/area/length budget",
+      "local density measure"
+    ],
+    "topology": [
+      "components",
+      "degree distribution and boundary/interior breakdown",
+      "edge length histogram",
+      "orientation F2/F4 and local finite-degree reference",
+      "spatial occupancy CV",
+      "cut profiles and conductance",
+      "modularity with algorithm/seed",
+      "cycle rank",
+      "intermodule bridge count"
+    ],
+    "mechanics": [
+      "rest constitutive law and units",
+      "per-edge parameters",
+      "initial strain/prestress",
+      "fixed node IDs or periodic constraints",
+      "input force/displacement ports B",
+      "output observation ports C",
+      "mass and damping if dynamic",
+      "load directions/frequencies",
+      "energy normalization"
+    ],
+    "execution": [
+      "script commit/hash",
+      "graph/initial-state hash",
+      "support/law hash",
+      "solver/environment versions",
+      "solver tolerances",
+      "rank/eigenvalue gate",
+      "residual/energy-identity errors",
+      "attempt status/reason",
+      "wall time",
+      "actual CPU/GPU cost",
+      "result hash"
+    ],
+    "evaluation": [
+      "source/target role before run",
+      "held groups",
+      "paired contrast key",
+      "same-budget baseline",
+      "target-only and frozen-source errors",
+      "signed task fidelity",
+      "whole-group uncertainty",
+      "mode sparsity and entropy diagnostic",
+      "rejected variants and reasons",
+      "user decision/selection provenance"
+    ]
+  },
+  "gates": {
+    "geometry": "no invented links or silent repair; log match deviations; source-only balancing",
+    "rank": "relative minimum eigenvalue >=1e-9 for central-bar model; solve residual <=1e-8, energy identity <=1e-8; no favorable imputation",
+    "transfer": "fresh held geometry and independent held support/law before claim; constant/affine/analytic low-mode/random equal-budget controls",
+    "selection": "preflight before solving; D-optimal or balanced contrasts based on source-only features, active acquisition by expected decision information per CPU-second; no target results used"
+  },
+  "retention": "append-only attempts; immutable graph and run records; no overwriting",
+  "ownerIntent": "Distill representation, not intellectual diversity; use aligned persistent visual comparisons and preserve explicit user pushback."
+}
