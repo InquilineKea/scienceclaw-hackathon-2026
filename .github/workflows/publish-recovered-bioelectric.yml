@@ -1,0 +1,23 @@
+name: Publish recovered bioelectric archive
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'recovered-data/bioelectric-h100-gpu2/manifest.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble and verify exact original output
+        run: python3 recovered-data/bioelectric-h100-gpu2/restore.py "$RUNNER_TEMP/bioelectric-h100-gpu2-recovered.zip"
+      - name: Publish additional immutable data asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload 'scienceclaw-recovered-run-data-20261231' "$RUNNER_TEMP/bioelectric-h100-gpu2-recovered.zip" --repo "$GITHUB_REPOSITORY"
+          gh release view 'scienceclaw-recovered-run-data-20261231' --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[] | select(.name=="bioelectric-h100-gpu2-recovered.zip") | [.name,.size,.digest] | @tsv'
