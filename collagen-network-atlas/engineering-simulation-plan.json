@@ -1,0 +1,138 @@
+{
+  "program": "architecture → constitutive mechanics → validation → biological transfer",
+  "note": "Prospective design, no new runs launched. Existing results and future gates are distinguished. All URLs are public site-relative references.",
+  "experiments": [
+    {
+      "id": "A1",
+      "stage": "Architecture",
+      "title": "Reproduce the fixed-budget flexible-lattice controls",
+      "state": "completed baseline; proposed stricter replication",
+      "question": "Can topology and embedded geometry explain directional response at matched segment material and count?",
+      "design": "36-node 82-edge base with 7 motifs/paired 5 seeds; add independent geometry seeds, separated topology/geometry interventions, full length/area/orientation accounting.",
+      "metrics": "small-strain stiffness, protocol work, damage onset, load-path/localization, censoring, normalized edge forces",
+      "gate": "Reproduce archived medians; no unaccounted collapse regularizer dependence; paired-seed intervals and convergence checks.",
+      "link": "index.html#fracture-atlas",
+      "owner": "network geometry + independent verifier"
+    },
+    {
+      "id": "A2",
+      "stage": "Architecture",
+      "title": "Boundary-sensitive directional and inertial response",
+      "state": "completed baseline; proposed extension",
+      "question": "Does response change because of support, load orientation or architecture?",
+      "design": "Same graph fixed under tension directions and free/clamped body-force pulse; matched axis and control DOFs. Distinguish uniform acceleration from constraint-induced load and compression from hydraulic pressure.",
+      "metrics": "reaction, work balance, modal response, rigid translation, load-specific topology ranking",
+      "gate": "Free control cannot create appreciable internal deformation work; convergence of loads and events; no physical acceleration extrapolation without measured scale.",
+      "link": "index.html#direction",
+      "owner": "mechanics + solver auditor"
+    },
+    {
+      "id": "A3",
+      "stage": "Architecture",
+      "title": "Spectra versus mechanical modes",
+      "state": "archived exploratory correlations; proposed out-of-sample test",
+      "question": "Which descriptors transfer across new motif and loading protocols?",
+      "design": "Leave geometry seed and whole topology family out; compare combinatorial/weighted Laplacian, orientation tensor, support-specific tangent Hessian and localization statistics. Keep mean-only baseline.",
+      "metrics": "held-out error, sign stability, censoring and residual mode uncertainty",
+      "gate": "No single statistic promoted on in-sample correlation. Evaluate load-specific prediction with held-out seeds/families.",
+      "link": "research-run-evidence.html#engineering",
+      "owner": "network scientist + statistical reviewer"
+    },
+    {
+      "id": "B1",
+      "stage": "Constitutive mechanics",
+      "title": "Match stiffness, not every latent degree of freedom",
+      "state": "completed normalized comparison; proposed systematic controls",
+      "question": "When can identical initial stiffness conceal differences in relaxation or failure?",
+      "design": "Factorial selective axial relaxation vs bending, identical homogeneous relaxation as exact null; compare fixed microscopic properties and separately matched initial bulk stiffness instead of conflating them.",
+      "metrics": "retention, internal slip, force redistribution, postdamage work at stated stop",
+      "gate": "Exact null reproduced; matched geometry and declared normalization; report rate/seed effects separately.",
+      "link": "research-run-evidence.html#relaxation",
+      "owner": "constitutive agent + independent numerical agent"
+    },
+    {
+      "id": "B2",
+      "stage": "Constitutive mechanics",
+      "title": "Friction, rotational bonds, pulling and rupture",
+      "state": "7-trajectory Nebius pilot completed; proposed refined follow-up",
+      "question": "Which interface parameter materially changes motion and work under load?",
+      "design": "Matched bead/fiber geometry; vary contact friction, rotational/bending stiffness, link strength and rate one factor at a time, then allow purposeful interactions. Refine event and timestep separately.",
+      "metrics": "actual slip, torque, link break identity, hysteresis, force and energy balance",
+      "gate": "Reproduce native BPM force and friction checks; demonstrate rate and resolution sensitivity. No chemical label without reference data.",
+      "link": "research-run-evidence.html#nebius",
+      "owner": "discrete-mechanics agent + numerical red team"
+    },
+    {
+      "id": "B3",
+      "stage": "Constitutive mechanics",
+      "title": "Composite interface and 3D junction topology",
+      "state": "720 / 1,088-attempt campaigns completed; proposed controlled extension",
+      "question": "Which distinctions survive architecture, junction law, load sharing and censoring controls?",
+      "design": "Use synthetic networks as engineering models; matched material and force paths; separate Morse contact, locking and reversible interactions; independently vary fiber alignment and junction valence.",
+      "metrics": "seed-paired stress, recoil, first event, censored major failure, validated force residuals",
+      "gate": "Report five/eight geometry seeds rather than number of scenarios; preserve censored/failed records; qualify resolved peaks separately.",
+      "link": "research-run-evidence.html#adapters",
+      "owner": "composite designer + uncertainty reviewer"
+    },
+    {
+      "id": "B4",
+      "stage": "Constitutive mechanics",
+      "title": "Fluid coupling and local probes",
+      "state": "40-specimen reduced harmonic model completed; proposed calibration",
+      "question": "Is a measured change from drag, poroelastic storage/drainage, or scaffold compliance?",
+      "design": "Same solid Hessian, probe position and lesion; vary drained boundary, mobility and storage, use independent frequency/rate measurements; distinguish pressure from solid compression.",
+      "metrics": "local/remote compliance, phase, pressure mesh refinement, passivity",
+      "gate": "No-fluid-coupling control exactly recovers drag; physical units/permeability only with measured calibration.",
+      "link": "poroelasticity/",
+      "owner": "poroelastic modeler + boundary reviewer"
+    },
+    {
+      "id": "C1",
+      "stage": "Validation",
+      "title": "Real 3D gel geometry and genuine held-out specimen",
+      "state": "conditional measured-field comparison completed; blind validation not done",
+      "question": "Can a geometry-grounded network predict local measured deformation and independent force/rheology?",
+      "design": "Obtain matched imaged fiber paths and specimen/batch identity; freeze preprocessing and fit only training specimens, retain new specimen/batch with data steward. Use harmonic, linear, compression-only, combined and sliding-only arms.",
+      "metrics": "equal-specimen vector RMSE/MSE, independently measured force when available, full nonlinear/rate curves, residual/mesh gates",
+      "gate": "Pre-register ≥5% practical improvement over unchanged harmonic field baseline, strain error no worse, common coverage and absolute-force check; limits to be justified on measurement variability before seeing test data. No claim if not independent.",
+      "link": "nonlinear-3d/",
+      "owner": "experimental data steward + blind reviewer"
+    },
+    {
+      "id": "D1",
+      "stage": "Biological transfer",
+      "title": "Reproduce published native fibril and crosslink reference",
+      "state": "molecular preparations, peptide and ColBuilder tests; matched loading blocked",
+      "question": "Can a native chemically specified fibril model reproduce accepted structural and force-extension evidence?",
+      "design": "Use ColBuilder/Martini validated references, published AGE extension and corrected Hyp benchmark. First native reference, then matched added glucosepane arms with geometry, hydration, protonation and boundary specified.",
+      "metrics": "D-period/geometry, pucker/conformer distribution, thermal/constraint pass, matched force-extension",
+      "gate": "Reproduce independent reference conditions; no production run until every molecular preparation gate passes. Numerical stability alone fails physical validation.",
+      "link": "research-run-evidence.html#molecules",
+      "owner": "structural agent + force-field QA"
+    },
+    {
+      "id": "D2",
+      "stage": "Biological transfer",
+      "title": "Energy-consistent local-to-network mapping",
+      "state": "0/3 and 0/36 separate hydrated transfer gates passed; next proposal",
+      "question": "Which chemistry-dependent force/angle/sliding response can be transferred without guessing?",
+      "design": "Estimate conditional response surfaces under controlled stretch, rotation and slip, including hydration, rates, conformational variation and uncertainty. Verify force-energy derivatives; test multiple fit windows and independent references; retain no-adduct matched context.",
+      "metrics": "force/energy consistency, curvature/stiffness uncertainty, parameter identifiability, sensitivity of network prediction",
+      "gate": "Only qualified response enters the network. Unidentified coefficients remain unset. Never substitute gas-phase fragment curvature or an ad hoc spring as chemical calibration.",
+      "link": "research-run-evidence.html#biological",
+      "owner": "molecular reduction + independent constitutive verifier"
+    },
+    {
+      "id": "D3",
+      "stage": "Biological transfer",
+      "title": "Agerelated matrix hypothesis and cell response",
+      "state": "generic organoid contact simulations only; biological test proposed",
+      "question": "Do validated network changes predict an independent mechanical cell or tissue observation?",
+      "design": "After C1 and D2 qualify, separately vary native vs AGE-like chemically calibrated matrix with measured contact and traction; validate on tissue-specific specimens with measured attachment, pore and signaling outcomes.",
+      "metrics": "independent local forces/strain, relaxation, measured YAP/other signaling only if available",
+      "gate": "No tissue aging, cellular YAP or clinical claim without actual observed response and identified material law. Use mechanical cavity model only as hypothesis.",
+      "link": "research-run-evidence.html#tissue",
+      "owner": "mechanobiology + data custodian"
+    }
+  ]
+}

@@ -1,6 +1,14 @@
-# Collagen ScienceClaw · Oxidative Tensegrity
+# Collagen ScienceClaw · Architected flexible networks and collagen validation
 
-**[From crosslinks to resilience: recovered run casebook](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html)** pairs the original research decisions with the saved Nebius particle trajectories, H100 matched-stiffness experiment, the completed 720-case collagen–elastin campaign and the 1,088-attempt 3D adapter study. It links to the recovered scientific datasets and distinguishes numerical checks from biological validation.
+## Shared research outline
+
+**[Architecture and mechanics of flexible networks — research report](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html)**: architecture → constitutive mechanics → independent measurement validation → biological transfer. The core engineering work is a family of dimensionless nonlinear damageable fibrous lattices, rotational-particle bundles, composite meshes, porous solid–fluid models and scaffold–inclusion contact systems. Most are not calibrated collagen networks. The important scientific gap is an independently valid molecular-to-network constitutive transfer, with clear negative results and conditional measured-gel comparisons.
+
+- [Manuscript outline](https://inquilinekea.github.io/scienceclaw-hackathon-2026/engineering-paper.html) · [Markdown](engineering-program/MANUSCRIPT_OUTLINE.md)
+- [Simulation roadmap](https://inquilinekea.github.io/scienceclaw-hackathon-2026/engineering-simulation-roadmap.html) · [Machine-readable plan](engineering-program/SIMULATION_PLAN.json)
+
+
+**[Original recovered run evidence](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html)** pairs the original research decisions with the saved Nebius particle trajectories, H100 matched-stiffness experiment, the completed 720-case collagen–elastin campaign and the 1,088-attempt 3D adapter study. It links to the recovered scientific datasets and distinguishes numerical checks from biological validation.
 
 **[Hackathon research program plot](https://inquilinekea.github.io/scienceclaw-hackathon-2026/program-plot.html)**: the original scientific chronology and dependency graph, with 31 turning points, 13 archived decision experiments and 20 historical research tracks. It preserves the failures and blocked transfers alongside the completed results.
 

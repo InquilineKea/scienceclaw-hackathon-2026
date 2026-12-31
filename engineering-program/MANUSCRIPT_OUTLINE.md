@@ -1,0 +1,60 @@
+# Architecture and constitutive mechanics of flexible damageable networks: an exploratory simulation program toward collagen validation
+
+**Evidence-graded working manuscript outline, not a peer-reviewed or completed biological paper.**
+
+## Draft abstract
+
+Many load-bearing fibrous materials can retain an initial effective stiffness while losing capacity for redistribution, slipping or recovery. We investigate this question using dimensionless, architected and damageable lattice models, coupled rotational-particle bundles, composite and adhesive-junction networks, and conditional comparisons with measured collagen-gel fields. At equal node/edge/material budget, directional stiffness and work-to-operational-stop depend strongly on architecture and supports. In selective-relaxation models, matching initial stiffness does not make normalized retention identical; the architecture effect disappears under homogeneous scalar relaxation. A seven-trajectory rotational bundle experiment illustrates how link strength, damping, friction and loading rate alter grip force, slip and rupture. On an adaptively reused experimental displacement field with supplied boundaries, the predesignated combined continuum surrogate reduced equal-octant vector MSE by 28.58% relative to harmonic interpolation; compression softening alone had the lowest descriptive MSE, while sliding-only was worse. These are engineering-model observations and conditional field predictions, not evidence of tissue-specific toughness or age-related chemistry. Separate hydrated molecular transfer studies failed their admissibility gates (0/3 paired laws and 0/36 stiffness estimates). We therefore propose a stage-gated two-way program linking measured structure and independently validated mechanics to chemically specified collagen fibrils, rather than interpreting generic network springs as biochemical crosslinks.
+
+## Manuscript structure
+
+### 1. Introduction — architecture before chemistry
+
+The scientific question: which geometric arrangements and mechanical modes preserve deformation capacity when initial stiffness is matched? Frame as disordered/architected flexible-network mechanics, with collagen as the stringent application. Discuss existing Buehler/Depalle, Gräter ColBuilder/Martini, collagen connectivity and plasticity experiments; do not claim this general physics is new.
+
+### 2. Methods — an explicit hierarchy of models
+
+Present the 36-node 82-edge nonlinear fibrous lattice with fixed solid budget, geometry/edge scores, selected bending hinges, toy crimp and compression, imposed fracture and support. Distinguish periodic relaxational networks, rotational bonded-particle bundle, two-network composites, synthetic 3D adhesive adapters, Voronoi, pressure-coupled and measured continuum models. Include actual equations, normalized units, failure-stop definitions and artificial collapse flags. Separate measured fields from model coefficients.
+
+### 3. Results I — architecture and boundary mechanics
+
+Lead with matched-budget anisotropy, X versus Y, and clamped versus free body-force pulse. Show aligned, modular and bottleneck examples avoiding collapse penalty; report censoring of transverse runs. Test graph λ₂, weighted spectra, support-aware mechanical Hessian and orientation; show predictor correlations depend on load. Include failure of universal clustering hypothesis and graph/topology confounds.
+
+### 4. Results II — constitutive heterogeneity and dynamics
+
+Selective relaxation at matched initial stiffness versus exact homogeneous null; rotational bundle link-force/slip/work and timestep/rate controls; composite and adapter architecture versus interfacial law. Describe counts with effective independent seeds (not separate biological samples), uncertainty, failure/censoring and numerical qualification. Compare dimensions and limits; avoid native elastin/decorin/fibronectin affinity claims.
+
+### 5. Results III — empirical comparison and numerical exclusions
+
+Lead with all five conditional Pos008 error models including harmonic baseline and primary combined candidate; adaptive reuse and supplied boundaries clearly disclosed; separate bulk rheology and spatial validation. Report 0/80 strict 3D refinement result, terminal work-balance nuance, and actual spatial/measurement limitations. Propose truly blind validation; current finding is candidate generation, not generalization.
+
+### 6. Biological-transfer negative result
+
+Distinguish constructed fibrils, local matched-control MD and pure PPG9 from real tissue. Report four minimized native/AGE arms but blocked loading, two separate hydrated failures (0/3 and 0/36), and the 216 excluded downstream comparisons. Explain why a numerical gate failure is not evidence that AGE chemistry has no mechanical effect. Link to the later ring-pucker/Hyp qualification work. No chemistry ranking or biological causation.
+
+### 7. Discussion — what transfers to real engineering, and what doesn't
+
+Mechanics insight: architecture, support and force-law choices matter together; spectral gap alone is not rigidity; same initial modulus does not constrain internal dynamics; finite attachment and hydration/drainage matter. Discuss known physics and what controls add, rather than calling familiar behaviors discoveries. Explicitly distinguish engineering design hypotheses from quantitative collagen or aging claims.
+
+### 8. Prospective protocol and agent collaboration
+
+Explain independent structure/imaging/data and numerical reviewers, model contracts, blind custody, active learning under matched compute budget, failure/censor retention and external-validation requirement. Present a staged program rather than claim that the swarm already exceeded single-agent performance.
+
+### Data and code availability
+
+Link public data release, machine-readable catalog, research-decision excerpts and reproducibility repository. 19 selected archives, 19,423 records; no local paths; raw export limitations explicitly recorded. Use original model hashes and reconstructable scientific parameter coordinates. No new experiments completed in editorial rewrite.
+
+## Figure sequence
+
+- **Figure 1: Architecture and boundary conditions.** Fracture Atlas seven motifs, same-budget geometry, strut/hinge law, X/Y grip and free/clamped pulse schematic; show what was actually simulated. [Existing evidence](https://inquilinekea.github.io/scienceclaw-hackathon-2026/index.html#fracture-atlas)
+- **Figure 2: Spectral description versus response.** Recovered median work/stiffness, graph and mechanical predictor correlations by load; topology and geometry confounds and censoring visible. [Existing evidence](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#engineering)
+- **Figure 3: Constitutive controls.** Matched-stiffness selective relaxation and homogeneous-null, actual stored rotational-bundle trajectories and rate/timestep controls. [Existing evidence](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#mechanisms)
+- **Figure 4: Composite architecture versus hypothetical interface law.** Compare matched architectures in the 720-case and 3D 1,088-attempt studies; retain failures and unresolved endpoints. [Existing evidence](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#adapters)
+- **Figure 5: Empirical conditional test.** Measured image-derived field, harmonic, control, compression-only, sliding-only, combined; predesignated family and adaptively reused field. [Existing evidence](https://inquilinekea.github.io/scienceclaw-hackathon-2026/nonlinear-3d/)
+- **Figure 6: Transfer failed; next validation gate.** Molecular structures and QC, 0/3 and 0/36 results and independent real-geometry/chemistry paths. Do not draw chemical causal edges through a failed gate. [Existing evidence](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#biological)
+
+## Sources and evidence
+
+- [Research casebook](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html)
+- [Data release](https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/tag/scienceclaw-recovered-run-data-20261231)
+- [Depalle 2015](https://pubmed.ncbi.nlm.nih.gov/25153614/), [ColBuilder 2025](https://pubmed.ncbi.nlm.nih.gov/40323309/), [Martini 3 collagen](https://pubmed.ncbi.nlm.nih.gov/41074457/), [ColBuilder AGE extension 2026](https://pubmed.ncbi.nlm.nih.gov/42334941/), [real collagen gel displacement study](https://www.nature.com/articles/s41567-024-02632-8).
