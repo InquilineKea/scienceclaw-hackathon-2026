@@ -1,4 +1,4 @@
-/* Codex integration of Argon's complete Results Lab HTML/CSS. Saved data only. */
+/* Codex integration of the Synthetic Organoid Dynamics and Measured Hydrogel Rheology HTML/CSS. Saved data only. */
 'use strict';
 (async()=>{
 const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';
