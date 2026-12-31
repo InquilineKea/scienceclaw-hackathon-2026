@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "status": "retrospective protocol frozen before this new model fit/evaluation; historical C curves already examined; no prospective independent gel claim",
+  "source": {
+    "commit": "d5eaa0b1a1ced7251bbdf380724ec1073094c3b1",
+    "blob_sha": "23b60b1ab027f853826a281bfd12b9dcc31f858f",
+    "path": "docs/measured-3d/report-data.json",
+    "paper": "Böhringer et al. (2024), Nature Physics; https://doi.org/10.1038/s41567-024-02632-8",
+    "sheet": "Extended Data Figure 2 source workbook; historical sampled batch means in report-data.json, 60 log-spaced points per batch/concentration in 0.005–0.19 strain",
+    "n_unique_batch_ids": 3,
+    "n_aggregate_curves": 9
+  },
+  "primary_split": {
+    "source_batches": [
+      "Batch A",
+      "Batch B"
+    ],
+    "target_batch": "Batch C",
+    "source_fit": "all 60 points at each individual source curve, separately for each matched concentration; then average coefficients across source batches",
+    "target_fit": "only measured mean stresses at gamma <= 0.05, predetermined nested sampling",
+    "target_test": "all 22 points gamma > 0.05 per concentration, fixed across all budgets",
+    "target_sampling": "Select last low-strain index first, first index second, then farthest-unselected index in index-distance (ties choose earliest). Prefix nested. Counts are correlated observations, not independent specimens.",
+    "budgets": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      38
+    ],
+    "concentration": [
+      0.6,
+      1.2,
+      2.4
+    ],
+    "prior_strength_sum_squared_log_error": 0.01
+  },
+  "model": "sigma(gamma)=gamma * exp(a + b*t + c*t^2), t=(gamma/0.19)^2; positive stress on tested domain, nonlinear shape not constitutively validated; minimize sum of squared log(sigma/gamma) errors + lambda*[(b-b_prior)^2 + (c-c_prior)^2]; a unpenalized. Same model, same lambda, same low-strain labels for target-only and transfer.",
+  "comparators": [
+    "source-only averaged independent source fits (zero target budget)",
+    "target-only same model with source-independent zero-shape prior",
+    "source-shape adapted same model with frozen source mean shape prior, intercept fit target",
+    "linear physics through origin fit raw target stress by least squares; also log-linear target-only (constant log secant modulus)",
+    "archived semi-affine prediction (reference only, from prior A fit/B selection; different class)"
+  ],
+  "primary_metrics": [
+    "per-curve higher-strain NRMSE = RMSE/(max observed test stress - min observed test stress), then mean across 3 curves (not pooled observations)",
+    "per-curve relative gain = (target-only NRMSE - transfer NRMSE)/target-only NRMSE, macro absolute gain in NRMSE"
+  ],
+  "secondary_metrics": [
+    "RMSE Pa, mean bias Pa, endpoint error percentage, log RMSE, derivative monotonicity over [0.005,0.19] as physical gate",
+    "source-only, archived prediction contrast",
+    "leave-one-batch-out sensitivity; primary C fixed",
+    "lambda sensitivity 0.0025,0.04; no target-based hyperparameter selection"
+  ],
+  "decision": "Positive transfer iff matched-budget adapted NRMSE < target-only, compare physics too; no claim of learned physical validity on historical aggregate curves. Report all budgets/concentrations and sensitivity, negative transfer whenever present; no p-values/CI treating sampled points as independent."
+}
