@@ -2,7 +2,7 @@
 
 ## Shared research outline
 
-**[Architecture and mechanics of flexible networks — research report](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html)**: architecture → constitutive mechanics → independent measurement validation → biological transfer. The core engineering work is a family of dimensionless nonlinear damageable fibrous lattices, rotational-particle bundles, composite meshes, porous solid–fluid models and scaffold–inclusion contact systems. Most are not calibrated collagen networks. The important scientific gap is an independently valid molecular-to-network constitutive transfer, with clear negative results and conditional measured-gel comparisons.
+**[Architecture and mechanics of flexible networks — research report](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html)**: architecture → constitutive mechanics → independent measurement validation → biological transfer. The core engineering work is a family of dimensionless nonlinear damageable fibrous lattices, rotational-particle bundles, composite meshes, porous solid–fluid models and scaffold–inclusion contact systems. Most are not calibrated collagen networks. The central scientific gap is whether spectral/geometric descriptors predict mechanics across unseen flexible-network classes, loading conditions and constitutive laws. Molecular-to-network transfer is a later, stricter collagen validation stage.
 
 - [Manuscript outline](https://inquilinekea.github.io/scienceclaw-hackathon-2026/engineering-paper.html) · [Markdown](engineering-program/MANUSCRIPT_OUTLINE.md)
 - [Simulation roadmap](https://inquilinekea.github.io/scienceclaw-hackathon-2026/engineering-simulation-roadmap.html) · [Machine-readable plan](engineering-program/SIMULATION_PLAN.json)
@@ -23,6 +23,8 @@
 The WordPress site collects the project's research articles, results, scientific limitations and links to the public interactive applications. This repository holds the corresponding code, data and reproducibility records.
 
 ## Why study architected flexible networks?
+
+**Central hypothesis:** geometry and support-aware mechanical modes, augmented with dimensionless local-law ratios, should transfer better between network classes than purely combinatorial spectral descriptors. This is a prospective hypothesis, not an established result: the archived X-tension combined predictor scores R² 0.802 on held seeds and −0.570 on withheld families. The program therefore tests whole-family, load, size and constitutive-law holdouts before adding molecular constraints. This is complementary to [Depalle, Buehler and colleagues (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4653952/). [Motivation and falsification](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#transfer-hypothesis) · [H100 results and limitations](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#h100-achievements).
 
 How much of a material's ability to carry a load comes from its constituents, and how much from the arrangement and freedom of those constituents to slide, rotate, rupture and recover? The initial research question asked which collagen network connectivity and spectral statistics confer toughness under extreme acceleration and pressure. The tractable first experiment instead fixes material and edge count in idealized fibrous lattices and compares geometry, force laws, loading and supports. The pulse is a modeled body force, not a validated g-load or hydraulic pressure.
 

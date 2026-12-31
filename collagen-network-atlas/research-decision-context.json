@@ -109,6 +109,15 @@
       "operational_test": "Keep simulated relaxation and transient recoil distinct from clinical physiology; visualizations should reveal underlying assumptions and saved states.",
       "observed_outcome_and_limit": "Late studio and crimp comparisons, matched scaling, and mechanistic recovery hypotheses; clinical heart-rate recovery not validated.",
       "public_evidence": "notebook/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/index.html"
+    },
+    {
+      "id": "D13",
+      "date": "2026-12-31",
+      "decision": "Transfer of spectral and geometric insights is the original central motivation",
+      "original_project_prompt_excerpt": "the transfer of spectral and geometric insights was what I was originally really trying to get at, still kind of buehler related",
+      "operational_test": "Test held-out architecture families, loading protocols, size classes and local constitutive laws; use collagen as a stricter downstream application.",
+      "observed_outcome_and_limit": "Archived combined X-tension prediction R² 0.802 on held seeds and −0.570 on unseen families. This is a transfer failure motivating new prospective experiments, not a universal predictor.",
+      "public_evidence": "research-run-evidence.html#transfer-hypothesis"
     }
   ]
 }
