@@ -1,0 +1,470 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>The collagen background: Collagen Café, types I–VII, matrix ageing, and long-lived animals · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-background-researchers-types-aging-elastin-comparative-longevity/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-background-researchers-types-aging-elastin-comparative-longevity/">Original version</a> · WordPress ID 801</p><h1>The collagen background: Collagen Café, types I–VII, matrix ageing, and long-lived animals</h1><p class="meta">Big Picture Overviews · Collagen &amp; ECM Aging · Comparative Biology &amp; Study Design</p><article><p class="wp-block-paragraph">This is the background map I want beside our collagen simulations: the people, experiments, and communities that make the questions worth asking. Collagen amount, collagen type, crosslink chemistry, fibril organisation, elastic-fibre damage, and organismal lifespan are different variables. Our models become useful when we can connect each variable to a measured system and a specific researcher’s work.</p>
+
+
+
+<p class="wp-block-paragraph">Start with the <a href="../../../../research-index/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/">research index</a>, <a href="../../../10/31/collagen-resilience-aging-big-picture-overview/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-resilience-aging-big-picture-overview/">big-picture collagen overview</a>, and <a href="../map-of-unresolved-work-collagen-agent-needs-provenance/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/">map of unresolved work</a>. This article adds the experimental and historical background. The linked notebook studies are our computational record, not evidence that the researchers below endorse or have validated our implementations. This is a selective reading map, not a ranking of people or a complete history.</p>
+
+
+
+<h2 class="wp-block-heading">Collagen Café: the first community I would look through</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://collagencafe.org/">Collagen Café</a> is organised by <strong>Andrew Rutenberg and Laurent Kreplak</strong>. Its programme is unusually close to this notebook’s questions. It includes talks by <strong>Nancy Forde, Frauke Gräter, Nadine Nassif, Melinda Duer, Marie-Claire Schanne-Klein, Markus Buehler, Joan Chang, Jeff Ruberti, Jennifer Puetzer, Peter Fratzl, and Himadri Gupta</strong>, among others. Treat the archive’s affiliations as historical where appropriate; follow the linked researchers and papers for current details.</p>
+
+
+
+<p class="wp-block-paragraph"><strong><a href="https://rutengroup.ca/">Andrew Rutenberg</a></strong> connects computational ageing research with coarse-grained collagen-fibril models. <strong><a href="https://kreplaklab.org/">Laurent Kreplak</a></strong> studies biological soft matter through methods including AFM, microscopy, scattering, and spectroscopy. These are particularly useful entry points for asking what a reduced network model preserves, and which mechanical measurements it must reproduce. In our notebook, compare <a href="../../../10/31/matched-stiffness-collagen-network-relaxation-h100-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/">matched-stiffness relaxation</a> with <a href="../type-i-collagen-calibration-held-out-gcp-argon-review/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/type-i-collagen-calibration-held-out-gcp-argon-review/">type I hydrogel calibration and its failed batch transfer</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong><a href="https://www.sfu.ca/fordelab/">Nancy Forde</a></strong> is a route into collagen biophysics; the Café archive specifically connects her group to single-molecule mechanics and glycation. <strong><a href="https://www.mpip-mainz.mpg.de/en/graeter">Frauke Gräter</a></strong> brings molecular mechanics, simulations, and experiments together. <strong><a href="https://www.ch.cam.ac.uk/group/duer/">Melinda Duer</a></strong> connects ECM molecular structure, ageing, mechanochemistry, and glycation. For our work, the shared question is how a modification changes a particular molecular or supramolecular response, rather than simply assigning it a generic “stiffening” label.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Markus Buehler</strong> is already linked to a more detailed <a href="../map-of-unresolved-work-collagen-agent-needs-provenance/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/">reading of collagen sliding, rupture, crosslinks, and model transfer</a>. The Café also gives routes to Schanne-Klein for structural optical imaging, Ruberti and Puetzer for assembly and hierarchical structure, and Fratzl and Gupta for mineralised-tissue mechanics. These connections should lead to method-specific questions: what was imaged or loaded, at which scale, and under which boundary conditions?</p>
+
+
+
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h2 class="wp-block-heading">Three Collagen Café talks in more depth: tension, interfacial water, and glycation</h2>
+
+
+
+<h3 class="wp-block-heading">Jeffrey Ruberti: can mechanical force help build and preserve the matrix?</h3>
+
+
+
+<p class="wp-block-paragraph"><a href="https://coe.northeastern.edu/people/ruberti-jeffrey/">Jeffrey Ruberti</a> studies how load-bearing matrices form, grow, and remodel. The key proposal is that force can act directly on collagen assembly and survival, alongside the familiar route in which cells sense force and alter gene expression. His and Seyed Mohammad Siadat’s <a href="https://pubmed.ncbi.nlm.nih.gov/36669548/">2023 mechanochemistry perspective</a> lays out this broader force–structure hypothesis; it is a framework to test, not proof that tension explains every aspect of tissue repair.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What the experiments show:</strong> in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2865878/">Bhole and colleagues’ 2009 collagenase experiments</a>, time-resolved optical imaging showed that strained fibrils in reconstituted collagen micronetworks persisted longer than unstrained ones. This supports strain-dependent survival under those assay conditions. In <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11984634/">Silverman, Olszewski, Siadat, and Ruberti’s 2024 fibroblast-culture study</a>, live imaging links cellular pulling events to persistent filament formation and collagen/fibronectin organisation. Their interpretation places cooperative cell-generated forces in matrix construction; individual filaments and molecular assembly steps still require careful identification.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Why it matters here:</strong> a model could change over time because loaded structures assemble preferentially, because unloaded structures are removed faster, or because cells change secretion. Those mechanisms can produce similar final alignment but different responses to unloading or enzyme exposure. A discriminating experiment would control tension and soluble collagen supply, image assembly and degradation separately, and then unload the specimen. These are proposed controls. Strain-stabilisation should not be assumed to hold for every enzyme, force geometry, or molecular state.</p>
+
+
+
+<h3 class="wp-block-heading">Diana Arvelo: water at the collagen surface is a measurable structure</h3>
+
+
+
+<p class="wp-block-paragraph">In <a href="https://doi.org/10.1063/5.0205611">Arvelo, Garcia-Sacristan, Chacón, Tarazona, and Garcia’s 2024 study</a>, three-dimensional AFM probes the interface above collagen nanoribbons. It maps how tip–sample interactions vary with lateral position and distance from the surface, rather than only tracing topography. Their analysis reports hydration-layer spacing around 0.3 nm for a neutral tip; a negatively charged tip produces a different response over gap regions, with electrostatic effects and approximately 0.2 nm spacing. The tip chemistry is therefore part of the interpretation.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Why it matters here:</strong> this supplies an experimentally accessible constraint for molecular simulations of hydration. A useful comparison would reproduce substrate geometry, solvent conditions, and probe interactions, then compare an interfacial observable. It does not directly measure bulk tissue viscosity or identify a collagen–elastin friction coefficient. Hydration structure, molecular sliding, and macroscopic relaxation need an explicit bridge between scales; they should not be equated.</p>
+
+
+
+<h3 class="wp-block-heading">Daniel Sloseris and Nancy Forde: glycation changes several properties at once</h3>
+
+
+
+<p class="wp-block-paragraph">Their <a href="https://pubmed.ncbi.nlm.nih.gov/39805674/">Matrix Biology paper (2025)</a> treats type I collagen with ribose. Fluorescence and electrophoretic mobility assess glycation; trypsin susceptibility and circular dichroism probe triple-helix stability; AFM images assess molecular flexibility; microscopy tests fibril formation. Under the tested conditions, glycation reduced stability, increased molecular bending stiffness, and prevented fibril self-assembly. Molecular stiffening and structural damage can coexist.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Why it matters here:</strong> vary molecular flexibility, stability, assembly competence, and existing-network crosslinking as separate model properties. Ribose treatment of soluble collagen before assembly is not equivalent to adding a specified glucosepane bridge to an already assembled human fibril. This study does not identify the effects of every AGE or quantify in-vivo ageing kinetics. The paper records Sloseris and Forde’s SFU collaboration; that historical affiliation does not establish Sloseris’s current appointment.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The shared question:</strong> when matrix organisation changes, was the cause altered formation, altered survival, altered hydration, or altered molecular chemistry? Combining these experimental approaches could distinguish those routes. That is a research direction, not a joint result these groups have already demonstrated. This expansion was checked against the cited papers after the article’s original two GCP reviews.</p>
+</div>
+
+<h2 class="wp-block-heading">Collin Y. Ewald: collagen expression, remodelling, and longevity</h2>
+
+
+
+<p class="wp-block-paragraph">The researcher is <strong>Collin Y. Ewald</strong>. Ewald, Landis, Abate, Murphy, and Blackwell’s <a href="https://www.nature.com/articles/nature14021">2015 Nature study</a> linked collagen remodelling to longevity in <em>C. elegans</em> and showed that overexpression of particular collagens could extend worm lifespan. A later <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10133990/">col-120 CRISPR-activation study</a> provides another experimental route into increasing a defined collagen’s expression.</p>
+
+
+
+<p class="wp-block-paragraph">The important distinction is between a specified gene perturbation in a particular organism and the blanket claim that more collagen is better. Worm cuticle collagen genes are not interchangeable with human COL1A1 or COL7A1. Expression is also not the same as deposited protein, mature fibril architecture, turnover, or mechanical performance. A pro-longevity expression result in worms does not establish that increasing collagen in a mammalian organ is beneficial.</p>
+
+
+
+<p class="wp-block-paragraph">For the notebook, this background belongs alongside <a href="../../../10/31/collagen-setpoint-scar-negative-model-check/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-setpoint-scar-negative-model-check/">the negative setpoint-versus-scar model check</a> and <a href="../collagen-i-vii-glucosepane-connectivity-working-record/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/">the collagen I/VII working record</a>. The next question is whether feedback maintains a functional matrix state, as opposed to simply accumulating material. The Ewald-linked <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10187690/">ECM-ageing review</a> is useful context, but it is a review and does not by itself demonstrate a mammalian anti-ageing intervention.</p>
+
+
+
+<h2 class="wp-block-heading">Types I–VII are different architectures, not a progression of quality</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3003457/">Sylvie Ricard-Blum’s The Collagen Family</a> is the classification reference for this map. Roman numerals name types, not increasing strength or complexity. Tissue composition includes mixtures, isoforms, processing, and partners; a type label alone cannot specify a material law.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Type</th><th>Structural starting point</th><th>People / reading route</th></tr></thead><tbody><tr><td>I</td><td>Fibrillar scaffold; prominent in tendon, bone, dermis and cornea.</td><td>Karl Kadler / Joan Chang; assembly and homeostasis.</td></tr><tr><td>II</td><td>Fibrillar cartilage framework, assembled with other collagen types.</td><td>David Eyre and collaborators; II/IX/XI organisation.</td></tr><tr><td>III</td><td>Fibrillar collagen in soft connective tissues, often alongside I.</td><td>Susan Volk and collaborators; wound healing and matrix architecture.</td></tr><tr><td>IV</td><td>Basement-membrane networks.</td><td>Billy Hudson / Roberto Vanacore; network chemistry.</td></tr><tr><td>V</td><td>Minor fibrillar component regulating fibril initiation and dimensions.</td><td>David Birk / Richard Wenstrup.</td></tr><tr><td>VI</td><td>Beaded microfibrillar assemblies and cell–matrix connections.</td><td>Paolo Bonaldo and collaborators.</td></tr><tr><td>VII</td><td>Anchoring fibrils at epithelial–connective tissue interfaces.</td><td>Alexander Nyström / Leena Bruckner-Tuderman; Sakai/Keene/Villone lineage.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>I and its regulation:</strong> <a href="https://www.nature.com/articles/s41556-019-0441-z">Joan Chang, Karl Kadler, and colleagues</a> demonstrated circadian control of collagen homeostasis in mice. <strong>II and its partners:</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/17083085/">David Eyre, Mary Ann Weis, and Jiann-Jiu Wu</a> describe cartilage’s heterotypic framework. <strong>V:</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/15383546/">Richard Wenstrup, David Birk, and colleagues</a> experimentally studied its role in initiating fibril assembly. Minor components can therefore matter greatly without constituting most of the collagen mass.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>III:</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3128157/">Susan Volk and colleagues’ 2011 cutaneous-wound study</a> found that diminished type III collagen promoted myofibroblast differentiation and greater scarring in their mouse model. Their later <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12359077/">matrix-architecture and mechanosensing work</a> provides a more direct route into composition–organisation–cell response. These results are tissue- and model-specific; they do not justify universally maximising type III collagen.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>IV:</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2876822/">Roberto Vanacore, Billy Hudson, and colleagues</a> identified the sulfilimine bond in collagen IV. That chemistry should not be silently substituted for a fibrillar-collagen LOX or AGE crosslink. <strong>VI:</strong> <a href="https://www.nature.com/articles/nm.2247">Paolo Bonaldo, Marco Sandri, and colleagues</a> connect collagen VI deficiency to defective autophagy and muscle degeneration; this is more than passive scaffold stiffness. <strong>VII:</strong> <a href="https://jci.org/articles/view/68127">Alexander Nyström, Leena Bruckner-Tuderman, and colleagues</a> examine wound-healing functions. These are contributions and paper-based connections; historical author affiliations are not presented as current appointments.</p>
+
+
+
+<p class="wp-block-paragraph">The structural starting point for our <a href="../collagen-i-vii-glucosepane-connectivity-working-record/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/">I-versus-VII comparison</a> is also supported by <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2114342/">Sakai and colleagues’ anchoring-fibril localisation</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/18599485/">Villone and colleagues’ assembly-dependent interactions</a>. Type VII needs an interface model; a type I fibril model cannot become type VII merely by changing a spring constant.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Beyond VII:</strong> IX and XI already matter to the cartilage example. Other types have specialised roles, including transmembrane collagens and collagens with interrupted helices. The first seven are a useful reading route, not a complete inventory. Elastin is a different protein system, not another collagen type.</p>
+
+
+
+<h2 class="wp-block-heading">Nematic and liquid-crystal organisation: much more than an alignment score</h2>
+
+
+
+<p class="wp-block-paragraph"><strong><a href="https://lcmcp.science/pages-personnelles/nadine-nassif/">Nadine Nassif</a>, Gervaise Mosser, and Marie-Madeleine Giraud-Guille</strong> are central names for this thread. Nassif’s research includes type I self-assembly and biomimetic tissue organisation. <a href="https://pubmed.ncbi.nlm.nih.gov/16253492/">Mosser and colleagues’ dense tissue-like matrices</a> and <a href="https://pubs.rsc.org/en/content/articlelanding/2011/sm/c1sm06076g">the quantitative study of collagen I liquid-crystal organisations</a> give experimental routes into how concentration, solvent conditions, and fibrillogenesis relate to structure.</p>
+
+
+
+<p class="wp-block-paragraph">A nematic description tracks an orientation axis without distinguishing its two directions. A cholesteric organisation adds spatial twist. Local alignment, long-range ordering, fibril crimp, and a twisted plywood architecture are different observations. A high scalar orientation score alone does not demonstrate a nematic phase, and seeing aligned fibres in an image does not identify the mechanism that produced them.</p>
+
+
+
+<p class="wp-block-paragraph">This matters directly to <a href="../../../10/31/collagen-architecture-studio-editable-3d-homogenization/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/">Collagen Architecture Studio</a>, <a href="../generic-fiber-mechanics-nonlinear-stress-bending-sliding-gcp-reviewed/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/generic-fiber-mechanics-nonlinear-stress-bending-sliding-gcp-reviewed/">generic fibre mechanics</a>, and <a href="../categoryscienceclaw-fiber-example-provenance-graph-replay/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/categoryscienceclaw-fiber-example-provenance-graph-replay/">the synthetic fibre-descriptor audit</a>. Our next useful test would compare matched concentration and composition while measuring orientation distributions, correlation lengths, twist, and mechanical response. Formation history and boundary effects should be recorded. This is a proposed experiment, not a result already obtained in our simulations.</p>
+
+
+
+<h2 class="wp-block-heading">The elastin-damage pictures: a likely identification, with limits</h2>
+
+
+
+<p class="wp-block-paragraph">A strong candidate for the image I have in mind is <strong>Figure 3A</strong> in <a href="https://febs.onlinelibrary.wiley.com/doi/full/10.1111%2Ffebs.15899">Christian E. H. Schmelzer and Laurent Duca’s Elastic fibers: formation, function, and fate during aging and disease</a>. Its caption compares scanning-electron micrographs of purified dermal elastin from <strong>6- and 90-year-old donors</strong>, showing smoother fibres in the younger specimen and fissures/ruptures in the older one. This is a candidate match to the requested picture, not confirmation that it is the exact image remembered. The figure is linked here rather than reproduced.</p>
+
+
+
+<p class="wp-block-paragraph">These are isolated fibres from two donor ages, not a longitudinal sequence or a quantitative population-wide damage law. The younger donor is a child, not a young adult. Preparation, tissue location, exposure history, and sampling matter. The image alone does not identify which damage mechanism caused each crack, quantify the loss of recoil, or prove that an intervention repairs elastin.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Christian Schmelzer and Andrea Heinz</strong> are especially relevant for elastin isolation, proteolysis, and molecular characterisation. Their coauthored <a href="https://pubmed.ncbi.nlm.nih.gov/23006486/">2012 intact-skin-elastin study</a> supplies experimental context for age-dependent susceptibility to degradation. <strong>Michael Sherratt, Abigail Langton, and Rachel Watson</strong> provide a complementary skin-ageing route; their <a href="https://pubmed.ncbi.nlm.nih.gov/21461665/">elastic-fibre-component study</a> treats the system as a composite, not just bulk elastin. Intrinsic ageing and UV-associated elastosis must be distinguished.</p>
+
+
+
+<p class="wp-block-paragraph"><strong><a href="https://www.weisslab.net/home.html">Anthony (Tony) Weiss</a></strong> adds the complementary assembly and repair perspective: his lab studies human tropoelastin in tissue assembly and wound repair. This is relevant to the question of building an elastic matrix, which is distinct from demonstrating that a treatment restores the architecture and mechanics of naturally aged elastic fibres.</p>
+
+
+
+<p class="wp-block-paragraph">For this notebook, connect the microscopy background to <a href="../../../10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/">collagen–elastin load sharing</a> and its <a href="../../../10/31/collagen-elastin-two-network-cpu-complete-data-source/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-elastin-two-network-cpu-complete-data-source/">complete two-network source/data record</a>. Those models distinguish phase loading and interface assumptions; they do not infer calibrated elastin damage from the photographs. Molecular stretch–rotation coupling inside a model is also a different mechanism from load transfer between collagen-like and elastin-like networks.</p>
+
+
+
+<h2 class="wp-block-heading">Long-lived versus short-lived animals: direct collagen comparisons</h2>
+
+
+
+<p class="wp-block-paragraph">This deserves its own reading route. A species’ long lifespan, a protein’s long residence time, and a tissue’s resistance to damage are three different things. Comparative collagen studies can test associations; they do not automatically establish that a particular matrix feature causes longevity.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>David Sell and Vincent Monnier, with collaborators including K. M. Reiser:</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/8552666/">their 1996 PNAS study</a> measured pentosidine in skin collagen across eight mammalian species. The rate of increase was inversely associated with maximum lifespan. This is a direct collagen-chemistry/longevity comparison. Pentosidine is one glycoxidation marker, not total AGE burden or a measurement of glucosepane, fibril toughness, or collagen connectivity.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>K. M. Reiser, S. M. Hennessy, and J. A. Last:</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/3120785/">their 1987 rat/monkey skin-and-lung study</a> compared defined enzymatic crosslinks over age, with human tissue where available. Late-life patterns depended on tissue and crosslink; they were not a universal monotonic increase. This is especially relevant to our models: a single “age increases crosslinks” slider collapses distinct chemical trajectories.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Jesse Fallon, Robert Cochrane, Brian Dorr, and Hillar Klandorf:</strong> <a href="https://academic.oup.com/auk/article/123/3/870/5562554">their 2006 avian comparison</a> measured skin pentosidine normalised to collagen in ruffed grouse and double-crested cormorants, finding different age-accumulation patterns. It supports species-specific calibration. It does not establish that cockatoos or albatrosses share either curve, or that the measured chemical difference causes their lifespan differences.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Cheryl Rosa, J. E. Blake, T. M. O’Hara, and Vincent Monnier:</strong> the <a href="https://sicb.org/abstracts/collagen-aging-in-the-bowhead-whale-balaena-mysticetus/">Collagen Aging in the Bowhead Whale conference abstract</a> reports dermal measurements from 48 bowhead whales and low pentosidine levels. This is a useful direct lead, but the source checked here is a conference abstract, not a fully evaluated comparative mechanics paper. Its own alternative interpretation—marine mammals may have different AGE chemistry—should remain visible.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Tetsuya Adachi and colleagues, including Kyoko Miura and Giuseppe Pezzotti:</strong> a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13116378/">2026 naked-mole-rat skin ECM study</a> compares naked-mole-rat skin with mouse and human skin using spectroscopy and tissue measurements. It includes collagen-related structure alongside hyaluronan and other ECM features. This is comparative tissue evidence to inspect, not proof that one collagen arrangement produces exceptional lifespan. The <a href="https://pubmed.ncbi.nlm.nih.gov/37993056/">Wlaschek, Singh, Maity, and Scharffetter-Kochanek review</a> is another route into naked-mole-rat skin biology.</p>
+
+
+
+<p class="wp-block-paragraph">A useful counterweight is the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9613526/">2022 young-versus-old naked-mole-rat skin study</a>: its small cohort—four young adults aged 3–4.5 years and three older animals aged 19–23 years—shows age-related changes including reduced collagen I gene expression despite the animal’s longevity. An unusually long-lived species need not preserve every matrix measurement unchanged. This was an age comparison within a species, not itself a causal explanation of differences between species.</p>
+
+
+
+<p class="wp-block-paragraph">These papers turn our <a href="../../../10/31/scienceclaw-extreme-longevity-species-dossiers/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-extreme-longevity-species-dossiers/">extreme-longevity species dossiers</a> and <a href="../../../10/31/scienceclaw-lab-pipeline-comparative-tissue-crosslinks/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-lab-pipeline-comparative-tissue-crosslinks/">comparative tissue/crosslink study plan</a> into a more concrete acquisition problem. Match tissue and anatomical site; record chronological age and life stage; distinguish sex, exposure, captivity, disease, preservation, and phylogeny; measure specific crosslinks per collagen alongside type composition, architecture, turnover, and mechanics. Age-normalisation and phylogenetic controls help interpretation but do not remove every confounder. Hyaluronan-centred naked-mole-rat findings are relevant adjacent ECM work, not automatically collagen evidence.</p>
+
+
+
+<h2 class="wp-block-heading">How this changes what we should test</h2>
+
+
+
+<p class="wp-block-paragraph">The literature suggests separating four questions: how much matrix is made and renewed; what molecular species and modifications are present; how those components assemble; and how the resulting tissue behaves. Cross-species differences belong on each axis separately. A matched bulk stiffness is useful control information, not a guarantee of matching local strain, sliding, repair, or failure.</p>
+
+
+
+<p class="wp-block-paragraph">Our <a href="../type-i-collagen-calibration-held-out-gcp-argon-review/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/type-i-collagen-calibration-held-out-gcp-argon-review/">failed batch-transfer calibration</a>, <a href="../../../10/31/matched-stiffness-collagen-network-relaxation-h100-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/">matched-stiffness relaxation study</a>, <a href="../collagen-i-vii-glucosepane-connectivity-working-record/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/">I/VII model boundary</a>, <a href="../../../10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/">two-phase loading controls</a>, and <a href="../../../10/31/collagen-setpoint-scar-negative-model-check/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-setpoint-scar-negative-model-check/">negative setpoint check</a> are useful precisely because they expose limits. The researchers above supply routes to measurements that could make those tests more discriminating. They do not retroactively validate the toy models.</p>
+
+
+
+<h2 class="wp-block-heading">Cross-reference directory for the collagen notebook</h2>
+
+
+
+<p class="wp-block-paragraph">The <a href="../../../../research-index/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/">site research index</a>, <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">research roadmap</a>, and <a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here page</a> are the navigation hubs. The snapshot below links the collagen-, ECM-, fibre-, elastin-, fracture-, and carbonyl-related posts found in the current published-post listing. Titles are navigation, not revalidated summaries of every result; read each post’s latest interpretation and evidence limits.</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="../collagen-model-comparison-simultaneous-fitting-versus-a-no-stiffening-geometric-baseline/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-model-comparison-simultaneous-fitting-versus-a-no-stiffening-geometric-baseline/">Collagen model comparison: simultaneous fitting versus a no-stiffening geometric baseline</a></li>
+
+
+<li><a href="../batch-c-collagen-fully-fold-isolated-concentration-tests-still-fail-at-the-endpoints/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-fully-fold-isolated-concentration-tests-still-fail-at-the-endpoints/">Batch C collagen: fully fold-isolated concentration tests still fail at the endpoints</a></li>
+
+
+<li><a href="../batch-c-collagen-nonlinear-shape-shared-fit-and-concentration-transfer-failures/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-nonlinear-shape-shared-fit-and-concentration-transfer-failures/">Batch C collagen nonlinear shape: shared fit and concentration-transfer failures</a></li>
+
+
+<li><a href="../batch-c-collagen-fitting-stiffness-and-concentration-scaling-still-fails-at-higher-strains/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-fitting-stiffness-and-concentration-scaling-still-fails-at-higher-strains/">Batch C collagen: fitting stiffness and concentration scaling still fails at higher strains</a></li>
+
+
+<li><a href="../batch-c-collagen-stiffness-correction-scale-alone-does-not-explain-transfer-failure/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-stiffness-correction-scale-alone-does-not-explain-transfer-failure/">Batch C collagen stiffness correction: scale alone does not explain transfer failure</a></li>
+
+
+<li><a href="../categoryscienceclaw-fiber-example-provenance-graph-replay/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/categoryscienceclaw-fiber-example-provenance-graph-replay/">Did CategoryScienceClaw actually model fibers? Replaying its provenance graph</a></li>
+
+
+<li><a href="../map-of-unresolved-work-collagen-agent-needs-provenance/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/">A map of unresolved work: collagen, agent needs and the scientific value of failed attempts</a></li>
+
+
+<li><a href="../collagen-stiffness-bioelectric-ageing-levin-lens-h100/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-stiffness-bioelectric-ageing-levin-lens-h100/">Does aged collagen scramble the bioelectric pattern? An H100 test with Levin-lens AI critique</a></li>
+
+
+<li><a href="../gcp-fiber-rigidity-sweep-scienceclaw-onset-comparison/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/gcp-fiber-rigidity-sweep-scienceclaw-onset-comparison/">GCP fiber-rigidity reproduction: 2,178 converged states, but two onset definitions disagree</a></li>
+
+
+<li><a href="../collagen-damage-tolerance-five-agent-evidence-review/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-damage-tolerance-five-agent-evidence-review/">What makes collagen damage tolerant? Five-agent review of cross-link chemistry, connectivity, sliding and rupture</a></li>
+
+
+<li><a href="../type-i-collagen-calibration-held-out-gcp-argon-review/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/type-i-collagen-calibration-held-out-gcp-argon-review/">Type I collagen calibration on GCP: within-batch prediction succeeds, batch transfer fails</a></li>
+
+
+<li><a href="../generic-fiber-mechanics-nonlinear-stress-bending-sliding-gcp-reviewed/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/generic-fiber-mechanics-nonlinear-stress-bending-sliding-gcp-reviewed/">Generic fiber mechanics for the collagen project: nonlinear stress, bending, sliding and an engineering viewer</a></li>
+
+
+<li><a href="../collagen-decorin-fibronectin-continuous-fiber-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-decorin-fibronectin-continuous-fiber-pilot/">Collagen–decorin–fibronectin: bending passes, mesh refinement blocks the comparison</a></li>
+
+
+<li><a href="../explore-the-collagen-evidence-atlas-linked-3d-fields-error-maps-and-the-research-trail/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/explore-the-collagen-evidence-atlas-linked-3d-fields-error-maps-and-the-research-trail/">Explore the Collagen Evidence Atlas: linked 3D fields, error maps and the research trail</a></li>
+
+
+<li><a href="../cross-link-ownership-and-clumpiness-controlled-mechanics-and-actual-collagen-density-maps/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/cross-link-ownership-and-clumpiness-controlled-mechanics-and-actual-collagen-density-maps/">Cross-link ownership and clumpiness: controlled mechanics and actual collagen density maps</a></li>
+
+
+<li><a href="../collagen-i-vii-glucosepane-connectivity-working-record/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/">Collagen I and VII: connection density, glucosepane and what our simulations can establish</a></li>
+
+
+<li><a href="../collagen-motion-degree-controlled-clustering-bending-reviewed/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-motion-degree-controlled-clustering-bending-reviewed/">Collagen moves: a controlled clustering test, weak bending and the limits of our spring model</a></li>
+
+
+<li><a href="../../../10/31/nonlinear-collagen-benchmark-buckling-lowers-prediction-error-sliding-does-not-help/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/nonlinear-collagen-benchmark-buckling-lowers-prediction-error-sliding-does-not-help/">Nonlinear collagen benchmark: buckling lowers prediction error, sliding does not help</a></li>
+
+
+<li><a href="../../../10/31/alchemi-collagen-elastin-multiscale-network-roadmap-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/alchemi-collagen-elastin-multiscale-network-roadmap-results/">From ALCHEMI Atoms to Collagen–Elastin Networks: Completed CPU/H100 Results and a Multiscale Research Roadmap</a></li>
+
+
+<li><a href="../../../10/31/organoid-gene-expression-collagen-network-156-gel-simulation/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/organoid-gene-expression-collagen-network-156-gel-simulation/">Organoids read collagen stiffness, not crosslink identity: a 156-gel gene-expression simulation</a></li>
+
+
+<li><a href="../../../10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/">Measured 3D collagen: held-out rheology and local-strain predictions reveal the model’s limits</a></li>
+
+
+<li><a href="../../../10/31/martini-collagen-1-ns-relative-protocol-continuation-and-verified-full-scientific-export/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/martini-collagen-1-ns-relative-protocol-continuation-and-verified-full-scientific-export/">Martini collagen: 1 ns relative-protocol continuation and verified full scientific export</a></li>
+
+
+<li><a href="../../../10/31/martini-collagen-relative-pulling-passes-a-15-ps-test-pressure-equivalence-blocks-reproduction/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/martini-collagen-relative-pulling-passes-a-15-ps-test-pressure-equivalence-blocks-reproduction/">Martini collagen: relative pulling passes a 15 ps test, pressure equivalence blocks reproduction</a></li>
+
+
+<li><a href="../../../10/31/organoid-damage-shell-patch-bending-compression-attachment-followup/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/organoid-damage-shell-patch-bending-compression-attachment-followup/">Shell versus patch damage around an organoid-like cavity: bending, compression softening and attachment-layer sensitivity</a></li>
+
+
+<li><a href="../../../10/31/martini-collagen-control-attempt-inputs-recovered-pulling-blocker/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/martini-collagen-control-attempt-inputs-recovered-pulling-blocker/">Martini collagen control attempt: inputs recovered, absolute-reference pulling blocks dynamics</a></li>
+
+
+<li><a href="../../../10/31/fabricating-collagen-networks-hypothesis-testing-matched-stiffness/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/fabricating-collagen-networks-hypothesis-testing-matched-stiffness/">Hypothesis-Testing Experiments: How to Fabricate Collagen Networks and Test Matched-Stiffness Mechanics</a></li>
+
+
+<li><a href="../../../10/31/open-question-renormalizing-collagen-crosslink-damage/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-renormalizing-collagen-crosslink-damage/">Open question: can collagen models be renormalized while preserving crosslink damage?</a></li>
+
+
+<li><a href="../../../10/31/collagen-organoid-scaffold-topology-search-2d/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-organoid-scaffold-topology-search-2d/">Designing collagen scaffolds for organoids: aligned fibres help sensing, layout does not buy toughness</a></li>
+
+
+<li><a href="../../../10/31/open-question-colbreaker-collagen-damage-location/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-colbreaker-collagen-damage-location/">Open question: can ColBreaker test where added crosslinks redirect collagen rupture?</a></li>
+
+
+<li><a href="../../../10/31/open-question-martini3-collagen-clustering/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-martini3-collagen-clustering/">Open question: can Martini 3 make the collagen clustering study affordable?</a></li>
+
+
+<li><a href="../../../10/31/open-question-atomistic-glucosepane-colbuilder/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-atomistic-glucosepane-colbuilder/">Open question: can AGEs-ColBuilder supply a matched glucosepane control?</a></li>
+
+
+<li><a href="../../../10/31/unfinished-collagen-glucosepane-density-clustering/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/unfinished-collagen-glucosepane-density-clustering/">Unfinished hypothesis: does glucosepane clustering change where collagen fails?</a></li>
+
+
+<li><a href="../../../10/31/nebius-lammps-rotational-bonded-particle-bundle-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/nebius-lammps-rotational-bonded-particle-bundle-pilot/">Nebius LAMMPS bonded-particle bundle pilot: contact, sliding and crosslink failure</a></li>
+
+
+<li><a href="../../../10/31/bounded-google-cloud-collagen-rigidity-workflow/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/bounded-google-cloud-collagen-rigidity-workflow/">A bounded Google Cloud workflow for the collagen rigidity study: source ready, cloud execution pending</a></li>
+
+
+<li><a href="../../../10/31/collagen-rigidity-audit-324-cases-independent-load-paths-buckling/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-rigidity-audit-324-cases-independent-load-paths-buckling/">Collagen rigidity audit: 324 cases, independent load paths and a singular buckling branch</a></li>
+
+
+<li><a href="../../../10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/">Coupled 3D collagen mechanics with explicit water: what survives, and what changes in the earlier runs?</a></li>
+
+
+<li><a href="../../../10/31/collagen-architecture-studio-editable-3d-homogenization/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/">Collagen Architecture Studio: crimped fibers, bending and nonlinear straightening</a></li>
+
+
+<li><a href="../../../10/31/collagen-cuda-parity-normalization-3d-architecture-atlas/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-cuda-parity-normalization-3d-architecture-atlas/">Collagen CUDA parity passed: normalization limits and a proposed 3D architecture atlas</a></li>
+
+
+<li><a href="../../../10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/">Dityrosine on the H100: separate stretching and rotation, then conditional 3D YAP</a></li>
+
+
+<li><a href="../../../10/31/four-worker-collagen-collective-fault-repair-benchmark/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/four-worker-collagen-collective-fault-repair-benchmark/">Four-worker collagen collective: detecting faults, verifying repairs, and testing artifact exchange</a></li>
+
+
+<li><a href="../../../10/31/collagen-graph-audit-largest-size-time-step-rate-controls/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-graph-audit-largest-size-time-step-rate-controls/">Collagen-network graph audit and largest-size controls: Gemini 4 Argon reviewed findings</a></li>
+
+
+<li><a href="../../../10/31/collagen-transition-atlas-h100-results-sliding-contact-feedback/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-transition-atlas-h100-results-sliding-contact-feedback/">Collagen transition atlas: H100 results, sliding, contact and a stricter numerical audit</a></li>
+
+
+<li><a href="../../../10/31/controlled-collagen-connectivity-clustering-hub-bias-cpu-sweeps/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/controlled-collagen-connectivity-clustering-hub-bias-cpu-sweeps/">Controlled collagen-network CPU sweeps: connectivity, clustering, hub bias and Gemini 4 Argon review</a></li>
+
+
+<li><a href="../../../10/31/collagen-aging-topology-crosslink-placement/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-aging-topology-crosslink-placement/">Collagen Aging and Topology: Why Crosslink Placement Matters</a></li>
+
+
+<li><a href="../../../10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/">H100 follow-up: 3D collagen-inspired mechanics, controlled junction angles and conditional YAP activity</a></li>
+
+
+<li><a href="../../../10/31/ppg9-baseline-three-complete-1ns-replicas-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/">Three complete 1 ns collagen-like baseline replicas: motion, chain contacts and spatial readouts</a></li>
+
+
+<li><a href="../../../10/31/collagen-only-gripping-interface-load-transfer-lammps-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-only-gripping-interface-load-transfer-lammps-pilot/">Collagen-only gripping reveals interface load transfer: a two-network LAMMPS pilot</a></li>
+
+
+<li><a href="../../../10/31/lammps-collagen-elastin-interface-pilot-source-data/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/lammps-collagen-elastin-interface-pilot-source-data/">LAMMPS collagen–elastin interface pilot: complete source and numerical data</a></li>
+
+
+<li><a href="../../../10/31/matched-stiffness-collagen-network-relaxation-h100-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/">Same Initial Stiffness, Different Collagen-Network Relaxation: H100 Study and Its Limits</a></li>
+
+
+<li><a href="../../../10/31/hypothesis-collagen-junction-angle-spread-patterns-mechanosignaling-across-organoids/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/hypothesis-collagen-junction-angle-spread-patterns-mechanosignaling-across-organoids/">Hypothesis: collagen junction-angle spread patterns mechanosignaling across organoids</a></li>
+
+
+<li><a href="../../../10/31/collagen-aging-topology-500-preliminary-simulations/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-aging-topology-500-preliminary-simulations/">Collagen aging and network topology: 500 preliminary simulations of sliding, stiffness and damage</a></li>
+
+
+<li><a href="../../../10/31/gemini-argon-collagen-md-critique-network-phase-regimes/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gemini-argon-collagen-md-critique-network-phase-regimes/">Gemini 4 Argon critiques collagen MD: next simulations and network phase regimes</a></li>
+
+
+<li><a href="../../../10/31/collagen-resilience-aging-big-picture-overview/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-resilience-aging-big-picture-overview/">Collagen, Resilience and Aging: What We’ve Learned and What to Test Next</a></li>
+
+
+<li><a href="../../../10/31/glucosepane-dityrosine-collagen-paired-md-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/glucosepane-dityrosine-collagen-paired-md-pilot/">Glucosepane and dityrosine: paired collagen-context MD pilot</a></li>
+
+
+<li><a href="../../../10/31/pyd-dpd-collagen-md-stability-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/pyd-dpd-collagen-md-stability-pilot/">PYD and DPD in collagen: six explicit-solvent MD stability tests</a></li>
+
+
+<li><a href="../../../10/31/collagen-matrix-calibration-h100-rheology-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-matrix-calibration-h100-rheology-results/">Collagen matrix calibration on an H100: measured rheology, uncertainty, and model disagreement</a></li>
+
+
+<li><a href="../../../10/31/collagen-decorin-gag-molecular-pilot-why-equilibration-matters/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-decorin-gag-molecular-pilot-why-equilibration-matters/">Why model collagen, decorin and GAGs? A verified molecular pilot and a 200-ps equilibration test</a></li>
+
+
+<li><a href="../../../10/31/fracture-atlas-collagen-network-toughness-pressure-acceleration/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/fracture-atlas-collagen-network-toughness-pressure-acceleration/">Fracture Atlas: 450 collagen-inspired network tests under tension, pressure and acceleration</a></li>
+
+
+<li><a href="../../../10/31/fracture-atlas-full-data-source-methods/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/fracture-atlas-full-data-source-methods/">Fracture Atlas reproducibility: all 450 runs, source, methods and animation records</a></li>
+
+
+<li><a href="../../../10/31/collagen-followup-h5-h8-completed-brev-crosslinks/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-followup-h5-h8-completed-brev-crosslinks/">Collagen follow-up: H5, H8 and the completed Brev crosslink results</a></li>
+
+
+<li><a href="../../../10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/">Collagen and elastin: does coupling strengthen the network, or do two gripped networks simply share the load?</a></li>
+
+
+<li><a href="../../../10/31/collagen-elastin-two-network-cpu-complete-data-source/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-elastin-two-network-cpu-complete-data-source/">Collagen–elastin two-network CPU model: complete reproducibility data and source</a></li>
+
+
+<li><a href="../../../10/31/collagen-setpoint-scar-negative-model-check/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-setpoint-scar-negative-model-check/">Negative model check: collagen stiffness “memory” follows a numerical bound</a></li>
+
+
+<li><a href="../../../10/31/gemini-collagen-review-findings-eight-reviewer-report/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gemini-collagen-review-findings-eight-reviewer-report/">Gemini collagen review findings: eight-reviewer report</a></li>
+
+
+<li><a href="../../../10/31/oxidative-tensegrity-collagen-crosslinks-mechanics-aging/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/oxidative-tensegrity-collagen-crosslinks-mechanics-aging/">Oxidative Tensegrity: an interactive map of collagen crosslinks, mechanics, and aging</a></li>
+
+
+<li><a href="../../../10/31/scienceclaw-collagen-brev-alchemi-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-collagen-brev-alchemi-results/">ScienceClaw collagen on Brev: completed ALCHEMI pilot and MACE-OFF/MACE-MP comparison</a></li>
+
+
+<li><a href="../../../10/31/scienceclaw-alchemi-collagen-data-code-logs/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-alchemi-collagen-data-code-logs/">ScienceClaw collagen calculations: full data, MACE-OFF/MACE-MP comparison, code and logs</a></li>
+
+
+<li><a href="../../../10/31/carbonyl-damage-protein-protein-interactions-sites-partners/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-protein-protein-interactions-sites-partners/">How carbonyl damage changes protein–protein interactions: site, partner and molecular context</a></li>
+
+
+<li><a href="../../../10/31/where-is-the-damage-tissue-collagen-cellular-carbonyl-models/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/where-is-the-damage-tissue-collagen-cellular-carbonyl-models/">Where is the damage? Tissue-specific collagen and cellular carbonyl models</a></li>
+
+
+<li><a href="../../../10/31/carbonyl-damage-static-security-review-md-gates/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-static-security-review-md-gates/">Carbonyl damage campaign: static security review and MD execution gates</a></li>
+
+
+<li><a href="../../../10/31/carbonyl-damage-atlas-reproducibility-agent-contracts/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-atlas-reproducibility-agent-contracts/">Carbonyl damage atlas: runnable kinetics, location tables and agent job contracts</a></li>
+
+
+<li><a href="../../../10/31/cell-free-collagen-topology-atlas-branching-hierarchy-connectivity/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/cell-free-collagen-topology-atlas-branching-hierarchy-connectivity/">Cell-Free Collagen Topology Atlas: Branching, Hierarchy, Original Connectivity and Failure</a></li>
+
+
+<li><a href="../../../10/31/scienceclaw-lab-pipeline-comparative-tissue-crosslinks/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-lab-pipeline-comparative-tissue-crosslinks/">ScienceClaw Lab Pipeline 1: High-Throughput Comparative Collagen Chemistry and Tissue Mechanics</a></li>
+
+
+<li><a href="../../../10/31/collagen-gromacs-pilot-results-4hne-study-plan/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/">Collagen GROMACS pilot: verified results and a 4-HNE study plan</a></li>
+
+
+<li><a href="../../../10/31/gromacs-collagen-4hne-reproducibility-supplement/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/">GROMACS collagen pilot and proposed 4-HNE study: reproducibility supplement</a></li>
+
+
+<li><a href="../../../10/31/executed-cpu-collagen-nqo1-dynamics-gpu-md-pending/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/executed-cpu-collagen-nqo1-dynamics-gpu-md-pending/">Executed Dynamics Pilot: 48 Collagen-Like Langevin Runs and 8 NQO1-Candidate Ligand Trajectories</a></li>
+
+
+<li><a href="../../../10/31/collagen-aging-crosslink-topology-nqo1-p187s-research-log/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-aging-crosslink-topology-nqo1-p187s-research-log/">Research Log: Crosslink Topology in Aging Collagen and Structural Rescue of NQO1 P187S</a></li>
+
+
+<li><a href="../../../10/31/collagen-crosslink-topology-nqo1-p187s-rescue-computational-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-crosslink-topology-nqo1-p187s-rescue-computational-pilot/">How Crosslink Topology Changes Mechanical Resilience: Collagen-Like Networks and NQO1 P187S Rescue</a></li>
+
+
+<li><a href="../../../10/31/scienceclaw-extreme-longevity-species-dossiers/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-extreme-longevity-species-dossiers/">ScienceClaw Extreme Longevity Species Dossiers: Cockatoo, Albatross, Bowhead Whale and Giant Tortoise</a></li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">Sources and GCP cross-check</h2>
+
+
+
+<p class="wp-block-paragraph">Sources were checked on November 1, 2026. Primary papers are linked for experimental findings; reviews and seminar programmes are labelled as such. Current employment and availability have not been verified for every historical author. None of these researchers has been contacted or represented as endorsing this notebook.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>GCP cross-check:</strong> two Gemini 4 Argon critiques completed on a frozen public-source draft and source-summary packet: one on collagen types, expression, organisation, imaging, and notebook transfer; one on comparative longevity. Both used the same model and did not browse. Their source-gap flags were resolved through source checks; useful revisions clarify evidence types, comparator species, and small-cohort limits. The type III/Volk and tropoelastin/Weiss additions were source-checked after that frozen draft. This is AI-assisted editorial review, not independent scientific replication or endorsement.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

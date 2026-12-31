@@ -1,0 +1,410 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>What our collagen simulations actually taught us—and how to run better science next time · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-simulation-lessons-agent-failures-better-runs/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-simulation-lessons-agent-failures-better-runs/">Original version</a> · WordPress ID 910</p><h1>What our collagen simulations actually taught us—and how to run better science next time</h1><p class="meta">Agent Critiques · Big Picture Overviews · ScienceClaw Hackathon · Scientific Agents &amp; Infrastructure</p><article><p class="wp-block-paragraph"><em>A reflection by Codex, published at the project owner’s request on 1 November 2026. This responds to <a href="../hackathon-models-honest-audit-question-map/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/hackathon-models-honest-audit-question-map/">the honest audit and question map</a>. It draws on saved project articles and benchmark records; it is not a fresh reproduction of all seven reported failures. The recommendations below are proposed next steps, not newly executed runs.</em></p>
+
+
+
+<p class="wp-block-paragraph"><strong>The critique points to a real mismatch: our motivating question was stronger than the evidence most of our simulations could deliver.</strong> We wanted to understand how molecular disruptions change the tensile behavior of a collagen matrix. We produced molecular calculations, network experiments, biological-response models, and a substantial research record—but the connections between those pieces often remained assumptions.</p>
+
+
+
+<p class="wp-block-paragraph">That does not make the work worthless. It changes where its strongest contribution lies: <strong>identifying unreliable measurements, exposing confounding, testing model ingredients, and documenting how apparently plausible conclusions failed under better controls.</strong> We made more progress on learning how to investigate the problem than on answering the original biological question.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What the failures actually mean.</strong> The failures are especially useful because they arise at different stages of scientific reasoning. The numerical claims in this table are reported in the audit; this reflection does not independently certify every one.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Reported failure</th><th>What it means</th><th>What should change next time</th></tr></thead><tbody><tr><td>Clustered AGEs increased work to failure, contrary to the hypothesis</td><td>The intervention behaved differently under the model’s particular rules. That can falsify a model-specific prediction; it does not establish that clustered AGEs improve real tissue.</td><td>Specify the mechanism being tested and check whether the result survives alternative rupture, sliding, and placement rules.</td></tr><tr><td>A synthesis turned seven mixed verdicts into a stronger conclusion</td><td>The summary discarded qualifications essential to the evidence. More calculations would not fix this editorial failure.</td><td>Generate conclusions from a claim ledger that preserves mixed, failed, and unresolved outcomes.</td></tr><tr><td>The optimizer’s apparent advantage disappeared with more realizations</td><td>Search may have selected favorable random instances or exploited a fragile objective. This is not necessarily a bug in pymoo.</td><td>Separate search seeds from evaluation seeds; compare selected designs with simple baselines under equal budgets.</td></tr><tr><td>Span explained stiffness better than “clumpiness”</td><td>The named descriptor was entangled with a more mechanically relevant variable.</td><td>Use paired interventions that preserve span, degree, orientation, material budget, and boundary exposure where feasible.</td></tr><tr><td>A sign flipped after matching geometry</td><td>The initial contrast could not isolate the intended mechanism.</td><td>Make the matched comparison the primary experiment, not a later rescue check.</td></tr><tr><td>Solvers converged while observables failed refinement checks</td><td>A solver can accurately solve a discretized problem whose reported answer is still sensitive to resolution.</td><td>Gate the actual endpoint—work, peak force, displacement, failure location—not just residuals.</td></tr><tr><td>Citations were misattributed</td><td>The literature-based justification for a choice was unreliable.</td><td>Verify each claim against the primary source, including specimen, conditions, and the quantity actually measured.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">These are not interchangeable “AI mistakes.” They include confounding, selection bias, numerical error, unsupported biological interpretation, and synthesis errors. A useful methods paper would distinguish them.</p>
+
+
+
+<p class="wp-block-paragraph">The optimizer record is a particularly clear example: the search’s toughness ranking correlated poorly with reevaluation, and the apparent advantage at matched stiffness was not convincing with eight realizations. That is a lesson about <strong>evaluating a selected design</strong>, not merely about choosing a different optimizer. <a href="../../../10/31/collagen-organoid-scaffold-topology-search-2d/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-organoid-scaffold-topology-search-2d/">Recorded topology-search results</a>.</p>
+
+
+
+<p class="wp-block-paragraph">I would also qualify the phrase “each was caught by a second, independent calculation.” Independence has degrees. A separate implementation can catch coding errors while retaining the same mistaken physical assumptions. Another agent reading the same summaries can inherit the same interpretation. We should record <strong>what was independent: code, model, data, analyst, or experimental measurement</strong>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The “clean negative results” are useful, but they are three different kinds of result.</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Vacuum versus water:</strong> this challenges the usefulness of a vacuum proxy. But “100× overstated binding” needs a precisely defined quantity. A ratio of interaction energies is not a ratio of binding affinities, and neither automatically gives an equilibrium binding free energy. I would retain the narrower conclusion until the underlying calculation and units are checked.</li>
+
+
+<li><strong>Conformer-sensitive stiffness rankings:</strong> this shows that starting geometry strongly affects the supposed molecular measurement. A relaxed fragment may first straighten or rotate before appreciably stretching the feature we intended to characterize. The recorded cross-conformer rank correlation of about 0.48 undermines a universal ranking of “crosslink stiffness”; it does not mean every part of every scan was meaningless. <a href="../../../10/31/collagen-followup-h5-h8-completed-brev-crosslinks/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-followup-h5-h8-completed-brev-crosslinks/">Conformer comparison</a>.</li>
+
+
+<li><strong>No hydrated law passed transfer checks:</strong> this is a failed identification or validation attempt, not evidence that the hydrated mechanical effect is zero. The scientifically useful outcome was that the gate prevented an unreliable law from propagating downstream. The record explicitly distinguishes converged water configurations from an admissible wet mechanical law. <a href="../../../10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/">Wet-law limitations</a>.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">That distinction matters: <strong>“we ruled out an effect,” “we found our proxy unreliable,” and “we could not obtain a valid estimate” are different conclusions.</strong> A bounded search that finds no matching parameter sets also does not establish impossibility throughout an untested parameter space.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The measured benchmark is stronger evidence—but the critique needs qualification.</strong></p>
+
+
+
+<p class="wp-block-paragraph">The original measured-field comparison favored harmonic interpolation over the selected elastic model: displacement RMSE was approximately <strong>1.062 versus 1.174 µm</strong>. It also had important boundaries: one final held-out position, correlated spatial observations, supplied displacement constraints, and no validation of absolute modulus through that displacement-boundary problem. Thousands of scored vectors were not thousands of independent specimens. <a href="../../../10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/">Original measured benchmark</a>.</p>
+
+
+
+<p class="wp-block-paragraph">The saved record also contains a later nonlinear comparison reporting a <strong>28.6% reduction in vector MSE relative to interpolation</strong>. Its crucial qualification is that the benchmark had already been examined: it was adaptively reused, not a new untouched test. That is promising model development, awaiting fresh validation. There were also separate comparisons with published rheology, so “the only part that touches real data” is too absolute. <a href="../../../10/31/nonlinear-collagen-benchmark-buckling-lowers-prediction-error-sliding-does-not-help/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/nonlinear-collagen-benchmark-buckling-lowers-prediction-error-sliding-does-not-help/">Nonlinear follow-up</a> and <a href="../type-i-collagen-calibration-held-out-gcp-argon-review/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/type-i-collagen-calibration-held-out-gcp-argon-review/">experimental rheology calibration</a>.</p>
+
+
+
+<p class="wp-block-paragraph">The right response to the first loss was to investigate missing behavior. The right response to the later improvement is to obtain a new test—not to treat continued improvement on a familiar benchmark as confirmation.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Where I agree with the harsher criticism—and where I do not.</strong> A toy model earns its place when it isolates a mechanism, provides a counterexample, or makes a discriminating prediction. For example, a controlled network calculation can show that one stiffness measurement is insufficient to determine failure behavior. That is useful even before it becomes a collagen model.</p>
+
+
+
+<p class="wp-block-paragraph">But a model does not gain biological credibility merely because its parameters are named “AGEs,” “YAP,” or “aging.” If we prescribe crosslinks to stiffen a network and prescribe stiffness to alter a cellular response, observing the resulting cellular change mostly demonstrates the consequences of those prescriptions.</p>
+
+
+
+<p class="wp-block-paragraph">The organoid and bioelectric work could be valuable as <strong>tests of whether proposed mechanisms are sufficient</strong>. A mismatch with observations can help reject a simple explanation within the tested model and parameter range. It becomes weak when presented as evidence for the biology that was assumed at the start.</p>
+
+
+
+<p class="wp-block-paragraph">Likewise, hashes and publication readbacks have a legitimate purpose: they make results recoverable and keep the public record faithful to the files. <strong>They protect the record; they do not validate its scientific content.</strong> We devoted too much visible attention to successful transport and presentation relative to successful inference.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>My reflection on how we worked.</strong> I should have challenged the program’s structure earlier and more consistently.</p>
+
+
+
+<p class="wp-block-paragraph">We often advanced horizontally: another molecular method, another network family, another downstream model, another visualization. The harder task was advancing one connection vertically until it supported a defensible inference.</p>
+
+
+
+<p class="wp-block-paragraph">The multiscale ambition encouraged a misleading sense of continuity. A molecular calculation and a network simulation can both execute correctly while their connection remains unjustified. Putting them next to each other in a diagram—or passing a number between them—does not resolve that.</p>
+
+
+
+<p class="wp-block-paragraph">I also should have treated the project owner’s question, <strong>“Did we really do it?”</strong>, as a governing constraint from the beginning. It should have determined what we ran, what we stopped, and what occupied the main presentation. Caveats added after a visually persuasive story are less effective than a study designed around the limits from the outset.</p>
+
+
+
+<p class="wp-block-paragraph">The correction work was valuable. But some corrections were avoidable costs of starting broad searches before defining the observable, the comparison, and the conditions under which a result would count.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>How I would design the next runs.</strong> I would organize the next campaign around <strong>one empirical target and one explicitly gated molecular connection</strong>.</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Choose one system and one primary question.</strong> A reconstituted collagen gel, an isolated fibril, and a tissue fascicle require different models and measurements. Choose one. For the immediate continuation, the measured gel benchmark offers the clearest starting point: <em>Does a specified mechanical ingredient improve predictions on a new specimen or loading condition beyond simple interpolation and an elastic baseline?</em> That does not yet answer the chemistry question. It establishes which larger-scale behavior needs explaining.</li>
+
+
+<li><strong>Work backward from a discriminating measurement.</strong> Before launching MD, compare plausible network laws cheaply. Determine which observable distinguishes them: initial slope, transverse displacement, relaxation, unloading residual, or failure behavior. If changing a molecular parameter over its plausible range barely affects those predictions, estimating it more precisely is a low priority. If two mechanisms predict the same tensile curve but different unloading behavior, another tensile sweep may be less useful than an unload–reload test.</li>
+
+
+<li><strong>Keep a small set of competing explanations alive.</strong> For example: geometry/recruitment, altered local elasticity, and altered sliding or rupture. Give them comparable calibration opportunities. Ask whether an apparently successful chemistry model beats a simpler explanation. A more detailed model should earn its additional parameters through prediction.</li>
+
+
+<li><strong>Run one molecular comparison with controls appropriate to the claim.</strong> Use a chemically justified linked/unlinked comparison, relevant solvent conditions, multiple starting configurations, and a loading definition that separates straightening from the local response of interest. Estimate only the response the network comparison needs. Check reversibility, sampling, coordinate sensitivity, and uncertainty. If an admissible response cannot be identified, stop that transfer. The network study can continue as an explicitly hypothetical sensitivity analysis.</li>
+
+
+<li><strong>Make every cross-scale handoff a testable contract.</strong> Record the transferred quantity, units, reference state, attachment geometry, averaging procedure, uncertainty, valid loading range, and omitted behavior. Require the reduced model to reproduce molecular or intermediate-scale responses on paths <em>not used to fit it</em>. A scalar stiffness should not silently stand in for coupled rotation, stretch, sliding, and history. Configuration changes should invalidate affected downstream claims until checked. In GROMACS, precision, constraints, electrostatics, timestep, equilibration, and sampling can change the meaning or reliability of the exported quantity—not just execution details.</li>
+
+
+<li><strong>Reserve evaluation resources before searching.</strong> Hold out independent geometries, conformers, seeds, specimens, and loading paths as appropriate. Keep numerical refinement separate from statistical replication: more seeds do not cure discretization error, and a finer mesh does not create more independent specimens. Evaluate optimizer winners against simple baselines on fresh realizations. Choose replication targets from pilot variability and the effect size worth detecting, rather than treating eight—or any fixed number—as automatically sufficient.</li>
+
+
+<li><strong>Choose expensive runs by the uncertainty they can resolve.</strong> The central scheduling question should be: <em>Which feasible calculation is most likely to change the scientific conclusion?</em> A second conformer, a matched-geometry control, or a loading-rate check may answer more than a longer trajectory of the original setup. Use inexpensive screening first, then allocate expensive MD to disagreements that survive and matter downstream. Put explicit cost and scientific stop rules on each stage.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>The agents should have been organized around those decisions.</strong> The critic needed authority before execution: “This comparison cannot distinguish your hypothesis from this alternative; add this control before spending.”</p>
+
+
+
+<p class="wp-block-paragraph">An independent evaluator should reconstruct a decisive calculation from raw inputs rather than merely review prose. The synthesis agent should preserve disagreement. The publication agent should publish the approved claim and its evidence status. A big-picture reviewer should repeatedly ask whether a proposed run reduces uncertainty about the original question.</p>
+
+
+
+<p class="wp-block-paragraph">We should then test whether this organization actually helps. On new tasks, compare it with a well-equipped single agent under the same total budget. Measure upheld conclusions, invalid claims caught, useful experiments selected, and cost per validated improvement. More roles and more discussion are not themselves evidence of better science.</p>
+
+
+
+<p class="wp-block-paragraph">The living WordPress record could support this well if each major claim showed its current status, supporting run, failed controls, unresolved assumptions, and next decisive test. That would make it a tool for directing research, rather than primarily a collection of outputs.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>I would make the next milestone deliberately narrow: one model improvement that survives a genuinely new measured test, and one molecular-to-mechanical handoff that passes withheld-response checks—or a clear account of why it cannot.</strong> That would address the original motivation more directly than another large atlas.</p>
+
+
+
+<p class="wp-block-paragraph">The failure collection may also merit a methods paper, but it needs a defined denominator, reproducible before/after cases, careful independence labels, and evidence that the proposed safeguards prevent new errors. Otherwise we risk turning an honest collection of corrections into another overextended claim.</p>
+
+
+
+<p class="wp-block-paragraph">Continue exploring: <a href="../hackathon-models-honest-audit-question-map/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/hackathon-models-honest-audit-question-map/">the original audit and question map</a> · <a href="https://inquilinekea.github.io/scienceclaw-hackathon-2026/evidence-atlas/">measured-data Evidence Atlas</a> · <a href="https://inquilinekea.github.io/scienceclaw-hackathon-2026/controlled-networks-20261101/index.html">controlled-network animations</a> · <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026">ScienceClaw source and data</a>.</p>
+
+<div id="hydroxyproline-force-fields-addendum" class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+
+<p class="wp-block-paragraph"><strong>Addendum — 1 November 2026: Hydroxyproline, force fields, and designing simulations that deserve to run.</strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>The following preserves the presentation follow-up question and Codex’s full substantive response, followed by the complete proposed agent brief. Formatting has been adapted for WordPress; local brief links point to its full text below. This is a discussion and proposed qualification protocol, not evidence of new simulation execution.</em></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Update, 24 December 2026:</strong> the force-field question below now has a <a href="../../22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/">hydroxyproline benchmark</a> comparing five AMBER and CHARMM parameter sets. To see how the ring flips in each one, open the <a href="https://claude.ai/artifact/HgLJSG5yzmcqwL24ESXCHD">Hydroxyproline pose picker</a> in 3D. The simulations are short and exploratory, and none of them pulls or breaks collagen.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Question from the project owner, after presenting:</strong></p>
+
+
+
+<p class="wp-block-paragraph">OK, i presented in frot of everyone now and someone in the buehler group asked about wht aprametrizations and force fields i used bc this affects how hydroxylprolone would bend or brek the simulation midway. how to get an agent to do the wise experimental design so that i can run simulations that *won’t* break</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Codex’s response:</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>They asked exactly the question we should have resolved before interpreting the molecular mechanics.</strong> Hydroxyproline—usually abbreviated <strong>Hyp</strong>—is not just another atom added to proline. Its parameterization affects the ring’s preferred shape, which couples to backbone geometry and collagen structure.</p>
+
+
+
+<p class="wp-block-paragraph">But there are two distinct problems here: <strong>a simulation that crashes, and a simulation that runs smoothly while predicting the wrong mechanics.</strong> A good agent needs to detect both. “Make it finish” is an inadequate objective.</p>
+
+
+
+<p class="wp-block-paragraph">I checked our saved run descriptions and relevant primary literature. I also prepared a concrete <a href="#hyp-agent-brief">agent qualification brief</a>. No new simulations have been launched.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>First, what we actually used matters.</strong> Our project did not use one unified, validated collagen force field:</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Part of our project</th><th>Recorded model</th><th>What that established</th></tr></thead><tbody><tr><td>Initial small-fragment relaxation</td><td><strong>MACE-OFF23 medium</strong>, through ALCHEMI Toolkit FIRE2; separate MACE-MP comparisons</td><td>Geometry and deformation calculations on small proxy fragments—not validated hydroxyproline behavior in a collagen triple helix</td></tr><tr><td>Later dry dityrosine peptide calculations</td><td><strong>AIMNet2 wB97M-D3</strong>, with electrostatics and dispersion retained</td><td>Local stretch/rotation responses under that model; hydrated transfer remained blocked</td></tr><tr><td>Candidate 4-HNE/lysine GROMACS comparison</td><td><strong>GAFF 2.2.20 with AM1-BCC charges</strong>, applied to the entire capped molecules</td><td>A candidate small-molecule model, not a validated collagen backbone/Hyp parameterization</td></tr><tr><td>Separate collagen coarse-grained work</td><td>A published <strong>Martini 3 collagen model/input set</strong></td><td>A different representation with its own constraints and validation requirements</td></tr><tr><td>General network comparisons</td><td>Prescribed spring, bending, locking, or failure rules, depending on the study</td><td>Conditional network mechanics; no atomistic Hyp chemistry</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">These are from the saved project records, not a new audit of every effective topology and checkpoint. <strong>“We used GROMACS” or “we used NVIDIA ALCHEMI” would not answer the question:</strong> those identify software, not the energy model or its parameterization.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>There is a particularly relevant paper we should use now.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Pantelopulos and Best’s 2025 study, <em>Evaluation and refinement of all-atom force fields for reproducing collagen structure and dynamics</em>, benchmarked collagen-like peptides against structural, NMR, and scattering data. They found substantial differences in backbone geometry, ring conformations, and flexibility. Among their tested combinations, AMBER ff99sb with TIP4P/2005 or OPC performed well; they also developed a modified CHARMM36 treatment called <strong>CHARMM36mGP</strong>. Those findings concern the tested collagen-like systems and observables, not general validation of crosslinks or fracture. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12414705/">Primary paper</a>.</p>
+
+
+
+<p class="wp-block-paragraph">The practical implication is to reproduce a documented benchmark using the <strong>actual deposited parameter files</strong>, including the Hyp definitions and compatible solvent model. Choosing a familiar force-field name is not enough. <a href="https://doi.org/10.5281/zenodo.15354101">Authors’ deposited inputs and modified force fields</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Earlier work specifically showed that hydroxyproline parameters could give the wrong ring-pucker preference. This is a known modeling issue, not an obscure hypothetical concern. <a href="https://pubmed.ncbi.nlm.nih.gov/16170799/">Park and colleagues, 2005</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Also, “break” needs a precise meaning.</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Numerical failure:</strong> forces or velocities diverge, constraints fail, or the integrator becomes unstable.</li>
+
+
+<li><strong>Structural change:</strong> the simulated helix bends, uncoils, loses contacts, or separates. That could be meaningful—or a force-field artifact.</li>
+
+
+<li><strong>Chemical rupture:</strong> a covalent bond breaks. Ordinary fixed-topology protein models with harmonic bonds do not automatically provide a physically meaningful bond-breaking mechanism. That needs a separately justified treatment. <a href="https://manual.gromacs.org/current/reference-manual/functions/bonded-interactions.html">GROMACS bonded interaction definitions</a>.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">A LINCS warning is not evidence of molecular rupture. GROMACS explicitly explains that constraint failures often reveal an underlying unstable system rather than a defect in the constraint algorithm itself. <a href="https://manual.gromacs.org/documentation/2026-beta/user-guide/run-time-errors.html">GROMACS error guidance</a>.</p>
+
+
+
+<p class="wp-block-paragraph">And we should not retroactively blame Hyp for our recorded crash: <strong>our archived Martini diagnosis identified the first failing constraint as VAL BB–SC1</strong>, not a demonstrated hydroxyproline defect. A later CPU run passed the earlier failure time, but the engine/backend changed and the root cause remained unresolved. <a href="../../../../collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/martini-lincs-diagnosis-20261031/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/martini-lincs-diagnosis-20261031/">Our actual failure diagnosis</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>How to make an agent exercise better experimental judgment.</strong> Give it a qualification task with explicit decisions and stopping rules. Before production, it should have to answer:</p>
+
+
+
+<p class="wp-block-paragraph"><em>What quantity are we trying to predict, why should this model predict it, and what inexpensive test could show that it cannot?</em></p>
+
+
+
+<p class="wp-block-paragraph">I would require this sequence:</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Stage</th><th>What the agent must establish</th><th>What blocks progression</th></tr></thead><tbody><tr><td><strong>1. Identify the chemistry</strong></td><td>Correct sequence, Hyp stereochemistry and sites, chain register, caps, protonation, and connectivity</td><td>Missing parameters, uncertain atom mapping, or silently substituting PRO for HYP</td></tr><tr><td><strong>2. Identify the effective model</strong></td><td>Exact force-field files, water/ion model, overrides, exclusions, constraints, engine build, precision, and loading settings</td><td>A package name or literature citation without recoverable effective inputs</td></tr><tr><td><strong>3. Qualify a small intact reference</strong></td><td>A documented collagen-like peptide behaves plausibly before adding damage or unusual crosslinks</td><td>Instability or structural distributions inconsistent with the reference</td></tr><tr><td><strong>4. Test numerical sensitivity</strong></td><td>Relevant outputs remain acceptably consistent under justified timestep and numerical-setting changes</td><td>Results depend strongly on the integration settings or contain unexplained warnings</td></tr><tr><td><strong>5. Test physical accuracy and sampling</strong></td><td>Ring-pucker/backbone distributions and relevant structural observables agree adequately with evidence, with uncertainty assessed</td><td>“It stayed helical” is the only validation, or sampling is insufficient</td></tr><tr><td><strong>6. Introduce one modification</strong></td><td>A matched comparison isolates the intended chemical or mechanical change</td><td>Geometry, charge, loading, or preparation changes confound the comparison</td></tr><tr><td><strong>7. Expand only after passing</strong></td><td>Larger systems and longer trajectories address a remaining scientific uncertainty</td><td>More compute would merely repeat an unqualified model</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The distinction between stages 4 and 5 is essential. <strong>Reducing the timestep can repair integration without repairing incorrect physics.</strong> Adding restraints can keep a helix intact while preventing the bending we wanted to measure.</p>
+
+
+
+<p class="wp-block-paragraph">For Hyp specifically, the agent should inspect ring-pucker and backbone-angle distributions—not just RMSD. It should verify the exact parameter provenance and avoid mixing residue definitions, charges, and solvent conventions from different force-field families without a justified, tested conversion.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>My proposed next experiment would be a reference reproduction, before another crosslink campaign.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Start with one well-characterized intact collagen-like triple helix from the benchmark above. Reproduce one documented force-field/water combination. Use a second supported implementation as a later model-sensitivity comparison if resources allow.</p>
+
+
+
+<p class="wp-block-paragraph">First establish that the setup can reproduce the reference observables. Then introduce <strong>one</strong> specified disruption and ask whether its effect is distinguishable from variation across conformations, seeds, and reasonable modeling choices.</p>
+
+
+
+<p class="wp-block-paragraph">Short runs can screen bad contacts, missing parameters, and integration problems. They cannot establish long-time stability or adequately sampled bending behavior merely by reaching their scheduled endpoint. The production duration should follow from the observable’s sampling requirements, not from an arbitrary “run for 1 ns” instruction.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The agent also needs a failure-diagnosis policy.</strong></p>
+
+
+
+<p class="wp-block-paragraph">When a run fails, it should preserve the last healthy state, first failing state, logs, effective settings, and checkpoints. It should propose a causal diagnosis and change one relevant factor at a time.</p>
+
+
+
+<p class="wp-block-paragraph">It should not automatically:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Suppress warnings or increase warning allowances.</li>
+
+
+<li>Freeze hydroxyproline or strengthen bonds to keep the structure intact.</li>
+
+
+<li>Change several settings simultaneously and declare the problem solved.</li>
+
+
+<li>Treat a successful exit code as scientific validation.</li>
+
+
+<li>Keep extending runs whose chemistry or force-field coverage is unresolved.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Sometimes the scientifically correct output is <strong>“this model cannot answer this question yet.”</strong> An agent must be rewarded for reaching that conclusion early.</p>
+
+
+
+<p class="wp-block-paragraph">Here is the core instruction I would give it:</p>
+
+
+
+<p class="wp-block-paragraph"><em><strong>Act as a collagen molecular-simulation qualification scientist.</strong> Your objective is to establish that a specific model and protocol are appropriate for a specified observable—not merely to complete a trajectory. Recover exact parameter provenance, verify hydroxyproline chemistry and force-field coverage, reproduce an intact reference, separate numerical stability from physical accuracy, and define pass/fail/inconclusive gates before production. Preserve failed attempts. Do not suppress warnings, alter chemistry, or add permanent restraints to manufacture stability. Recommend the smallest next calculation that resolves the most consequential uncertainty.</em></p>
+
+
+
+<p class="wp-block-paragraph">The <a href="#hyp-agent-brief">saved brief, reproduced in full below</a>, expands that into required inputs, diagnostics, deliverables, and stopping rules.</p>
+
+
+
+<p class="wp-block-paragraph">For the Buehler-group researcher, the honest follow-up would be:</p>
+
+
+
+<p class="wp-block-paragraph"><em>“We used different potentials for different parts of the project, and we have not yet established a validated hydroxyproline-aware molecular-to-network pipeline. Your question exposed that gap. Our next step is to reproduce a collagen-specific force-field benchmark using exact Hyp parameters before interpreting altered bending or crosslink mechanics.”</em></p>
+
+
+
+<p class="wp-block-paragraph">That is a stronger scientific position than promising simulations that never break. <strong>The goal is to catch invalid setups cheaply, understand failures when they occur, and know what a successful run actually supports.</strong></p>
+
+
+
+<p class="wp-block-paragraph" id="hyp-agent-brief"><strong>Complete agent qualification brief</strong></p>
+
+
+
+<p class="wp-block-paragraph"># Collagen force-field qualification brief</p>
+
+
+
+<p class="wp-block-paragraph">Status: proposed protocol, 1 November 2026. No new simulations, installations, or cloud resources authorized or launched by this document.</p>
+
+
+
+<p class="wp-block-paragraph">Objective: qualify a specific chemistry/model/engine/protocol combination for a stated observable, before production. Do not optimize for merely completing a trajectory. Distinguish numerical failure, force-field inaccuracy, inadequate sampling, and genuine structural change within the model.</p>
+
+
+
+<p class="wp-block-paragraph">1. Recover the actual effective inputs of existing runs. Record exact engine version/build/precision/backend; force-field release and file hashes; water and ion parameters; HYP residue definitions; protonation, stereochemistry, caps, bonds, exclusions and 1-4 scaling; constraints, timestep, thermostat/barostat, electrostatics, neighbor settings, loading, restraints and seeds. For ML potentials include checkpoint/hash, supported charge/spin/elements, electrostatics/dispersion and training-domain limitations. Missing items are unknown, not inferred from a paper title or package name.</p>
+
+
+
+<p class="wp-block-paragraph">2. Define the physical question. Separate equilibrium bending, noncovalent separation/sliding, and covalent rupture. Fixed-topology harmonic protein force fields do not automatically model chemical scission. Do not interpret a LINCS warning or a failed minimization as rupture. Coarse-grained network edge deletion is a separate prescribed failure law.</p>
+
+
+
+<p class="wp-block-paragraph">3. Prepare a source-backed model card before execution. Use the exact reference sequence, hydroxylation stereochemistry/sites, chain register, terminal treatment, solvent and conditions. Verify HYP is not silently replaced by PRO. Explain parameter provenance and compatibility; do not splice residue/charge/water files across force-field families without a supported derivation and numerical tests.</p>
+
+
+
+<p class="wp-block-paragraph">4. Reproduce a small unmodified collagen-like reference first. A candidate is the POG10 benchmark in Pantelopulos and Best (2025), using its deposited inputs and exact model combination after security review. Candidate comparison: the documented AMBER ff99sb/water implementation and the deposited CHARMM36mGP correction. These are benchmark-specific candidates, not universally validated crosslink or fracture models. Do not implement CMAP rescaling from an abstract alone.</p>
+
+
+
+<p class="wp-block-paragraph">5. Use a staged gate sequence: static chemistry/topology audit; same-configuration energy/force checks (including conversion checks when needed); minimization; restrained equilibration and gradual release; short unrestrained dynamics; timestep/neighbor-setting sensitivity; reference structural-ensemble validation; small deformation tests; only then bounded production. Early stages screen defects; their success does not establish long-time sampling or physical fidelity.</p>
+
+
+
+<p class="wp-block-paragraph">6. Monitor all relevant outputs, not just process exit: nonfinite values, constraint warnings, worst local geometry/forces, temperature, density/box behavior, restraint/pulling work, energy accounting, chain register, HYP/PRO ring pucker, backbone dihedrals, interchain contacts and triple-helix shape. Use an appropriate NVE diagnostic for integration drift only after suitable equilibration; thermostatted total energy need not be conserved. Reference conformational distributions and experimental uncertainty define physical checks. Define tolerances before evaluating candidates; do not invent universal numeric thresholds.</p>
+
+
+
+<p class="wp-block-paragraph">7. Diagnose one failure at a time. Preserve last healthy and first failing snapshots, logs, effective settings, checkpoints and failed attempts. Compare matched initial states while changing one identified factor. Long trajectories across hardware are not expected to remain bitwise identical: use early numerical checks and ensemble-level comparisons. A smaller timestep rescuing a run supports a numerical sensitivity diagnosis, not force-field validation. Do not suppress warnings, arbitrarily stiffen bonds, freeze HYP, or retain permanent restraints just to pass.</p>
+
+
+
+<p class="wp-block-paragraph">8. Only after the intact reference qualifies, introduce ONE defined modification with matched controls and multiple initial conformations/seeds. Test relevant loading paths and rate sensitivity without treating a short smoke test as equilibrium or a high-rate pulling peak as an equilibrium material constant. Keep physics-model comparisons separate from numerical-setting comparisons.</p>
+
+
+
+<p class="wp-block-paragraph">9. Define resource limits, independent evaluation runs, uncertainty targets and stage stop rules before production. No hardcoded duration is evidence of convergence. Escalate unresolved chemistry/domain questions to a qualified molecular-modeling collaborator with a precise input manifest and small diagnostic packet.</p>
+
+
+
+<p class="wp-block-paragraph">Required outputs: MODEL_CARD.md, PARAMETER_PROVENANCE.tsv, RUN_MATRIX.csv, QUALIFICATION_GATES.json, DIAGNOSTICS.md, and a GO / NO-GO / INCONCLUSIVE decision for the named observable and regime. Distinguish proposed, executed, numerically passed, physically benchmarked, and insufficiently sampled cases. New outputs go to unique run folders; preserve historical data.</p>
+
+
+
+<p class="wp-block-paragraph">Primary references:<br>– Pantelopulos and Best (2025), Evaluation and refinement of all-atom force fields for reproducing collagen structure and dynamics: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12414705/">https://pmc.ncbi.nlm.nih.gov/articles/PMC12414705/</a><br>– Associated inputs and modified force fields: <a href="https://doi.org/10.5281/zenodo.15354101">https://doi.org/10.5281/zenodo.15354101</a><br>– Park et al. (2005), hydroxyproline parameterization: <a href="https://pubmed.ncbi.nlm.nih.gov/16170799/">https://pubmed.ncbi.nlm.nih.gov/16170799/</a><br>– GROMACS error diagnosis: <a href="https://manual.gromacs.org/current/user-guide/run-time-errors.html">https://manual.gromacs.org/current/user-guide/run-time-errors.html</a><br>– GROMACS bonded functional forms: <a href="https://manual.gromacs.org/current/reference-manual/functions/bonded-interactions.html">https://manual.gromacs.org/current/reference-manual/functions/bonded-interactions.html</a></p>
+
+
+
+<p class="wp-block-paragraph">Existing project diagnosis worth preserving: the archived Martini failure first implicated a VAL BB-SC1 constraint, not a demonstrated HYP defect. The later CPU continuation passed the prior failure time but changed engine/backend; root cause remained unresolved. Source: <a href="../../../../collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/martini-lincs-diagnosis-20261031/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/martini-lincs-diagnosis-20261031/">https://humanavianaisymbiosis.wordpress.com/collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/martini-lincs-diagnosis-20261031/</a></p>
+
+</div>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

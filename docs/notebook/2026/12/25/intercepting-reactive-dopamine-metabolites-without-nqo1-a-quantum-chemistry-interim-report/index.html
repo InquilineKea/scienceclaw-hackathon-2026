@@ -1,0 +1,887 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Intercepting reactive dopamine metabolites without NQO1: a quantum-chemistry interim report · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/12/25/intercepting-reactive-dopamine-metabolites-without-nqo1-a-quantum-chemistry-interim-report/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-12-25 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/12/25/intercepting-reactive-dopamine-metabolites-without-nqo1-a-quantum-chemistry-interim-report/">Original version</a> · WordPress ID 1063</p><h1>Intercepting reactive dopamine metabolites without NQO1: a quantum-chemistry interim report</h1><p class="meta">Uncategorized</p><article><p>Code, structures, every input and output, are in the public repository <a href="https://github.com/InquilineKea/da-detox-qc">github.com/InquilineKea/da-detox-qc</a>. The interactive lab notebook is at <a href="https://inquilinekea.github.io/da-detox-qc/">inquilinekea.github.io/da-detox-qc</a>.</p>
+<p><strong>Status: interim and incomplete.</strong> Everything here was computed on one cloud VM (8 CPU cores, 31 GB RAM, one NVIDIA T4). Numbers are in kcal/mol at 298 K and a 1 M standard state unless stated. Every table can be regenerated from the files in the repository. </p>
+<p>Abbreviations: DA dopamine, DAQ dopamine o-quinone, DASQ dopamine semiquinone, AC aminochrome, ACSQ aminochrome semiquinone, LAC leukoaminochrome, DHI 5,6-dihydroxyindole, GSH glutathione, NAC N-acetylcysteine, DHLA dihydrolipoic acid, MeS⁻/MeSH methanethiolate/methanethiol (protein-cysteine model), MeNH₂ methylamine (protein-lysine model).</p>
+<h2>1. What was asked and what was done</h2>
+<p>The question: which small molecules can intercept reactive dopamine metabolites (quinones, semiquinones, the aldehyde DOPAL) independently of the enzyme NQO1, by which mechanism, and do the products create new problems (reoxidation, redox cycling, glutathione consumption)?</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Species built and verified (charge, multiplicity, connectivity after optimisation)</td>
+<td>112 of 116</td>
+</tr>
+<tr>
+<td>CPU DFT single points (PBE0-D3BJ and ωB97X-D3BJ, def2-TZVPD gas; SMD water at def2-SVPD)</td>
+<td>448, none unconverged</td>
+</tr>
+<tr>
+<td>Reactions with composite aqueous free energies</td>
+<td>99 of 99</td>
+</tr>
+<tr>
+<td>GPU DFT optimisation + analytic-Hessian jobs (PBE0-D3BJ/def2-SVPD, SMD water)</td>
+<td>77</td>
+</tr>
+<tr>
+<td>Transition states with exactly one imaginary mode and distinct minima on both sides</td>
+<td>3 (cyclisation, thiolate at C5, thiolate at C2)</td>
+</tr>
+<tr>
+<td>AIMNet2-NSE benchmark reactions</td>
+<td>79</td>
+</tr>
+</tbody>
+</table>
+<h2>2. Methods</h2>
+<ul>
+<li><strong>Structures:</strong> RDKit conformers, GFN2-xTB/ALPB(water) optimisation (xTB 6.7.1), connectivity re-checked after optimisation.</li>
+<li><strong>Composite reaction free energies:</strong> gas-phase DFT energy (PBE0-D3BJ or ωB97X-D3BJ, def2-TZVPD, PySCF 2.15.1) + SMD(water) solvation free energy (PBE0-D3BJ/def2-SVPD) + GFN2-xTB RRHO thermal term + 1 atm → 1 M correction. Reactions that release or consume a proton use an aqueous proton free energy of −265.9 kcal/mol and are then shifted to pH 7.4.</li>
+<li><strong>GPU level:</strong> GPU4PySCF 1.9.3, PBE0-D3BJ/def2-SVPD in SMD water, geomeTRIC optimisation, analytic Hessian, quasi-RRHO free energies. Radicals are unrestricted.</li>
+<li><strong>Transition states:</strong> located from GFN2-xTB relaxed scans, refined at the GPU level, confirmed by one imaginary mode, then displaced ±0.3 Å along that mode and minimised both ways. Added 2026-12-27: DFT path following (IRC) from the cyclisation, C5- and C2-thiolate and both methylamine saddle points (section 3a).</li>
+<li><strong>Cross-level check:</strong> single points on the same GPU geometries with PBE0-D3BJ/def2-TZVPD, ωB97X-D3BJ/def2-SVPD and ωB97X-D3BJ/def2-TZVPD, all in SMD water.</li>
+<li><strong>ORCA was not run here</strong> (no licensed download was available). Added 2026-12-28: the ORCA 6.1.1 results of three related repositories were compared with matched GPU4PySCF/PySCF calculations on the ORCA geometries; see <a href="https://github.com/InquilineKea/da-detox-qc/blob/main/CROSS_PROJECT.md">CROSS_PROJECT.md</a> and section 3b.</li>
+</ul>
+<h2>3. Barriers: working level versus larger basis and a range-separated hybrid</h2>
+<p>ΔG‡ from the pre-reactive complex (or from the reactant conformer for cyclisation), same geometries and thermal terms at every level.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>PBE0/SVPD (working)</th>
+<th>PBE0/TZVPD</th>
+<th>ωB97X-D/SVPD</th>
+<th>ωB97X-D/TZVPD</th>
+<th>Imaginary mode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DAQ cyclisation (free amine, N→C6)</td>
+<td>9.8</td>
+<td>11.2</td>
+<td>14.5</td>
+<td>15.9</td>
+<td>263i cm⁻¹</td>
+</tr>
+<tr>
+<td>MeS⁻ addition at C5 of DAQ</td>
+<td>4.2</td>
+<td>3.7</td>
+<td>6.2</td>
+<td>5.8</td>
+<td>228i cm⁻¹</td>
+</tr>
+<tr>
+<td>MeS⁻ addition at C2 of DAQ</td>
+<td>1.7</td>
+<td>1.8</td>
+<td>3.8</td>
+<td>4.0</td>
+<td>181i cm⁻¹</td>
+</tr>
+<tr>
+<td>MeS⁻ at C5, relative to separated ions (1 M)</td>
+<td>−13.3</td>
+<td>−10.5</td>
+<td>−5.2</td>
+<td>−2.3</td>
+<td></td>
+</tr>
+<tr>
+<td>MeS⁻ at C2, relative to separated ions (1 M)</td>
+<td>−15.6</td>
+<td>−12.0</td>
+<td>−6.9</td>
+<td>−3.1</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The working level underestimates barriers: by about 6 for cyclisation and about 2 for thiolate addition, relative to ωB97X-D3BJ/def2-TZVPD.</li>
+<li>Relative to separated quinone cation + thiolate anion there is no free-energy barrier at any level, but that reference depends on the ion-pair binding energy, which changes by about 9–12 kcal/mol across the four levels. It should be read as “at or near diffusion control”, not as a number. The same under-solvation of small anions that spoils the thiol pKa (section 12) makes every “quinone + thiolate” energy relative to separated ions too negative, including the −17 adduct energies in section 4.</li>
+<li><strong>C6 thiolate addition:</strong> the saddle search converged to a minimum (no imaginary mode). A constrained S–C6 scan from 3.5 to 1.9 Å in 0.2 Å steps falls monotonically by 16.3 kcal/mol (electronic energy, working level). No C6 barrier exists at this level and none is quoted.</li>
+<li>GFN2-xTB barriers were not reliable: 3.5 for cyclisation, and it predicted C5 thiolate addition to be uphill (+5.9) where DFT gives −6.5.</li>
+</ul>
+<h2>3a. Path following and amine addition (added 2026-12-27)</h2>
+<p>IRC at PBE0-D3BJ/def2-SVPD/SMD from each saddle point; energies relative to the saddle, kcal/mol.</p>
+<table>
+<thead>
+<tr>
+<th>Saddle point</th>
+<th>Reactant end</th>
+<th>Product end</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cyclisation (N–C6)</td>
+<td>3.67 Å, −8.0</td>
+<td>1.50 Å, −18.1</td>
+</tr>
+<tr>
+<td>MeS⁻ at C5 (S–C)</td>
+<td>2.98 Å, −4.1</td>
+<td>1.86 Å, −10.8</td>
+</tr>
+<tr>
+<td>MeS⁻ at C2 (S–C)</td>
+<td>2.79 Å, −1.1</td>
+<td>1.87 Å, −7.2</td>
+</tr>
+</tbody>
+</table>
+<p>The cyclisation paths stopped at the 80-step cap with residual forces near zero.</p>
+<p>Methylamine (neutral, lysine side-chain model) + dopamine quinone. Both saddle points have one imaginary mode on the forming N–C bond (381i at C5, 139i cm⁻¹ at C6). ΔG‡ from each site’s own contact complex, same geometries at every level:</p>
+<table>
+<thead>
+<tr>
+<th>Site</th>
+<th>PBE0/SVPD</th>
+<th>PBE0/TZVPD</th>
+<th>ωB97X-D/SVPD</th>
+<th>ωB97X-D/TZVPD</th>
+<th>ΔG complex → adduct (ωB97X-D/TZVPD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C5</td>
+<td>11.5</td>
+<td>12.0</td>
+<td>14.6</td>
+<td>15.1</td>
+<td>−1.5</td>
+</tr>
+<tr>
+<td>C6</td>
+<td>4.7</td>
+<td>5.8</td>
+<td>9.1</td>
+<td>10.2</td>
+<td>+0.4</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The amine barrier (10–15) is well above the thiolate barrier (4–6), in line with the experimental order lysine ≪ cysteine, and the zwitterionic amine adduct is about thermoneutral.</li>
+<li>The reverse-direction IRC runs for both amine saddle points were cut off by a machine restart and finished by plain minimisation from the last path point; all four endpoints are minima.</li>
+<li>The lysine deprotonation cost at pH 7.4 is not included.</li>
+</ul>
+<h2>3b. H-atom transfer to the dopamine semiquinone and cross-engine checks (added 2026-12-28)</h2>
+<p>Full tables, sources and caveats are in <a href="https://github.com/InquilineKea/da-detox-qc/blob/main/CROSS_PROJECT.md">CROSS_PROJECT.md</a>. Electronic barriers from the reactant complex, kcal/mol.</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chlorogenate donor, ORCA geometries, ωB97M-V/def2-SVP gas</td>
+<td>ORCA 14.81, GPU4PySCF 14.79; same ⟨S²⟩ (0.781 / 0.795) and spin distribution</td>
+</tr>
+<tr>
+<td>Same, SMD water</td>
+<td>ORCA 15.05, GPU4PySCF 15.02 (lowest SCF solution; 21.15 from the default starting density)</td>
+</tr>
+<tr>
+<td>Catechol pair, ωB97M-V/def2-TZVP</td>
+<td>ORCA 14.33, PySCF 14.35</td>
+</tr>
+<tr>
+<td>Catechol pair vs DLPNO-CCSD(T) 14.88 (ORCA)</td>
+<td>ωB97X-D3BJ 14.85 (lowest SCF solution; 24.3 from the default starting density), PBE0-D3BJ 11.11</td>
+</tr>
+<tr>
+<td>Stacked-phenol pair vs DLPNO-CCSD(T) 20.14 (ORCA)</td>
+<td>ωB97X-D3BJ 16.78, ωB97M-V 16.39, PBE0-D3BJ 10.61</td>
+</tr>
+<tr>
+<td>Ascorbate donor, PBE0-D3BJ/def2-SVPD/SMD geometries</td>
+<td>PBE0 3.3 (ΔE −7.0); ωB97X-D3BJ/def2-SVPD 8.8 (ΔE −8.6); ⟨S²⟩ 0.757–0.781</td>
+</tr>
+<tr>
+<td>Caffeate donor</td>
+<td>no barrier: saddle search failed (ΔE −6.6 between optimised complexes)</td>
+</tr>
+<tr>
+<td>Chlorogenate donor, own geometries</td>
+<td>not possible: gradient exceeds GPU memory</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The ascorbate saddle rests on a partial finite-difference Hessian (transferring H and its two oxygens: one negative eigenvalue, 795i cm⁻¹). A full Hessian exceeds GPU memory, so a second imaginary mode is not excluded, and there is no thermal correction or path following. The def2-TZVPD single points also exceeded GPU memory.</li>
+<li>PBE0 spreads the spin over both fragments at H-transfer saddle points and gives barriers 4–10 below the correlated references; PBE0 H-transfer barriers are lower bounds only.</li>
+<li>Range-separated single points on H-transfer saddle points can converge to a higher, spin-delocalised SCF solution; several starting densities are required.</li>
+</ul>
+<h2>4. Comparison with experiment</h2>
+<p>The experimental values below were taken from reviews and abstracts found by web search. <strong>I did not read the primary papers</strong>, so the citations are as quoted by those secondary sources.</p>
+<table>
+<thead>
+<tr>
+<th>Experimental observation</th>
+<th>Source as quoted</th>
+<th>Calculation</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DAQ cyclises at about 0.15 s⁻¹ at pH 7.4 (apparent ΔG‡ 18.6)</td>
+<td>Tse, McCreery, Adams, J. Med. Chem. 1976, via Zucca et al. 2017</td>
+<td>ωB97X-D3BJ/def2-TZVPD gives 15.9 for the free amine; subtracting the amine deprotonation cost at pH 7.4 from experiment gives 15.6 <strong>if</strong> the amine pKa is 9.6 (assumed, not measured here)</td>
+<td>Agrees within the assumption; the working level (9.8) does not</td>
+</tr>
+<tr>
+<td>Cysteine and GSH react 2100× and 1400× faster than cyclisation</td>
+<td>Tse 1976, as quoted by Ito, Sugumaran, Wakamatsu 2020</td>
+<td>Thiolate addition has a 4–6 barrier from the complex and none above separated reactants</td>
+<td>Trend reproduced</td>
+</tr>
+<tr>
+<td>Cysteine forms a reversible complex (K ≈ 1.1×10⁻³) that decays at 1830 s⁻¹ (ΔG‡ ≈ 13)</td>
+<td>Jameson et al., Org. Biomol. Chem. 2004</td>
+<td>C–S bond formation from the complex costs only 4–6</td>
+<td>Suggests the measured step is not C–S bond formation (proton transfer or rearrangement); not computed</td>
+</tr>
+<tr>
+<td>Lysine reacts 0.47× as fast as cyclisation</td>
+<td>Tse 1976, as above</td>
+<td>Amine Michael adduct (zwitterion) is uphill by +3.6 (C5) to +5.5 (C6); thiolate adduct is −17. Final amine product is −23.6 from free base</td>
+<td>Consistent in direction; no amine barrier was computed</td>
+</tr>
+<tr>
+<td>Cysteinyl-dopamine isomers 5-S : 2-S : 6-S ≈ 83 : 16 : 1</td>
+<td>Ito et al. reviews</td>
+<td>Direct thiolate adducts are isoenergetic (C5 −16.8, C2 −17.0, C6 −16.9); the C2 barrier is about 2 below C5; C6 has no barrier. Final thioethers favour C5 (MeSH: −23.6 vs −21.1 and −22.1; NAC: −31.0 vs −24.3 and −24.8). Thiyl-radical adducts: C2 −13.9, C5 −11.8, C6 −7.9</td>
+<td><strong>Not reproduced kinetically.</strong> Only product stability favours C5; the radical route correctly disfavours C6 but still prefers C2</td>
+</tr>
+<tr>
+<td>5-S-cysteinyl-dopamine is more easily oxidised than dopamine</td>
+<td>Shen and Dryhurst, Bioorg. Chem. 1995</td>
+<td>Adduct + DAQ → adduct quinone + DA is uphill: +3.7 (methyl), +4.4 (NAC), +5.1 (GSH)</td>
+<td><strong>Not reproduced.</strong> Sign is wrong by a few kcal/mol; see limitations</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Reaction free energies at pH 7.4 (mean of the two functionals)</h2>
+<p><strong>Covalent trapping of quinones</strong></p>
+<table>
+<thead>
+<tr>
+<th>Reaction</th>
+<th>ΔG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DAQ + NAC → 5-S / 2-S / 6-S adduct</td>
+<td>−31.0 / −24.3 / −24.8</td>
+</tr>
+<tr>
+<td>DAQ + GSH → 5-S-glutathionyl-DA</td>
+<td>−25.1</td>
+</tr>
+<tr>
+<td>DAQ + MeSH → 5-S / 2-S / 6-S</td>
+<td>−23.6 / −21.1 / −22.1</td>
+</tr>
+<tr>
+<td>DAQ + MeNH₂ (free base) → 6-amino adduct</td>
+<td>−23.6</td>
+</tr>
+<tr>
+<td>AC + MeSH → 4-S / 7-S adduct</td>
+<td>−6.2 / −6.0</td>
+</tr>
+<tr>
+<td>AC + cysteine → 4-S adduct</td>
+<td>−4.0</td>
+</tr>
+<tr>
+<td>AC + DHLA → 4-S adduct</td>
+<td>+0.3</td>
+</tr>
+<tr>
+<td>DOPAL quinone + MeS⁻ → C5 / C6 Michael adduct</td>
+<td>−16.4 / −17.4</td>
+</tr>
+</tbody>
+</table>
+<p>Aminochrome is a far weaker electrophile towards thiols than dopamine quinone.</p>
+<p><strong>Reduction and radical interception</strong></p>
+<table>
+<thead>
+<tr>
+<th>Reaction</th>
+<th>ΔG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DAQ + ascorbate → DASQ + ascorbyl radical</td>
+<td>−0.6</td>
+</tr>
+<tr>
+<td>DASQ + ascorbate → DA + ascorbyl radical</td>
+<td>−9.1</td>
+</tr>
+<tr>
+<td>DAQ + DHLA → DA + lipoate (2e⁻/2H⁺)</td>
+<td>−29.6</td>
+</tr>
+<tr>
+<td>AC + DHLA → LAC + lipoate</td>
+<td>−9.4</td>
+</tr>
+<tr>
+<td>DASQ + caffeate / chlorogenate</td>
+<td>−1.9 / −0.1</td>
+</tr>
+<tr>
+<td>DASQ + urate / resveratrol</td>
+<td>+1.6 / +1.6</td>
+</tr>
+<tr>
+<td>DASQ + ergothioneine / melatonin / phenol (control)</td>
+<td>+6.1 / +8.4 / +8.0</td>
+</tr>
+<tr>
+<td>DASQ + DHLA / MeSH / cysteine / NAC / GSH (thiyl radical formed)</td>
+<td>+9.3 / +9.5 / +10.3 / +11.2 / +12.1</td>
+</tr>
+<tr>
+<td>ACSQ + ascorbate</td>
+<td>+5.1</td>
+</tr>
+<tr>
+<td>ACSQ + any other candidate</td>
+<td>+12 to +26</td>
+</tr>
+<tr>
+<td>2 DASQ → DA + DAQ (disproportionation)</td>
+<td>−8.5</td>
+</tr>
+</tbody>
+</table>
+<p>Thiols trap the quinone but cannot reduce the semiquinone by H-atom transfer; ascorbate and the catechol acids can. No candidate reduces the aminochrome semiquinone downhill by H-atom transfer.</p>
+<p><strong>Aldehyde (DOPAL) trapping</strong></p>
+<table>
+<thead>
+<tr>
+<th>Reaction</th>
+<th>ΔG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DOPAL + cysteine → thiazolidine + H₂O (zwitterion; anion diastereomers)</td>
+<td>−7.8; −13.3 / −15.1</td>
+</tr>
+<tr>
+<td>DOPAL + cysteine → hemithioacetal</td>
+<td>−1.7</td>
+</tr>
+<tr>
+<td>DOPAL + carnosine (amine) → Schiff base / enamine / carbinolamine</td>
+<td>−11.3 / −5.3 / −5.4</td>
+</tr>
+<tr>
+<td>DOPAL + MeNH₂ → Schiff base / enamine (lysine model)</td>
+<td>−4.4 / −2.4</td>
+</tr>
+<tr>
+<td>DOPAL + serine → oxazolidine (negative control)</td>
+<td>+0.9</td>
+</tr>
+<tr>
+<td>DOPAL + H₂O → gem-diol</td>
+<td>+0.3</td>
+</tr>
+</tbody>
+</table>
+<p>Pyridoxamine and aminoguanidine adducts with DOPAL were built as species but their condensation reactions are not in the completed set.</p>
+<h2>6. Counter-screen: reoxidation and redox cycling</h2>
+<table>
+<thead>
+<tr>
+<th>Reaction</th>
+<th>ΔG</th>
+<th>Reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6-amino-DA adduct + DAQ → adduct quinone + DA</td>
+<td>−15.1</td>
+<td>Lysine-type adducts are readily reoxidised: redox-cycling flag</td>
+</tr>
+<tr>
+<td>4-S-thioether of leukoaminochrome + DAQ → 4-S-aminochrome + DA</td>
+<td>−17.4</td>
+<td>Aminochrome thiol adducts are reoxidised by DAQ</td>
+</tr>
+<tr>
+<td>same, oxidant aminochrome</td>
+<td>+2.8</td>
+<td>not by aminochrome itself</td>
+</tr>
+<tr>
+<td>Leukoaminochrome + DAQ → aminochrome + DA</td>
+<td>−20.2</td>
+<td>Cyclisation product is immediately oxidised (known chemistry)</td>
+</tr>
+<tr>
+<td>DHI + DAQ → indolequinone + DA</td>
+<td>−1.8</td>
+<td>near thermoneutral</td>
+</tr>
+<tr>
+<td>DOPAL + DAQ → DOPAL quinone + DA</td>
+<td>+0.1</td>
+<td>thermoneutral exchange</td>
+</tr>
+<tr>
+<td>Caffeate / chlorogenate + DAQ → their quinones + DA</td>
+<td>+1.8 / +3.3</td>
+<td>protectant quinones form reversibly: they become electrophiles themselves</td>
+</tr>
+<tr>
+<td>5-S-thioether adducts (methyl / NAC / GSH) + DAQ</td>
+<td>+3.7 / +4.4 / +5.1</td>
+<td>computed uphill; experiment says the opposite</td>
+</tr>
+<tr>
+<td>DASQ + O₂ → DAQ + HO₂•</td>
+<td>+13.3</td>
+<td></td>
+</tr>
+<tr>
+<td>ACSQ + O₂ → AC + HO₂•</td>
+<td>+7.4</td>
+<td>aminochrome semiquinone is the easier O₂ reducer</td>
+</tr>
+<tr>
+<td>Caffeate / chlorogenate semiquinone + O₂</td>
+<td>+17.0 / +16.7</td>
+<td></td>
+</tr>
+<tr>
+<td>Ascorbyl radical + O₂ → dehydroascorbate + superoxide</td>
+<td>+21.7</td>
+<td></td>
+</tr>
+<tr>
+<td>DA + O₂ → DAQ + H₂O₂ (net)</td>
+<td>+8.1</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>GPU-level values (DFT geometries and frequencies) for part of this set are in section 9; they move the 5-S-thioether and caffeate exchanges to within 1 kcal/mol of zero.</p>
+<h2>7. Open-shell diagnostics</h2>
+<p>All 26 radical species converged at both functionals. ⟨S²⟩ for doublets (ideal 0.750):</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>PBE0</th>
+<th>ωB97X-D</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thiyl radicals (MeS, NAC, Cys, GSH, DHLA), HO₂, superoxide</td>
+<td>0.755–0.758</td>
+<td>0.754–0.757</td>
+</tr>
+<tr>
+<td>Ascorbyl, urate radical</td>
+<td>0.758–0.759</td>
+<td>0.761–0.763</td>
+</tr>
+<tr>
+<td>DA and aminochrome semiquinones</td>
+<td>0.764–0.784</td>
+<td>0.775–0.799</td>
+</tr>
+<tr>
+<td>Caffeate, chlorogenate, phenoxyl radicals</td>
+<td>0.786–0.802</td>
+<td>0.814–0.827</td>
+</tr>
+<tr>
+<td>Thiyl-radical adducts of DAQ</td>
+<td>0.783–0.800</td>
+<td>0.785–0.814</td>
+</tr>
+<tr>
+<td>Resveratrol radical (worst case)</td>
+<td>0.822</td>
+<td>0.873</td>
+</tr>
+<tr>
+<td>O₂ triplet (ideal 2.000)</td>
+<td>2.010</td>
+<td>2.009</td>
+</tr>
+</tbody>
+</table>
+<p>Spin sits where expected: 71–86 % on sulfur in thiyl radicals, on the two ring oxygens and ortho/para carbons in semiquinones (largest single atom 0.33 on O in DASQ). Spin-density maps for each radical are in the notebook. The two functionals agree on the spin distribution for every species. No H-atom-transfer or PCET <strong>barrier</strong> was computed; only reaction free energies are reported, and only from hybrid functionals.</p>
+<h2>8. Concentration- and pH-dependent network model</h2>
+<p><code>scripts/network.py</code>. Rate constants for DAQ + cysteine, GSH, lysine and cyclisation are anchored to the experimental values in section 4; thiolate and free-amine fractions follow Henderson–Hasselbalch. <strong>Assumed inputs:</strong> amine pKa 9.6; ascorbate rate constant set slightly below GSH from a review statement; NAC and protein cysteine given cysteine’s intrinsic thiolate rate; pools of ascorbate 1 mM, cysteine 50 µM, protein Cys 100 µM, protein Lys 5 mM.</p>
+<p>Fraction of DAQ consumed by each channel:</p>
+<table>
+<thead>
+<tr>
+<th>pH</th>
+<th>GSH</th>
+<th>→ GSH adduct</th>
+<th>→ reduced by ascorbate</th>
+<th>→ free Cys</th>
+<th>→ protein Cys</th>
+<th>→ protein Lys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5.6</td>
+<td>2 mM</td>
+<td>3.9 %</td>
+<td>95.7 %</td>
+<td>0.16 %</td>
+<td>0.20 %</td>
+<td>&lt;0.01 %</td>
+</tr>
+<tr>
+<td>7.4</td>
+<td>0</td>
+<td>0</td>
+<td>82.6 %</td>
+<td>7.4 %</td>
+<td>9.8 %</td>
+<td>0.17 %</td>
+</tr>
+<tr>
+<td>7.4</td>
+<td>0.1 mM</td>
+<td>9.0 %</td>
+<td>75.2 %</td>
+<td>6.8 %</td>
+<td>8.9 %</td>
+<td>0.15 %</td>
+</tr>
+<tr>
+<td>7.4</td>
+<td>2 mM</td>
+<td>66.5 %</td>
+<td>27.7 %</td>
+<td>2.5 %</td>
+<td>3.3 %</td>
+<td>0.06 %</td>
+</tr>
+<tr>
+<td>7.4</td>
+<td>5 mM</td>
+<td>83.2 %</td>
+<td>13.9 %</td>
+<td>1.3 %</td>
+<td>1.6 %</td>
+<td>0.03 %</td>
+</tr>
+<tr>
+<td>8.0</td>
+<td>2 mM</td>
+<td>83.8 %</td>
+<td>9.8 %</td>
+<td>2.6 %</td>
+<td>3.8 %</td>
+<td>0.08 %</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Cyclisation to aminochrome is negligible (&lt;0.01 %) whenever millimolar ascorbate or GSH is present; it only matters when both are depleted.</li>
+<li>With no other scavenger, holding protein adduction below 1 % of the DAQ flux at pH 7.4 needs about 10 mM GSH, 7 mM cysteine, 12 mM ascorbate or 94 mM NAC. NAC is a poor direct quinone trap at pH 7.4 because of its high thiol pKa.</li>
+<li>GSH trapping consumes one GSH per quinone irreversibly; ascorbate reduction regenerates dopamine and is the only one of these channels that does not create a covalent product.</li>
+<li>Semiquinone fate (upper-bound rates from computed ΔG and an assumed 10⁷ M⁻¹s⁻¹ ceiling): ascorbate at 1 mM dominates by about two orders of magnitude over urate (0.3 mM) and the catechol acids (10 µM); thiols and O₂ are negligible.</li>
+</ul>
+<h2>9. GPU-level results</h2>
+<p>77 species and stationary points were optimised with analytic Hessians on the T4 (PBE0-D3BJ/def2-SVPD, SMD water); all minima used below have no imaginary mode. The table compares fully-DFT free energies at this single level with the composite two-functional mean of section 5 and 6, for every reaction whose species are all done. Proton-releasing reactions are left out (section 12).</p>
+<table>
+<thead>
+<tr>
+<th>Reaction</th>
+<th>GPU level (PBE0/SVPD, DFT frequencies)</th>
+<th>Composite (two-functional mean, xTB thermal)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DAQ + MeSH → 5-S-Me-DA (protein Cys model)</td>
+<td>-30.5</td>
+<td>-23.6</td>
+</tr>
+<tr>
+<td>DAQ + MeSH → 2-S-Me-DA</td>
+<td>-29.1</td>
+<td>-21.1</td>
+</tr>
+<tr>
+<td>DAQ + MeSH → 6-S-Me-DA</td>
+<td>-30.7</td>
+<td>-22.1</td>
+</tr>
+<tr>
+<td>DAQ + MeNH2 → 6-NHMe-DA (protein Lys model, free base)</td>
+<td>-32.7</td>
+<td>-23.6</td>
+</tr>
+<tr>
+<td>AC + MeSH → 4-S-Me-dihydroxyindoline</td>
+<td>-10.4</td>
+<td>-6.2</td>
+</tr>
+<tr>
+<td>DAQ + AscH- → DASQ(H) + Asc.- (net H-atom transfer)</td>
+<td>-4.1</td>
+<td>-0.6</td>
+</tr>
+<tr>
+<td>DASQ(H) + AscH- → DA + Asc.-</td>
+<td>-9.4</td>
+<td>-9.1</td>
+</tr>
+<tr>
+<td>2 DASQ(H) → DA + DAQ</td>
+<td>-5.3</td>
+<td>-8.5</td>
+</tr>
+<tr>
+<td>DASQ(H) + caffeate → DA + caffeate semiquinone</td>
+<td>-2.4</td>
+<td>-1.9</td>
+</tr>
+<tr>
+<td>DASQ(H) + NAC → DA + NAC thiyl</td>
+<td>5.9</td>
+<td>11.2</td>
+</tr>
+<tr>
+<td>DAQ (free amine) → leukoaminochrome</td>
+<td>-31.6</td>
+<td>-26.6</td>
+</tr>
+<tr>
+<td>leukoaminochrome + DAQ → aminochrome + DA (redox exchange)</td>
+<td>-22.6</td>
+<td>-20.2</td>
+</tr>
+<tr>
+<td>caffeate + DAQ → caffeate quinone + DA</td>
+<td>-0.5</td>
+<td>1.8</td>
+</tr>
+<tr>
+<td>DASQ(H) + urate → DA + urate radical</td>
+<td>3.0</td>
+<td>1.6</td>
+</tr>
+<tr>
+<td>DASQ(H) + MeSH → DA + MeS. (protein Cys model)</td>
+<td>5.6</td>
+<td>9.5</td>
+</tr>
+<tr>
+<td>ACSQ(H) + AscH- → LAC + Asc.-</td>
+<td>5.0</td>
+<td>5.1</td>
+</tr>
+<tr>
+<td>ACSQ(H) + caffeate → LAC + caffeate semiquinone</td>
+<td>12.0</td>
+<td>12.3</td>
+</tr>
+<tr>
+<td>ACSQ(H) + NAC → LAC + NAC thiyl</td>
+<td>20.3</td>
+<td>25.4</td>
+</tr>
+<tr>
+<td>ACSQ(H) + urate → LAC + urate radical</td>
+<td>17.3</td>
+<td>15.8</td>
+</tr>
+<tr>
+<td>ACSQ(H) + DA → LAC + DASQ(H) (radical exchange)</td>
+<td>14.4</td>
+<td>14.2</td>
+</tr>
+<tr>
+<td>DASQ(H) + O2 → DAQ + HO2.</td>
+<td>17.2</td>
+<td>13.3</td>
+</tr>
+<tr>
+<td>ACSQ(H) + O2 → AC + HO2.</td>
+<td>9.0</td>
+<td>7.4</td>
+</tr>
+<tr>
+<td>caffeate semiquinone + O2 → caffeate quinone + HO2.</td>
+<td>19.1</td>
+<td>17.0</td>
+</tr>
+<tr>
+<td>Asc.- + O2 → DHA + O2.- (electron transfer)</td>
+<td>21.6</td>
+<td>21.6</td>
+</tr>
+<tr>
+<td>DA + O2 → DASQ(H) + HO2. (autoxidation initiation)</td>
+<td>22.5</td>
+<td>21.9</td>
+</tr>
+<tr>
+<td>5-S-Me-DA + DAQ → 5-S-Me-DAQ + DA</td>
+<td>0.7</td>
+<td>3.7</td>
+</tr>
+<tr>
+<td>6-NHMe-DA + DAQ → 6-NHMe-DAQ + DA</td>
+<td>-15.8</td>
+<td>-15.1</td>
+</tr>
+<tr>
+<td>4-S-Me-dihydroxyindoline + DAQ → 4-S-Me-aminochrome + DA</td>
+<td>-20.7</td>
+<td>-17.4</td>
+</tr>
+<tr>
+<td>4-S-Me-dihydroxyindoline + AC → 4-S-Me-aminochrome + LAC</td>
+<td>1.9</td>
+<td>2.8</td>
+</tr>
+<tr>
+<td>DAQ + MeS. → C5 thiyl-radical adduct</td>
+<td>-17.9</td>
+<td>-11.8</td>
+</tr>
+<tr>
+<td>DAQ + MeS. → C6 thiyl-radical adduct</td>
+<td>-13.8</td>
+<td>-7.9</td>
+</tr>
+<tr>
+<td>DAQ + MeS. → C2 thiyl-radical adduct</td>
+<td>-19.1</td>
+<td>-13.9</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The two columns differ in three ways at once (one functional vs the mean of two, def2-SVPD vs def2-TZVPD, DFT vs xTB geometries and thermal terms), so differences of 3–8 kcal/mol are a measure of total method uncertainty, not a correction. Section 3 shows that PBE0/def2-SVPD overbinds relative to ωB97X-D/def2-TZVPD.</li>
+<li>Thermal corrections (G − E) from GFN2-xTB differ from DFT by a mean of 4.1 and up to 7.6 kcal/mol per species (41 species compared).</li>
+<li>Conclusions that hold at both levels: amine and aminochrome-thioether adducts are strongly reoxidised by DAQ (−15 to −21); thiols do not reduce the semiquinone (+6 to +11 for DASQ, +20 to +25 for ACSQ); no candidate reduces the aminochrome semiquinone; semiquinone + O₂ is uphill.</li>
+<li>Conclusions that are level-dependent: reoxidation of the 5-S-thioether by DAQ (+0.7 here, +3.7 composite) and of caffeate (−0.5 vs +1.8) is within error of zero, so these exchanges should be treated as reversible. That narrows, but does not remove, the disagreement with experiment on adduct oxidisability.</li>
+<li>79 further species (large conjugates: glutathione, chlorogenic acid, NAC adducts, carnosine products) were queued for this level and not run; they are listed in <code>calc/gpu_queue_deferred.txt</code>.</li>
+</ul>
+<h2>10. AIMNet2-NSE benchmark</h2>
+<p>79 gas-phase reaction energies on identical geometries, reference ωB97X-D3BJ/def2-TZVPD:</p>
+<table>
+<thead>
+<tr>
+<th>Comparison</th>
+<th>n</th>
+<th>MAE</th>
+<th>RMSE</th>
+<th>Max</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AIMNet2-NSE, all</td>
+<td>79</td>
+<td>2.2</td>
+<td>2.8</td>
+<td>7.8</td>
+</tr>
+<tr>
+<td>AIMNet2-NSE, closed-shell reactions</td>
+<td>44</td>
+<td>1.8</td>
+<td>2.1</td>
+<td>4.7</td>
+</tr>
+<tr>
+<td>AIMNet2-NSE, radical reactions</td>
+<td>35</td>
+<td>2.7</td>
+<td>3.5</td>
+<td>7.8</td>
+</tr>
+<tr>
+<td>PBE0-D3BJ vs ωB97X-D3BJ, for scale</td>
+<td>79</td>
+<td>2.7</td>
+<td>3.2</td>
+<td>6.7</td>
+</tr>
+</tbody>
+</table>
+<p>Usable for conformer and path pre-screening; the worst case is thiyl-radical formation from DHLA, so radical rankings still need DFT. Geometries and forces were not benchmarked, and it was not used to generate any number in this report.</p>
+<h2>11. Failures and negative results (all kept in the repository)</h2>
+<ul>
+<li>Four species failed to build: zwitterionic pyridoxamine (proton transfers in every conformer), two methanethiolate adducts of aminochrome, and a water trimer.</li>
+<li>CPU DFT transition-state search was too slow (40–76 s per gradient, no step taken) and was replaced by the GPU workflow.</li>
+<li>Three concurrent GPU jobs ran out of memory when Hessian peaks overlapped; Hessians are now serialised.</li>
+<li>Methanethiol optimisation stalled on SMD gradient noise and needed a looser gradient criterion.</li>
+<li>The first methylammonium Hessian was numerically corrupt (10212i cm⁻¹); redone.</li>
+<li>xTB saddle searches for amine addition at C5 and for DOPAL-quinone C5 gave unusable saddles; amine at C6 had two imaginary modes.</li>
+<li>C6 thiolate: no saddle (section 3).</li>
+<li>The session was suspended three times, killing all jobs; queues were restarted each time and no finished result was lost.</li>
+</ul>
+<h2>12. Limitations</h2>
+<ul>
+<li><strong>Proton-coupled numbers are unreliable.</strong> Deprotonation free energies at pH 0, composite level vs the value implied by the experimental pKa: methanethiol 31.3 vs 14.1 (+17), NAC thiol 26.1 vs 13.0 (+13), cysteine thiol 21.0 vs 11.3 (+10), HO₂• 12.1 vs 6.5 (+6). With three explicit waters methanethiol improves to 19.0 (+5). Small anions are badly under-solvated by the continuum model, so any reaction that creates or destroys an anion by proton transfer carries an error of 5–17 kcal/mol. Reactions written between species of unchanged charge (most of sections 5 and 6) do not contain this term. An earlier progress note quoted this error as about 7; that compared a pH 7.4 number with a pH 0 number and was wrong.</li>
+<li><strong>Functional spread</strong> between PBE0 and ωB97X-D is typically 2–5 kcal/mol on reaction free energies and up to 6 on barriers.</li>
+<li><strong>Thermal terms</strong> in the composite table come from GFN2-xTB and differ from DFT by up to 5.8 kcal/mol for individual species.</li>
+<li>Two disagreements with experiment (5-S selectivity, adduct oxidisability) are unresolved. Both involve small energy differences (2–5 kcal/mol) within the error of the method, and proton-transfer or radical-chain steps that were not modelled.</li>
+<li>Methanethiolate and methylamine are minimal models of cysteine and lysine side chains; no protein environment is included.</li>
+<li>H-atom-transfer barriers: one system only (ascorbate), electronic energy, partial Hessian; caffeate and chlorogenate failed (section 3b). The only wavefunction-theory references are the two DLPNO-CCSD(T) pairs from the related ORCA repository.</li>
+<li>Literature values were not checked against primary sources.</li>
+<li>The network model’s ascorbate rate constant, amine pKa and protein pool sizes are assumptions; its outputs are illustrative, not predictions.</li>
+</ul>
+<h2>13. Resources</h2>
+<table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPU DFT single points</td>
+<td>448 jobs, 88 core-hours</td>
+</tr>
+<tr>
+<td>GPU (one T4, two concurrent streams)</td>
+<td>36 GPU-job-hours of optimisation + Hessian</td>
+</tr>
+<tr>
+<td>Disk</td>
+<td>1.2 GB of calculation output</td>
+</tr>
+</tbody>
+</table>
+<p>Typical GPU cost: 20–75 min per 20–30-atom species for optimisation plus analytic Hessian. The T4 is roughly on par with the 8 CPU cores for these diffuse-basis jobs; two concurrent streams gave about 1.2× the throughput of one, and three ran out of memory.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

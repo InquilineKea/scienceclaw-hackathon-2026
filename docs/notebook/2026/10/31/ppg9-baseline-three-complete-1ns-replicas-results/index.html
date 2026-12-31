@@ -1,0 +1,402 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Three complete 1 ns collagen-like baseline replicas: motion, chain contacts and spatial readouts · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/">Original version</a> · WordPress ID 206</p><h1>Three complete 1 ns collagen-like baseline replicas: motion, chain contacts and spatial readouts</h1><p class="meta">Molecular Chemistry &amp; Simulations · Molecular dynamics · Numerical validation · Reproducibility</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Research context · 31 October 2026.</strong> <strong>Evidence:</strong> Three short unmodified MD replicas. Velocity seeds from one starting structure do not establish equilibrium or independent conformational sampling.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Next discriminating test:</strong> Measure temporal correlation and between-conformer variability before preparing a matched damaged arm.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-206" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-206">Molecular chemistry &amp; protein simulations: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../collagen-gromacs-pilot-results-4hne-study-plan/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/">Collagen GROMACS pilot: verified results and a 4-HNE study plan</a> · <a href="../gromacs-collagen-4hne-reproducibility-supplement/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/">GROMACS collagen pilot and proposed 4-HNE study: reproducibility supplement</a></p>
+</div>
+
+<p class="wp-block-paragraph"><strong>All three unmodified PPG9 replicas completed exactly 1.000 ns of unrestrained production on 31 October 2026.</strong> Each contains 1,001 saved frames from 0 to 1,000 ps. The complete scientific archive was exported and its whole-file SHA-256, internal file hashes and archive checks were verified before this analysis. AGE/HNE arms remain blocked.</p>
+
+
+
+<p class="wp-block-paragraph">This is a short assembled collagen-like control. It establishes a completed numerical baseline and reports its chain contacts and motion. It does not measure chemical damage, tissue aging, protein–partner binding affinity or lifetime reaction probabilities.</p>
+
+
+
+<h2 class="wp-block-heading">What the three completed trajectories show</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Seed</th><th>Production (ns)</th><th>Frames</th><th>Mean backbone RMSD (nm)</th><th>Mean Rg (nm)</th><th>Mean native contacts (%)</th><th>Mean H-bond residue pairs</th></tr></thead><tbody><tr><td>104729</td><td>1.000</td><td>1001</td><td>0.1776</td><td>2.3371</td><td>74.72</td><td>16.221</td></tr><tr><td>130363</td><td>1.000</td><td>1001</td><td>0.1888</td><td>2.3267</td><td>75.99</td><td>15.758</td></tr><tr><td>155921</td><td>1.000</td><td>1001</td><td>0.1775</td><td>2.3214</td><td>76.64</td><td>15.868</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Across the <strong>three trajectory means</strong>, backbone RMSD is <strong>0.1813 ± 0.0065 nm</strong>, protein radius of gyration is <strong>2.3284 ± 0.0080 nm</strong>, retained original interchain heavy-atom contacts are <strong>75.78 ± 0.98%</strong>, and interchain backbone hydrogen-bond residue pairs average <strong>15.949 ± 0.242</strong>. The ± values are sample SD across three independently initialized velocity seeds, not confidence intervals. All 1,001 production frames, including time zero, enter each mean; no burn-in was removed. The seeds share the same starting structure and preparation protocol.</p>
+
+
+
+<figure class="wp-block-image size-full"><img data-attachment-id="200" data-permalink="https://humanavianaisymbiosis.wordpress.com/ppg9-baseline-observables/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/ppg9-baseline-observables.png" data-orig-size="1500,1100" data-comments-opened="1" data-image-title="Three completed 1 ns PPG9 baseline replicas" data-image-description="" data-image-caption="&lt;p&gt;Actual completed unmodified PPG9 control trajectories, 1,001 frames per seed. All production frames are shown. Cutoff-defined geometry is descriptive; no AGE/HNE lesion, damage rate or binding affinity was measured.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/ppg9-baseline-observables.png?w=1024" src="../../../../media/200-ppg9-baseline-observables.png" alt="Four full-trajectory panels for seeds 104729, 130363 and 155921: backbone RMSD, radius of gyration, native contact fraction and interchain backbone hydrogen-bond residue pairs over 0–1 ns." class="wp-image-200" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/ppg9-baseline-observables.png"><figcaption class="wp-element-caption">Actual full production series, 1,001 frames per seed. Native contacts refer to the minimized model reference. Geometry and short-run consistency do not establish equilibrium or a damage effect.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph"><a href="../../../../media/203-ppg9-baseline-observables.pdf" data-original-href="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/ppg9-baseline-observables.pdf">Download the vector figure as PDF</a>. The un-smoothed curves retain every saved production frame. In the late half (500–1,000 ps), native-contact means are 75.08%, 75.51% and 76.39% for seeds 104729, 130363 and 155921, respectively. This descriptive window comparison is not an equilibration or convergence test.</p>
+
+
+
+<h2 class="wp-block-heading">Where contacts change in this control</h2>
+
+
+
+<p class="wp-block-paragraph">The minimized model contains <strong>895 interchain heavy-atom contact pairs</strong> at a 4.5 Å cutoff, grouped into <strong>193 reference residue pairs</strong>. The fraction in the figure uses the 895 atom-pair denominator. The positional table below asks whether at least one of a residue pair’s original atom contacts remains in each frame. These are different observables and should not be interchanged.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Model residue 1</th><th>Model residue 2</th><th>Mean occupancy (%)</th><th>Between-seed SD (percentage points)</th></tr></thead><tbody><tr><td>molecule-1:14</td><td>molecule-3:15</td><td>6.36</td><td>2.01</td></tr><tr><td>molecule-2:26</td><td>molecule-3:26</td><td>8.03</td><td>3.75</td></tr><tr><td>molecule-2:18</td><td>molecule-3:17</td><td>8.36</td><td>2.98</td></tr><tr><td>molecule-2:27</td><td>molecule-3:26</td><td>11.19</td><td>9.33</td></tr><tr><td>molecule-1:26</td><td>molecule-2:26</td><td>14.49</td><td>12.79</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">These are the five least-retained reference residue pairs after averaging the three seeds. Some involve the model end near residues 26–27; others are internal. <strong>They are locations of cutoff-defined contact rearrangement, not damaged residues or demonstrated weak points.</strong> Model molecules 1–3 correspond to the preserved topology order of the three 27-residue chains, with model positions 1–27. Their numbering must not be transferred to a full-length human collagen sequence. Complete pair occupancies appear below.</p>
+
+
+
+<h2 class="wp-block-heading">What this says about protein–protein interactions</h2>
+
+
+
+<p class="wp-block-paragraph">The present trajectories measure contacts between the three chains within an already assembled triple helix. They contain no integrin, RAGE, chaperone or other binding partner. They therefore provide no dissociation constant, association/unbinding rate, partner selectivity or binding free energy. They also contain no Lys, Arg, Cys, His, hydroxyproline or carbonyl lesion, so an AGE/HNE effect cannot be calculated by comparing sites within this model.</p>
+
+
+
+<p class="wp-block-paragraph">The separate <a href="../carbonyl-damage-protein-protein-interactions-sites-partners/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-protein-protein-interactions-sites-partners/">site-and-partner interaction article</a> and <a href="../where-is-the-damage-tissue-collagen-cellular-carbonyl-models/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/where-is-the-damage-tissue-collagen-cellular-carbonyl-models/">tissue and carbonyl-damage atlas</a> identify hypotheses for future tests. A lesion effect would require an appropriate reactive sequence, a specified chemical product and site, verified force-field parameters, a matched unmodified control, and a defined partner or material endpoint. Those experiments were not run here. This baseline is not three tissue-specific MD simulations; tissue kinetics remain the separate illustrative, uncalibrated models.</p>
+
+
+
+<h2 class="wp-block-heading">System, dynamics and analysis methods</h2>
+
+
+
+<p class="wp-block-paragraph">The prepared control selects chains A/B/C, residues 1–27, from <a href="https://www.rcsb.org/structure/1K6F">PDB 1K6F</a>, giving three (Pro–Pro–Gly)₉ chains. The deposited reference is described as a (Pro–Pro–Gly)₁₀ triple-helix model; the present prepared selection is explicitly shorter. Stock AMBER99SB-ILDN and TIP3P were used in GROMACS 2026.4. Each solvated replica contains 954 protein atoms and 4,252 three-site waters, totaling 13,710 atoms, with numerical-zero net charge and no added ions. Hydrogens and termini were prepared by pdb2gmx; the topologies preserve the exact resulting chemistry.</p>
+
+
+
+<p class="wp-block-paragraph">A centered triclinic box used a 1.2 nm solute margin. Steepest-descent minimization used a 500 kJ mol⁻¹ nm⁻¹ maximum-force target and reached 491.89059 kJ mol⁻¹ nm⁻¹ after 1,383 steps. Dynamics used a 1 fs timestep: 100 ps restrained NVT, 200 ps restrained NPT, then 1,000 ps unrestrained production. Initial velocity seeds were 104729, 130363 and 155921. The v-rescale thermostat targeted 300 K with τT = 0.5 ps; NPT and production used isotropic C-rescale pressure coupling at 1 bar, τP = 5 ps and compressibility 4.5 × 10⁻⁵ bar⁻¹. PME electrostatics and 1.0 nm real-space and van der Waals cutoffs were used with periodic boundaries and LINCS constraints on covalent bonds involving hydrogen. Energies and compressed coordinates were saved every 1 ps.</p>
+
+
+
+<p class="wp-block-paragraph">Checkpoint continuations retained each original production TPR and 1,000 ps target; trajectory times were checked directly. All three final coordinate and energy streams span 0–1,000 ps with 1,001 records. Final structures contain the expected atom count, finite observables were verified, and checked logs contain no detected fatal/LINCS numerical error. Successful completion and finite diagnostics do not prove equilibrium or force-field accuracy.</p>
+
+
+
+<p class="wp-block-paragraph">Protein coordinates were made continuous with nojump before analysis. Backbone RMSD uses a least-squares backbone fit to the minimized reference; Rg is the GROMACS protein gyration observable. Native interchain heavy-atom contacts are original minimized-reference atom pairs within 4.5 Å. New contacts outside that reference set do not increase this native-contact fraction. A backbone H-bond residue pair satisfies N–O ≤ 3.5 Å, H–O ≤ 2.5 Å and N–H–O ≥ 150°; donor hydrogens are identified by their covalent proximity to N in the reference. The O atom named O is included, while terminal OXT is excluded. Multiple qualifying hydrogens for the same directed residue pair are counted once per frame.</p>
+
+
+
+<p class="wp-block-paragraph">Coordinates exported to PDB have three decimal places in Å. The original analyzer’s coordinate_precision_A field records that 0.001 Å text grid, not independent physical precision: the saved XTC uses compressed-x-precision = 1000, corresponding to a 0.001 nm (0.01 Å) coordinate grid before fitting/formatting. Geometric thresholds and occupancies are therefore descriptive of the stored trajectory, not exact physical bond measurements.</p>
+
+
+
+<h2 class="wp-block-heading">Numerical thermodynamic checks</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Seed</th><th>Mean T (K)</th><th>Frame SD T (K)</th><th>Mean pressure (bar)</th><th>Frame SD pressure (bar)</th><th>Mean density (kg/m³)</th></tr></thead><tbody><tr><td>104729</td><td>300.235</td><td>2.503</td><td>19.33</td><td>213.02</td><td>996.780</td></tr><tr><td>130363</td><td>299.926</td><td>2.606</td><td>-7.43</td><td>220.63</td><td>996.408</td></tr><tr><td>155921</td><td>299.978</td><td>2.623</td><td>8.53</td><td>214.46</td><td>996.744</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Frame SD describes variation among correlated saved frames. Instantaneous small-system pressure fluctuates by hundreds of bar; the short-run pressure means are reported without claiming that they reproduce the 1 bar target precisely. Whole-system potential and total energies are numerical checks, not collagen binding energies. No effective-sample-size, autocorrelation or equilibrium free-energy analysis was performed.</p>
+
+
+
+<h2 class="wp-block-heading">Data preservation and reproducibility</h2>
+
+
+
+<p class="wp-block-paragraph">The scientific archive <code>ppg9-baseline-final-science.zip</code> is <strong>267,279,763 bytes</strong> and contains 163 scientific files plus its SHA-256 manifest. All internal checksums and ZIP CRCs were verified after export to independent local storage. It includes all-atom production and equilibration trajectories, energy files, checkpoints, TPRs, actual MDPs, topologies, protein coordinate frames, derived observables, prepared inputs and the original standard-library analyzer. The temporary transfer endpoint was stopped after successful verification.</p>
+
+
+
+<pre class="wp-block-code"><code>Archive SHA-256: e8cd0781d3479264fbeed42f299a97d4913b5c671830513b25f464976fb9114a
+Analyzer SHA-256: cc4d42e1dd10a324ef9c5d100d6d6a194fb2874c2812a280b29ace9e3cb54231
+
+Reanalyze after checking MANIFEST.sha256:
+python3 protocol/analyze_baseline.py runs analysis</code></pre>
+
+
+
+<p class="wp-block-paragraph">The public figure/PDF, summary tables and full residue-pair occupancy tables are provided on this page. The downloadable raw ZIP and CSV analysis package were delivered in the project workspace; this WordPress plan does not host ZIP/CSV attachments. The archive checksum identifies that preserved dataset and is not a public download link. Private account, approval and controller records are excluded from the scientific package and public page.</p>
+
+
+
+<p class="wp-block-paragraph">For parallel agents, the reusable <a href="../carbonyl-damage-atlas-reproducibility-agent-contracts/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-atlas-reproducibility-agent-contracts/">reproducibility and agent contracts</a> define bounded tasks. This completed baseline can be checked by three independent, read-only analysis shards keyed to the seed and input hashes; a reducer compares their tables and verifies the shared reference definition. A completed target must not launch more dynamics. Extending chemistry or adding a partner is a new study, and the AGE/HNE gates remain blocked.</p>
+
+
+
+<h2 class="wp-block-heading">Complete native residue-pair occupancy data (CSV text)</h2>
+
+
+
+<p class="wp-block-paragraph">Occupancies are fractions from 0 to 1. The mean and SD use the three per-seed occupancies. All 193 minimized-reference residue pairs are listed, in increasing mean occupancy order. Values are rounded to six decimal places here; the local analysis retains full precision.</p>
+
+
+
+<pre class="wp-block-code"><code>residue_1,residue_2,mean_occupancy,between_seed_sd,seed_104729,seed_130363,seed_155921
+molecule-1:14,molecule-3:15,0.063603,0.020088,0.085914,0.057942,0.046953
+molecule-2:26,molecule-3:26,0.080253,0.037490,0.081918,0.041958,0.116883
+molecule-2:18,molecule-3:17,0.083583,0.029809,0.063936,0.117882,0.068931
+molecule-2:27,molecule-3:26,0.111888,0.093309,0.121878,0.013986,0.199800
+molecule-1:26,molecule-2:26,0.144855,0.127868,0.278721,0.023976,0.131868
+molecule-1:23,molecule-3:26,0.217782,0.056344,0.282717,0.188811,0.181818
+molecule-2:1,molecule-3:1,0.298368,0.176177,0.368631,0.097902,0.428571
+molecule-2:14,molecule-3:14,0.301365,0.094865,0.194805,0.332667,0.376623
+molecule-1:17,molecule-2:17,0.302697,0.063395,0.229770,0.333666,0.344655
+molecule-1:17,molecule-3:20,0.311355,0.027942,0.279720,0.332667,0.321678
+molecule-2:11,molecule-3:11,0.325341,0.089199,0.243756,0.311688,0.420579
+molecule-1:20,molecule-3:23,0.345654,0.019653,0.327672,0.366633,0.342657
+molecule-1:5,molecule-3:8,0.347652,0.090926,0.255744,0.349650,0.437562
+molecule-1:8,molecule-3:11,0.352980,0.076346,0.268731,0.372627,0.417582
+molecule-1:11,molecule-2:11,0.360972,0.108677,0.242757,0.383616,0.456543
+molecule-2:5,molecule-3:5,0.361638,0.019138,0.370629,0.374625,0.339660
+molecule-1:26,molecule-2:27,0.489843,0.112494,0.599401,0.495504,0.374625
+molecule-2:1,molecule-3:2,0.513154,0.266181,0.562438,0.225774,0.751249
+molecule-2:26,molecule-3:27,0.528805,0.132752,0.375624,0.600400,0.610390
+molecule-1:2,molecule-3:5,0.564769,0.076502,0.620380,0.477522,0.596404
+molecule-1:22,molecule-2:22,0.568099,0.064196,0.507493,0.635365,0.561439
+molecule-1:25,molecule-2:25,0.587746,0.122842,0.716284,0.471528,0.575425
+molecule-2:16,molecule-3:16,0.609391,0.039997,0.590410,0.655345,0.582418
+molecule-1:7,molecule-3:10,0.618715,0.050805,0.561439,0.636364,0.658342
+molecule-1:2,molecule-2:2,0.644689,0.204574,0.446553,0.855145,0.632368
+molecule-1:1,molecule-2:1,0.659008,0.054957,0.699301,0.681319,0.596404
+molecule-1:25,molecule-3:27,0.679654,0.201824,0.450549,0.831169,0.757243
+molecule-2:25,molecule-3:25,0.696970,0.012650,0.711289,0.692308,0.687313
+molecule-2:1,molecule-3:3,0.745588,0.312954,0.953047,0.385614,0.898102
+molecule-2:2,molecule-3:3,0.765901,0.327747,0.989011,0.389610,0.919081
+molecule-1:27,molecule-2:27,0.773893,0.168876,0.758242,0.950050,0.613387
+molecule-1:25,molecule-2:27,0.808858,0.180886,0.786214,1.000000,0.640360
+molecule-2:19,molecule-3:19,0.809524,0.035536,0.778222,0.848152,0.802198
+molecule-1:22,molecule-3:25,0.812188,0.003602,0.813187,0.815185,0.808192
+molecule-2:27,molecule-3:27,0.812854,0.226157,0.552448,0.926074,0.960040
+molecule-1:24,molecule-3:26,0.816517,0.064079,0.844156,0.743257,0.862138
+molecule-1:16,molecule-3:19,0.844156,0.019448,0.822178,0.851149,0.859141
+molecule-1:16,molecule-2:16,0.846820,0.050589,0.791209,0.859141,0.890110
+molecule-1:1,molecule-3:4,0.850483,0.024660,0.871129,0.857143,0.823177
+molecule-2:7,molecule-3:7,0.850816,0.037822,0.834166,0.824176,0.894106
+molecule-2:22,molecule-3:22,0.852148,0.028450,0.827173,0.883117,0.846154
+molecule-1:13,molecule-3:16,0.853147,0.028025,0.824176,0.855145,0.880120
+molecule-1:13,molecule-2:13,0.855478,0.069222,0.776224,0.886114,0.904096
+molecule-1:25,molecule-2:24,0.855811,0.111228,0.942058,0.730270,0.895105
+molecule-1:4,molecule-3:7,0.860473,0.020506,0.855145,0.843157,0.883117
+molecule-2:13,molecule-3:13,0.861472,0.068991,0.782218,0.894106,0.908092
+molecule-1:19,molecule-3:22,0.862804,0.029114,0.850150,0.896104,0.842158
+molecule-2:10,molecule-3:10,0.865468,0.068789,0.788212,0.888112,0.920080
+molecule-1:10,molecule-3:13,0.865801,0.073583,0.781219,0.901099,0.915085
+molecule-1:23,molecule-2:24,0.869797,0.011361,0.879121,0.857143,0.873127
+molecule-1:7,molecule-2:7,0.870796,0.025632,0.849151,0.864136,0.899101
+molecule-1:10,molecule-2:10,0.871462,0.040963,0.830170,0.872128,0.912088
+molecule-2:25,molecule-3:24,0.875458,0.004159,0.872128,0.874126,0.880120
+molecule-1:4,molecule-2:4,0.877456,0.015519,0.882118,0.860140,0.890110
+molecule-2:23,molecule-3:24,0.881785,0.014488,0.896104,0.882118,0.867133
+molecule-2:25,molecule-3:27,0.884116,0.198122,0.655345,0.998002,0.999001
+molecule-2:4,molecule-3:4,0.888778,0.036079,0.908092,0.911089,0.847153
+molecule-1:1,molecule-2:2,0.897769,0.075332,0.840160,0.983017,0.870130
+molecule-2:17,molecule-3:18,0.898435,0.037597,0.902098,0.934066,0.859141
+molecule-1:1,molecule-3:3,0.898768,0.041628,0.903097,0.855145,0.938062
+molecule-1:15,molecule-3:17,0.900766,0.025121,0.872128,0.911089,0.919081
+molecule-1:18,molecule-3:20,0.902098,0.005994,0.896104,0.902098,0.908092
+molecule-1:17,molecule-2:18,0.904096,0.038704,0.860140,0.933067,0.919081
+molecule-1:2,molecule-2:3,0.905761,0.046066,0.871129,0.958042,0.888112
+molecule-1:21,molecule-3:23,0.906094,0.024552,0.878122,0.924076,0.916084
+molecule-1:12,molecule-3:14,0.907759,0.018129,0.887113,0.921079,0.915085
+molecule-2:14,molecule-3:15,0.908758,0.019483,0.889111,0.909091,0.928072
+molecule-2:8,molecule-3:9,0.908758,0.029992,0.878122,0.910090,0.938062
+molecule-1:5,molecule-2:6,0.909757,0.007564,0.913087,0.915085,0.901099
+molecule-1:8,molecule-2:9,0.910423,0.027274,0.881119,0.915085,0.935065
+molecule-1:14,molecule-2:15,0.911755,0.022479,0.886114,0.921079,0.928072
+molecule-2:11,molecule-3:12,0.912088,0.034965,0.872128,0.927073,0.937063
+molecule-2:20,molecule-3:21,0.912421,0.030958,0.906094,0.946054,0.885115
+molecule-1:11,molecule-2:12,0.913753,0.032299,0.879121,0.919081,0.943057
+molecule-1:6,molecule-3:8,0.915418,0.017456,0.896104,0.920080,0.930070
+molecule-1:9,molecule-3:11,0.919747,0.031039,0.885115,0.945055,0.929071
+molecule-2:5,molecule-3:6,0.923077,0.009634,0.930070,0.912088,0.927073
+molecule-1:15,molecule-3:19,0.929737,0.010253,0.927073,0.941059,0.921079
+molecule-1:19,molecule-2:18,0.930403,0.052505,0.872128,0.974026,0.945055
+molecule-1:21,molecule-3:25,0.933733,0.013563,0.942058,0.941059,0.918082
+molecule-2:19,molecule-3:18,0.935398,0.034496,0.912088,0.975025,0.919081
+molecule-1:16,molecule-2:15,0.937063,0.036337,0.898102,0.943057,0.970030
+molecule-1:22,molecule-2:21,0.938062,0.029568,0.918082,0.972028,0.924076
+molecule-2:13,molecule-3:12,0.940393,0.042973,0.891109,0.960040,0.970030
+molecule-2:22,molecule-3:21,0.942058,0.025916,0.921079,0.971029,0.934066
+molecule-2:16,molecule-3:15,0.942724,0.038760,0.898102,0.968032,0.962038
+molecule-1:6,molecule-3:10,0.943390,0.029540,0.915085,0.941059,0.974026
+molecule-1:12,molecule-3:16,0.944056,0.018339,0.923077,0.957043,0.952048
+molecule-2:10,molecule-3:9,0.945055,0.041684,0.901099,0.950050,0.984016
+molecule-2:7,molecule-3:6,0.948385,0.014140,0.957043,0.932068,0.956044
+molecule-1:3,molecule-3:5,0.949384,0.005854,0.945055,0.947053,0.956044
+molecule-1:1,molecule-2:3,0.952048,0.039470,0.951049,0.992008,0.913087
+molecule-1:13,molecule-2:12,0.953380,0.029926,0.920080,0.962038,0.978022
+molecule-1:3,molecule-3:7,0.954379,0.014454,0.947053,0.945055,0.971029
+molecule-1:18,molecule-3:22,0.957709,0.004037,0.957043,0.962038,0.954046
+molecule-1:10,molecule-2:9,0.958375,0.018484,0.937063,0.968032,0.970030
+molecule-1:9,molecule-3:13,0.961039,0.034563,0.922078,0.973027,0.988012
+molecule-1:7,molecule-2:6,0.963037,0.006239,0.958042,0.970030,0.961039
+molecule-2:4,molecule-3:3,0.966034,0.023556,0.986014,0.972028,0.940060
+molecule-1:4,molecule-2:3,0.967366,0.008013,0.959041,0.968032,0.975025
+molecule-1:24,molecule-2:25,0.973693,0.014034,0.975025,0.987013,0.959041
+molecule-1:24,molecule-3:27,0.982684,0.013038,0.968032,0.987013,0.993007
+molecule-2:25,molecule-3:26,0.984016,0.022693,0.958042,0.994006,1.000000
+molecule-1:25,molecule-2:26,0.990010,0.010525,0.991009,1.000000,0.979021
+molecule-2:24,molecule-3:25,0.995338,0.001154,0.994006,0.996004,0.996004
+molecule-2:3,molecule-3:3,0.996004,0.006921,1.000000,0.988012,1.000000
+molecule-2:3,molecule-3:4,0.997336,0.001154,0.998002,0.998002,0.996004
+molecule-1:18,molecule-2:19,0.997669,0.000577,0.997003,0.998002,0.998002
+molecule-1:2,molecule-3:4,0.998002,0.001730,0.997003,0.997003,1.000000
+molecule-2:18,molecule-3:19,0.998002,0.000999,0.997003,0.999001,0.998002
+molecule-1:15,molecule-2:16,0.998335,0.000577,0.999001,0.998002,0.998002
+molecule-1:9,molecule-2:10,0.998335,0.000577,0.999001,0.998002,0.998002
+molecule-2:21,molecule-3:22,0.998335,0.001526,0.997003,1.000000,0.998002
+molecule-1:21,molecule-2:22,0.998335,0.001154,0.997003,0.999001,0.999001
+molecule-2:6,molecule-3:7,0.998668,0.001154,0.998002,0.998002,1.000000
+molecule-1:19,molecule-3:21,0.998668,0.002307,1.000000,1.000000,0.996004
+molecule-2:9,molecule-3:10,0.998668,0.001526,0.997003,0.999001,1.000000
+molecule-1:4,molecule-3:6,0.999001,0.000999,1.000000,0.998002,0.999001
+molecule-2:4,molecule-3:5,0.999001,0.001730,1.000000,1.000000,0.997003
+molecule-1:13,molecule-3:15,0.999334,0.000577,0.999001,1.000000,0.999001
+molecule-1:16,molecule-3:18,0.999334,0.000577,1.000000,0.999001,0.999001
+molecule-1:22,molecule-3:24,0.999334,0.001154,0.998002,1.000000,1.000000
+molecule-1:3,molecule-2:4,0.999334,0.001154,1.000000,1.000000,0.998002
+molecule-1:6,molecule-2:7,0.999334,0.000577,0.999001,0.999001,1.000000
+molecule-1:7,molecule-3:9,0.999334,0.001154,0.998002,1.000000,1.000000
+molecule-1:10,molecule-3:12,0.999667,0.000577,0.999001,1.000000,1.000000
+molecule-1:21,molecule-2:21,0.999667,0.000577,0.999001,1.000000,1.000000
+molecule-2:10,molecule-3:11,0.999667,0.000577,0.999001,1.000000,1.000000
+molecule-2:12,molecule-3:13,0.999667,0.000577,1.000000,1.000000,0.999001
+molecule-2:15,molecule-3:16,0.999667,0.000577,0.999001,1.000000,1.000000
+molecule-2:24,molecule-3:24,0.999667,0.000577,1.000000,0.999001,1.000000
+molecule-2:9,molecule-3:9,0.999667,0.000577,0.999001,1.000000,1.000000
+molecule-1:10,molecule-2:11,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:10,molecule-2:12,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:11,molecule-3:13,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:12,molecule-2:12,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:12,molecule-2:13,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:12,molecule-3:13,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:12,molecule-3:15,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:13,molecule-2:14,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:13,molecule-2:15,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:14,molecule-3:16,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:15,molecule-2:15,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:15,molecule-3:16,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:15,molecule-3:18,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:16,molecule-2:17,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:16,molecule-2:18,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:17,molecule-3:19,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:18,molecule-2:18,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:18,molecule-3:19,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:18,molecule-3:21,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:19,molecule-2:20,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:19,molecule-2:21,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:20,molecule-3:22,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:21,molecule-3:22,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:21,molecule-3:24,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:22,molecule-2:23,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:22,molecule-2:24,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:23,molecule-3:25,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:24,molecule-2:24,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:24,molecule-3:25,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:3,molecule-2:3,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:3,molecule-3:4,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:3,molecule-3:6,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:4,molecule-2:5,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:4,molecule-2:6,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:5,molecule-3:7,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:6,molecule-2:6,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:6,molecule-3:7,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:6,molecule-3:9,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:7,molecule-2:8,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:7,molecule-2:9,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:8,molecule-3:10,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:9,molecule-2:9,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:9,molecule-3:10,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-1:9,molecule-3:12,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:10,molecule-3:12,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:12,molecule-3:12,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:13,molecule-3:14,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:13,molecule-3:15,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:15,molecule-3:15,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:16,molecule-3:17,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:16,molecule-3:18,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:18,molecule-3:18,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:19,molecule-3:20,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:19,molecule-3:21,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:21,molecule-3:21,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:22,molecule-3:23,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:22,molecule-3:24,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:4,molecule-3:6,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:6,molecule-3:6,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:7,molecule-3:8,1.000000,0.000000,1.000000,1.000000,1.000000
+molecule-2:7,molecule-3:9,1.000000,0.000000,1.000000,1.000000,1.000000
+</code></pre>
+
+
+
+<h2 class="wp-block-heading">Complete observed backbone H-bond occupancy data (CSV text)</h2>
+
+
+
+<p class="wp-block-paragraph">Each row is a directed donor-to-acceptor residue pair observed at least once in any seed. A zero denotes absence under the stated geometry in that seed; unlisted pairs were never observed in any seed. These occupancies do not estimate binding affinity.</p>
+
+
+
+<pre class="wp-block-code"><code>donor_residue,acceptor_residue,seed_104729,seed_130363,seed_155921
+molecule-1:1,molecule-2:1,0.171828,0.096903,0.106893
+molecule-1:12,molecule-3:13,0.658342,0.631369,0.646354
+molecule-1:12,molecule-3:14,0.000000,0.000999,0.000999
+molecule-1:15,molecule-3:16,0.641359,0.657343,0.625375
+molecule-1:18,molecule-3:19,0.668332,0.654346,0.649351
+molecule-1:18,molecule-3:20,0.000000,0.001998,0.000999
+molecule-1:21,molecule-3:22,0.642358,0.638362,0.634366
+molecule-1:21,molecule-3:23,0.000999,0.000000,0.000999
+molecule-1:24,molecule-3:25,0.603397,0.687313,0.579421
+molecule-1:24,molecule-3:26,0.000999,0.003996,0.001998
+molecule-1:3,molecule-3:4,0.397602,0.348651,0.397602
+molecule-1:3,molecule-3:5,0.002997,0.009990,0.003996
+molecule-1:6,molecule-3:7,0.638362,0.638362,0.620380
+molecule-1:6,molecule-3:8,0.000000,0.000999,0.000999
+molecule-1:9,molecule-3:10,0.703297,0.632368,0.645355
+molecule-1:9,molecule-3:11,0.001998,0.001998,0.000000
+molecule-2:1,molecule-3:1,0.020979,0.002997,0.011988
+molecule-2:12,molecule-1:10,0.685315,0.661339,0.637363
+molecule-2:12,molecule-1:11,0.000000,0.000999,0.000999
+molecule-2:15,molecule-1:13,0.686314,0.678322,0.675325
+molecule-2:18,molecule-1:16,0.686314,0.656344,0.642358
+molecule-2:21,molecule-1:19,0.678322,0.625375,0.641359
+molecule-2:21,molecule-1:20,0.000000,0.000000,0.000999
+molecule-2:24,molecule-1:22,0.655345,0.653347,0.657343
+molecule-2:24,molecule-1:23,0.000000,0.000999,0.001998
+molecule-2:27,molecule-1:25,0.510490,0.724276,0.444555
+molecule-2:3,molecule-1:1,0.035964,0.135864,0.086913
+molecule-2:3,molecule-1:2,0.105894,0.173826,0.110889
+molecule-2:3,molecule-3:4,0.000000,0.000999,0.002997
+molecule-2:6,molecule-1:4,0.647353,0.605395,0.622378
+molecule-2:6,molecule-1:5,0.003996,0.000000,0.000999
+molecule-2:9,molecule-1:7,0.668332,0.640360,0.663337
+molecule-2:9,molecule-1:8,0.000999,0.000000,0.000000
+molecule-3:12,molecule-2:10,0.674326,0.637363,0.636364
+molecule-3:12,molecule-2:11,0.000000,0.000999,0.000000
+molecule-3:15,molecule-2:13,0.706294,0.630370,0.647353
+molecule-3:15,molecule-2:14,0.000999,0.001998,0.002997
+molecule-3:18,molecule-2:16,0.674326,0.595405,0.685315
+molecule-3:18,molecule-2:17,0.000000,0.000999,0.000000
+molecule-3:21,molecule-2:19,0.683317,0.614386,0.687313
+molecule-3:21,molecule-2:20,0.000000,0.002997,0.000000
+molecule-3:24,molecule-2:22,0.666334,0.672328,0.677323
+molecule-3:27,molecule-2:25,0.374625,0.596404,0.650350
+molecule-3:27,molecule-2:26,0.000000,0.000999,0.000000
+molecule-3:3,molecule-2:1,0.050949,0.067932,0.129870
+molecule-3:3,molecule-2:2,0.603397,0.109890,0.412587
+molecule-3:6,molecule-2:4,0.588412,0.605395,0.595405
+molecule-3:6,molecule-2:5,0.000000,0.000999,0.000999
+molecule-3:9,molecule-2:7,0.680320,0.654346,0.624376
+molecule-3:9,molecule-2:8,0.000000,0.000000,0.000999
+</code></pre>
+
+
+
+<p class="wp-block-paragraph">This result closes the approved three-seed baseline. Longer trajectories, independent structural starts, reactive sequence context and validated lesion chemistry would be required to address aging mechanisms; none is inferred from the present control.</p>
+
+
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

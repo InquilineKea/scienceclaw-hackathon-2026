@@ -1,0 +1,242 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>GCP fiber-rigidity reproduction: 2,178 converged states, but two onset definitions disagree · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/gcp-fiber-rigidity-sweep-scienceclaw-onset-comparison/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/gcp-fiber-rigidity-sweep-scienceclaw-onset-comparison/">Original version</a> · WordPress ID 778</p><h1>GCP fiber-rigidity reproduction: 2,178 converged states, but two onset definitions disagree</h1><p class="meta">Collagen Network Mechanics · Reproducibility &amp; Security · ScienceClaw Hackathon · Simulation Results</p><article><p class="wp-block-paragraph">Completed computational study · November 1, 2026 · Synthetic 2D model · CPU execution and independent numerical audit. This is separate from the earlier 3D collagen–decorin–fibronectin studies.</p>
+
+
+
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h2 class="wp-block-heading">Interactive research companion</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-companion/fiber-rigidity/">Open the fiber-rigidity research companion</a> to compare connectivity and bending stiffness, inspect modulus and nonaffinity onset estimates, explore the three-seed onset table, and select saved network deformation states. CSV summaries, the full report and an experiment manifest with SHA-256 verification are available alongside the plots.</p>
+
+
+
+<p class="wp-block-paragraph">The companion displays precomputed results from this synthetic 2D study: six three-seed mean curves with all 121 strain samples, plus 186 saved seed-0 network states. Moving a control does not launch a new calculation. It is not a 3D molecular viewer or evidence for collagen–decorin versus collagen–fibronectin biology; unresolved fits and model limits remain visible.</p>
+</div>
+
+<figure class="wp-block-table"><table><thead><tr><th>Run</th><th>States converged</th><th>Measured sweep time</th></tr></thead><tbody><tr><td>Supplied demonstration</td><td>72 / 72</td><td>Resume preserved identical scientific results</td></tr><tr><td>Expanded 16×16 sweep</td><td>2,178 / 2,178</td><td>396.237 seconds</td></tr><tr><td>Tighter force-tolerance check</td><td>16 / 16</td><td>2.894 seconds</td></tr></tbody></table><figcaption class="wp-element-caption">Sweep timings exclude source review, transfers, tests and independent audits.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Completed November 1, 2026, well before the 12:30 pm Eastern compute deadline. This is an independently executed CPU reproduction and expanded numerical test of the supplied workflow. It is distinct from the earlier continuous-fiber collagen–decorin–fibronectin study.</p>
+
+
+
+<h2 class="wp-block-heading">Outcome</h2>
+
+
+
+<p class="wp-block-paragraph">All 72 supplied demonstration states, all 2,178 expanded states, and all 16 tighter-tolerance check states converged. The expanded sweep took 396.237 seconds; the 16-state tolerance check took 2.894 seconds. These are measured solver/export times, excluding source review, dependency transfer, test suites and audits. No completed expanded state hit the 50,000-step cap. Four configuration/runtime setup failures are retained in the execution record and described below. They were distinct from solver nonconvergence.</p>
+
+
+
+<p class="wp-block-paragraph">The workflow and ScienceClaw integration work under the tested conditions. Its two operational transition estimates disagree substantially, and this run does not establish a universal critical exponent or biological collagen mechanism.</p>
+
+
+
+<h2 class="wp-block-heading">What actually ran</h2>
+
+
+
+<p class="wp-block-paragraph">Public fiber-rigidity-sweep pinned at 5dcdca9676f29d66e63a2b665dfdb85d7173f039; ScienceClaw pinned at 894598cd3a90891a077c254566276bd379038bad plus the supplied validated metadata.category patch. Exact wheel hashes, dependency pins, source snapshots and audit records are retained. A prepared public supplement includes the scientific source, requirements, patch and data needed to inspect this run; it is retained by the project.</p>
+
+
+
+<p class="wp-block-paragraph">GCP reported zero global GPU quota for the available project. The existing shared e2-standard-32 host was reused; no VM or quota change was made. Each simulation container had an eight-CPU ceiling, low CPU shares and 16 GiB limit. This was JAX 64-bit floating point on CPU, not an H100 test. The supplied 100,000-precursor-node H100 configuration was not executed. A fixed-step CPU benchmark measured 4.313 million node-iterations/second; the actual expanded sweep averaged about 2.507 million, including its compilation, exports and topology handling.</p>
+
+
+
+<p class="wp-block-paragraph">The expanded design used a 16×16 precursor lattice, target coordination z=3.2,3.5,3.8; bending stiffness κ=0.001,0.01; three paired topology seeds 0,1,2; and 121 logarithmically spaced simple-shear strains γ=0.001–1. Retained networks contained 238–256 nodes after phantom contraction, dilution and cleanup. Organization begins from a triangular lattice; the disorder comes from random phantom bypass directions and bond dilution, rather than arbitrary 3D fiber placement. Mean actual coordination was 3.202715,3.498034,3.796875. For a given z/seed, the same topology was reused across both κ values. κ is a bending-stiffness parameter, not a protein-chemistry control.</p>
+
+
+
+<p class="wp-block-paragraph">Solver settings were unchanged physics, independent affine starts, force tolerance 1e-8, max 50,000 steps, dt0=.02, batches 64. A separately declared 16-state check used seed 0, z 3.2/3.8, both κ values, and γ=.001,.01,.1,1 with force tolerance 1e-10 and max 200,000 steps. Every check state converged. Maximum relative stress difference was 0.0524945%; the tighter check is numerical tolerance sensitivity, not finite-size or mesh convergence.</p>
+
+
+
+<h2 class="wp-block-heading">What the denser grid says</h2>
+
+
+
+<p class="wp-block-paragraph">The table uses estimates computed from the three-seed mean curves. γ is dimensionless simple shear. The modulus criterion identifies the first persistent doubling above its own initial three-point median. The nonaffinity criterion identifies a strict interior maximum of total nonaffinity. They are different operational measurements.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Target z</th><th>Bending κ</th><th>Modulus onset γ</th><th>Nonaffinity onset γ</th><th>Onset ratio</th><th>Conditional f, modulus onset</th></tr></thead><tbody><tr><td>3.2</td><td>0.001</td><td>0.074989</td><td>0.022387</td><td>3.35×</td><td>0.294</td></tr><tr><td>3.2</td><td>0.01</td><td>0.23714</td><td>0.037584</td><td>6.31×</td><td>0.181</td></tr><tr><td>3.5</td><td>0.001</td><td>0.1</td><td>0.018836</td><td>5.31×</td><td>0.158</td></tr><tr><td>3.5</td><td>0.01</td><td>0.33497</td><td>0.066834</td><td>5.01×</td><td>0.109</td></tr><tr><td>3.8</td><td>0.001</td><td>0.33497</td><td>0.022387</td><td>14.96×</td><td>0.073</td></tr><tr><td>3.8</td><td>0.01</td><td>0.79433</td><td>0.089125</td><td>8.91×</td><td>Not determined</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The two onset estimates differ by 3.35–14.96 times. The modulus criterion increases with coordination at each tested κ. The nonaffinity criterion is mixed at κ=.001 and increases at κ=.01. These are finite-grid directions for these definitions; they do not establish a true critical strain, an extrapolated limit at z=4, or agreement between physical transition diagnostics. A relative doubling criterion also depends on the baseline modulus, so its trend should not automatically be read as a thermodynamic transition trend.</p>
+
+
+
+<p class="wp-block-paragraph">Ten of 12 conditional power-law fits passed the code’s numerical fit gates; two remained unresolved. The five resolved fits using the modulus onset gave f≈0.073–0.294. The five positive fits using the nonaffinity onset gave f≈0.017–0.088; two of these conditional 95% intervals include zero, and the weakest fit has R²≈0.169. A program label of “determined” therefore does not by itself establish a convincing physical power law. All resolved fits used seven points in the predeclared onset-relative window. The high-z/high-κ modulus-onset fit remained unresolved because only four points fit before γ=1; the z=3.2/κ.01 nonaffinity-onset fit had no finite positive stiffening exponent.</p>
+
+
+
+<p class="wp-block-paragraph">This run did not reproduce an effective fitted slope near the workflow’s displayed literature reference 0.7. It also does not refute an asymptotic literature exponent: the code fits total K without bending-background subtraction, at finite bending stiffness, small size and an operationally chosen onset. Its confidence intervals condition on that onset and fitting window and omit onset, finite-size, seed and bending-crossover uncertainty. Do not equate these local fits with a universality-class measurement.</p>
+
+
+
+<h2 class="wp-block-heading">Validation and integration</h2>
+
+
+
+<p class="wp-block-paragraph">• Full fiber Python suite: 118 passed.</p>
+
+
+
+<p class="wp-block-paragraph">• Metadata-category patch: 9 tests plus 28 subtests passed.</p>
+
+
+
+<p class="wp-block-paragraph">• Mutation checks: all 19 physics/analysis mutants and all 7 integration mutants detected by expected assertion failures.</p>
+
+
+
+<p class="wp-block-paragraph">• Viewer: syntax passed and 8 DOM-level Node tests passed. No real browser/WebGL or H100 validation is claimed.</p>
+
+
+
+<p class="wp-block-paragraph">• Actual patched registry: 335 skills discovered; the new tool was categorized as materials, ranking sixth for “materials” and second for “materials science: rigidity in fiber networks.” These are observed keyword ranks, not an LLM assessment.</p>
+
+
+
+<p class="wp-block-paragraph">• Actual ScienceClaw executor: 72/72 states; strict result JSON and identical scientific array hash after resume. Default poster created a materials draft without live publication or credentials.</p>
+
+
+
+<p class="wp-block-paragraph">• Independent audit of all 72 demo, 2,178 expanded and 16 tight states: topology counts/coordination, checkpoint coverage, convergence flags/tolerance, energy descent and independently calculated stretching/bending energies and nonaffinity; local-polynomial modulus compared with saved finite-difference modulus. Selected stress checks use an independent energy finite difference, with selected coordinate-force checks at converged states. Seed-specific onset definitions were independently recomputed and matched.</p>
+
+
+
+<p class="wp-block-paragraph">• Expanded audit maximum absolute discrepancies: energy 1.11e-16, nonaffinity 0, stress 2.98e-11 over 54 selected states, modulus 3.77e-15; largest selected coordinate energy derivative 7.44e-9. These are in model units and are numerical consistency checks, not physical calibration.</p>
+
+
+
+<h2 class="wp-block-heading">Scientific scope</h2>
+
+
+
+<p class="wp-block-paragraph">The model is an athermal periodic 2D phantom triangular fiber network with harmonic stretching and same-fiber angular bending. It has no 3D topology, explicit excluded volume, thermal fluctuations, protein binding/unbinding, covalent chemistry, decorin assembly effects, fibronectin conformational unfolding, or experimentally calibrated collagen material scales. Independent affine-start local minimizations are not a quasistatic loading path and do not prove global energy minima. Three seeds and one expanded size do not establish finite-size scaling or robust ensemble uncertainty. The 16 selected tighter states do not validate the full dense-grid derivative or exponent against tighter tolerance.</p>
+
+
+
+<p class="wp-block-paragraph">The useful result is a functioning, contained and reproducible computational harness, plus a concrete demonstration that onset definition matters strongly even when force convergence is good. It is not evidence for collagen–decorin versus collagen–fibronectin biology.</p>
+
+
+
+<h2 class="wp-block-heading">Records, integrity and data availability</h2>
+
+
+
+<p class="wp-block-paragraph">The full GCP archive is 26,448,567 bytes. Its SHA-256 is 4f3cda7b6f868da3052d329b7fa858531399f865d8b73e3f8d9ac2aa30ada065. All 905 payload files plus the manifest were retrieved with exact inventory and SHA-256 verification. All 24 Python files in the fiber repository match the statically reviewed checkout. The first-stage 63-file snapshot is separately verified. The original archives and extracted records are retained. The original archive is retained privately with its full manifest. A prepared public supplement has a separate file inventory and SHA-256 manifest; the raw binaries are retained by the project and are not hosted on this page.</p>
+
+
+
+<p class="wp-block-paragraph">Preserved records include all setup/runtime failures, non-run partial manifests, exact generated configs, solver checkpoints and positions, per-seed summaries, conditional fits, raw viewer data, actual mutation-test reports, dependency hashes, controller/launcher history and container exit states. Installed environments/caches/native Node binaries are excluded from the result archive; exact wheel hashes and Node runtime file hashes are retained. No credentials or private keys were copied. Cleanup is recorded separately after local verification; the shared VM and remote task data are retained.</p>
+
+
+
+<p class="wp-block-paragraph">All seven task containers were removed after verification, with their absence checked. The cleanup receipt has its own remotely generated SHA-256. The shared VM, remote task data and unrelated work remain intact.</p>
+
+
+
+<p class="wp-block-paragraph">Additional source integrity: all 546 Python files in the retained ScienceClaw snapshot match the pinned, patched local source data, including registry/executor and copied skill. This establishes snapshot identity; unrelated skills were not executed or comprehensively security-audited.</p>
+
+
+
+<h2 class="wp-block-heading">What failed before the successful run</h2>
+
+
+
+<p class="wp-block-paragraph">The first launcher omitted RIGIDITY_SWEEP_ROOT. All 118 Python tests and the registry tests had passed, but the copied skill correctly refused to guess its repository location. The corrected launcher passed actual discovery, execution and resume.</p>
+
+
+
+<p class="wp-block-paragraph">The first isolated Node runtime copy lacked five Debian externalized builtin JavaScript files, so viewer syntax checking aborted before the expanded simulation. Adding only those builtin files made syntax pass. The node –test runner then hit a separate copied-loader child-process path issue; direct execution of the node:test file passed all eight tests. Both failed attempts were preserved. These were environment failures, rather than failed viewer assertions.</p>
+
+
+
+<p class="wp-block-paragraph">The next controller passed the viewer and independent demonstration audit, but our generated configuration serialized the force tolerance as 1e-08. PyYAML interpreted that form as text and the run stopped before minimization. Writing 1.0e-08 preserved the intended numerical value and enabled the successful run. No solver tolerance, physical law or acceptance gate was relaxed.</p>
+
+
+
+<h2 class="wp-block-heading">Source and reproducibility</h2>
+
+
+
+<p class="wp-block-paragraph">The supplied workflow is credited to the public Sentinelayer-AIdenID/fiber-rigidity-sweep repository, at commit 5dcdca9676f29d66e63a2b665dfdb85d7173f039. The independent GCP reproduction, expanded design, audits and interpretation reported here were performed in this project with Codex assistance. ScienceClaw was pinned at lamm-mit/scienceclaw commit 894598cd3a90891a077c254566276bd379038bad, with the supplied metadata.category patch. The model and integrated tools are third-party software; exact source revisions are linked below, and the scientific source used is retained with the prepared public supplement.</p>
+
+
+
+<p class="wp-block-paragraph">The scientific code ran remotely in task-only, unprivileged, network-disabled containers using a pinned Python image and an offline, hash-locked wheel set. The environment had no credentials or user home mounted. The poster test generated a dry-run materials report and did not publish to a forum. Static source and package inspection plus hash verification reduce uncertainty but are not a guarantee of software safety. Unrelated ScienceClaw skills were not executed or comprehensively security-audited.</p>
+
+
+
+<p class="wp-block-paragraph">The prepared public supplement includes raw simulation arrays, full scientific checkpoints and positions, viewer data, configurations, all seed-level results, fit/tolerance summaries, audit reports, actual validation logs, mutation reports, the scientific source and the registry patch. It omits cloud/account identifiers, private machine paths and orchestration records that have no scientific role. The complete original GCP archive and cleanup records remain retained privately. This page publishes the report and full summary tables; raw binary archives are not attached here. Its digest above refers to that original archive; the public supplement has its own digest and manifest.</p>
+
+
+
+<p class="wp-block-paragraph">This study is separate from the earlier 3D collagen–decorin–fibronectin work and its continuous-fiber pilot. No decorin–fibronectin comparison was performed in this 2D reproduction.</p>
+
+
+
+<h2 class="wp-block-heading">Appendix A — all seed-specific onset results</h2>
+
+
+
+<p class="wp-block-paragraph">Each row is one topology seed at one target connectivity and bending stiffness. All 121 strains in every row converged. These are seed-specific estimates; the main table instead evaluates the three-seed mean curves.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Target z</th><th>Actual z</th><th>Nodes</th><th>κ</th><th>Seed</th><th>Converged</th><th>γ onset, modulus</th><th>γ onset, nonaffinity</th></tr></thead><tbody><tr><td>3.2</td><td>3.20168</td><td>238</td><td>0.001</td><td>0</td><td>121 / 121</td><td>0.0944061</td><td>0.0223872</td></tr><tr><td>3.2</td><td>3.20482</td><td>249</td><td>0.001</td><td>1</td><td>121 / 121</td><td>0.0944061</td><td>0.0188365</td></tr><tr><td>3.2</td><td>3.20165</td><td>243</td><td>0.001</td><td>2</td><td>121 / 121</td><td>0.0501187</td><td>0.01</td></tr><tr><td>3.2</td><td>3.20168</td><td>238</td><td>0.01</td><td>0</td><td>121 / 121</td><td>0.266073</td><td>0.0446684</td></tr><tr><td>3.2</td><td>3.20482</td><td>249</td><td>0.01</td><td>1</td><td>121 / 121</td><td>0.266073</td><td>0.0595662</td></tr><tr><td>3.2</td><td>3.20165</td><td>243</td><td>0.01</td><td>2</td><td>121 / 121</td><td>0.158489</td><td>0.0141254</td></tr><tr><td>3.5</td><td>3.5</td><td>252</td><td>0.001</td><td>0</td><td>121 / 121</td><td>0.105925</td><td>0.0211349</td></tr><tr><td>3.5</td><td>3.49804</td><td>255</td><td>0.001</td><td>1</td><td>121 / 121</td><td>0.0749894</td><td>0.0446684</td></tr><tr><td>3.5</td><td>3.49606</td><td>254</td><td>0.001</td><td>2</td><td>121 / 121</td><td>0.125893</td><td>0.00707946</td></tr><tr><td>3.5</td><td>3.5</td><td>252</td><td>0.01</td><td>0</td><td>121 / 121</td><td>0.334965</td><td>0.0749894</td></tr><tr><td>3.5</td><td>3.49804</td><td>255</td><td>0.01</td><td>1</td><td>121 / 121</td><td>0.316228</td><td>0.105925</td></tr><tr><td>3.5</td><td>3.49606</td><td>254</td><td>0.01</td><td>2</td><td>121 / 121</td><td>0.334965</td><td>0.0595662</td></tr><tr><td>3.8</td><td>3.79688</td><td>256</td><td>0.001</td><td>0</td><td>121 / 121</td><td>0.298538</td><td>0.0211349</td></tr><tr><td>3.8</td><td>3.79688</td><td>256</td><td>0.001</td><td>1</td><td>121 / 121</td><td>0.211349</td><td>0.0237137</td></tr><tr><td>3.8</td><td>3.79688</td><td>256</td><td>0.001</td><td>2</td><td>121 / 121</td><td>0.375837</td><td>0.0199526</td></tr><tr><td>3.8</td><td>3.79688</td><td>256</td><td>0.01</td><td>0</td><td>121 / 121</td><td>0.794328</td><td>0.0944061</td></tr><tr><td>3.8</td><td>3.79688</td><td>256</td><td>0.01</td><td>1</td><td>121 / 121</td><td>0.794328</td><td>0.0891251</td></tr><tr><td>3.8</td><td>3.79688</td><td>256</td><td>0.01</td><td>2</td><td>121 / 121</td><td>0.749894</td><td>0.0562341</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">Appendix B — all conditional ensemble fits</h2>
+
+
+
+<p class="wp-block-paragraph">The 95% intervals below condition on the selected onset and fitting window. They do not include onset uncertainty, finite-size effects, seed variability or bending crossover. “Determined” reproduces the code’s numerical fit status and should not be read as physical validation.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Target z</th><th>κ</th><th>Onset used</th><th>Status</th><th>f</th><th>Conditional 95% interval</th><th>R²</th><th>Points</th><th>Reason</th></tr></thead><tbody><tr><td>3.2</td><td>0.001</td><td>Modulus</td><td>determined</td><td>0.293601</td><td>[0.134382, 0.452819]</td><td>0.817979</td><td>7</td><td>Numerical fit gates passed</td></tr><tr><td>3.2</td><td>0.001</td><td>Nonaffinity</td><td>determined</td><td>0.0260744</td><td>[-0.0404768, 0.0926255]</td><td>0.168652</td><td>7</td><td>Numerical fit gates passed</td></tr><tr><td>3.2</td><td>0.01</td><td>Modulus</td><td>determined</td><td>0.180587</td><td>[0.132014, 0.22916]</td><td>0.948098</td><td>7</td><td>Numerical fit gates passed</td></tr><tr><td>3.2</td><td>0.01</td><td>Nonaffinity</td><td>not determined</td><td>Not determined</td><td>—</td><td>Not determined</td><td>7</td><td>no finite positive stiffening exponent</td></tr><tr><td>3.5</td><td>0.001</td><td>Modulus</td><td>determined</td><td>0.15841</td><td>[0.120221, 0.196599]</td><td>0.957876</td><td>7</td><td>Numerical fit gates passed</td></tr><tr><td>3.5</td><td>0.001</td><td>Nonaffinity</td><td>determined</td><td>0.0474317</td><td>[0.0284744, 0.066389]</td><td>0.892163</td><td>7</td><td>Numerical fit gates passed</td></tr><tr><td>3.5</td><td>0.01</td><td>Modulus</td><td>determined</td><td>0.108723</td><td>[0.0825938, 0.134852]</td><td>0.958127</td><td>7</td><td>Numerical fit gates passed</td></tr><tr><td>3.5</td><td>0.01</td><td>Nonaffinity</td><td>determined</td><td>0.0226108</td><td>[-0.00922975, 0.0544513]</td><td>0.39992</td><td>7</td><td>Numerical fit gates passed</td></tr><tr><td>3.8</td><td>0.001</td><td>Modulus</td><td>determined</td><td>0.0726492</td><td>[0.0472144, 0.098084]</td><td>0.915124</td><td>7</td><td>Numerical fit gates passed</td></tr><tr><td>3.8</td><td>0.001</td><td>Nonaffinity</td><td>determined</td><td>0.0879787</td><td>[0.0121546, 0.163803]</td><td>0.640189</td><td>7</td><td>Numerical fit gates passed</td></tr><tr><td>3.8</td><td>0.01</td><td>Modulus</td><td>not determined</td><td>Not determined</td><td>—</td><td>Not determined</td><td>4</td><td>only 4 usable near-transition points; need 5</td></tr><tr><td>3.8</td><td>0.01</td><td>Nonaffinity</td><td>determined</td><td>0.0172264</td><td>[0.0100025, 0.0244504]</td><td>0.882561</td><td>7</td><td>Numerical fit gates passed</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">Appendix C — all tighter-tolerance comparisons</h2>
+
+
+
+<p class="wp-block-paragraph">These 16 seed-0 states compare force tolerances 1e-8 and 1e-10 on the same network. Every paired state converged. Stress is dimensionless in the model; this is not a finite-size or biological calibration test.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Target z</th><th>κ</th><th>γ</th><th>Stress, 1e-8</th><th>Stress, 1e-10</th><th>Relative change (%)</th></tr></thead><tbody><tr><td>3.2</td><td>0.001</td><td>0.001</td><td>1.057076122e-05</td><td>1.056521506e-05</td><td>0.0524945</td></tr><tr><td>3.2</td><td>0.001</td><td>0.01</td><td>0.0001069510749</td><td>0.0001069449792</td><td>0.0056999</td></tr><tr><td>3.2</td><td>0.001</td><td>0.1</td><td>0.001246857097</td><td>0.001246857411</td><td>2.51987e-05</td></tr><tr><td>3.2</td><td>0.001</td><td>1</td><td>0.2324649901</td><td>0.2324649902</td><td>3.75247e-08</td></tr><tr><td>3.2</td><td>0.01</td><td>0.001</td><td>5.853695072e-05</td><td>5.853656749e-05</td><td>0.000654672</td></tr><tr><td>3.2</td><td>0.01</td><td>0.01</td><td>0.0005846977194</td><td>0.0005846968853</td><td>0.000142654</td></tr><tr><td>3.2</td><td>0.01</td><td>0.1</td><td>0.005009664999</td><td>0.005009664155</td><td>1.68451e-05</td></tr><tr><td>3.2</td><td>0.01</td><td>1</td><td>0.2325999171</td><td>0.2325999171</td><td>1.69413e-08</td></tr><tr><td>3.8</td><td>0.001</td><td>0.001</td><td>0.0001746654701</td><td>0.0001746661595</td><td>0.000394702</td></tr><tr><td>3.8</td><td>0.001</td><td>0.01</td><td>0.001680515098</td><td>0.001680520904</td><td>0.000345468</td></tr><tr><td>3.8</td><td>0.001</td><td>0.1</td><td>0.01974013776</td><td>0.01974013834</td><td>2.91884e-06</td></tr><tr><td>3.8</td><td>0.001</td><td>1</td><td>0.4380009294</td><td>0.4380009297</td><td>7.0338e-08</td></tr><tr><td>3.8</td><td>0.01</td><td>0.001</td><td>0.0002829710201</td><td>0.0002829709393</td><td>2.8554e-05</td></tr><tr><td>3.8</td><td>0.01</td><td>0.01</td><td>0.002832260156</td><td>0.002832257617</td><td>8.96333e-05</td></tr><tr><td>3.8</td><td>0.01</td><td>0.1</td><td>0.02694104283</td><td>0.02694104287</td><td>1.41441e-07</td></tr><tr><td>3.8</td><td>0.01</td><td>1</td><td>0.435994376</td><td>0.4359943759</td><td>1.86692e-08</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">Pinned sources and related study</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://github.com/Sentinelayer-AIdenID/fiber-rigidity-sweep/tree/5dcdca9676f29d66e63a2b665dfdb85d7173f039">Fiber-rigidity source at the executed commit</a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://github.com/lamm-mit/scienceclaw/tree/894598cd3a90891a077c254566276bd379038bad">ScienceClaw source at the pinned commit</a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://sentinelayer-aidenid.github.io/fiber-rigidity-sweep/viewer/">Upstream interactive viewer (load compatible viewer.json data)</a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="../collagen-decorin-fibronectin-continuous-fiber-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-decorin-fibronectin-continuous-fiber-pilot/">Earlier continuous-fiber collagen–decorin–fibronectin pilot</a></p>
+
+
+
+<p class="wp-block-paragraph">Data-availability note: the original raw GCP archive is 26,448,567 bytes and has SHA-256 4f3cda7b6f868da3052d329b7fa858531399f865d8b73e3f8d9ac2aa30ada065. A separate public packet with operational identifiers removed has been prepared and verified. The WordPress connector used for this publication does not accept ZIP attachments, so this article hosts the complete report and summary tables rather than the raw binary archives. Those archives remain retained by the project.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

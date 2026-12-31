@@ -1,0 +1,214 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Collagen Architecture Studio: crimped fibers, bending and nonlinear straightening · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/">Original version</a> · WordPress ID 285</p><h1>Collagen Architecture Studio: crimped fibers, bending and nonlinear straightening</h1><p class="meta">Collagen Network Mechanics · Experimental calibration · Network topology · Numerical validation</p><article><div class="wp-block-group has-theme-2-background-color has-background has-global-padding is-layout-constrained wp-container-core-group-is-layout-36407cb4 wp-block-group-is-layout-constrained" id="collagen-studio-live" style="padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
+
+<h3 class="wp-block-heading">Try the live collagen network lab</h3>
+
+
+<p class="wp-block-paragraph">Build a concrete 3D fiber network: change sparsity, nearest-neighbor rules, connection range, directional bias and uniform, clustered or layered junction layouts. Inspect connection counts, then watch crimped fibers bend and straighten under tension.</p>
+
+
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://collagen-architecture-studio.stochasticcockatoo.chatgpt.site/">Open the live collagen editor →</a></div>
+</div>
+
+
+<p class="wp-block-paragraph"><strong>Start:</strong> adjust <em>Build a fiber distribution</em>, click <em>Rebuild fiber distribution</em>, then calculate tension. Export JSON to keep your design. Connectivity protection may retain extra fibers and reports the actual count. Synthetic, uncalibrated mechanics; connectivity alone does not establish rigidity. Generated graphs use smaller load increments and more solver iterations; unresolved states remain flagged.</p>
+
+</div>
+
+<p class="wp-block-paragraph" id="collagen-presentation-demo"><strong>Presentation demo:</strong> <a href="https://collagen-architecture-studio.stochasticcockatoo.chatgpt.site/demo">Open Collagen, under tension — the interactive Three.js demo and parameter sweep →</a> Rotate and deform the fiber network, switch structural modifications, or run the one-minute guided tour. Includes presenter mode and a downloadable backup kit. Results are precomputed synthetic-model calculations, with numerical limits and motion magnification labeled.</p>
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Updated interpretation · 31 October 2026.</strong> The editable crimped-fiber studio remains a synthetic 3D mechanical model and graph-to-linear-continuum demonstration.</p>
+
+
+
+<p class="wp-block-paragraph">The separate dityrosine campaign reinforces the need to expose axial, angular and mixed responses independently. It does not supply a validated microscopic parameter card for this editor, a collagen I/VII comparison, or a hydrated constitutive law. Matching one shear reference still leaves anisotropy and finite deformation uncalibrated.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current takeaway and next test:</strong> Use same-geometry parameter ablations before importing molecular coefficients, and validate the full apparent response against compatible mechanical measurements.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/"><strong>Read the completed 3D stretch–rotation, explicit-water and YAP results, with the implications for earlier runs.</strong></a></p>
+</div>
+
+<p class="wp-block-paragraph"><strong>Updated: crimped fibers, bending and nonlinear straightening.</strong> The live editor now computes curved fiber chains whose internal points move under tension. Their shape is part of the mechanics. This is a synthetic research model in normalized units; its stress magnitudes are not calibrated human tendon predictions.</p>
+
+
+<p class="wp-block-paragraph"><a href="https://collagen-architecture-studio.stochasticcockatoo.chatgpt.site/"><strong>Open the updated Collagen Architecture Studio</strong></a> · <a href="https://collagen-architecture-studio.stochasticcockatoo.chatgpt.site/research-pipeline.zip">Download source, tests, actual numerical results and methods</a></p>
+
+
+<h2 class="wp-block-heading">Try the calculated straightening</h2>
+
+
+<p class="wp-block-paragraph">Choose resting crimp amplitude, segments per fiber, bending rigidity and maximum axial strain. Click <strong>Relax crimped fibers &amp; plot tension</strong>, then move <strong>View solved load</strong> from zero to the last accepted load. The default graph contains 154 curved fibers, six mechanical segments per fiber and 770 internal points. An 8% transverse amplitude gives 5.62% mean excess resting contour length; those are different quantities.</p>
+
+
+<p class="wp-block-paragraph">Edit junction coordinates and connectivity to change the concrete network. Reference edits rebuild the stress-free crimp shape. Export design JSON, calculated curve CSV or SVG. The fiber color shows local material segment strain. Unresolved points are red and halt the load path. The refined solve runs in your browser and may take several minutes. Use six segments first; four is a coarse preview.</p>
+
+
+<h2 class="wp-block-heading">What makes the fibers springy</h2>
+
+
+<p class="wp-block-paragraph">A curved fiber can extend by changing curvature before stretching its contour substantially. Each fiber now has axial stretch energy, preferred-angle bending energy and a regularized bend-plane twist penalty. Internal points and shared junctions relax in three dimensions. Straightening costs bending energy; rising tension progressively engages axial stretching and produces a nonlinear transition from a soft response to a stiffer one.</p>
+
+
+<p class="wp-block-paragraph">The axial material energy is quadratic; nonlinearity comes from finite geometry, bending and twist. The x tension test holds transverse dimensions fixed. Nominal/first-Piola stress comes from the energy derivative per reference volume. The current editor computes nonlinear axial response; the original small-strain six-mode tensor workflow is archived below and in the download.</p>
+
+
+<p class="wp-block-paragraph">Twist rigidity is assumed to be half of bending rigidity, with a smooth normal regularizer of 0.01 times local reference segment length squared. These choices prevent an unintended free dihedral mode but are not measured collagen torsional parameters. Different fibers share junction positions while allowing inter-fiber rotation. Preserving nominal material budget holds area times resting contour length fixed by adjusting area. Bending rigidity remains an independent input.</p>
+
+
+<h2 class="wp-block-heading">Checks and actual calculated output</h2>
+
+
+<p class="wp-block-paragraph">Seven numerical tests passed: a stress-free natural reference, rigid-rotation energy invariance, analytic stretch/bend/twist forces against finite differences, nominal stress against the energy derivative, clamped single-fiber straightening with increasing incremental stiffness, exact straight-rod axial response, and sensitivity to bending rigidity. The five original linear-stage tests also passed. These are implementation checks, not experimental validation.</p>
+
+
+<p class="wp-block-paragraph">In the actual default browser run, all seven loads from 0% to 12% reached the free-force criterion. At 12%, normalized nominal stress was 0.01809867, mean chord/contour was 0.976926 and 48.05% of fibers had chord/contour at least 0.99. That is a geometric threshold, not an identified biological recruitment point. Total energy was 0.01188464: stretching 0.00335140, bending 0.00847137 and twist 0.00006188. Final maximum free-node force was 2.3562×10⁻⁶, within the axial-stiffness-scaled tolerance.</p>
+
+
+<p class="wp-block-paragraph">The incremental x stiffness rose from about 0.02952 over 0–2% strain to 0.46299 over 10–12%. These are normalized synthetic-network calculations. The complete report and copyable CSV are in nonlinear/browser-refined-report.json and nonlinear/browser-refined-curve.csv in the download. The editor calculates fresh results for your edits; these benchmark numbers are not substituted for its solver.</p>
+
+
+<h2 class="wp-block-heading">Resolution and calibration still need work</h2>
+
+
+<p class="wp-block-paragraph"><strong>Network discretization convergence is not established.</strong> Four- and six-segment benchmarks differed by about 37% in stress at 12%, relative to the six-segment result. Their early load grids also differed, so this warns of combined resolution/path sensitivity. A matched single-fiber refinement still differed by about 5.45% between eight and twelve segments. Refine chain resolution, load steps and tolerances before interpreting magnitudes or architecture rankings.</p>
+
+
+<p class="wp-block-paragraph">The crimp shape is synthetic, not reconstructed from human tendon microscopy. The previous bovine hydrogel shear anchor does not calibrate this new rod law. No molecular crosslink concentration, decorin/GAG binding, sliding, rupture, contact, damage, poroelasticity, fatigue or viscoelastic hysteresis has been identified. Force stationarity does not establish a global energy minimum. A full nonlinear continuum tensor and whole-tissue simulation have not been calculated.</p>
+
+
+<p class="wp-block-paragraph">Primary studies support tendon crimp recruitment during stretching: <a href="https://pubmed.ncbi.nlm.nih.gov/11871607/">crimp recruitment under strain</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/22776688/">crimp and tendon toe-region behavior</a>. They motivate the mechanism without validating this imposed geometry or identifying its parameters for adult human distal biceps.</p>
+
+
+<h2 class="wp-block-heading">Why this helps choose the next experiment</h2>
+
+
+<p class="wp-block-paragraph">The network asks which organizations perform differently with fiber assumptions held fixed. It can show whether uncertainty in crimp, bending or connectivity changes an architecture ranking, helping prioritize experiments and molecular calculations. MD remains an independent branch: the separated collagen–decorin–GAG pilot supplies no calibrated binding or sliding law here. No new GPU instance or molecular dynamics run was needed for this update.</p>
+
+
+<details class="wp-block-details is-layout-flow wp-block-details-is-layout-flow"><summary>Archived first-version straight-segment methods and results — historical linear model</summary>
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Research context · 31 October 2026.</strong> <strong>Evidence:</strong> Interactive numerical model. Small synthetic 3D networks and a linear homogenization pipeline; tissue calibration is still pending.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Next discriminating test:</strong> Recompute an exported design independently, then compare a measured 3D network with a held-out mechanical test.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-285" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-285">Collagen networks &amp; mechanics: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../collagen-cuda-parity-normalization-3d-architecture-atlas/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-cuda-parity-normalization-3d-architecture-atlas/">Collagen CUDA parity passed: normalization limits and a proposed 3D architecture atlas</a> · <a href="../collagen-matrix-calibration-h100-rheology-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-matrix-calibration-h100-rheology-results/">Collagen matrix calibration on an H100: measured rheology, uncertainty, and model disagreement</a></p>
+</div>
+
+<p class="wp-block-paragraph"><strong>The editable 3D architecture branch is live.</strong> Move junctions, add or remove fibers, change architecture and stiffness settings, and recompute how a concrete network distributes strain and behaves as an effective material. These are small, synthetic mechanical networks with explicit calibration limits.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://collagen-architecture-studio.stochasticcockatoo.chatgpt.site"><strong>Open Collagen Architecture Studio</strong></a> · <a href="https://collagen-architecture-studio.stochasticcockatoo.chatgpt.site/research-pipeline.zip">Download the reproducible code, preset networks and numerical results</a>. The editor runs in your browser without a cloud GPU or account. The interactive tool opens on a companion page; this WordPress article explains its methods and evidence.</p>
+
+
+
+<h2 class="wp-block-heading">Two research questions, with independent routes</h2>
+
+
+
+<p class="wp-block-paragraph">The bottom-up question asks whether collagen chemistry can predict fibril, fiber, network and tissue behavior. It requires validated transfer laws at several scales. Our molecular collagen–decorin–GAG branch is working on preparation and numerical validation, and its latest encounter placement remains too separated to calibrate a contact or sliding law. Its longer-run completion is still unverified because remote access failed.</p>
+
+
+
+<p class="wp-block-paragraph">The architecture question starts with specified or plausible fiber and junction properties, then asks which organizations provide a useful combination of stiffness, load sharing and resistance to concentrated strain. We can test that question before every molecular detail is solved. Sensitivity analysis can identify which uncertain properties could reverse an architecture ranking, guiding later MD toward the mechanisms that matter most.</p>
+
+
+
+<h2 class="wp-block-heading">How to edit your network</h2>
+
+
+
+<p class="wp-block-paragraph">Start with FCC or stochastic geometry, select uniform, x-biased or clustered organization, and choose one of two independent seeds. Each preset begins with 32 junctions. Drag the view to orbit and scroll to zoom. On narrow screens, the network appears above the controls.</p>
+
+
+
+<p class="wp-block-paragraph">Choose “Move a reference junction,” then drag a point or select it and edit its x, y and z coordinates. Choose the two-junction fiber tool and click two points to remove an existing segment or add a connection. You can add a new junction and connect it, or remove a selected junction. Export your design JSON to preserve the actual graph and settings, and import it later. Save the current visualization as SVG for editing or sharing.</p>
+
+
+
+<p class="wp-block-paragraph">Click “Relax network &amp; compute 3D tensor” after a change. The solver calculates six independent strain modes, reports effective stiffness and local strain concentration, and checks numerical acceptance. A disconnected graph is rejected. Until recomputation, the display explicitly labels its affine preview. The strain slider visualizes laterally constrained x loading; the reported free-lateral modulus comes from the complete compliance tensor.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>These points represent fiber junctions, not individual atoms.</strong> Moving a reference junction rebuilds the unstressed geometry. Molecular identities and crosslink chemistry cannot be assigned mechanical effects simply by renaming a point.</p>
+
+
+
+<h2 class="wp-block-heading">The actual homogenization pipeline</h2>
+
+
+
+<p class="wp-block-paragraph">The mechanical model uses linear axial segments and a phenomenological penalty on changes in the angles between noncollinear segments at a junction. Periodic fluctuation displacements are relaxed under a prescribed macroscopic strain. The effective stress is the derivative of relaxed energy per reference volume. Six load cases give a full 6×6 stiffness tensor, including coupling between directions; its inverse gives compliance.</p>
+
+
+
+<p class="wp-block-paragraph">The strain order is xx, yy, zz, yz, xz, xy, with engineering shear strains and tensor shear stresses. The Python download exports continuum material JSON in that convention. The browser has an independent implementation of the same small-strain equations. Its displayed values agree with the Python FCC and stochastic benchmarks at the reported precision.</p>
+
+
+
+<p class="wp-block-paragraph">Within a geometry family and seed, architectures share the candidate graph and random priorities, retain equal numbers of segments, and preserve equal nominal axial material budget. In the stochastic family, cross-sectional weights compensate differences in total segment length; diameter therefore is not separately fixed. FCC and stochastic families have different coordination and candidate density, so their raw difference does not isolate organization.</p>
+
+
+
+<h2 class="wp-block-heading">Measured numerical checks and initial comparison</h2>
+
+
+
+<p class="wp-block-paragraph">We completed 12 small cases: two families × two paired seeds × three organizations. Two additional 108-node FCC size-check cases also completed, for 84 linear equilibrium problems in total. All passed their numerical gates. Load cases and architecture variants are not independent biological specimens; this is a commissioning comparison, not a powered architecture-ranking study.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Family</th><th>Organization</th><th>Mean normalized free-lateral Ex</th><th>Mean p95 axial strain / applied strain</th></tr></thead><tbody><tr><td>fcc</td><td>uniform</td><td>0.950883</td><td>0.611051</td></tr><tr><td>fcc</td><td>aligned</td><td>1.014209</td><td>0.608466</td></tr><tr><td>fcc</td><td>clustered</td><td>0.913916</td><td>0.605292</td></tr><tr><td>stochastic</td><td>uniform</td><td>2.588177</td><td>0.792458</td></tr><tr><td>stochastic</td><td>aligned</td><td>2.975807</td><td>0.816177</td></tr><tr><td>stochastic</td><td>clustered</td><td>2.572589</td><td>0.800204</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">In this small comparison, x-biased stochastic networks were stiffer but had somewhat higher strain concentration than uniform networks. That is a useful tradeoff to investigate. It does not establish a universally superior architecture. Two seeds and one extra size are insufficient for confidence intervals, representative-volume convergence or a physiological claim.</p>
+
+
+
+<p class="wp-block-paragraph">The undiluted FCC reference recovers its analytical shear and constrained-tension moduli. Five focused tests cover those moduli, energy scaling, energy–work agreement, equal material budget and rejection of an empty graph. In the 12-case pilot, maximum tensor asymmetry was 1.08×10⁻¹⁰ and maximum normalized Hill–Mandel energy discrepancy was 8.19×10⁻¹⁵. These establish implementation checks for the stated equations.</p>
+
+
+
+<h2 class="wp-block-heading">Where experimental calibration enters</h2>
+
+
+
+<p class="wp-block-paragraph">The package includes the existing bovine collagen hydrogel rheology reference: measurements at 37°C, 1% oscillatory strain and concentrations 0.8, 1.5 and 2.3 mg/mL. Its prior Kelvin–Voigt fit gives a reference storage modulus of 9.522 Pa at 1.5 mg/mL; the primary fit band was 0.1–1 Hz. The previously reported leave-file-out complex normalized error is approximately 0.498, so agreement remains limited. <a href="https://zenodo.org/records/17413651">Experimental dataset and provenance</a>.</p>
+
+
+
+<p class="wp-block-paragraph">The Python continuum exporter uses one common stress scale that maps mean uniform-FCC shear stiffness to that reference modulus. Every architecture shares that scale. This is a bulk-anchored hypothesis: it does not identify microscopic fiber properties, calibrate anisotropy or validate tensile predictions. The editor displays normalized mechanics to keep that distinction visible. Human tendon transfer, failure energy, physical relaxation time and permeability remain uncalibrated.</p>
+
+
+
+<p class="wp-block-paragraph">Published network studies support investigating connectivity and the competition between stretching and bending, including 3D FCC models. Those studies do not justify omitting true fiber bending in a low-connectivity tissue model. Our first editor uses junction rotation and omits intrinsic collinear-fiber curvature; it is a limited, inspectable starting point. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4534289/">Stress controls the mechanics of collagen networks</a>; <a href="https://www.nature.com/articles/nphys3628">Strain-controlled criticality</a>.</p>
+
+
+
+<h2 class="wp-block-heading">What comes next</h2>
+
+
+
+<p class="wp-block-paragraph">Expand paired seeds, network sizes, orientation and connectivity, then test uncertainty in axial and junction laws. Match measured 3D geometry and more than one mechanical experiment. Add fiber curvature, crimp/recruitment and nonlinear laws with numerical checks before predicting large-strain response. Calibrate sliding, failure, relaxation and fluid transport separately before using toughness, fatigue or physical time as optimization targets.</p>
+
+
+
+<p class="wp-block-paragraph">The useful outcome is a set of architecture tradeoffs robust to material uncertainty. MD can then refine the microscopic parameters that change those tradeoffs. The current editor supplies a working graph-to-linear-continuum bridge and a place to perform those controlled comparisons; it does not yet supply a validated tissue specimen or a chemistry-specific aging prediction.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://collagen-architecture-studio.stochasticcockatoo.chatgpt.site"><strong>Launch the editable 3D network</strong></a> · <a href="https://collagen-architecture-studio.stochasticcockatoo.chatgpt.site/research-pipeline.zip">Download the pipeline</a>. Recompute an exported browser design independently with <code>python3 src/recompute_design.py your-design.json</code> from the downloaded package.</p>
+
+</details>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

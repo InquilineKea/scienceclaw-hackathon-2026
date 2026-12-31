@@ -1,0 +1,1131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Material Computation: Selective Plasticity, Emergence, and Learning Without Destabilization · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/material-computation-selective-plasticity-multiscale-invariants/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/material-computation-selective-plasticity-multiscale-invariants/">Original version</a> · WordPress ID 272</p><h1>Material Computation: Selective Plasticity, Emergence, and Learning Without Destabilization</h1><p class="meta">material computation · Quality diversity · Selective coupling · Spectral and response dynamics</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Research context · 31 October 2026.</strong> <strong>Evidence:</strong> Research agenda. Selective plasticity and material learning remain a program of hypotheses and proposed tests.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Next discriminating test:</strong> Select one writable mechanical mode; measure write cost, retention, interference and recovery against a fixed control.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-272" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-272">Material computation &amp; research theory: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/29/computational-matter-zoo-modal-biodiversity-test-time-compute/">Computational Matter Zoo: Modal Biodiversity, Engineered Coupling, and Test-Time Computation</a> · <a href="../toy-models-statistical-mechanics-heterogeneous-agent-swarms-material-computation/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/toy-models-statistical-mechanics-heterogeneous-agent-swarms-material-computation/">From Toy Models to Material Computation: Statistical Mechanics of Heterogeneous Scientific Agent Swarms</a></p>
+</div>
+
+<p class="wp-block-paragraph"><strong>Research agenda, not a completed materials computer.</strong> The long-term ambition is to engineer materials that become selectively writable under an input, relax into a useful internal configuration, then consolidate that change without losing the structural constraints that keep them stable. The same mathematical question recurs in agent swarms, information geometry, statistical mechanics, and multiscale alignment. What follows maps promising tools, hypotheses, and falsifiable tests rather than claiming a universal theory has already been demonstrated.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Why this belongs under material computation:</strong> The motivating physical example is a tensioned lattice whose soft modes can be opened for learning and closed for stable memory. Directed aging of disordered networks and experimentally realized sequential memory in mechanical metamaterials establish narrower footholds, but do not validate the broader design. See <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6989340/">Pashine et al. (2019)</a>, <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.130.268204">Kwakernaak and van Hecke (2023)</a>, and <a href="https://www.nature.com/articles/nphys2835">Kane and Lubensky (2014)</a>.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"><p><strong>Thesis:</strong> Test-time computation is better treated as an <strong>adaptive collective geometry</strong> than a scalar token/FLOP budget. Intelligence can scale by changing states, operators, communication topology, higher-order interactions, memory, coarse-graining, goals, and physical substrate.</p></blockquote>
+
+
+
+<p class="wp-block-paragraph"><strong>Adaptive-diversification extension:</strong> selective plasticity also acts on the collective’s distinctions: the hypotheses, ontologies, representations, operator families, and typed interfaces through which it searches. The design target is consequential diversity that can be tested, selectively recombined, and consolidated.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Status:</strong> research framework and proposed comparisons. Cross-domain correspondences below are hypotheses unless tied to a specific model or cited result.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Reading route:</strong> §§1–3A define computation and diversity; §§4–6A develop emergence and communication; §§7–10 explore operators and materials; §§11–12 state the synthesis and open tests.</p>
+
+
+
+<h2 class="wp-block-heading">1. From test-time scaling to collective computation</h2>
+
+
+
+<p class="wp-block-paragraph">Use the abstract system:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mrow><mi mathvariant="fraktur">A</mi></mrow><mo>=</mo><mo stretchy="false">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>,</mo><msub><mi>F</mi><mi>i</mi></msub><mo>,</mo><msub><mi>G</mi><mi>i</mi></msub><mo>,</mo><msub><mi>K</mi><mi>t</mi></msub><mo>,</mo><mi mathvariant="normal">Γ</mi><mo>,</mo><mi>M</mi><mo>,</mo><mi>E</mi><mo>,</mo><mi mathvariant="normal">Π</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathfrak A=(X_i,F_i,G_i,K_t,\Gamma,M,E,\Pi)</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">with local states <math><semantics><mrow><msub><mi>X</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">X_i</annotation></semantics></math>, dynamics <math><semantics><mrow><msub><mi>F</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">F_i</annotation></semantics></math>, goals <math><semantics><mrow><msub><mi>G</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">G_i</annotation></semantics></math>, changing interaction structure <math><semantics><mrow><msub><mi>K</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">K_t</annotation></semantics></math>, higher-order interactions <math><semantics><mrow><mi mathvariant="normal">Γ</mi></mrow><annotation encoding="application/x-tex">\Gamma</annotation></semantics></math>, memory <math><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math>, environment <math><semantics><mrow><mi>E</mi></mrow><annotation encoding="application/x-tex">E</annotation></semantics></math>, and routing/control <math><semantics><mrow><mi mathvariant="normal">Π</mi></mrow><annotation encoding="application/x-tex">\Pi</annotation></semantics></math>.</p>
+
+
+
+<p class="wp-block-paragraph">Test-time computation has several distinct axes:</p>
+
+
+
+<ul class="wp-block-list">
+
+<li><strong>Depth:</strong> longer serial reasoning.</li>
+
+
+<li><strong>Width:</strong> more independent samples.</li>
+
+
+<li><strong>Search:</strong> branching and selection.</li>
+
+
+<li><strong>Coordination:</strong> processes exchange information.</li>
+
+
+<li><strong>Reorganization:</strong> computation changes its own decomposition, routing, topology, operators, or scale.</li>
+
+</ul>
+
+
+
+<p class="wp-block-paragraph">The deepest form is <strong>meta-computation:</strong> spending compute to decide how computation itself should be organized.</p>
+
+
+
+<h2 class="wp-block-heading">2. Mathematical tools and motivating questions</h2>
+
+
+
+<ul class="wp-block-list">
+
+<li><strong>Ghrist / Papillon / Petri / Battiston:</strong> topology, sheaves, higher-order interaction. When do heterogeneous local states glue into a coherent global state?</li>
+
+
+<li><strong>Topping / Di Giovanni / Bronstein:</strong> graph curvature, communication bottlenecks, and structure-aware rewiring. Where does information lose influence, and which changes preserve the required invariants?</li>
+
+
+<li><strong>Peyré / Solomon / Cuturi / Mémoli / Gromov:</strong> geometry and transport. How should different reasoning spaces be compared when coordinates or components do not correspond?</li>
+
+
+<li><strong>Amari / Nielsen / Ay / Jost:</strong> information geometry. What is the geometry of uncertainty and interacting distributions?</li>
+
+
+<li><strong>Rosas / Mediano / Lizier:</strong> redundancy, uniqueness, synergy. When is collective computation irreducibly collective?</li>
+
+
+<li><strong>Crutchfield / Shalizi:</strong> computational mechanics. What minimal predictive macrostates does the collective implement?</li>
+
+
+<li><strong>Spivak / Baez / Fong:</strong> compositionality. Which constructions remain meaningful under composition?</li>
+
+
+<li><strong>Koopman / Mezić / Brunton:</strong> operators, observables, spectra, invariant modes.</li>
+
+
+<li><strong>Mori / Zwanzig:</strong> what memory and noise reappear after hidden variables are coarse-grained away?</li>
+
+
+<li><strong>Kadanoff / Wilson / Sethna / Koch-Janusz / Ringel:</strong> which variables remain relevant across scale?</li>
+
+
+<li><strong>Anderson / Haken / Levin:</strong> when does a new macro-level acquire useful autonomous laws and goals?</li>
+
+
+<li><strong>Bullo / Leonard / Slotine:</strong> controllability, observability, stability, contraction.</li>
+
+
+<li><strong>Lamport / Lynch / Milner / Hoare:</strong> asynchrony, partial ordering, failures, consensus, deadlock.</li>
+
+
+<li><strong>Mora / Walczak / Bialek / Couzin:</strong> data-driven statistical mechanics of real adaptive collectives.</li>
+
+</ul>
+
+
+
+<p class="wp-block-paragraph">The initial omission of transformer/RL ontology is intentional: first seek <strong>substrate-independent laws</strong>, then use transformers and RL as adversarial empirical tests.</p>
+
+
+
+<h2 class="wp-block-heading">3. Diversity is a vector, not a count</h2>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mrow><mi mathvariant="bold">D</mi></mrow><mo>=</mo><mo stretchy="false">(</mo><msub><mi>D</mi><mrow><mi>r</mi><mi>e</mi><mi>p</mi><mi>r</mi><mi>e</mi><mi>s</mi><mi>e</mi><mi>n</mi><mi>t</mi><mi>a</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>f</mi><mi>a</mi><mi>c</mi><mi>t</mi><mi>o</mi><mi>r</mi><mi>i</mi><mi>z</mi><mi>a</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>i</mi><mi>n</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>c</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>g</mi><mi>e</mi><mi>o</mi><mi>m</mi><mi>e</mi><mi>t</mi><mi>r</mi><mi>y</mi></mrow></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>t</mi><mi>r</mi><mi>a</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>o</mi><mi>r</mi><mi>y</mi></mrow></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>t</mi><mi>i</mi><mi>m</mi><mi>e</mi><mi>s</mi><mi>c</mi><mi>a</mi><mi>l</mi><mi>e</mi></mrow></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>o</mi><mi>b</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>i</mi><mi>v</mi><mi>e</mi></mrow></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>m</mi><mi>e</mi><mi>m</mi><mi>o</mi><mi>r</mi><mi>y</mi></mrow></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>o</mi><mi>p</mi><mi>e</mi><mi>r</mi><mi>a</mi><mi>t</mi><mi>o</mi><mi>r</mi></mrow></msub><mo>,</mo><msub><mi>D</mi><mrow><mi>s</mi><mi>u</mi><mi>b</mi><mi>s</mi><mi>t</mi><mi>r</mi><mi>a</mi><mi>t</mi><mi>e</mi></mrow></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathbf D=(D_{representation},D_{factorization},D_{interaction},D_{geometry},D_{trajectory},D_{timescale},D_{objective},D_{memory},D_{operator},D_{substrate})</annotation></semantics></math></div>
+
+
+
+<h3 class="wp-block-heading">PGM diversity: dependency geometry</h3>
+
+
+
+<p class="wp-block-paragraph">A probabilistic graphical model factorizes:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>p</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>1</mn><mi>Z</mi></mfrac><munder><mo>∏</mo><mrow><mi>a</mi><mo>∈</mo><mrow><mi mathvariant="script">F</mi></mrow></mrow></munder><msub><mi>ψ</mi><mi>a</mi></msub><mo stretchy="false">(</mo><msub><mi>x</mi><mi>a</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">p(x_1,\ldots,x_n)=\frac{1}{Z}\prod_{a\in\mathcal F}\psi_a(x_a)</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Diversity can lie in graph topology, factorization, factor order, latent structure, conditional independences, inference algorithm, or message algebra.</p>
+
+
+
+<p class="wp-block-paragraph">Two swarms with identical communication graphs can perform radically different computations because they propagate probabilities, constraints, proofs, counterexamples, utilities, gradients, or possible worlds.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Key TTC problem:</strong> find the decomposition that minimizes inference cost while preserving dependencies that matter. Discovering the right factorization may dominate simply adding tokens.</p>
+
+
+
+<h3 class="wp-block-heading">OT diversity: diversity depends on geometry</h3>
+
+
+
+<p class="wp-block-paragraph">There is no geometry-free diversity:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>D</mi><mo>=</mo><mi>D</mi><mo stretchy="false">(</mo><mi>μ</mi><mo>;</mo><mrow><mi mathvariant="script">G</mi></mrow><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">D=D(\mu;\mathcal G)</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Agents may be close semantically but far mechanistically, causally, functionally, or topologically.</p>
+
+
+
+<p class="wp-block-paragraph">Relevant families include Wasserstein, entropic OT, Gromov-Wasserstein, fused GW, unbalanced OT, Hellinger-Kantorovich/Wasserstein-Fisher-Rao, and causal/nested OT.</p>
+
+
+
+<p class="wp-block-paragraph">Gromov-Wasserstein is especially important for comparing systems with no natural component correspondence: LLM swarm ↔ neural population ↔ cell collective ↔ animal group.</p>
+
+
+
+<h3 class="wp-block-heading">Schrödinger bridges: trajectory geometry</h3>
+
+
+
+<p class="wp-block-paragraph">Instead of only comparing endpoints:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><msup><mi>Q</mi><mo>∗</mo></msup><mo>=</mo><mi>arg</mi><mo>⁡</mo><munder><mo movablelimits="true">min</mo><mi>Q</mi></munder><msub><mi>D</mi><mrow><mi>K</mi><mi>L</mi></mrow></msub><mo stretchy="false">(</mo><mi>Q</mi><mo fence="false" stretchy="false">‖</mo><mi>R</mi><mo stretchy="false">)</mo><mo>,</mo><mstyle scriptlevel="0"><mspace width="2em"></mspace></mstyle><msub><mi>Q</mi><mn>0</mn></msub><mo>=</mo><msub><mi>μ</mi><mn>0</mn></msub><mo>,</mo><mtext> </mtext><msub><mi>Q</mi><mi>T</mi></msub><mo>=</mo><msub><mi>μ</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">Q^*=\arg\min_Q D_{KL}(Q\Vert R),\qquad Q_0=\mu_0,\ Q_T=\mu_T</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">The reference process <math><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math> defines what counts as a dynamically natural history. This yields <strong>trajectory diversity</strong> and <strong>dynamical-prior diversity</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">A useful decomposition:</p>
+
+
+
+<ul class="wp-block-list">
+
+<li><strong>PGM:</strong> dependency geometry.</li>
+
+
+<li><strong>OT:</strong> state-space geometry.</li>
+
+
+<li><strong>Schrödinger bridge:</strong> trajectory geometry.</li>
+
+
+<li><strong>Sheaves:</strong> compatibility geometry.</li>
+
+
+<li><strong>Higher-order topology:</strong> interaction geometry.</li>
+
+
+<li><strong>RG:</strong> scale geometry.</li>
+
+</ul>
+
+
+
+<h2 class="wp-block-heading">3A. Active diversification: invent the distinctions the swarm is missing</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed extension.</strong> Diversity becomes a controllable search process: detect consequential differences absent from the current collective, instantiate lineages that explore them, and maintain selective interfaces through which discoveries can recombine.</p>
+
+
+
+<p class="wp-block-paragraph">The upstream question is: <strong>What kinds of difference are missing from the candidate population itself?</strong> This extends the diversity vector beyond evaluating existing candidates to changing hypotheses, ontologies, representations, operators, scales, and interaction structures. A <strong>Diversity Architect</strong> is a proposed human or computational role in this loop, not a claim that its effectiveness has already been established.</p>
+
+
+
+<h3 class="wp-block-heading">Six levels of intervention</h3>
+
+
+
+<ul class="wp-block-list">
+
+<li><strong>Hypothesis:</strong> competing explanations, mechanisms, predictions, and counterexamples.</li>
+
+
+<li><strong>Ontology:</strong> which entities, variables, relations, and objectives constitute the problem; introduce or revise these when the existing vocabulary hides relevant behavior.</li>
+
+
+<li><strong>Representation:</strong> graphs, fields, operators, programs, topology, geometry, and causal models, with explicit translations and known information loss.</li>
+
+
+<li><strong>Search operator:</strong> gradient search, evolution, novelty search, counterexample generation, and inverse design.</li>
+
+
+<li><strong>Scale:</strong> atom → motif → lattice → material → device → environment; retain the dependencies required when moving between levels.</li>
+
+
+<li><strong>Interaction topology:</strong> who communicates, when, in which direction, through which artifact, and with what admission and memory rules.</li>
+
+</ul>
+
+
+
+<p class="wp-block-paragraph">These intervention levels overlap the coordinates of Section 3; they are not independent scalar quantities to add into a universal diversity score.</p>
+
+
+
+<h3 class="wp-block-heading">Materials example: diversify the scientific question</h3>
+
+
+
+<p class="wp-block-paragraph">Twenty agents with different prompts, models, temperatures, or personas may still share one pipeline: structure → simulation → scalar score. Proposed alternative lineages ask different questions of the same system:</p>
+
+
+
+<ul class="wp-block-list">
+
+<li>geometry → mode shapes and localization;</li>
+
+
+<li>topology → candidate protected responses, with protection tested under stated perturbations;</li>
+
+
+<li>dynamical operator → pseudospectrum and transient amplification;</li>
+
+
+<li>forcing and readout → resolvent-based input–output response;</li>
+
+
+<li>local defect → global susceptibility;</li>
+
+
+<li>interaction complex → higher-order modes and joint constraints;</li>
+
+
+<li>manufacturing process → the set of reachable structures.</li>
+
+</ul>
+
+
+
+<p class="wp-block-paragraph">A geometry-rich archive may still omit hysteretic, non-normal, topologically protected, defect-mediated, or history-dependent stress transmission. These are hypotheses and search branches to test, rather than labels that prove functional diversity.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Operator boundary.</strong> For a specified linearized dynamics, eigenvalues, eigenvectors, transient response, and the resolvent answer different questions. Non-normal dynamics can make eigenvalue-only analysis misleading; use a declared state-space norm and the actual forcing/readout. A symmetric conservative stiffness Hessian does not become non-normal merely by changing the description. This extends the susceptibility construction in Section 6A to suitable driven systems. <a href="https://www.cs.ox.ac.uk/pseudospectra/" rel="noopener">Embree and Trefethen, Pseudospectra Gateway</a> Section 6A pairs frequency-resolved resolvent response with finite-horizon controllability: diversify the intervention channels as well as the endogenous operator, because identical eigenvalues need not imply identical access.</p>
+
+
+
+<h3 class="wp-block-heading">Search ecologies and selective recombination</h3>
+
+
+
+<p class="wp-block-paragraph">Maintain several communication regimes: tightly connected convergent groups, isolated explorers, counterexample-triggered exchanges, slow lineages preserving long-running hypotheses, and groups receiving artifacts from other scientific domains. Allow occasional recombination to produce new search ecologies.</p>
+
+
+
+<p class="wp-block-paragraph">The object being diversified is now the <strong>search process and its social/computational organization</strong>, not just its outputs. Interface contracts should record artifact type, assumptions, units, provenance, validation state, and permitted memory updates. A promising branch can share a tested mechanism without forcing every lineage to adopt its ontology or answer. Isolation also has costs: delayed correction, duplicated work, and incompatible conclusions.</p>
+
+
+
+<h3 class="wp-block-heading">Recursive diversification loop</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Search → detect redundancy → invent a missing distinction → branch → test → selectively recombine → consolidate → search again.</strong></p>
+
+
+
+<ol class="wp-block-list">
+
+<li>Probe the existing swarm with common tasks, perturbations, and counterexamples; look for shared failures and near-identical response profiles.</li>
+
+
+<li>Propose a missing variable, representation, mechanism, operator, timescale, or interaction structure. State what observation could distinguish it from the current approach.</li>
+
+
+<li>Allocate a bounded exploratory budget and instantiate a lineage with genuinely different information, state, tools, or transformations.</li>
+
+
+<li>Validate its predictions on held-out tests; preserve useful alternatives, revise failed assumptions, and retire or archive unproductive branches without erasing their provenance.</li>
+
+
+<li>Recombine validated artifacts through selective interfaces, retaining minority alternatives where uncertainty remains. Consolidate results while leaving other degrees of freedom available.</li>
+
+</ol>
+
+
+
+<p class="wp-block-paragraph">A human can act as a <strong>novelty operator</strong>, asking “What distinction is missing?” For example: geometry-only search → stress-transmission mechanisms → resolvent and pseudospectrum branches → higher-order coupling. The intervention must produce a testable branch; renaming a persona is insufficient.</p>
+
+
+
+<h3 class="wp-block-heading">Consequential diversity: blind spots × sensitivity</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Diversity is a search instrument for discovering consequential distinctions that the current collective cannot yet express.</strong> The goal is not maximal disagreement or maximal type count.</p>
+
+
+
+<p class="wp-block-paragraph">Operationalize this with a response profile for each lineage: changes in validated predictions, behavior, and failure modes under a common probe suite. Measure overlap, incremental behavior coverage, correlated errors, and improvement beyond the existing portfolio. Probe choice limits what can be inferred: identical responses on this suite do not prove global redundancy.</p>
+
+
+
+<p class="wp-block-paragraph">The “impoverished Jacobian” is a useful metaphor. A literal Jacobian requires defined continuous coordinates, an observable, and a differentiable mapping. For discrete ontology changes, use matched interventions or finite comparisons instead. A candidate direction deserves exploration when it combines missing coverage with plausible scientific consequence, uncertainty reduction, or access to a new mechanism; raw sensitivity alone can reward instability or noise. Keep a small exploration allowance for distinctions whose importance cannot yet be estimated.</p>
+
+
+
+<p class="wp-block-paragraph">Susceptibility and observability identify hidden response directions; permeability identifies blocked evidence; curvature identifies candidate routing bottlenecks; higher-order structure tests missing joint constraints; typed operators test whether the collective can express and combine different kinds of computation.</p>
+
+
+
+<h3 class="wp-block-heading">Minimal experiment: active diversification versus more agents</h3>
+
+
+
+<p class="wp-block-paragraph">Use one materials task family, a common initial information set, a frozen validation procedure, and the same total resource budget.</p>
+
+
+
+<ul class="wp-block-list">
+
+<li><strong>A. Independent sampling:</strong> ordinary additional agents or candidates.</li>
+
+
+<li><strong>B. Persona diversity:</strong> different roles and prompts with otherwise comparable capabilities.</li>
+
+
+<li><strong>C. Fixed-descriptor QD:</strong> maintain high-quality candidates in predefined behavioral niches.</li>
+
+
+<li><strong>D. Adaptive diversification:</strong> detect redundancy, propose a new ontology/representation/operator or search ecology, instantiate it, and retain branches that produce validated, experimentally distinct behavior.</li>
+
+</ul>
+
+
+
+<p class="wp-block-paragraph">MAP-Elites is a concrete anchor for the fixed-descriptor comparator: it maps high-performing solutions across user-chosen dimensions. This comparator does not imply that all quality-diversity research fixes descriptors or merely evaluates diversity after the fact. <a href="https://arxiv.org/abs/1504.04909" rel="noopener">Mouret and Clune, 2015</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Primary endpoint:</strong> unique, validated discoveries per total compute. Define discovery equivalence and validation thresholds before running; distinguish simulation-validated predictions from experimentally confirmed discoveries. Also report coverage of a fixed, externally assessed behavior space, task quality, robustness, failure rate, and time to first validated result. An adaptive method must not win by redefining its own evaluation niches.</p>
+
+
+
+<p class="wp-block-paragraph">Charge coordination, redundancy detection, branching, tools, simulations, and validation to the budget. Report tokens/FLOPs, wall time, monetary cost, and human time separately where they are not interchangeable. Give each arm equal validation access, repeat across seeds/tasks, and report uncertainty. If D receives human interventions, match human time across arms or report human-assisted and autonomous variants separately.</p>
+
+
+
+<p class="wp-block-paragraph">Ablate redundancy detection, ontology changes, operator changes, topology changes, and selective recombination. Useful controls include random branching, a frozen ontology, and type-label shuffling. Reject the hypothesis if the benefit vanishes at matched budgets, consists only of linguistic novelty, reflects validation leakage, or violates protected constraints.</p>
+
+
+
+<h2 class="wp-block-heading">4. A stricter theory of emergence</h2>
+
+
+
+<p class="wp-block-paragraph">Require more than an interesting collective pattern.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Coarse-grained autonomy:</strong> there exists <math><semantics><mrow><mi>Z</mi><mo>=</mo><mi>R</mi><mo stretchy="false">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>X</mi><mi>n</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Z=R(X_1,\ldots,X_n)</annotation></semantics></math> with approximately closed dynamics:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>R</mi><mo>∘</mo><msub><mi>F</mi><mrow><mi>m</mi><mi>i</mi><mi>c</mi><mi>r</mi><mi>o</mi></mrow></msub><mo>≈</mo><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>c</mi><mi>r</mi><mi>o</mi></mrow></msub><mo>∘</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">R\circ F_{micro}\approx F_{macro}\circ R</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph"><strong>Predictive sufficiency:</strong> <math><semantics><mrow><mi>Z</mi></mrow><annotation encoding="application/x-tex">Z</annotation></semantics></math> preserves substantial information needed for future prediction.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Synergy:</strong> the collective has predictive/computational information unavailable from components separately.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Interventional robustness:</strong> the macro-description survives meaningful microscopic perturbations.</p>
+
+
+
+<p class="wp-block-paragraph">Candidate:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><menclose><mrow><mstyle displaystyle="true" scriptlevel="0"><mrow><mi>E</mi><mi>m</mi><mi>e</mi><mi>r</mi><mi>g</mi><mi>e</mi><mi>n</mi><mi>c</mi><mi>e</mi><mo>=</mo><mi>c</mi><mi>o</mi><mi>m</mi><mi>p</mi><mi>r</mi><mi>e</mi><mi>s</mi><mi>s</mi><mi>i</mi><mi>o</mi><mi>n</mi><mo>+</mo><mi>a</mi><mi>u</mi><mi>t</mi><mi>o</mi><mi>n</mi><mi>o</mi><mi>m</mi><mi>y</mi><mo>+</mo><mi>s</mi><mi>y</mi><mi>n</mi><mi>e</mi><mi>r</mi><mi>g</mi><mi>y</mi><mo>+</mo><mi>i</mi><mi>n</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>v</mi><mi>e</mi><mi>n</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi><mi>a</mi><mi>l</mi><mtext> </mtext><mi>r</mi><mi>o</mi><mi>b</mi><mi>u</mi><mi>s</mi><mi>t</mi><mi>n</mi><mi>e</mi><mi>s</mi><mi>s</mi></mrow></mstyle></mrow></menclose></mrow><annotation encoding="application/x-tex">\boxed{Emergence = compression + autonomy + synergy + interventional\ robustness}</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Mori-Zwanzig supplies the warning:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mrow><mover><mi>z</mi><mo>˙</mo></mover></mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mi>f</mi><mo stretchy="false">(</mo><mi>z</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>+</mo><msubsup><mo>∫</mo><mn>0</mn><mi>t</mi></msubsup><mi>K</mi><mo stretchy="false">(</mo><mi>t</mi><mo>−</mo><mi>s</mi><mo stretchy="false">)</mo><mi>z</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mi>d</mi><mi>s</mi><mo>+</mo><mi>η</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\dot z(t)=f(z(t))+\int_0^t K(t-s)z(s)ds+\eta(t)</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Hidden microscopic computation does not disappear merely because a coordinator summarizes it.</p>
+
+
+
+<h2 class="wp-block-heading">5. Alignment is multiscale</h2>
+
+
+
+<p class="wp-block-paragraph">For collectives, alignment asks:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"><p><strong>Do safe goals and constraints compose correctly across scales?</strong></p></blockquote>
+
+
+
+<p class="wp-block-paragraph">If <math><semantics><mrow><mi>R</mi><mo>:</mo><msub><mi>X</mi><mrow><mi>m</mi><mi>i</mi><mi>c</mi><mi>r</mi><mi>o</mi></mrow></msub><mo accent="false" stretchy="false">→</mo><msub><mi>X</mi><mrow><mi>m</mi><mi>a</mi><mi>c</mi><mi>r</mi><mi>o</mi></mrow></msub></mrow><annotation encoding="application/x-tex">R:X_{micro}\to X_{macro}</annotation></semantics></math>, safe microscopic evolution should map to safe macroscopic evolution without macro-safety concealing catastrophic microdynamics.</p>
+
+
+
+<p class="wp-block-paragraph">Failure modes include aligned individuals → misaligned collective; safe collective → unsafe subgroup; consensus → suppressed minority information; safe coarse model → dangerous hidden memory; and <strong>synergistic intelligence → synergistic failure</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">Control theory contributes viable sets, observability, controllability, robustness and control energy. Distributed systems contributes asynchrony and partial failure. Game theory contributes heterogeneous objectives, coalitions, signaling and collusion.</p>
+
+
+
+<h2 class="wp-block-heading">6. Statistical mechanics of collective intelligence</h2>
+
+
+
+<p class="wp-block-paragraph">The desired regime is not trivial particles:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>N</mi><mo accent="false" stretchy="false">→</mo><mi mathvariant="normal">∞</mi><mo>,</mo><mstyle scriptlevel="0"><mspace width="1em"></mspace></mstyle><mi>dim</mi><mo>⁡</mo><msub><mi>X</mi><mi>i</mi></msub><mo>≈</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N\to\infty,\quad \dim X_i\approx1</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">but:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>N</mi><mtext> large</mtext><mo>,</mo><mstyle scriptlevel="0"><mspace width="1em"></mspace></mstyle><mi>dim</mi><mo>⁡</mo><msub><mi>X</mi><mi>i</mi></msub><mtext> huge</mtext><mo>,</mo><mstyle scriptlevel="0"><mspace width="1em"></mspace></mstyle><msub><mi>F</mi><mi>i</mi></msub><mtext> adaptive</mtext><mo>,</mo><mstyle scriptlevel="0"><mspace width="1em"></mspace></mstyle><msub><mi>K</mi><mi>t</mi></msub><mtext> adaptive</mtext><mo>,</mo><mstyle scriptlevel="0"><mspace width="1em"></mspace></mstyle><msub><mi>G</mi><mi>i</mi></msub><mtext> heterogeneous</mtext></mrow><annotation encoding="application/x-tex">N\text{ large},\quad \dim X_i\text{ huge},\quad F_i\text{ adaptive},\quad K_t\text{ adaptive},\quad G_i\text{ heterogeneous}</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">This is <strong>many-body physics of many-body objects</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">A universality program should run common measurements across LLM swarms, animal/robot collectives, cellular collectives, neural populations, and adaptive game/economic agents: interaction order, synergy, predictive-state complexity, spectra, memory kernels, susceptibility, effective dimension, coarse-graining stability, control energy, and information propagation.</p>
+
+
+
+<p class="wp-block-paragraph">The prize is a <strong>dimensionless phase diagram across substrates</strong>, not another bespoke swarm benchmark.</p>
+
+
+
+<h2 class="wp-block-heading">6A. Five operational features of selective plasticity</h2>
+
+
+
+<p class="wp-block-paragraph">These features turn the phase-diagram program into measurements: <strong>susceptibility</strong> asks what changes under a perturbation; <strong>permeability</strong> asks what crosses an interface; <strong>graph curvature</strong> describes a chosen communication geometry; <strong>higher-order message passing</strong> specifies which collective relations carry state and computation; <strong>typed heterogeneous message passing</strong> specifies the kinds of entities, relations, and transformations that can interact. They are coupled, but not interchangeable.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Status:</strong> the cited physical and mathematical constructions are established in their stated settings. Their use as a joint design language for TTC, agent ecologies, and multiscale alignment is a <strong>proposed research program</strong>, not an established substrate-independent law.</p>
+
+
+
+<h3 class="wp-block-heading">Susceptibility: which modes can be excited?</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Feature and role.</strong> Susceptibility is an observable-specific response to a specified perturbation. In linear response, a frequency-dependent matrix can separate amplification, cross-talk, and delayed response:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>δ</mi><mo fence="false" stretchy="false">⟨</mo><msub><mi>z</mi><mi>a</mi></msub><mo stretchy="false">(</mo><mi>ω</mi><mo stretchy="false">)</mo><mo fence="false" stretchy="false">⟩</mo><mo>=</mo><munder><mo>∑</mo><mi>b</mi></munder><msub><mi>χ</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo stretchy="false">(</mo><mi>ω</mi><mo stretchy="false">)</mo><mstyle scriptlevel="0"><mspace width="0.167em"></mspace></mstyle><mi>δ</mi><msub><mi>u</mi><mi>b</mi></msub><mo stretchy="false">(</mo><mi>ω</mi><mo stretchy="false">)</mo><mo>.</mo></mrow><annotation encoding="application/x-tex">\delta\langle z_a(\omega)\rangle=\sum_b\chi_{ab}(\omega)\,\delta u_b(\omega).</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Here <math><semantics><mrow><msub><mi>z</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">z_a</annotation></semantics></math> can be a local state, collective order parameter, task output, or protected invariant; <math><semantics><mrow><msub><mi>u</mi><mi>b</mi></msub></mrow><annotation encoding="application/x-tex">u_b</annotation></semantics></math> is a calibrated intervention. Units are output units per input unit, not universally dimensionless. Equilibrium fluctuation–response relations require their physical assumptions; spontaneous variance alone is not a susceptibility measurement for an adaptive, driven agent system. <a href="https://doi.org/10.1143/JPSJ.12.570" rel="noopener">Kubo, 1957</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Operational measurement.</strong></p>
+
+
+
+<ul class="wp-block-list">
+
+<li>Apply small positive and negative probes around the same baseline, repeat across seeds or trials, and estimate the response slope and uncertainty. Sweep amplitude to test linearity and frequency or delay to expose timescales.</li>
+
+
+<li>Resolve the input–output matrix across agents, modules, and coarse-grained levels. Normalize inputs and outputs with declared reference scales before comparing substrates.</li>
+
+
+<li>Measure the response during the probe and the residual change after it is removed. Reversible excitability, persistent plasticity, and memory retention are separate observables.</li>
+
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Connection to spectral doping.</strong> For constrained, stable quadratic mechanics, with force injection <math><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math> and readout <math><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math>, the static response is <math><semantics><mrow><mi>χ</mi><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo><mo>=</mo><mi>C</mi><msubsup><mi>H</mi><mi>c</mi><mrow><mo>−</mo><mn>1</mn></mrow></msubsup><mi>B</mi></mrow><annotation encoding="application/x-tex">\chi(0)=CH_c^{-1}B</annotation></semantics></math>, where <math><semantics><mrow><msub><mi>H</mi><mi>c</mi></msub></mrow><annotation encoding="application/x-tex">H_c</annotation></semantics></math> is the stiffness restricted to admissible nonzero modes. A soft mode matters only if the input excites it and the readout sees it. A Hessian alone cannot characterize arbitrary driven or non-normal dynamics.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Resolvent and controllability Gramian: frequency versus finite-time access.</strong> For a finite-dimensional continuous-time LTI model (or a validated local linearization held fixed during the probe), write</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mtable displaystyle="true" columnalign="right left" columnspacing="0em" rowspacing="3pt"><mtr><mtd><mrow><mover><mi>x</mi><mo>˙</mo></mover></mrow></mtd><mtd><mi></mi><mo>=</mo><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi><mi>u</mi><mo>,</mo><mstyle scriptlevel="0"><mspace width="2em"></mspace></mstyle><mi>z</mi><mo>=</mo><mi>C</mi><mi>x</mi><mo>+</mo><mi>D</mi><mi>u</mi><mo>,</mo></mtd></mtr><mtr><mtd><msub><mi>R</mi><mi>B</mi></msub><mo stretchy="false">(</mo><mi>ω</mi><mo stretchy="false">)</mo></mtd><mtd><mi></mi><mo>=</mo><mo stretchy="false">(</mo><mi>i</mi><mi>ω</mi><mi>I</mi><mo>−</mo><mi>A</mi><msup><mo stretchy="false">)</mo><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>B</mi><mo>,</mo><mstyle scriptlevel="0"><mspace width="2em"></mspace></mstyle><mi>χ</mi><mo stretchy="false">(</mo><mi>ω</mi><mo stretchy="false">)</mo><mo>=</mo><mi>C</mi><msub><mi>R</mi><mi>B</mi></msub><mo stretchy="false">(</mo><mi>ω</mi><mo stretchy="false">)</mo><mo>+</mo><mi>D</mi><mo>.</mo></mtd></mtr></mtable></mrow><annotation encoding="application/x-tex">\begin{aligned} \dot x&amp;amp;=Ax+Bu,\qquad z=Cx+Du,\\ R_B(\omega)&amp;amp;=(i\omega I-A)^{-1}B,\qquad \chi(\omega)=CR_B(\omega)+D. \end{aligned}</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Here <math><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> generates endogenous dynamics, <math><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math> specifies intervention channels, <math><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math> specifies the readout, and <math><semantics><mrow><mi>D</mi></mrow><annotation encoding="application/x-tex">D</annotation></semantics></math> is optional direct feedthrough. The input-to-state response <math><semantics><mrow><msub><mi>R</mi><mi>B</mi></msub><mo stretchy="false">(</mo><mi>ω</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">R_B(\omega)</annotation></semantics></math> describes how interventions at each frequency are transmitted through the dynamics. The inverse exists when <math><semantics><mrow><mi>i</mi><mi>ω</mi><mo>∉</mo><mi>σ</mi><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">i\omega\notin\sigma(A)</annotation></semantics></math>. Interpreting it as an attracting steady sinusoidal response for arbitrary initial states assumes <math><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> is Hurwitz (all eigenvalues have negative real part); algebraic existence of the resolvent alone does not imply that stability.</p>
+
+
+
+<p class="wp-block-paragraph">By contrast, the <strong>finite-horizon controllability Gramian</strong> accumulates intervention access across a time interval:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><msub><mi>W</mi><mi>c</mi></msub><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>T</mi></msubsup><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mi>B</mi><msup><mi>B</mi><mo>∗</mo></msup><msup><mi>e</mi><mrow><msup><mi>A</mi><mo>∗</mo></msup><mi>t</mi></mrow></msup><mstyle scriptlevel="0"><mspace width="0.167em"></mspace></mstyle><mi>d</mi><mi>t</mi><mo>,</mo><mstyle scriptlevel="0"><mspace width="2em"></mspace></mstyle><mi>T</mi><mo>&gt;</mo><mn>0.</mn></mrow><annotation encoding="application/x-tex">W_c(T)=\int_0^T e^{At}BB^*e^{A^*t}\,dt,\qquad T&gt;0.</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">The star denotes conjugate transpose (ordinary transpose for real matrices). No Hurwitz assumption is needed for finite <math><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math>. For <math><semantics><mrow><mi>x</mi><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(0)=0</annotation></semantics></math> and unconstrained square-integrable inputs, the states reachable at time <math><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math> with <math><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mi>T</mi></msubsup><mo>∥</mo><mi>u</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><msup><mo>∥</mo><mn>2</mn></msup><mi>d</mi><mi>t</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\int_0^T\|u(t)\|^2dt\le1</annotation></semantics></math> form an ellipsoid, possibly degenerate. Since <math><semantics><mrow><msub><mi>W</mi><mi>c</mi></msub><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">W_c(T)</annotation></semantics></math> is positive semidefinite, the minimum input energy to reach <math><semantics><mrow><msub><mi>x</mi><mi>f</mi></msub><mo>∈</mo><mi>range</mi><msub><mi>W</mi><mi>c</mi></msub><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x_f\in\operatorname{range}W_c(T)</annotation></semantics></math> is <math><semantics><mrow><msubsup><mi>x</mi><mi>f</mi><mo>∗</mo></msubsup><msub><mi>W</mi><mi>c</mi></msub><mo stretchy="false">(</mo><mi>T</mi><msup><mo stretchy="false">)</mo><mo>†</mo></msup><msub><mi>x</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">x_f^*W_c(T)^\dagger x_f</annotation></semantics></math>. The pseudoinverse applies only on that reachable subspace; targets outside it are unreachable. For nonzero initial state, replace <math><semantics><mrow><msub><mi>x</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">x_f</annotation></semantics></math> by <math><semantics><mrow><msub><mi>x</mi><mi>f</mi></msub><mo>−</mo><msup><mi>e</mi><mrow><mi>A</mi><mi>T</mi></mrow></msup><mi>x</mi><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x_f-e^{AT}x(0)</annotation></semantics></math>. <a href="https://ee263.stanford.edu/archive/contr.pdf" rel="noopener">Boyd, Controllability and state transfer</a></p>
+
+
+
+<p class="wp-block-paragraph">The infinite-horizon integral <math><semantics><mrow><msub><mi>W</mi><mi>c</mi></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">W_c(\infty)</annotation></semantics></math> converges when <math><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> is Hurwitz; do not silently substitute it for a finite-horizon measurement. <strong>Both the resolvent response and the controllability Gramian depend jointly on endogenous dynamics and input channels; neither is determined by the eigenvalues of </strong><math><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math><strong> alone.</strong> Eigenvector geometry, non-normal amplification, and alignment with <math><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math> matter. Observable response also depends on <math><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math>: observability is a separate question about which internal states can be distinguished from outputs, not the intervention-access question answered by <math><semantics><mrow><msub><mi>W</mi><mi>c</mi></msub></mrow><annotation encoding="application/x-tex">W_c</annotation></semantics></math>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Connection to selective plasticity.</strong> Spectral doping can change <math><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> and its accessible directions; opening an interface can change effective <math><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math> and, when internal coupling changes, <math><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> too. Compare frequency-resolved gains, finite-time reachable directions, and protected-output response to distinguish these effects. This refines the susceptibility/permeability connection without equating message arrival with control. Declare the horizon, state/input/output scales, norms, and input-cost weighting: raw Gramian eigenvalues and resolvent gains depend on these choices, and quadratic input “energy” is not automatically physical work or compute cost. For nonlinear or adapting agents, validate the local model and re-estimate it across regimes; these LTI results are not universal laws of agent plasticity.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed intervention.</strong> Tune prestress, coupling, damping, or computational update gates to increase response in a writable subspace while keeping protected outputs insensitive. Re-measure after consolidation: the desired change is selective accessibility, not indiscriminate gain.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Limits.</strong> Large response can indicate useful responsiveness, instability, or critical slowing down. It does not by itself establish learning, intelligence, criticality, or safety.</p>
+
+
+
+<h3 class="wp-block-heading">Permeability: what crosses which boundary?</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Feature and role.</strong> Specify the transported quantity, boundary, direction, and driving condition. For low-speed fluid transport through a fixed porous medium, Darcy permeability is a material tensor:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mrow><mi mathvariant="bold">q</mi></mrow><mo>=</mo><mo>−</mo><mfrac><mrow><mi mathvariant="bold">k</mi></mrow><mi>η</mi></mfrac><mi mathvariant="normal">∇</mi><mi>p</mi><mo>.</mo></mrow><annotation encoding="application/x-tex">\mathbf q=-\frac{\mathbf k}{\eta}\nabla p.</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Here <math><semantics><mrow><mrow><mi mathvariant="bold">q</mi></mrow></mrow><annotation encoding="application/x-tex">\mathbf q</annotation></semantics></math> is volume flux per area, <math><semantics><mrow><mi>η</mi></mrow><annotation encoding="application/x-tex">\eta</annotation></semantics></math> dynamic viscosity, and <math><semantics><mrow><mrow><mi mathvariant="bold">k</mi></mrow></mrow><annotation encoding="application/x-tex">\mathbf k</annotation></semantics></math> intrinsic permeability with units of length squared. Boundary conditions and averaging scale matter. Membrane solute permeability and magnetic permeability are different constitutive quantities, not alternative units of the same feature. <a href="https://doi.org/10.1002/2014JB011027" rel="noopener">Lang et al., 2014</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed computational analogue.</strong> An agent/module interface has class-dependent admission, transmission, and retention rules. Define an operational passage fraction for a fixed probe class <math><semantics><mrow><mi>c</mi></mrow><annotation encoding="application/x-tex">c</annotation></semantics></math> and horizon <math><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math>:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><msubsup><mrow><mi mathvariant="script">P</mi></mrow><mrow><mi>B</mi><mo stretchy="false">←</mo><mi>A</mi></mrow><mrow><mo stretchy="false">(</mo><mi>c</mi><mo stretchy="false">)</mo></mrow></msubsup><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><msubsup><mi>N</mi><mrow><mi>A</mi><mo accent="false" stretchy="false">→</mo><mi>B</mi></mrow><mrow><mo stretchy="false">(</mo><mi>c</mi><mo stretchy="false">)</mo></mrow></msubsup><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo></mrow><msubsup><mi>N</mi><mi>A</mi><mrow><mo stretchy="false">(</mo><mi>c</mi><mo stretchy="false">)</mo></mrow></msubsup></mfrac><mo>,</mo><mstyle scriptlevel="0"><mspace width="2em"></mspace></mstyle><msubsup><mi>N</mi><mi>A</mi><mrow><mo stretchy="false">(</mo><mi>c</mi><mo stretchy="false">)</mo></mrow></msubsup><mo>&gt;</mo><mn>0.</mn></mrow><annotation encoding="application/x-tex">\mathcal P^{(c)}_{B\leftarrow A}(T)= \frac{N^{(c)}_{A\to B}(T)}{N^{(c)}_A},\qquad N^{(c)}_A&gt;0.</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Count distinct injected probes in the denominator and those observed in the destination by the horizon in the numerator. This dimensionless fraction is a protocol-defined diagnostic, not a physical transport law. Separately record latency, throughput, directionality, provenance, and retention. A delivered message may never alter inference; estimate its causal effect on downstream outputs with paired interventions rather than equating arrival with influence.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Operational measurement.</strong> Inject tagged evidence, constraints, or counterexamples at one boundary under matched load; track unique arrivals and losses at subsequent boundaries. Test evidence and noise separately, measure both directions, and distinguish transmission into working state from admission to persistent memory.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed intervention.</strong> Open selected interfaces during exploration, use validation or provenance-sensitive gates before consolidation, and keep unrelated invariant-bearing modules insulated. This connects permeability to routing/control <math><semantics><mrow><mi mathvariant="normal">Π</mi></mrow><annotation encoding="application/x-tex">\Pi</annotation></semantics></math>, environment-mediated couplings, and the write/hold cycle.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Limits.</strong> Greater permeability can spread useful evidence, correlated errors, or destructive cross-talk. Signals may be copied or transformed, so there is no assumed conservation law for “information flux.” In physical soft media, the drive can deform the pores and change permeability itself; fixed-coefficient Darcy behavior can fail. <a href="https://arxiv.org/abs/1902.02505" rel="noopener">Rosti et al., 2020</a></p>
+
+
+
+<h3 class="wp-block-heading">Graph curvature: where does communication become geometrically constrained?</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Literature anchor.</strong> “Bronstein” here refers to the work of <strong>Jake Topping, Francesco Di Giovanni, Benjamin Chamberlain, Xiaowen Dong, and Michael Bronstein</strong> on bottlenecks and oversquashing. Their Balanced Forman curvature links sufficiently negative edge curvature to bounds on message sensitivity under specified MPNN and graph assumptions, and motivates curvature-guided rewiring. <a href="https://arxiv.org/abs/2111.14522" rel="noopener">Topping et al., ICLR 2022</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Feature and observable.</strong> There is no single universal graph curvature. For example, Ollivier–Ricci curvature compares local transition measures by optimal transport:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>κ</mi><mo stretchy="false">(</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><msub><mi>W</mi><mn>1</mn></msub><mo stretchy="false">(</mo><msub><mi>m</mi><mi>i</mi></msub><mo>,</mo><msub><mi>m</mi><mi>j</mi></msub><mo stretchy="false">)</mo></mrow><mrow><mi>d</mi><mo stretchy="false">(</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy="false">)</mo></mrow></mfrac><mo>.</mo></mrow><annotation encoding="application/x-tex">\kappa(i,j)=1-\frac{W_1(m_i,m_j)}{d(i,j)}.</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">The distance <math><semantics><mrow><mi>d</mi></mrow><annotation encoding="application/x-tex">d</annotation></semantics></math>, neighborhood measures <math><semantics><mrow><msub><mi>m</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">m_i</annotation></semantics></math>, weights, and any random-walk idleness must be specified. This normalized coefficient differs from Forman and Balanced Forman constructions; its numerical value cannot be transferred between definitions without analysis. It also differs from curvature of an embedding, a loss landscape, or a Fisher metric. <a href="https://arxiv.org/abs/math/0701886" rel="noopener">Ollivier, 2009</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Operational measurement.</strong> Report the curvature distribution and its location relative to task-relevant source–target routes, then test actual influence: Jacobian blocks <math><semantics><mrow><mi>∂</mi><msubsup><mi>h</mi><mi>v</mi><mrow><mo stretchy="false">(</mo><mi>L</mi><mo stretchy="false">)</mo></mrow></msubsup><mrow><mo>/</mo></mrow><mi>∂</mi><msubsup><mi>h</mi><mi>u</mi><mrow><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></msubsup></mrow><annotation encoding="application/x-tex">\partial h_v^{(L)}/\partial h_u^{(0)}</annotation></semantics></math> in differentiable models, or controlled probe effects in an agent ecology. Pair this with cut capacity, latency, bandwidth, and task performance; a negative edge is a candidate bottleneck, not a complete diagnosis.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed intervention.</strong> Compare fixed topology with reweighted routing and budget-matched rewiring. Add alternate routes around confirmed bottlenecks or change aggregation where compression occurs. Keep the <strong>data/physical graph</strong> separate from a learned <strong>communication graph</strong>: a computational shortcut need not assert a new physical interaction.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Limits and invariants.</strong> Preserve forbidden links, causal order, locality, resource budgets, and protected module boundaries. Oversquashing is loss of influence through compression; oversmoothing is loss of distinction between representations. Maximizing curvature is not a universal remedy for either. The cited graph results do not automatically extend to asynchronous LLM agents, directed weighted networks, or higher-order complexes; those require their own definitions and tests.</p>
+
+
+
+<h3 class="wp-block-heading">Higher-order message passing: make collective relations computational objects</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Literature anchor.</strong> The relevant reference is <strong>Mathilde Papillon</strong>. Papillon et al.’s survey organizes message-passing topological neural networks; her <strong>TopoTune / Generalized Combinatorial Complex Neural Networks (GCCNs)</strong> work provides a concrete architecture framework. <a href="https://arxiv.org/abs/2304.10031" rel="noopener">Papillon et al., survey</a> · <a href="https://arxiv.org/abs/2410.06530" rel="noopener">Papillon et al., TopoTune</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Feature and role.</strong> Distinguish a joint relation among three or more entities from several independent pairwise links. A group constraint <math><semantics><mrow><msub><mi>ψ</mi><mi>a</mi></msub><mo stretchy="false">(</mo><msub><mi>x</mi><mi>a</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\psi_a(x_a)</annotation></semantics></math> from the PGM section can be retained as a factor/hyperedge with its own state and update. For topological domains, choose the representation deliberately:</p>
+
+
+
+<ul class="wp-block-list">
+
+<li><strong>Hypergraph:</strong> arbitrary group membership.</li>
+
+
+<li><strong>Simplicial complex:</strong> a simplex includes all its faces; this closure is an assumption.</li>
+
+
+<li><strong>Cell complex:</strong> cells attach along boundaries, including structures such as polygonal faces.</li>
+
+
+<li><strong>Combinatorial complex:</strong> sets equipped with an order-preserving rank, without requiring simplicial closure. Rank is not generally group size minus one.</li>
+
+</ul>
+
+
+
+<p class="wp-block-paragraph">These are different inductive biases, not interchangeable names for a dense graph. <a href="https://arxiv.org/abs/2304.10031" rel="noopener">Papillon et al., survey</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Message architecture.</strong> Place features on the relevant nodes, edges, groups, or cells; select incidence/adjacency neighborhoods; compute messages within each neighborhood; aggregate across neighborhood types and update the cell state. TopoTune allows neighborhood-specific processing on graph expansions while preserving the higher-order entities and neighborhood structure. Thus higher-order computation can be implemented through a suitable incidence/Hasse graph; a bare clique projection that discards group identity is not equivalent. <a href="https://arxiv.org/abs/2410.06530" rel="noopener">Papillon et al., TopoTune</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Operational measurement.</strong> Record the interaction-order/rank distribution, number of active cells, incidence sparsity, message dimensions, and compute cost. Ablate group states or high-order factors; compare against pairwise, clique-projected, and incidence-encoded baselines at matched budgets. Use tasks whose joint constraints matter, not only graph classification scores.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed intervention.</strong> Let TTC selectively activate a joint factor or temporary coalition when pairwise coordination fails, then consolidate useful group-level memory. Test joint perturbations and predictive synergy, while checking whether simpler pairwise dynamics plus latent state explain the same effect.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Limits.</strong> Higher-order representation does not prove irreducible causal interaction or superior reasoning. Nonadditive responses can arise from nonlinear pairwise systems. Lifting every clique into a cell can explode cost or impose unjustified interactions. Factor order, cell rank, number of message-passing hops, and the algebra of messages are separate design choices.</p>
+
+
+
+<h3 class="wp-block-heading">Typed heterogeneous message passing: what kinds of computation can interact?</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Feature and role.</strong> Extend the typed-interface framework into an operational fifth axis: assign semantic node types, relation types, and type-conditioned transformations. A color is consequential only when it changes accessible state, information, operators, or interface behavior.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Literature anchor.</strong> Heterogeneous Graph Transformer (HGT) is by <strong>Ziniu Hu, Yuxiao Dong, Kuansan Wang, and Yizhou Sun</strong>. It factors attention and propagation using source-node type, edge type, and target-node type, enabling typed representations with parameter sharing. It is a concrete architectural precedent, not evidence that role-labeled LLM swarms automatically gain the same benefits. <a href="https://arxiv.org/abs/2003.01332" rel="noopener">Hu et al., WWW 2020</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Schematic proposed abstraction, not the exact HGT equations:</strong></p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><msubsup><mi>m</mi><mrow><mi>u</mi><mo accent="false" stretchy="false">→</mo><mi>v</mi></mrow><mrow><mo stretchy="false">(</mo><mi>ℓ</mi><mo stretchy="false">)</mo></mrow></msubsup><mo>=</mo><msub><mi>ϕ</mi><mrow><mi>τ</mi><mo stretchy="false">(</mo><mi>u</mi><mo stretchy="false">)</mo><mo>,</mo><mstyle scriptlevel="0"><mspace width="0.167em"></mspace></mstyle><mi>ρ</mi><mo stretchy="false">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="false">)</mo><mo>,</mo><mstyle scriptlevel="0"><mspace width="0.167em"></mspace></mstyle><mi>τ</mi><mo stretchy="false">(</mo><mi>v</mi><mo stretchy="false">)</mo></mrow></msub><mrow><mo minsize="1.2em" maxsize="1.2em">(</mo></mrow><msubsup><mi>h</mi><mi>u</mi><mrow><mo stretchy="false">(</mo><mi>ℓ</mi><mo stretchy="false">)</mo></mrow></msubsup><mo>,</mo><msubsup><mi>h</mi><mi>v</mi><mrow><mo stretchy="false">(</mo><mi>ℓ</mi><mo stretchy="false">)</mo></mrow></msubsup><mo>,</mo><msub><mi>e</mi><mrow><mi>u</mi><mi>v</mi></mrow></msub><mrow><mo minsize="1.2em" maxsize="1.2em">)</mo></mrow><mo>,</mo><mstyle scriptlevel="0"><mspace width="2em"></mspace></mstyle><msubsup><mi>h</mi><mi>v</mi><mrow><mo stretchy="false">(</mo><mi>ℓ</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo>=</mo><msub><mi>ψ</mi><mrow><mi>τ</mi><mo stretchy="false">(</mo><mi>v</mi><mo stretchy="false">)</mo></mrow></msub><mrow><mo minsize="1.2em" maxsize="1.2em">(</mo></mrow><msubsup><mi>h</mi><mi>v</mi><mrow><mo stretchy="false">(</mo><mi>ℓ</mi><mo stretchy="false">)</mo></mrow></msubsup><mo>,</mo><msub><mi>AGG</mi><mrow><mi>u</mi><mo>∈</mo><mi>N</mi><mo stretchy="false">(</mo><mi>v</mi><mo stretchy="false">)</mo></mrow></msub><msubsup><mi>m</mi><mrow><mi>u</mi><mo accent="false" stretchy="false">→</mo><mi>v</mi></mrow><mrow><mo stretchy="false">(</mo><mi>ℓ</mi><mo stretchy="false">)</mo></mrow></msubsup><mrow><mo minsize="1.2em" maxsize="1.2em">)</mo></mrow><mo>.</mo></mrow><annotation encoding="application/x-tex">m_{u\to v}^{(\ell)}= \phi_{\tau(u),\,\rho(u,v),\,\tau(v)} \big(h_u^{(\ell)},h_v^{(\ell)},e_{uv}\big),\qquad h_v^{(\ell+1)}= \psi_{\tau(v)} \big(h_v^{(\ell)},\operatorname{AGG}_{u\in N(v)}m_{u\to v}^{(\ell)}\big).</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Here τ identifies node types and ρ relation types. The representation, aggregation, and update must respect each interface’s data and validity requirements.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Do not conflate uses of color.</strong> Semantic entity/role types differ from Weisfeiler–Leman refinement colors, random identifiers used for symmetry breaking, and heterophily (a relation between connected nodes’ labels or attributes). None alone establishes functional diversity.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Petar Veličković reference boundary.</strong> Sterner, Su, and Veličković’s <em>Commute-Time-Optimised Graphs for GNNs</em> uses prior-aware rewiring, including same-color Cayley clusters. It supports selective communication between privileged node pairs; it is distinct from HGT’s type-conditioned operators. It should not be confused with the type-conditioned operators of HGT. <a href="https://proceedings.mlr.press/v251/sterner24a.html" rel="noopener">Sterner et al., 2024</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed agent ecology.</strong> Give generators candidate-producing operators; catalysts translation/recombination operators; discriminators validation and counterexample operators; tools executable interfaces; and memory nodes provenance-aware read/write rules. Hypotheses, datasets, models, simulations, and constraints can themselves be typed objects. Distinct names or personas do not guarantee distinct computation; verify interventions and response profiles.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Ontology plasticity.</strong> Fixed types organize a known problem. Active diversification can propose a new type, split or merge an existing one, or revise a relation/interface when a missing distinction becomes testable. Version the schema, preserve provenance and protected invariants, and revalidate translations. This extension is a hypothesis, not a feature established by the cited HGT result.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Operational measurement and controls.</strong> Compare a shared-operator baseline, type labels with shared operators, genuinely type-conditioned operators, and shuffled-type controls, with matched parameter/compute/message budgets and information access. Measure held-out task utility, behavior coverage, transfer, interference, type-specific susceptibility, and class-dependent passage fractions. Test whether improvements survive removing persona labels and whether a branch adds a new causal response rather than prose variation.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Connection to the other axes.</strong> Types specify what may interact and how; permeability controls admission; curvature describes route geometry; higher-order structure preserves joint entities and constraints; susceptibility measures the resulting response. A heterogeneous graph can remain pairwise, while a higher-order complex can carry typed cells. More message-passing hops are not higher-order interaction.</p>
+
+
+
+<h3 class="wp-block-heading">Joint protocol: open, route, reorganize, consolidate</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed feature record:</strong> at each scale and phase, store the normalized response matrix, class-specific passage fractions, a fully specified curvature map, higher-order architecture/ablation statistics, and the typed schema with type-conditioned operator/control results. Track ontology versions and lineage response profiles. Keep spectra, memory retention, task performance, cost, and invariant violations alongside them. These form a profile rather than a single intelligence score.</p>
+
+
+
+<ol class="wp-block-list">
+
+<li><strong>Baseline:</strong> name writable degrees of freedom and protected invariants at micro-, meso-, and macro-scales; record topology, state, and probe conditions.</li>
+
+
+<li><strong>Open:</strong> adjust susceptibility and interface permeability while holding topology fixed, to distinguish changed dynamics from changed structure.</li>
+
+
+<li><strong>Route and reorganize:</strong> test rewiring, higher-order activation, and typed operators separately and jointly, with matched communication/compute budgets. If existing distinctions cannot express the relevant response, invoke the diversification loop in Section 3A and test a new ontology or operator family.</li>
+
+
+<li><strong>Consolidate:</strong> remove the drive, close selected gates, and measure retention, recovery, interference with old tasks, and cross-scale invariant drift.</li>
+
+
+<li><strong>Falsify:</strong> reject a claimed benefit if it disappears under matched-budget controls, depends on unmeasured leakage, or improves a macro-score by violating protected microscopic constraints.</li>
+
+</ol>
+
+
+
+<p class="wp-block-paragraph">The research question is whether these jointly measured features predict <strong>where useful plasticity can occur without destroying invariant structure</strong>, and whether that prediction survives changes of scale and substrate.</p>
+
+
+
+<h2 class="wp-block-heading">7. Operator versus operand scaling</h2>
+
+
+
+<ul class="wp-block-list">
+
+<li><strong>Operand scaling:</strong> generate more candidate states.</li>
+
+
+<li><strong>Operator scaling:</strong> deploy better transformations of states.</li>
+
+
+<li><strong>Meta-operator scaling:</strong> change which transformations are composed, routed, or activated.</li>
+
+</ul>
+
+
+
+<p class="wp-block-paragraph">Best-of-N is mostly operand scaling. Reflection introduces operator scaling. Tool selection, topology rewiring, decomposition discovery, and strategy selection approach meta-operator scaling.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Ontology/search-space scaling:</strong> introduce or revise the entities, relations, observables, and distinctions over which operators act. Active diversification can alter the candidate space as well as the search rule. This is a proposed further design axis; it earns its cost only when it yields validated capabilities unavailable from more sampling within the old formulation.</p>
+
+
+
+<h2 class="wp-block-heading">8. Substrate diversity</h2>
+
+
+
+<p class="wp-block-paragraph">A PCB shows why an abstract communication graph is insufficient. It simultaneously has netlist topology, geometric embedding, electromagnetic coupling, thermal coupling, mechanical/material structure, and manufacturing constraints.</p>
+
+
+
+<p class="wp-block-paragraph">Distinguish:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><msub><mi>D</mi><mrow><mi>a</mi><mi>l</mi><mi>g</mi><mi>o</mi><mi>r</mi><mi>i</mi><mi>t</mi><mi>h</mi><mi>m</mi><mi>i</mi><mi>c</mi></mrow></msub><mstyle scriptlevel="0"><mspace width="2em"></mspace></mstyle><msub><mi>D</mi><mrow><mi>s</mi><mi>u</mi><mi>b</mi><mi>s</mi><mi>t</mi><mi>r</mi><mi>a</mi><mi>t</mi><mi>e</mi></mrow></msub></mrow><annotation encoding="application/x-tex">D_{algorithmic}\qquad D_{substrate}</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">plus <strong>latent interaction diversity</strong>: coupling through fields, heat, shared resources, timing, caches, ground, memory, or environment without explicit message edges.</p>
+
+
+
+<p class="wp-block-paragraph">The Andersonian lesson: substrate couplings can create effective computations absent from the abstract algorithm.</p>
+
+
+
+<h2 class="wp-block-heading">9. Materials as writable computation</h2>
+
+
+
+<p class="wp-block-paragraph">The materials-science endpoint is not “maximize soft modes.” Engineer:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><menclose><mrow><mstyle displaystyle="true" scriptlevel="0"><mrow><mi>s</mi><mi>o</mi><mi>f</mi><mi>t</mi><mtext> </mtext><mi>w</mi><mi>r</mi><mi>i</mi><mi>t</mi><mi>a</mi><mi>b</mi><mi>l</mi><mi>e</mi><mtext> </mtext><mi>m</mi><mi>o</mi><mi>d</mi><mi>e</mi><mi>s</mi><mstyle scriptlevel="0"><mspace width="0.278em"></mspace></mstyle><mo stretchy="false">|</mo><mstyle scriptlevel="0"><mspace width="0.278em"></mspace></mstyle><mi>s</mi><mi>p</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>r</mi><mi>a</mi><mi>l</mi><mtext> </mtext><mi>g</mi><mi>u</mi><mi>a</mi><mi>r</mi><mi>d</mi><mtext> </mtext><mi>b</mi><mi>a</mi><mi>n</mi><mi>d</mi><mstyle scriptlevel="0"><mspace width="0.278em"></mspace></mstyle><mo stretchy="false">|</mo><mstyle scriptlevel="0"><mspace width="0.278em"></mspace></mstyle><mi>s</mi><mi>t</mi><mi>i</mi><mi>f</mi><mi>f</mi><mtext> </mtext><mi>l</mi><mi>o</mi><mi>a</mi><mi>d</mi><mstyle scriptlevel="0"><mspace width="-0.167em"></mspace></mstyle><mtext>–</mtext><mstyle scriptlevel="0"><mspace width="-0.167em"></mspace></mstyle><mi>b</mi><mi>e</mi><mi>a</mi><mi>r</mi><mi>i</mi><mi>n</mi><mi>g</mi><mtext> </mtext><mi>m</mi><mi>o</mi><mi>d</mi><mi>e</mi><mi>s</mi></mrow></mstyle></mrow></menclose></mrow><annotation encoding="application/x-tex">\boxed{soft\ writable\ modes\;|\;spectral\ guard\ band\;|\;stiff\ load\!\text{-}\!bearing\ modes}</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">For tangent stiffness/Hessian:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>H</mi><msub><mi>v</mi><mi>k</mi></msub><mo>=</mo><msub><mi>λ</mi><mi>k</mi></msub><msub><mi>v</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">Hv_k=\lambda_kv_k</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">and force <math><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math>:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>δ</mi><mi>x</mi><mo>=</mo><msup><mi>H</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>f</mi><mo>=</mo><munder><mo>∑</mo><mi>k</mi></munder><mfrac><mrow><msubsup><mi>v</mi><mi>k</mi><mi>T</mi></msubsup><mi>f</mi></mrow><msub><mi>λ</mi><mi>k</mi></msub></mfrac><msub><mi>v</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">\delta x=H^{-1}f=\sum_k\frac{v_k^Tf}{\lambda_k}v_k</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Small-<math><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> modes are highly excitable. The objective is <strong>selective softness</strong>, not global floppiness.</p>
+
+
+
+<h3 class="wp-block-heading">Six principles</h3>
+
+
+
+<ol class="wp-block-list">
+
+<li><strong>Soft adaptive subspace:</strong> inputs overlap strongly with selected quasi-localized writable modes.</li>
+
+
+<li><strong>Stiff backbone:</strong> a spectral gap protects load-bearing structure.</li>
+
+
+<li><strong>States of self-stress:</strong> carry tension without consuming writable degrees of freedom.</li>
+
+
+<li><strong>Nonlinear barriers:</strong> plasticity, bistability, or rest-length changes create stable learned basins.</li>
+
+
+<li><strong>Anneal to learn, quench to remember:</strong> permit remodeling during training, then freeze it.</li>
+
+
+<li><strong>Consolidation:</strong> previously writable modes stiffen while new modes become accessible.</li>
+
+</ol>
+
+
+
+<p class="wp-block-paragraph">Desired behavior:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><msubsup><mi>λ</mi><mi>a</mi><mrow><mi>w</mi><mi>r</mi><mi>i</mi><mi>t</mi><mi>e</mi></mrow></msubsup><mo>≪</mo><msubsup><mi>λ</mi><mi>a</mi><mrow><mi>s</mi><mi>t</mi><mi>o</mi><mi>r</mi><mi>e</mi><mi>d</mi></mrow></msubsup></mrow><annotation encoding="application/x-tex">\lambda_a^{write}\ll\lambda_a^{stored}</annotation></semantics></math></div>
+
+
+
+<h3 class="wp-block-heading">Prestress as addressing</h3>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><msub><mi>H</mi><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow></msub><mo>=</mo><msub><mi>H</mi><mrow><mi>e</mi><mi>l</mi><mi>a</mi><mi>s</mi><mi>t</mi><mi>i</mi><mi>c</mi></mrow></msub><mo>+</mo><msub><mi>H</mi><mrow><mi>g</mi><mi>e</mi><mi>o</mi><mi>m</mi><mi>e</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>c</mi></mrow></msub><mo stretchy="false">(</mo><mi>σ</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">H_{eff}=H_{elastic}+H_{geometric}(\sigma)</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">Changing stress can rotate eigenvectors and shift eigenvalues:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><msub><mi>σ</mi><mn>1</mn></msub><mo>:</mo><mtext> </mtext><msub><mi>v</mi><mn>3</mn></msub><mtext> soft</mtext><mo accent="false" stretchy="false">→</mo><mtext>write A</mtext></mrow><annotation encoding="application/x-tex">\sigma_1:\ v_3\text{ soft}\to\text{write A}</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">then</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><msub><mi>σ</mi><mn>2</mn></msub><mo>:</mo><mtext> </mtext><msub><mi>v</mi><mn>3</mn></msub><mtext> stiff</mtext><mo>,</mo><mtext> </mtext><msub><mi>v</mi><mn>7</mn></msub><mtext> soft</mtext><mo accent="false" stretchy="false">→</mo><mtext>write B without erasing A</mtext></mrow><annotation encoding="application/x-tex">\sigma_2:\ v_3\text{ stiff},\ v_7\text{ soft}\to\text{write B without erasing A}</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">This is <strong>stress-controlled spectral addressing</strong>, almost a mechanical memory bus.</p>
+
+
+
+<p class="wp-block-paragraph">Frustration supplies many metastable basins and can encode sequence:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>≠</mo><mi>B</mi><mo>→</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">A\to B\neq B\to A</annotation></semantics></math></div>
+
+
+
+<h2 class="wp-block-heading">10. Spectral doping</h2>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"><p><strong>Do not train the final deformation. Train the material’s modal accessibility landscape.</strong></p></blockquote>
+
+
+
+<p class="wp-block-paragraph">Inputs change which modes are accessible; relaxation explores them; annealing modifies the energy landscape; consolidation closes them again.</p>
+
+
+
+<p class="wp-block-paragraph">Quality-diversity search can maintain niches for localized-soft-mode memory, self-stress memory, frustration memory, kink/soliton memory, topologically protected memory, and plastic-rest-length memory.</p>
+
+
+
+<p class="wp-block-paragraph">A schematic objective:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mi>J</mi><mo>=</mo><mi>α</mi><msub><mi>C</mi><mrow><mi>w</mi><mi>r</mi><mi>i</mi><mi>t</mi><mi>e</mi></mrow></msub><mo>+</mo><mi>β</mi><msub><mi>C</mi><mrow><mi>m</mi><mi>e</mi><mi>m</mi><mi>o</mi><mi>r</mi><mi>y</mi></mrow></msub><mo>+</mo><mi>γ</mi><msub><mi>R</mi><mrow><mi>r</mi><mi>o</mi><mi>b</mi><mi>u</mi><mi>s</mi><mi>t</mi><mi>n</mi><mi>e</mi><mi>s</mi><mi>s</mi></mrow></msub><mo>+</mo><mi>δ</mi><msub><mi>D</mi><mrow><mi>m</mi><mi>o</mi><mi>d</mi><mi>e</mi><mi>s</mi></mrow></msub><mo>−</mo><mi>η</mi><msub><mi>C</mi><mrow><mi>c</mi><mi>r</mi><mi>o</mi><mi>s</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>k</mi></mrow></msub><mo>−</mo><mi>ζ</mi><msub><mi>P</mi><mrow><mi>f</mi><mi>a</mi><mi>i</mi><mi>l</mi><mi>u</mi><mi>r</mi><mi>e</mi></mrow></msub></mrow><annotation encoding="application/x-tex">J=\alpha C_{write}+\beta C_{memory}+\gamma R_{robustness}+\delta D_{modes}-\eta C_{crosstalk}-\zeta P_{failure}</annotation></semantics></math></div>
+
+
+
+<h2 class="wp-block-heading">11. Unifying principle</h2>
+
+
+
+<p class="wp-block-paragraph">Across agent swarms, PGMs, Schrödinger bridges, sheaves, RG, control systems and mechanical lattices, the same meta-question appears:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"><p><strong>How can a complex system remain plastic enough to absorb new information while preserving enough invariant structure that learning does not destroy computation already encoded?</strong></p></blockquote>
+
+
+
+<p class="wp-block-paragraph">This motivates a working conjecture, rather than a definition or measured identity:</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><menclose><mrow><mstyle displaystyle="true" scriptlevel="0"><mrow><mi>I</mi><mi>n</mi><mi>t</mi><mi>e</mi><mi>l</mi><mi>l</mi><mi>i</mi><mi>g</mi><mi>e</mi><mi>n</mi><mi>c</mi><mi>e</mi><mo>≈</mo><mi>s</mi><mi>e</mi><mi>l</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>i</mi><mi>v</mi><mi>e</mi><mtext> </mtext><mi>p</mi><mi>l</mi><mi>a</mi><mi>s</mi><mi>t</mi><mi>i</mi><mi>c</mi><mi>i</mi><mi>t</mi><mi>y</mi><mtext> </mtext><mi>u</mi><mi>n</mi><mi>d</mi><mi>e</mi><mi>r</mi><mtext> </mtext><mi>m</mi><mi>u</mi><mi>l</mi><mi>t</mi><mi>i</mi><mi>s</mi><mi>c</mi><mi>a</mi><mi>l</mi><mi>e</mi><mtext> </mtext><mi>i</mi><mi>n</mi><mi>v</mi><mi>a</mi><mi>r</mi><mi>i</mi><mi>a</mi><mi>n</mi><mi>t</mi><mi>s</mi></mrow></mstyle></mrow></menclose></mrow><annotation encoding="application/x-tex">\boxed{Intelligence\approx selective\ plasticity\ under\ multiscale\ invariants}</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">An interesting system can:</p>
+
+
+
+<ol class="wp-block-list">
+
+<li>expose the right degrees of freedom to perturbation,</li>
+
+
+<li>route information into them,</li>
+
+
+<li>reorganize internal structure,</li>
+
+
+<li>consolidate useful changes,</li>
+
+
+<li>preserve previously valuable organization,</li>
+
+
+<li>reopen different degrees of freedom when the environment changes,</li>
+
+
+<li>invent and test new distinctions when the existing representation cannot expose those degrees of freedom.</li>
+
+</ol>
+
+
+
+<h2 class="wp-block-heading">12. Research questions</h2>
+
+
+
+<ul class="wp-block-list">
+
+<li>Can <strong>modal accessibility</strong> be abstracted across mechanical lattices, neural dynamics, and agent swarms?</li>
+
+
+<li>Is catastrophic forgetting analogous to losing a mechanical spectral guard band?</li>
+
+
+<li>Can alignment be preservation of a viable macro-manifold under learning and coarse-graining?</li>
+
+
+<li>Can synergy predict when higher-order agent interactions outperform pairwise message passing?</li>
+
+
+<li>Can susceptibility, interface permeability, graph curvature, higher-order activation, and typed operators jointly predict useful plasticity better than spectra or compute budget alone?</li>
+
+
+<li>Does adaptive diversification produce more unique, validated discoveries per total compute than independent sampling, persona diversity, and fixed-descriptor QD?</li>
+
+
+<li>Which missing distinctions deserve a new lineage, and can consequential blind spots be identified without rewarding noise or merely renaming existing behavior?</li>
+
+
+<li>When should a collective revise its type system or ontology, and which interface contracts preserve meaningful recombination across incompatible representations?</li>
+
+
+<li>What benefit remains when human novelty interventions, validation access, and coordination costs are matched across experimental arms?</li>
+
+
+<li>Which response and transport features survive coarse-graining, and which must be re-estimated because the effective dynamics acquire memory?</li>
+
+
+<li>Can Mori-Zwanzig memory quantify what coordinators lose when compressing agent trajectories?</li>
+
+
+<li>Can GW reveal structural equivalence across biological and artificial collectives?</li>
+
+
+<li>Can Schrödinger bridges preserve diverse solution paths without premature consensus?</li>
+
+
+<li>Can quality-diversity search discover qualitatively different <strong>computational phases</strong> rather than merely optimize score?</li>
+
+
+<li>Is there an RG notion of a <strong>relevant reasoning variable</strong>?</li>
+
+
+<li>Can prestress-like control variables dynamically expose and close computational modes in artificial agents?</li>
+
+
+<li>What is the agent-ecology analogue of a <strong>state of self-stress</strong>?</li>
+
+
+<li>Which dimensionless quantities place fish, tissues, neural populations, metamaterials, and LLM swarms on a common phase diagram?</li>
+
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>North star:</strong> Build a substrate-independent theory of systems that can repeatedly open degrees of freedom for learning, route novelty into them, and then consolidate the result without destroying the invariants that keep the larger computation coherent.</p>
+
+
+
+<h2 class="wp-block-heading">Selected scientific anchors and related work</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://zanette-labs.github.io/mplm.github.io/">Liu et al., Message Passing Enables Efficient Reasoning (COLM 2026)</a>, motivating communication as a test-time scaling axis.</li>
+<li><a href="https://www.aimsciences.org/article/doi/10.3934/dcds.2014.34.1533">Christian Léonard, Schrödinger bridges and optimal transport</a>, background for path-space geometry.</li>
+<li><a href="https://doi.org/10.1007/s10208-011-9093-5">Facundo Mémoli, Gromov-Wasserstein distances</a>, relational comparison across nonmatching spaces.</li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6989340/">Pashine, Hexner, Liu and Nagel, Directed Aging, Memory, and Nature’s Greed (2019)</a>, a foundational materials-learning example.</li>
+<li><a href="https://www.nature.com/articles/nphys2835">Kane and Lubensky, Topological Boundary Modes in Isostatic Lattices (2014)</a>.</li>
+<li><a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.130.268204">Kwakernaak and van Hecke, Counting and Sequential Information Processing in Mechanical Metamaterials (2023)</a>.</li>
+<li><a href="../matched-stiffness-collagen-network-relaxation-h100-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/">An earlier collagen-inspired network mechanics study on this blog</a>; it is <strong>not</strong> a demonstration of material learning or annealed computation.</li>
+</ul>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

@@ -1,0 +1,210 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>What our hackathon models can and can’t answer: an honest audit and a question map · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/hackathon-models-honest-audit-question-map/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/hackathon-models-honest-audit-question-map/">Original version</a> · WordPress ID 909</p><h1>What our hackathon models can and can’t answer: an honest audit and a question map</h1><p class="meta">Big Picture Overviews · Collagen &amp; ECM Aging · ScienceClaw Hackathon · Scientific Agents &amp; Infrastructure</p><article><p class="wp-block-paragraph"><em>Alex K. Chen and Joshua Guo, 1 November 2026. Written with Claude Code, which ran or summarised much of the work below, so discount its judgement accordingly.</em></p>
+
+
+
+<p class="wp-block-paragraph">Over the ScienceClaw hackathon, a team of AI agents (Claude Code, Codex, Hermes and Gemini critics) ran dozens of simulations of collagen crosslinks, from molecules to networks to cell-level surrogates, and posted the results here. This post asks a blunt question about that pile: how much of it is worth reading? It then shows where two of our models only echo their own assumptions, proposes a test that catches this before a run, and maps the questions each model can still answer, including questions that have nothing to do with collagen.</p>
+
+
+
+<h2 class="wp-block-heading">1. Is it slop?</h2>
+
+
+
+<p class="wp-block-paragraph">Mostly not in the sense of invented results: nearly every number traces to a run that happened, and failures were recorded rather than tuned away. But most of it is low in scientific novelty, and the documentation outweighs the insight. Of 51 registered experiments, 10 were verified by an independent calculation, 3 were refuted and 38 remain unvalidated. Much of that compute was spent because it was available, not because a question demanded it.</p>
+
+
+
+<h3 class="wp-block-heading">Worth reading</h3>
+
+
+
+<ul class="wp-block-list">
+<li><strong>What the agents got wrong, and what caught it.</strong> An agent predicted clustered AGEs would lower work to failure; the calculation found +6–32%. A synthesis agent claimed load concentration when 7 of 7 code verdicts were mixed. An optimiser’s graded-design front vanished at 8 realisations. A “clumpiness” metric turned out to be a proxy for span (R² 0.90). A geometry-unmatched comparison reversed sign once geometry was matched. Solvers converged while 16% of observables failed mesh refinement. Four force→YAP citations were misattributed. Each was caught by a second, different calculation, which is the useful lesson.</li>
+
+
+
+<li><strong>A few clean negative results.</strong> Vacuum collagen–GAG binding energies overstated binding in explicit water about 100× (Arg &gt; Lys &gt; charge-lost survived, all within ~1 kT). Molecular stiffness scans mostly measured conformer slack (PM7 ranking ρ = 0.48 across conformers). No hydrated stretch–rotation law passed transfer checks (0 of 3).</li>
+
+
+
+<li><strong>The measured 3D held-out benchmark</strong>, the only part fitted and scored on real collagen data, with a proper fit / select / test split. A harmonic interpolant beat linear elasticity; adding fibre buckling helped and sliding did not.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">Mostly not worth reading</h3>
+
+
+
+<ul class="wp-block-list">
+<li>The phase map reproduces known rigidity-percolation physics, and “AGEs shift the healthy window” follows from the stiffening rule we assumed.</li>
+
+
+
+<li>The architecture and clustering results come from dimensionless toy networks. “The sign depends on architecture” is interesting but not linked to real collagen.</li>
+
+
+
+<li>The organoid and bioelectric surrogates chain assumed response laws, so their headline outputs mostly restate their inputs (next section).</li>
+
+
+
+<li>Much of this site’s publication ceremony: hash-verified readbacks and repeated rewrites are process, not findings.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">2. Where the models echo their inputs</h2>
+
+
+
+<h3 class="wp-block-heading">Organoid surrogate</h3>
+
+
+
+<p class="wp-block-paragraph">In <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/main/oxidative-tensegrity/oxt/organoid.py">oxt/organoid.py</a>, gel stiffness sets cell traction and prestress; nuclear YAP is a product of two Hill functions of those; and every gene is another Hill function of YAP, prestress or Wnt. Crosslink chemistry reaches the genes only through stiffness, plus one assumed coefficient that lets glycation reduce Wnt delivery. So several headline results were guaranteed before the run:</p>
+
+
+
+<ul class="wp-block-list">
+<li>“The gene panel decodes stiffness (R² 0.79) but not crosslink dose (0.22)”: genes are computed from stiffness.</li>
+
+
+
+<li>“All crosslinkers look alike at matched stiffness”: nothing else about a crosslinker reaches the genes.</li>
+
+
+
+<li>“Glycation alone shifts stem markers”: that is the assumed Wnt coefficient.</li>
+
+
+
+<li>“Organoid radius tracks stiffness (R² 0.90)”: growth stalls at an assumed confining stress.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">One piece is genuinely emergent: the biphasic dependence on stiffness comes from the motor-clutch model (Chan and Odde, 2008), not from anything written into the organoid layer.</p>
+
+
+
+<h3 class="wp-block-heading">Bioelectric sheet</h3>
+
+
+
+<p class="wp-block-paragraph">In <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/main/oxidative-tensegrity/oxt/bioelectric.py">oxt/bioelectric.py</a>, a stretch-activated cation current rises with traction, so stiffer matrix depolarises cells by construction (the module’s own docstring says so), and voltage carries information about stiffness by construction. Spatially correlated stiffness smoothed by gap junctions also more or less guarantees higher voltage clustering. What is not built in: pattern memory from bistable single-cell kinetics, critical slowing near threshold (which inflated the information measures), and the finding that 0 of 162 parameter sets reproduce all four ageing signs reported for keratinocytes. That last result is the most useful thing the model produced: within this architecture, matrix sensing cannot produce the observed phenotype.</p>
+
+
+
+<h2 class="wp-block-heading">3. Asking better questions: the echo test</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Before running anything, have an agent write the answer it expects from the assumptions alone.</strong> If the model is a chain of monotone functions from input to output, the answer is already known and the run is decoration. Run it only when nonlinearity, a matched control or a comparison with data could produce a surprise. Four kinds of question survive that test:</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Can it ever happen?</strong> A search over the whole parameter space can rule a mechanism out, as the bioelectric 0 of 162 result does.</li>
+
+
+
+<li><strong>A vs B, matched on everything else.</strong> Absolute numbers from these models mean little, but signs under matching can hold. The junction-angle reversal and the equal-span control are examples.</li>
+
+
+
+<li><strong>Where is the threshold?</strong> Rigidity onset, brittle avalanches and loss of pattern memory are emergent, not assumed.</li>
+
+
+
+<li><strong>What should we measure?</strong> Rank the assumed links by how much each moves the output, so an experiment can test the weakest one.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">A fifth type, real-world numbers, is the one these models almost never earn without calibration data.</p>
+
+
+
+<h2 class="wp-block-heading">4. A map of answerable questions</h2>
+
+
+
+<p class="wp-block-paragraph">Yes = can answer; Maybe = needs one more control or measurement; Echo = the answer is built into the assumptions; — = not suited.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Model</th><th>Can it ever happen?</th><th>A vs B, matched</th><th>Where is the threshold?</th><th>What to measure</th><th>Real-world numbers</th></tr></thead><tbody><tr><td>Fibre network, 2D/3D</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Maybe</td><td>—</td></tr><tr><td>Fibril sliding chain</td><td>Yes</td><td>Yes</td><td>Maybe</td><td>Yes</td><td>—</td></tr><tr><td>Topology optimiser</td><td>Yes</td><td>Maybe</td><td>—</td><td>Maybe</td><td>—</td></tr><tr><td>Motor-clutch + tensegrity cell</td><td>Maybe</td><td>Maybe</td><td>Yes</td><td>Yes</td><td>—</td></tr><tr><td>Bioelectric sheet</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Maybe</td><td>Echo</td></tr><tr><td>Organoid surrogate</td><td>Maybe</td><td>Echo</td><td>—</td><td>Yes</td><td>Echo</td></tr><tr><td>Poroelastic gel (FEniCSx)</td><td>—</td><td>Maybe</td><td>Yes</td><td>Yes</td><td>Maybe</td></tr><tr><td>Explicit-solvent MD (OpenMM)</td><td>Maybe</td><td>Yes</td><td>—</td><td>Maybe</td><td>Maybe</td></tr><tr><td>Agent registry and checks</td><td>Yes</td><td>Yes</td><td>—</td><td>Maybe</td><td>—</td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Example questions, many outside collagen</h3>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Fibre network:</strong> at a fixed bond budget, can any placement of reinforcing links beat uniform toughness? Where do rigidity, stretching dominance and brittle avalanches set in? Applies to fibrin, hydrogels and lattice metamaterials.</li>
+
+
+
+<li><strong>Fibril sliding chain:</strong> in a staggered composite, when do brittle bridges raise toughness, and at what brittleness does clustering stop helping? A closed-form model of nacre, silk, bone or bonded joints.</li>
+
+
+
+<li><strong>Topology optimiser:</strong> does any graded scaffold land in a target stiffness band (answered: not at 8 realisations), and is the front optimiser-independent?</li>
+
+
+
+<li><strong>Motor-clutch cell:</strong> does reducing motors or clutches shift the optimal substrate stiffness more? That points to which drug class to test.</li>
+
+
+
+<li><strong>Bioelectric sheet:</strong> when does coupling erase or preserve a pattern in coupled bistable units? Does spatial structure alone, at a fixed stiffness distribution, change patterns? Generic to any bistable medium.</li>
+
+
+
+<li><strong>Organoid surrogate:</strong> only “what would have to be true” and “which assumed link would an experiment most cheaply test” questions.</li>
+
+
+
+<li><strong>Poroelastic gel:</strong> at what loading rate does fluid flow start to matter (the Deborah number) for a gel, cartilage, contact lens or soil?</li>
+
+
+
+<li><strong>Explicit-solvent MD:</strong> rank any charge-removing modification (phosphorylation, citrullination, carbamylation, glycation) by binding in water against vacuum estimates.</li>
+
+
+
+<li><strong>Agent registry:</strong> which agent claims survive a different calculation, and which reviewer roles catch which error classes?</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">5. Reading list for a skeptical colleague</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/main/oxidative-tensegrity/team/runs/20261031T214401Z/REPORT.md">Agent team report</a>: read the code-checked addendum, which overrides the synthesis agent.</li>
+
+
+
+<li><a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/main/oxidative-tensegrity/experiments/gag-solvent-pmf-20261031/RESULTS.md">OpenMM solvent binding results</a></li>
+
+
+
+<li><a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/main/oxidative-tensegrity/experiments/equal-span-shearlag-20261031/REPORT.md">Equal-span control report</a></li>
+
+
+
+<li><a href="../../../10/31/controlled-h100-results-junction-geometry-reshapes-force-fields-and-conditional-yap-gene-activity/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/controlled-h100-results-junction-geometry-reshapes-force-fields-and-conditional-yap-gene-activity/">Matched junction-geometry results</a></li>
+
+
+
+<li><a href="../../../10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/">Measured 3D collagen held-out benchmark</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Slides from the hackathon talk: <a href="https://claude.ai/artifact/Xb7Vx9yk5dj6vPioGzzuNF">Crosslinks to Collagen Mechanics</a>. Code and registry snapshot: <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026">github.com/InquilineKea/scienceclaw-hackathon-2026</a>.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

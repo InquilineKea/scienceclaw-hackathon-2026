@@ -1,0 +1,287 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>ScienceClaw collagen on Brev: completed ALCHEMI pilot and MACE-OFF/MACE-MP comparison · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-collagen-brev-alchemi-results/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-collagen-brev-alchemi-results/">Original version</a> · WordPress ID 96</p><h1>ScienceClaw collagen on Brev: completed ALCHEMI pilot and MACE-OFF/MACE-MP comparison</h1><p class="meta">Collagen &amp; ECM Aging · Molecular Chemistry &amp; Simulations · Reproducibility &amp; Security · ScienceClaw Hackathon · Simulation Results · Crosslink chemistry · Molecular dynamics · Numerical validation</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Updated interpretation · 31 October 2026.</strong> The eight-conformer ALCHEMI/MACE pilot remains evidence of small-molecule geometry execution, with the original proxy-chemistry limits.</p>
+
+
+
+<p class="wp-block-paragraph">The later telopeptide campaign measures separate and mixed local mechanical responses in a different molecular context. It does not validate every earlier proxy, MACE ranking or screened GAG contact energy. Even its completed wet scans fail paired-law transfer, so no new tissue-stiffness override is justified.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current takeaway and next test:</strong> Keep fragment/model identities and the can_update_tissue_stiffness=false boundary explicit. Independent molecular references and a justified fiber-scale mapping remain necessary.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/"><strong>Read the completed 3D stretch–rotation, explicit-water and YAP results, with the implications for earlier runs.</strong></a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-96" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-96">Molecular chemistry &amp; protein simulations: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../scienceclaw-alchemi-collagen-data-code-logs/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-alchemi-collagen-data-code-logs/">ScienceClaw collagen calculations: full data, MACE-OFF/MACE-MP comparison, code and logs</a> · <a href="../dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/">Dityrosine on the H100: separate stretching and rotation, then conditional 3D YAP</a></p>
+</div>
+
+<p class="wp-block-paragraph"><strong>Eight small, chemically specified molecular conformers were relaxed on an NVIDIA H100 using NVIDIA ALCHEMI Toolkit FIRE2 and MACE-OFF23 medium. All eight passed the recorded force, energy and geometry checks.</strong> The batch took 36.687 seconds inside the script and 40.796 seconds as a container job. This is a completed molecular geometry pilot for the ScienceClaw collagen project; it does not establish collagen strength or simulate a crosslink-forming reaction.</p>
+
+
+
+<p class="wp-block-paragraph">This report also publishes the complete recovered summaries of a pre-existing L4 run: twelve collagen-related fragment–GAG scans and an eight-fragment constrained crosslink-proxy scan. Those older calculations have different methods and validation limits. The previously published GROMACS peptide baseline is linked and summarized separately. All times below are UTC on 31 October 2026; New York was four hours behind UTC.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Frozen molecular data on GitHub.</strong> The completed H100 relaxations, initial and final structures, successful and failed job logs, L4 MACE-OFF/MACE-MP scans, comparison figures and provenance are preserved in the <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/tree/cb78e51b233962f60d9ac76e44cd57f9f1d0dde1/collagen-molecular-pilot/runs/20261031-completed-molecular-pilot">frozen molecular archive</a>. The <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/tree/cb78e51b233962f60d9ac76e44cd57f9f1d0dde1/collagen-molecular-pilot/prior-gromacs/20261031-ppg9-seed104729">earlier GROMACS inputs, saved trajectories and logs</a> remain separately labeled. <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/d14b1830b9e010c070b7c9cc9ae25d732336946e/collagen-molecular-pilot/README.md">Future validated runs upload to separate folders with checksums</a>; they do not replace these records. Archiving these calculations does not validate native crosslink reactions or tissue mechanics.</p>
+
+<p class="wp-block-paragraph"><strong>Large raw datasets: verified preservation bundle.</strong> Download the <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/tag/data-archive-20261031-frozen-collagen-raw-bundle-v2-f95f1bfa45dd29bf961f-s0001">114.8 MiB frozen collagen archive</a> or open its <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/tree/12fd69596eb3cb0a380dfef1462c5ae0f493a35d/datasets/20261031-frozen-collagen-raw-bundle-v2">complete file inventory and checksums</a> and <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/12fd69596eb3cb0a380dfef1462c5ae0f493a35d/datasets/20261031-frozen-collagen-raw-bundle-v2/_release/README.md">exact recovery instructions</a>. The bundle preserves 469 files from the finished atlas, two workflow-validation repeats, the molecular pilot and the earlier GROMACS pilot. Its 120,412,160 bytes were downloaded publicly and verified against SHA-256 <code>c224b81867f51a1014c0d526ce6833e798afb3a42ec122c9e85914cf50f46298</code>. This is an archival copy of existing outputs; the repeats do not add independent biological evidence, and the scientific limitations in these articles still apply. Future completed files above 95 MiB now upload automatically through <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases">GitHub Releases</a>, with ordered parts, whole-file and part checksums, and retries that preserve earlier data. See the <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/main/LARGE_DATASETS.md">large-dataset directory and preservation policy</a>. The verified v2 transport retains the first attempt as an audit record; the raw scientific data are identical.</p>
+
+<p class="wp-block-paragraph">The <a href="../scienceclaw-alchemi-collagen-data-code-logs/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/?p=97">complete data, code and reproducibility supplement</a> contains full-precision JSON/CSV, initial and relaxed molecular structures, atom-level force vectors, convergence traces, successful and failed job logs, model/software hashes, inspected legacy scripts, and the explorer integration code. No model weights or dependency binaries are redistributed.</p>
+
+
+
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+
+<h2 class="wp-block-heading">Completion update — 31 October 2026</h2>
+
+
+<p class="wp-block-paragraph"><strong>The remaining L4 MACE-MP scan has completed.</strong> The result was written at 6:14:15 a.m. New York time and retrieved with a matching file hash at 6:15:22 a.m. The numerical comparison below covers all eight proxy fragments and all 21 anchor-distance points per model. The two models disagree substantially on several fitted curvatures; that sensitivity is a result, not a validated ranking of biological crosslink strength.</p>
+
+
+<figure class="wp-block-image size-full"><a href="../../../../media/108-collagen-pipeline-evidence-diagram.png" data-original-href="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-pipeline-evidence-diagram.png"><img data-attachment-id="108" data-permalink="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-collagen-brev-alchemi-results/collagen-pipeline-evidence-diagram/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-pipeline-evidence-diagram.png" data-orig-size="1600,1030" data-comments-opened="1" data-image-title="Collagen molecular pipeline: calculations, checks and limits" data-image-description="" data-image-caption="&lt;p&gt;The new H100 geometry pilot and the recovered L4 scans are separate evidence streams. Numerical checks support reproducibility, while biological chemistry and tissue mechanics remain unvalidated.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-pipeline-evidence-diagram.png?w=1024" src="../../../../media/108-collagen-pipeline-evidence-diagram.png" alt="Workflow diagram separates the new H100 neutral-fragment pilot from the recovered L4 proxy scans, then shows numerical checks, publication, and read-only explorer integration. Native crosslink rupture, reactions and tissue stiffness remain unvalidated." class="wp-image-108" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-pipeline-evidence-diagram.png"></a><figcaption class="wp-element-caption">The new H100 geometry pilot and the recovered L4 scans are separate evidence streams. Numerical checks support reproducibility, while biological chemistry and tissue mechanics remain unvalidated.</figcaption></figure>
+
+</div>
+
+
+<h2 class="wp-block-heading">What completed, what is running, and what remains unrun</h2>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Work item</th><th>Status</th><th>What the result supports</th></tr></thead><tbody><tr><td>New H100 neutral-fragment pilot</td><td>Completed; 8/8 checked conformers</td><td>Bounded geometry relaxation with explicitly named molecules</td></tr><tr><td>Pre-existing L4 fragment–GAG scans</td><td>Recovered; 12 pair results</td><td>Exploratory rigid-fragment contact energies</td></tr><tr><td>Pre-existing L4 MACE-OFF crosslink scan</td><td>Recovered; 8 proxies × 21 anchor distances</td><td>Reported constrained energy curves and local fits; unsuitable for tissue calibration</td></tr><tr><td>L4 MACE-MP comparison</td><td>Completed 06:14:15 EDT; 8 proxies × 21 points</td><td>Both model scans exported; independent arithmetic passed; substantial model sensitivity and boundary minima</td></tr><tr><td>Earlier GROMACS PPG9 baseline</td><td>Previously executed; archive rechecked</td><td>Short standard-residue MD baseline</td></tr><tr><td>BGR NIM HTTP service</td><td>Not deployed or run</td><td>Toolkit execution is explicitly distinguished from the separate NIM product</td></tr><tr><td>New GROMACS/ALCHEMI MD comparison; glucosepane/PYD/4-HNE chemistry</td><td>Not run</td><td>No validated target-crosslink force field or reaction simulation</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The existing L4 was occupied, so an explicitly approved second GPU was used for the isolated pilot. The H100 has since been stopped, with STOPPED confirmed in the authenticated Brev inventory. The existing L4 and a separately appearing L40S remain running.</p>
+
+
+
+<h2 class="wp-block-heading">Chemistry: four neutral molecules, two starting seeds each</h2>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Molecule</th><th>SMILES</th><th>Formula / atoms</th><th>Interpretation</th></tr></thead><tbody><tr><td>N-methylacetamide</td><td>CC(=O)NC</td><td>C3H7NO / 12</td><td>Peptide-bond reference</td></tr><tr><td>N-acetylglycine methylamide</td><td>CC(=O)NCC(=O)NC</td><td>C5H10N2O2 / 19</td><td>Capped collagen-related glycine residue</td></tr><tr><td>N-ethylacetamide</td><td>CC(=O)NCC</td><td>C4H9NO / 15</td><td>Truncated isopeptide amide motif; not full TG2 crosslink</td></tr><tr><td>2,2′-Biphenol</td><td>Oc1ccccc1-c1ccccc1O</td><td>C12H10O2 / 24</td><td>Truncated dityrosine-like biaryl core; not full dityrosine</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Each input is a connected neutral singlet with explicit hydrogens. RDKit sanitization, formula, charge, absence of radicals, complete MMFF initialization parameters and successful MMFF94s minimization were required. ETKDGv3 seeds 17 and 29 produced two starting geometries for each compound: 140 atoms across the eight-structure batch. Two seeds do not establish exhaustive sampling or distinct conformational basins.</p>
+
+
+
+<p class="wp-block-paragraph">The loaded MACE-OFF checkpoint covers atomic numbers 1, 6, 7, 8, 9, 15, 16, 17, 35 and 53; the pilot uses only H, C, N and O. Element coverage alone does not validate accuracy for a chemical environment. MACE-OFF was selected for this neutral organic-fragment pilot; the inspected AIMNet2 Toolkit wrapper disables its Coulomb and D3 terms, so that wrapper alone was not used as a complete molecular potential. The <a href="https://docs.nvidia.com/nim/alchemi/alchemi-bgr/overview">BGR NIM documentation</a> describes a separate deployment and supported-model interface. The approved substitution here was Toolkit relaxation, not a claim that a NIM request had succeeded.</p>
+
+
+
+<h2 class="wp-block-heading">All eight new relaxation results</h2>
+
+
+
+<p class="wp-block-paragraph">Energies below are the MACE-OFF values before and after FIRE2 relaxation, starting from the MMFF-prepared geometries. Force units are eV/Å. Values are rounded for display; full precision and per-atom coordinates/forces are in the supplement.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Structure / seed</th><th>Atoms</th><th>Initial E (eV)</th><th>Final E (eV)</th><th>ΔE (eV)</th><th>Final max force (eV/Å)</th></tr></thead><tbody><tr><td>peptide_bond_control_seed17</td><td>12</td><td>-6767.21799893</td><td>-6767.26149250</td><td>-0.04349356</td><td>0.01468447</td></tr><tr><td>peptide_bond_control_seed29</td><td>12</td><td>-6767.21800009</td><td>-6767.26149286</td><td>-0.04349277</td><td>0.01468744</td></tr><tr><td>capped_glycine_seed17</td><td>19</td><td>-12431.57853678</td><td>-12431.66078620</td><td>-0.08224943</td><td>0.01298746</td></tr><tr><td>capped_glycine_seed29</td><td>19</td><td>-12431.60396536</td><td>-12431.69403311</td><td>-0.09006775</td><td>0.01305426</td></tr><tr><td>isopeptide_amide_motif_seed17</td><td>15</td><td>-7837.77488485</td><td>-7837.81609226</td><td>-0.04120741</td><td>0.01126030</td></tr><tr><td>isopeptide_amide_motif_seed29</td><td>15</td><td>-7837.77489129</td><td>-7837.81609716</td><td>-0.04120587</td><td>0.01126134</td></tr><tr><td>dityrosine_biaryl_core_seed17</td><td>24</td><td>-16712.65280223</td><td>-16712.76979602</td><td>-0.11699379</td><td>0.01541644</td></tr><tr><td>dityrosine_biaryl_core_seed29</td><td>24</td><td>-16712.65280760</td><td>-16712.76979603</td><td>-0.11698843</td><td>0.01541954</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">All eight finished below the 0.02 eV/Å target after 101 batched FIRE2 steps. The largest final force was 0.01541954 eV/Å. Final energies and forces were evaluated again at the exported final coordinates rather than relying on a potentially stale optimizer value. Every result had finite coordinates/energies/forces, lower final energy and acceptable gross geometry. The energy check allowed a numerical tolerance of 0.001 eV, although every observed change was negative.</p>
+
+
+
+<p class="wp-block-paragraph">The geometry screen required each bonded distance to remain between 0.7 and 1.3 times its initial length and every interatomic distance to exceed 0.6 Å. The observed bonded-distance ratios were 0.978578–1.007484. An independent standard-library calculation from the exported data reproduced the force maxima, energy differences and bond ratios for all eight structures. These checks establish numerical consistency, not quantum-chemical or experimental accuracy.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Step</th><th>Elapsed script time (s)</th><th>Largest recorded force across batch (eV/Å)</th></tr></thead><tbody><tr><td>1</td><td>32.095</td><td>1.38990150</td></tr><tr><td>26</td><td>33.486</td><td>0.24112986</td></tr><tr><td>51</td><td>35.115</td><td>0.08379270</td></tr><tr><td>76</td><td>35.901</td><td>0.02882831</td></tr><tr><td>101</td><td>36.650</td><td>0.01541954</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The long first interval includes model initialization and compilation, so 36.687 seconds is not a steady-state throughput benchmark. Among the two final capped-glycine conformers, seed 17 was 0.03324690 eV above seed 29. The other pairs were nearly degenerate at the reported numerical precision. <strong>Absolute total energies of different molecular formulas must not be used to rank crosslink strength.</strong> No solvent, reaction barrier, free energy, tensile failure or tissue parameter was measured.</p>
+
+
+
+<h2 class="wp-block-heading">Real jobs, failed attempts and fixes</h2>
+
+
+
+<p class="wp-block-paragraph">The successful direct-container run was <code>collagen-fragment-pilot-20261031T094052Z</code>. It began at 09:40:52.434375929 and ended at 09:41:33.230407102, returned exit code 0 and was not killed for running out of memory. There is no NIM service job ID because no NIM service was used.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Run label</th><th>Container ID</th><th>Container seconds</th><th>Outcome</th></tr></thead><tbody><tr><td>collagen-fragment-pilot-20261031T093655Z</td><td>adb616a6105eb13308da44fcacd2f332b4a0679525f8b0195e6c79cc85825b8c</td><td>38.346484</td><td>Exit 1: embedded model buffers remained on CPU</td></tr><tr><td>collagen-fragment-pilot-20261031T093913Z</td><td>755d1fc83e4a2e5b59d13cbfc4c2ef0c54829f84dcfd1830888e835c507d2c8b</td><td>20.221962</td><td>Exit 1: compiler helper could not execute in temporary cache</td></tr><tr><td>collagen-fragment-pilot-20261031T094052Z</td><td>5b3d8e42702a11dd5b6dc31f0e7f9a13fcce83fdb3317e295e7cb687c7d3b57a</td><td>40.796032</td><td>Exit 0: all eight checks passed</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The first failure was fixed by moving the entire deserialized model, including embedded buffers, to CUDA in float64. The second was fixed by permitting execution in the disposable /tmp compiler cache; the container root, model and environment remained read-only. Neither repair replaced the model or installed a new dependency. Both failure logs are retained in full in the supplement.</p>
+
+
+
+<h2 class="wp-block-heading">Recovered L4 crosslink-proxy scan: full summary, not tissue parameters</h2>
+
+
+
+<p class="wp-block-paragraph">A read-only final collection recovered a completed <code>alchemi:mace-off:medium</code> result from the pre-existing L4 job. Its file reports 2592.354355 seconds, a maximum of 419 optimizer steps across the batches, and a final free-atom force maximum of 0.01973586 eV/Å after the anchor forces were excluded. The source describes eight simplified neutral fragments with two frozen anchor atoms and 21 imposed anchor distances each. Full arrays of 168 distances and 168 relative energies are published in the supplement.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The following names are labels from the older source, not certified biological structures.</strong> Its “pyridinoline” is a neutral pyridinone proxy rather than the native pyridinium chemistry; its “glucosepane” is explicitly an approximate bicyclic core. The remaining entries are truncated motifs too. Final geometries, full final forces, chemical fidelity and exact source-version provenance for that older run were not independently established here.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Older source label</th><th>Initial anchor distance (Å)</th><th>Fitted k (eV/Å²)</th><th>Reported peak slope (eV/Å)</th><th>k / pyridinoline-proxy k</th></tr></thead><tbody><tr><td>HLNL</td><td>11.641521</td><td>1.577668</td><td>1.284786</td><td>16.290484</td></tr><tr><td>pyridinoline</td><td>6.817255</td><td>0.096846</td><td>0.210433</td><td>1.000000</td></tr><tr><td>pentosidine</td><td>8.685652</td><td>0.051101</td><td>0.329961</td><td>0.527650</td></tr><tr><td>glucosepane</td><td>11.876423</td><td>0.100680</td><td>0.953854</td><td>1.039592</td></tr><tr><td>dityrosine</td><td>7.387894</td><td>0.417355</td><td>1.521207</td><td>4.309475</td></tr><tr><td>disulfide</td><td>4.859273</td><td>0.208210</td><td>0.133887</td><td>2.149906</td></tr><tr><td>isopeptide_TG2</td><td>8.846640</td><td>0.058375</td><td>0.205452</td><td>0.602756</td></tr><tr><td>sulfilimine</td><td>7.061395</td><td>0.058552</td><td>0.381862</td><td>0.604591</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The script subtracts each curve’s minimum energy, fits a quadratic to the five anchor distances nearest that minimum, and reports twice the quadratic coefficient as k. The “peak force” field is the maximum numerical energy derivative over the sampled distance range. It is not a rupture force, a breaking event or a reaction barrier. The normalized ratios inherit the arbitrary proxy reference and must not be imported as validated collagen stiffness. The new explorer integration deliberately exports no stiffness or rupture parameter.</p>
+
+
+
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+
+<h2 class="wp-block-heading">Completed MACE-MP versus MACE-OFF comparison</h2>
+
+
+<p class="wp-block-paragraph">The earlier “still running” status is superseded by the completed result. The MACE-MP file timestamp is 31 October 2026, 10:14:15.807734403 UTC (6:14:15 a.m. New York). The console reports <code>wrote results/crosslink_params_mp.json</code> followed by <code>ALL DONE</code>. The original container <code>a764482e2959eb84d136226a68ce7eaa48432c152a4a504bc7ce450b6225dd73</code> was automatically removed by its launcher; its exact terminal exit code was not retained. At collection the L4 had 0 MiB allocated GPU memory and 0% GPU utilization. The L4 instance itself remains running; this follow-up did not stop it.</p>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Recorded stage metric</th><th>MACE-OFF23 medium</th><th>MACE-MP-0b2 medium</th></tr></thead><tbody><tr><td>Reported runtime (seconds)</td><td>2592.354355</td><td>2688.163016</td></tr><tr><td>Maximum optimizer steps across batches</td><td>419</td><td>387</td></tr><tr><td>Reported final free-atom force maximum (eV/Å)</td><td>0.01973586</td><td>0.01936195</td></tr><tr><td>Exported curves / points</td><td>8 / 168</td><td>8 / 168</td></tr><tr><td>Matching source SMILES and distance grids</td><td>8 fragments; 21 points each</td><td>All matched</td></tr><tr><td>Independent fit / slope / normalization arithmetic</td><td>8 of 8 reproduced</td><td>8 of 8 reproduced</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">The legacy optimizer excludes the two frozen anchors from its reported force maximum. A small aggregate free-atom force residual is a convergence check, not a rupture force. The old scan did not export final per-structure coordinates and force vectors, so the independent geometry validation performed for the separate H100 pilot cannot be claimed for these L4 scans.</p>
+
+
+<figure class="wp-block-image size-full"><a href="../../../../media/106-mace-off-vs-mp-curvature.png" data-original-href="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-curvature.png"><img data-attachment-id="106" data-permalink="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-collagen-brev-alchemi-results/mace-off-vs-mp-curvature/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-curvature.png" data-orig-size="1600,1060" data-comments-opened="1" data-image-title="MACE-OFF and MACE-MP proxy-fragment curvature comparison" data-image-description="" data-image-caption="&lt;p&gt;Curvature from local five-point fits, in eV per square ångström. Boundary minima occur for sulfilimine with MACE-OFF and the pyridinoline proxy with MACE-MP.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-curvature.png?w=1024" src="../../../../media/106-mace-off-vs-mp-curvature.png" alt="Paired points compare fitted curvature for eight proxy fragments on a logarithmic axis. MACE-MP is much lower for HLNL and disulfide and higher for sulfilimine. These are not validated native crosslink stiffness values." class="wp-image-106" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-curvature.png"></a><figcaption class="wp-element-caption">Curvature from local five-point fits, in eV per square ångström. Boundary minima occur for sulfilimine with MACE-OFF and the pyridinoline proxy with MACE-MP.</figcaption></figure>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Source proxy label</th><th>k OFF (eV/Å²)</th><th>k MP (eV/Å²)</th><th>MP / OFF</th><th>Change (%)</th><th>Peak slope OFF (eV/Å)</th><th>Peak slope MP (eV/Å)</th></tr></thead><tbody><tr><td>HLNL</td><td>1.577668</td><td>0.147805</td><td>0.0937</td><td>-90.63</td><td>1.284786</td><td>0.945891</td></tr><tr><td>pyridinoline</td><td>0.096846</td><td>0.050813</td><td>0.5247</td><td>-47.53</td><td>0.210433</td><td>0.105154</td></tr><tr><td>pentosidine</td><td>0.051101</td><td>0.073407</td><td>1.4365</td><td>+43.65</td><td>0.329961</td><td>0.265878</td></tr><tr><td>glucosepane</td><td>0.100680</td><td>0.078777</td><td>0.7824</td><td>-21.76</td><td>0.953854</td><td>0.660982</td></tr><tr><td>dityrosine</td><td>0.417355</td><td>0.345502</td><td>0.8278</td><td>-17.22</td><td>1.521207</td><td>1.421344</td></tr><tr><td>disulfide</td><td>0.208210</td><td>0.053273</td><td>0.2559</td><td>-74.41</td><td>0.133887</td><td>0.023826</td></tr><tr><td>isopeptide_TG2</td><td>0.058375</td><td>0.040737</td><td>0.6979</td><td>-30.21</td><td>0.205452</td><td>0.143213</td></tr><tr><td>sulfilimine</td><td>0.058552</td><td>0.177213</td><td>3.0266</td><td>+202.66</td><td>0.381862</td><td>0.163793</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph"><strong>The fitted curvature is strongly model-dependent for several proxies.</strong> MACE-MP gives 90.63% less curvature for HLNL, 74.41% less for disulfide and 202.66% more for sulfilimine than MACE-OFF. Six entries decrease and two increase. The descriptive Spearman correlation of the eight curvature ranks is 0.47619; this is a small-set descriptive statistic, not a confidence interval or accuracy test. The five-point fits can move between different curve minima, so this comparison does not isolate a single physical mechanism.</p>
+
+
+<figure class="wp-block-image size-full"><a href="../../../../media/107-mace-off-vs-mp-energy-curves.png" data-original-href="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-energy-curves.png"><img data-attachment-id="107" data-permalink="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-collagen-brev-alchemi-results/mace-off-vs-mp-energy-curves/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-energy-curves.png" data-orig-size="1800,1280" data-comments-opened="1" data-image-title="MACE-OFF and MACE-MP: all eight constrained energy curves" data-image-description="" data-image-caption="&lt;p&gt;All 168 scan points per model. Each curve is independently minimum-zeroed; separate panel scales are labeled. Curve differences include differences in relaxed structures and are not measured reaction or rupture behavior.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-energy-curves.png?w=1024" src="../../../../media/107-mace-off-vs-mp-energy-curves.png" alt="Eight panels compare 21-point energy-distance scans for the simplified fragments. Every model curve is zeroed at its own minimum, and panel energy scales differ. Several curves are nonsmooth." class="wp-image-107" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-energy-curves.png"></a><figcaption class="wp-element-caption">All 168 scan points per model. Each curve is independently minimum-zeroed; separate panel scales are labeled. Curve differences include differences in relaxed structures and are not measured reaction or rupture behavior.</figcaption></figure>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Source proxy label</th><th>Curve RMS difference (eV)</th><th>Max absolute difference (eV)</th><th>Minimum distance OFF (Å)</th><th>Minimum distance MP (Å)</th></tr></thead><tbody><tr><td>HLNL</td><td>0.160778</td><td>0.252030</td><td>13.830127</td><td>11.664804</td></tr><tr><td>pyridinoline</td><td>0.031422</td><td>0.080386</td><td>6.725222</td><td>6.408220</td></tr><tr><td>pentosidine</td><td>0.025776</td><td>0.071331</td><td>8.703024</td><td>8.837651</td></tr><tr><td>glucosepane</td><td>0.071530</td><td>0.186924</td><td>12.084260</td><td>12.636514</td></tr><tr><td>dityrosine</td><td>0.076991</td><td>0.151977</td><td>7.288157</td><td>7.059132</td></tr><tr><td>disulfide</td><td>0.034158</td><td>0.066204</td><td>4.868992</td><td>4.868992</td></tr><tr><td>isopeptide_TG2</td><td>0.033462</td><td>0.104588</td><td>9.001457</td><td>9.138580</td></tr><tr><td>sulfilimine</td><td>0.065590</td><td>0.132557</td><td>6.637711</td><td>7.075518</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">Each curve has been zeroed independently at its own sampled minimum before comparing its shape at matched anchor distances. These are therefore curve differences, not absolute model energy errors. The models can relax to different configurations at the same anchor distance. Nonsmooth features, especially in HLNL, cannot be assigned to bond breaking or a physical transition without the missing final structures and additional validation.</p>
+
+
+<p class="wp-block-paragraph"><strong>Boundary warning:</strong> the MACE-OFF sulfilimine minimum and the MACE-MP pyridinoline-proxy minimum both occur at the first sampled distance. Their five-point fits are at the edge of the scan; they do not establish interior equilibrium minima. In particular, MACE-MP’s normalization reference is itself a boundary fit. Both models report <code>k_rel=1</code> for that reference by construction, although its raw fitted curvature changes from 0.096846 to 0.050813 eV/Å². Raw values and full curves are retained to avoid hiding that disagreement.</p>
+
+
+<p class="wp-block-paragraph">The <a href="https://github.com/ACEsuit/mace-foundations">MACE foundation-model repository</a> describes MACE-MP-0b2 as an MPTrj/PBE+U materials potential; the <a href="https://mace-docs.readthedocs.io/en/latest/guide/foundation_models.html">MACE documentation</a> lists MACE-OFF23 as a SPICE/wB97M+D3 model for neutral organic chemistry. They share the MACE architecture and differ in training domain and reference theory. Agreement would not constitute independent experimental validation, and disagreement alone does not establish which is accurate for these fragments.</p>
+
+
+<p class="wp-block-paragraph">The source names remain simplified proxy labels. The neutral pyridinone called “pyridinoline” and the approximate bicyclic “glucosepane” are not validated representations of native crosslink chemistry. The sampled peak energy derivative is not rupture force, reaction barrier or evidence of a chemical reaction. No glucosepane/PYD/4-HNE reaction, collagen modulus or tissue parameter is inferred or imported into the explorer.</p>
+
+
+<p class="wp-block-paragraph">The saved MACE-MP output SHA-256 is <code>b26ea0f5862879968e494764e1845efdd7484a12ef787beacf460eeadf1a66e7</code>. The cached checkpoint SHA-256 is <code>a90be07c8aa6623c390fcc4653d3e319c4a356f8b4a53d323f96b2012d375caf</code>; the current scan source hash matches the inspected source already published. These identify the collected files and current cache, not a cryptographic attestation of the checkpoint loaded at job start. The result, completed log, full comparison JSON/CSV, validation arithmetic and figure-generation source are in the <a href="../scienceclaw-alchemi-collagen-data-code-logs/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-alchemi-collagen-data-code-logs/">data supplement</a>.</p>
+
+
+<p class="wp-block-paragraph">At the observed L4 catalog rate of $0.845421/hour, the reported MACE-MP runtime corresponds to $0.631286 of compute-equivalent time; MACE-OFF corresponds to $0.608786, together $1.240072. This is not the invoice and excludes other instance uptime, idle time and storage. MACE-MP’s reported duration was 3.70% longer, but the stages include setup, compilation and checkpoint handling and are not repeated, controlled speed benchmarks.</p>
+
+</div>
+
+
+
+
+
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h2 class="wp-block-heading">Update, 31 October 2026: PM7 check and starting-conformer sensitivity</h2>
+
+
+<p class="wp-block-paragraph">To test whether the MACE-OFF/MACE-MP disagreement comes from the potentials or from the scan itself, the same eight proxy fragments, frozen anchors and 21 anchor distances were relaxed with semi-empirical PM7 (MOPAC 23.2.5), from the original starting conformer and from two additional RDKit conformers. All 504 constrained optimisations finished; none failed. PM7 is an independent, physics-based approximation, not a high-level reference, so it is a consistency check rather than a validation.</p>
+
+
+<p class="wp-block-paragraph"><strong>The curvature k is not a stable observable.</strong> PM7 agrees with neither MACE model on it (Spearman 0.43 and 0.40, versus 0.48 between the two MACE models), and within PM7 it changes strongly with the starting conformer. <strong>The peak slope agrees across all three methods from the shared starting conformer</strong> (Spearman 0.95–0.98), <strong>but not across conformers:</strong> PM7 from the two other conformers gives Spearman 0.48 against the original. The pyridinoline proxy’s unstrained anchor distance ranges from 6.8 to 10.3 Å across conformers, and its peak slope from 0.15 to 4.15 eV/Å. The scan therefore mostly measures how much slack each fragment’s starting conformer has, which is consistent with the boundary minima and nonsmooth curves noted above.</p>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Source proxy label</th><th>Peak slope OFF (eV/Å)</th><th>Peak slope MP (eV/Å)</th><th>Peak slope PM7, original conformer (eV/Å)</th><th>PM7 range over 3 conformers (eV/Å)</th></tr></thead><tbody><tr><td>dityrosine</td><td>1.52</td><td>1.42</td><td>1.81</td><td>1.81–1.88</td></tr><tr><td>HLNL</td><td>1.28</td><td>0.95</td><td>1.38</td><td>0.59–4.93</td></tr><tr><td>glucosepane</td><td>0.95</td><td>0.66</td><td>0.90</td><td>0.22–0.90</td></tr><tr><td>pentosidine</td><td>0.33</td><td>0.27</td><td>0.57</td><td>0.06–0.57</td></tr><tr><td>sulfilimine</td><td>0.38</td><td>0.16</td><td>0.36</td><td>0.05–0.36</td></tr><tr><td>pyridinoline</td><td>0.21</td><td>0.11</td><td>0.15</td><td>0.15–4.15</td></tr><tr><td>isopeptide_TG2</td><td>0.21</td><td>0.14</td><td>0.07</td><td>0.06–0.16</td></tr><tr><td>disulfide</td><td>0.13</td><td>0.02</td><td>0.06</td><td>0.06–0.08</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">Only coarse statements survive both checks: the dityrosine-like biaryl proxy, which has the same length in every conformer, gives a high peak slope in all methods; the disulfide and TG2-isopeptide proxies give low ones. The relative order of glucosepane, pyridinoline, HLNL, pentosidine and sulfilimine proxies is not determined by these scans. A useful next step is a many-conformer ensemble, or fragments pre-extended so that bond stretching is measured separately from unfolding. Full per-conformer results and the comparison tables are in the <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/main/oxidative-tensegrity/results/alchemi_brev/crosslink_model_comparison.md">public repository</a>; the method and the MOPAC security review are in its README and SECURITY-REVIEW files.</p>
+</div>
+
+<h2 class="wp-block-heading">Recovered L4 fragment–GAG scans: all twelve pairs</h2>
+
+
+
+<p class="wp-block-paragraph">The earlier result identifies <code>alchemi:aimnet2_wb97m_d3_3</code> and a runtime of 34.451174 seconds. Its source samples rigid fragment orientations and adds a manually screened electrostatic contribution using AIMNet2 charges, dielectric 78.5 and Debye length 8 Å. There is no explicit solvent, counterion sampling or conformational entropy. These are model contact-energy scans, not binding free energies, affinities or tissue-level predictions.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Source pair label</th><th>Minimum total (eV)</th><th>Short-range at min (eV)</th><th>Screened electrostatic at min (eV)</th><th>Distance (Å)</th><th>Orientation index</th></tr></thead><tbody><tr><td>CML-Lys|DS-0S</td><td>-2.42618361</td><td>-2.43119498</td><td>0.00501137</td><td>3.6</td><td>2</td></tr><tr><td>Lys|DS-2S4S</td><td>-1.75702078</td><td>-1.73482099</td><td>-0.02219978</td><td>2.8</td><td>1</td></tr><tr><td>Arg|DS-2S4S</td><td>-2.17099852</td><td>-2.15567575</td><td>-0.01532277</td><td>2.8</td><td>16</td></tr><tr><td>CML-Lys|DS-4S</td><td>-2.09335125</td><td>-2.10138849</td><td>0.00803725</td><td>2.8</td><td>22</td></tr><tr><td>MG-H1-Arg|DS-4S</td><td>-1.08750819</td><td>-1.09001261</td><td>0.00250442</td><td>4.0</td><td>12</td></tr><tr><td>CML-Lys|DS-2S4S</td><td>-2.46465899</td><td>-2.47631085</td><td>0.01165186</td><td>3.2</td><td>7</td></tr><tr><td>MG-H1-Arg|DS-0S</td><td>-1.39852559</td><td>-1.40136806</td><td>0.00284246</td><td>4.5</td><td>20</td></tr><tr><td>Lys|DS-4S</td><td>-1.35640849</td><td>-1.33817144</td><td>-0.01823705</td><td>2.8</td><td>14</td></tr><tr><td>Lys|DS-0S</td><td>-1.40620584</td><td>-1.38923834</td><td>-0.01696750</td><td>2.8</td><td>18</td></tr><tr><td>Arg|DS-4S</td><td>-1.75465045</td><td>-1.74187272</td><td>-0.01277773</td><td>2.8</td><td>10</td></tr><tr><td>Arg|DS-0S</td><td>-2.51519147</td><td>-2.50497157</td><td>-0.01021990</td><td>2.8</td><td>15</td></tr><tr><td>MG-H1-Arg|DS-2S4S</td><td>-1.13229931</td><td>-1.13667744</td><td>0.00437814</td><td>4.5</td><td>20</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">DS labels denote the source’s dermatan-sulfate fragment variants; CML-Lys and MG-H1-Arg are the source’s damage-motif labels. Their chemical representations are preserved in the inspected source appendix. Several minima occur at the shortest sampled distance, 2.8 Å, so the scan does not establish an interior optimum. Some long-distance values remain appreciably nonzero. Consequently neither this table nor its raw curves should be treated as a calibrated binding-energy ranking. Every stored distance/energy point is included in the supplement.</p>
+
+
+
+<h2 class="wp-block-heading">Earlier GROMACS baseline, separately identified</h2>
+
+
+
+<p class="wp-block-paragraph">The <a href="../collagen-gromacs-pilot-results-4hne-study-plan/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/">earlier GROMACS pilot report</a> documents a separate L40S calculation: an unmodified three-chain (Pro–Pro–Gly)₉ peptide with standard-residue force-field preparation. Its 50 ps total schedule included 10 ps restrained NVT, 20 ps restrained NPT and only 20 ps unrestrained NPT sampling. This task rechecked the downloaded archive: all 122 manifest entries matched; the archive contained 123 members. No new GROMACS MD run was launched.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Final 20 ps observable</th><th>Mean</th><th>Minimum</th><th>Maximum</th></tr></thead><tbody><tr><td>potential kJ mol</td><td>-168042.828669</td><td>-168918.765625</td><td>-167228.625000</td></tr><tr><td>temperature K</td><td>299.198405</td><td>293.445862</td><td>306.850311</td></tr><tr><td>pressure bar</td><td>42.665751</td><td>-713.825195</td><td>556.329041</td></tr><tr><td>density kg m3</td><td>1009.199198</td><td>1004.437378</td><td>1013.972534</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Those statistics come from 201 saved energy frames, not independent replicates. The pressure average is far from the 1 bar target and the trajectory is too short to establish equilibration, collagen mechanical behavior or oxidative damage. The earlier archive also contains the four-argon compute-path smoke test. Its detailed inputs, code and all final-sample energy rows are already published in the <a href="../gromacs-collagen-4hne-reproducibility-supplement/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/">GROMACS reproducibility supplement</a>. The present supplement adds the independent archive-integrity and sampled-statistics record.</p>
+
+
+
+<h2 class="wp-block-heading">GPU, software, reproducibility and execution safeguards</h2>
+
+
+
+<p class="wp-block-paragraph">The new pilot used one NVIDIA H100 80GB HBM3 (81,559 MiB reported), driver 580.173.02, CUDA 13.0, with a 16-vCPU/200-GiB host configuration and 100 GB of requested disk. The workload was restricted to two CPUs, 6 GB RAM, 256 processes and 25% of the PyTorch GPU allocator; the latter is not a hardware partition. The inner deadline was eight minutes and the outer timeout ten minutes.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Component</th><th>Recorded identity</th></tr></thead><tbody><tr><td>torch</td><td>2.14.1+cu130</td></tr><tr><td>nvalchemi-toolkit</td><td>0.3.0</td></tr><tr><td>nvalchemi-toolkit-ops</td><td>0.5.0</td></tr><tr><td>mace-torch</td><td>0.3.15</td></tr><tr><td>rdkit</td><td>2024.9.6</td></tr><tr><td>ase</td><td>3.24.0</td></tr><tr><td>NVIDIA Toolkit source revision</td><td>84fe8e8fb8fab54863eea8f138722c7ab434966a</td></tr><tr><td>MACE-OFF23 medium SHA-256</td><td>4842c52ad210d6e1f84d6cf1ffa70fae25a7e0d755ed55cf223f43913f587db7</td></tr><tr><td>Python image manifest SHA-256</td><td>78c6833ca878fd221957db5d580f7f2e9e31265b38656e97368caf23f12e24c8</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">All 316 installed Toolkit Python files matched the pinned upstream source revision byte-for-byte. The cached model matched the downloaded public artifact hash. Static review covered source, build/dependency metadata, workflows, deserialization and network-sensitive paths. The model uses pickle-capable loading, and a complete transitive binary/signature audit was not available. These checks did not prove the dependency chain safe. After explicit approval, the job ran non-root with networking disabled, no personal credential mounts, a read-only root/environment/model, dropped capabilities and no-new-privileges. Temporary transfer access was closed after the reviewed environment had been copied and hash-checked.</p>
+
+
+
+<p class="wp-block-paragraph">The <a href="https://github.com/NVIDIA/nvalchemi-toolkit/tree/84fe8e8fb8fab54863eea8f138722c7ab434966a">pinned NVIDIA Toolkit source</a>, <a href="https://github.com/ACEsuit/mace-off">MACE-OFF repository and license</a> and <a href="https://arxiv.org/abs/2312.15211">MACE-OFF paper</a> provide upstream context. This was an academic pilot using the model’s noncommercial academic licensing terms. Model weights and the multi-gigabyte software environment are not embedded in the public supplement.</p>
+
+
+
+<h2 class="wp-block-heading">Costs and final resource state</h2>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Item</th><th>Recorded amount</th><th>Meaning</th></tr></thead><tbody><tr><td>H100 catalog compute rate</td><td>$5.40/hour</td><td>Catalog quote; actual invoice not queried</td></tr><tr><td>Successful script runtime</td><td>36.687025 s → $0.055031</td><td>Compute-equivalent time only</td></tr><tr><td>All three H100 container attempts</td><td>99.364478 s → $0.149047</td><td>Excludes provisioning, transfers, setup, waiting and idle time</td></tr><tr><td>Requested H100 disk</td><td>100 GB × $0.12264/GB/month = $12.264/month</td><td>Catalog arithmetic; actual allocation/invoice not verified</td></tr><tr><td>Existing L4 catalog compute rate</td><td>$0.845421/hour</td><td>Existing workload kept running</td></tr><tr><td>Prior L4 MACE-OFF scan runtime</td><td>2592.354 s → $0.608786</td><td>At observed L4 rate, compute-equivalent only; separate job</td></tr><tr><td>H100 lifecycle</td><td>STOPPED confirmed; record updated 09:52:14 UTC</td><td>Storage retained; L4 and L40S remain running</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>The approximately $0.149 for the three H100 container attempts is not the total cloud bill.</strong> The H100 creation success was recorded at 09:16:56 and its stopped state was recorded by 09:52:14, a roughly 35-minute reporting interval that also includes setup and waiting. Billing start/stop times, credits, rounding, storage and network charges were not available, so no exact total spend is asserted. Stopping the VM does not establish that storage charges ceased.</p>
+
+
+
+<h2 class="wp-block-heading">Connection to the collagen mechanics explorer</h2>
+
+
+
+<p class="wp-block-paragraph">The existing explorer source was extended with a read-only molecular-evidence panel showing the eight results, runtime, GPU, provenance and downloadable relaxed SDF structures. Its import record explicitly sets <code>can_update_tissue_stiffness=false</code>. Existing network stiffness and failure assumptions remain unchanged. The integration passed static syntax checks; the Streamlit application was not executed in this task. The supplement includes the integration source and placement instructions.</p>
+
+
+
+<p class="wp-block-paragraph">The next defensible scientific step is to establish the exact target crosslink structure, protonation and stereochemistry, validate its model/force-field coverage against appropriate reference data, and only then attempt controlled sampling or loading comparisons. This completed pilot supplies reproducible execution evidence and small-molecule geometries. It supplies no validated glucosepane/PYD/4-HNE reaction, crosslink rupture strength, collagen modulus or tissue-aging prediction.</p>
+
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

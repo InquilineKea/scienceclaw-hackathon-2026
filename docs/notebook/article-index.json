@@ -1,0 +1,2478 @@
+[
+  {
+    "id": 1063,
+    "type": "post",
+    "title": "Intercepting reactive dopamine metabolites without NQO1: a quantum-chemistry interim report",
+    "date": "2026-12-25T20:25:59",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/12/25/intercepting-reactive-dopamine-metabolites-without-nqo1-a-quantum-chemistry-interim-report/",
+    "path": "2026/12/25/intercepting-reactive-dopamine-metabolites-without-nqo1-a-quantum-chemistry-interim-report/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "Code, structures, every input and output, are in the public repository github.com/InquilineKea/da-detox-qc. The interactive lab notebook is at inquilinekea.github.io/da-detox-qc. Status: interim and incomplete. Everything here was computed on one cloud VM (8 CPU cores, 31 GB RAM, one NVIDIA T4). Numbers are in kcal/mol at 298 K and a 1 M standard s",
+    "source_rendered_sha256": "baffcf3e12b27fe08671ddebdba92e9ac2be5a65929b80bb12b45335f907330b",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1046,
+    "type": "post",
+    "title": "When Force Fields Freeze a Ring: What 200 Nanoseconds of Water Reveal About Hydroxyproline and Collagen Simulation",
+    "date": "2026-12-13T17:18:33",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/12/13/when-force-fields-freeze-a-ring-what-200-nanoseconds-of-water-reveal-about-hydroxyproline-and-collagen-simulation/",
+    "path": "2026/12/13/when-force-fields-freeze-a-ring-what-200-nanoseconds-of-water-reveal-about-hydroxyproline-and-collagen-simulation/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "Featured research perspective · December 13, 2026 Corrected 24 December 2026. The first version said that ff99SB’s 51% endo matched NMR. It does not. The NMR reference used in this benchmark is 6% endo for hydroxyproline in the triple helix; 58% is the value for proline. ff14SB (5%) and ff19SB (3.5%) are the force fields […]",
+    "source_rendered_sha256": "729fa96d3d7136fd63e0154a61a85e78f6346cae47bb830214592d92297d273b",
+    "public_comment_count": 1
+  },
+  {
+    "id": 1045,
+    "type": "post",
+    "title": "Beyond DFT: Superintelligence, Analog Computing and the Future of Molecular Aging Research",
+    "date": "2026-12-12T19:59:34",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/12/12/beyond-dft-superintelligence-analog-computing-molecular-aging/",
+    "path": "2026/12/12/beyond-dft-superintelligence-analog-computing-molecular-aging/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "How AI-designed algorithms, reactive foundation models, thermodynamic and photonic processors, and physical experimentation could transform the economics of molecular aging research in 2027 and beyond.",
+    "source_rendered_sha256": "6eb8b4731679abbb429194b026a4ef5dba2bbe711cad5c3c864eddc3e3bbf5f9",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1044,
+    "type": "post",
+    "title": "The Comparative Dark Adductome: What Bowhead Whales, Cockatoos and Naked Mole-Rats Can Teach Us About Molecular Aging",
+    "date": "2026-12-12T19:50:55",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/12/12/comparative-dark-adductome-exceptional-longevity/",
+    "path": "2026/12/12/comparative-dark-adductome-exceptional-longevity/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "From aminoguanidine quantum chemistry to unknown protein adducts: a discovery-first research strategy for comparative longevity, collagen mechanics and the functional information lost during aging.",
+    "source_rendered_sha256": "6adc1debc58d4a1cbb66720eec57d43964054f83d5bc5f91256769aec5be02e2",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1043,
+    "type": "post",
+    "title": "Notes: Pangram, Spectral Uniqueness and Human–AI Complementarity",
+    "date": "2026-12-04T22:39:39",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/12/04/pangram-spectral-uniqueness-human-ai-complementarity/",
+    "path": "2026/12/04/pangram-spectral-uniqueness-human-ai-complementarity/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "Discussion notes, December 4, 2026. Human-originating conceptual seed with AI-assisted elaboration. Hypotheses and analogies, not established scientific findings. Pangram and intellectual status Hypothesis from the conversation: the ability to detect AI writing and the ability to write well without AI may both be substantially g-loaded. If so, AI a",
+    "source_rendered_sha256": "edbfe76a996926eb63077a95b1286138a5426947c8ee2e02a615b9115595ef80",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1039,
+    "type": "page",
+    "title": "For AI agents: research artifacts, provenance and related original writing",
+    "date": "2026-12-04T21:55:45",
+    "source": "https://humanavianaisymbiosis.wordpress.com/for-ai-agents/",
+    "path": "for-ai-agents/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "AI-assisted navigational metadata for Alex K. Chen’s research notebooks. This page is an index, not an original research result. Start with primary artifacts Research program index: questions, evidence and next tests Research log ScienceClaw Collagen Mechanics Explorer NQO1 notebook and OGG1 notebook: separate molecular research programs. Original ",
+    "source_rendered_sha256": "eae94340fd05bf2d9789660975955843598996a46a1572859e1fba298d8fc2a7",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1038,
+    "type": "post",
+    "title": "When More Neuronal Complexity Becomes Pathological: Dendritic Spine Tortuosity and Maladaptive Neuroplasticity",
+    "date": "2026-11-30T08:41:58",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/30/dendritic-spine-tortuosity-maladaptive-neuroplasticity/",
+    "path": "2026/11/30/dendritic-spine-tortuosity-maladaptive-neuroplasticity/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "A 27-section neuroscience review of when dendritic spine growth, tortuosity, failed pruning and excessive synaptic connectivity can accompany dysfunction, with implications for psychoplastogens, regenerative medicine and neural computation.",
+    "source_rendered_sha256": "9c7c23e3717381093d1315fa12a859cfeaac880db42a7fe3fa52167b2f6b68f3",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1037,
+    "type": "post",
+    "title": "When Rare Events Rewrite Metabolism: Enzymes, Anabolism, and Ergodicity",
+    "date": "2026-11-28T06:41:53",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/28/rare-events-enzymes-anabolism-ergodicity/",
+    "path": "2026/11/28/rare-events-enzymes-anabolism-ergodicity/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "Why uncommon catalytic transitions can be buffered by metabolism or amplified into history-changing biochemical events, and when a reaction network is ergodic.",
+    "source_rendered_sha256": "021a25bcac3f341a11a08ceaf805c5984df4fdc54fcedd91d330d5710e918f0f",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1035,
+    "type": "post",
+    "title": "Quora After Adam D’Angelo: The Library of Alexandria, AI, and the Venture Capital Exit Problem",
+    "date": "2026-11-28T05:07:26",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/28/quora-after-adam-dangelo-the-library-of-alexandria-ai-and-the-venture-capital-exit-problem/",
+    "path": "2026/11/28/quora-after-adam-dangelo-the-library-of-alexandria-ai-and-the-venture-capital-exit-problem/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "Quora’s future as a profitable business, historical archive and human knowledge community, through the lenses of AI, technical talent, Zhihu, investor governance and Medium’s recapitalization.",
+    "source_rendered_sha256": "99b7cc974e2915710f50420e5584a7df60ebd8449e7af0feee4480cb7fb46427",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1034,
+    "type": "post",
+    "title": "From Methionine to Hydroxyproline: Toward a Self-Improving Molecular Physics Infrastructure",
+    "date": "2026-11-28T03:14:58",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/28/from-methionine-to-hydroxyproline-toward-a-self-improving-molecular-physics-infrastructure/",
+    "path": "2026/11/28/from-methionine-to-hydroxyproline-toward-a-self-improving-molecular-physics-infrastructure/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "How AI-assisted quantum chemistry could turn residue-specific discoveries about methionine and hydroxyproline into reusable improvements across force fields, neural potentials and molecular simulation platforms.",
+    "source_rendered_sha256": "fbba1186cca2a063ded240055f7e6f53adca0ecc07710820bb21ff03b73c8671",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1033,
+    "type": "post",
+    "title": "Neural Complexity–Demand Response Curves: EEG Entropy, Fluid Intelligence, and Independent Replication",
+    "date": "2026-11-26T22:14:25",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/26/neural-complexity-demand-response-curves-eeg-intelligence-replication/",
+    "path": "2026/11/26/neural-complexity-demand-response-curves-eeg-intelligence-replication/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "An exploratory multi-cohort computational EEG study: resting entropy, Raven reasoning, demand-response curves and two independent validation cohorts, including negative findings.",
+    "source_rendered_sha256": "53b9f6450009bc61834717cf8d543541a57b7b57f04d20d1f6d7d824cca7a005",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1031,
+    "type": "page",
+    "title": "NQO1 Proteostasis: MOE, BPPSA Analogs, Allosteric Chaperones and DUBTACs",
+    "date": "2026-11-26T20:21:20",
+    "source": "https://humanavianaisymbiosis.wordpress.com/research-program-index/nqo1-proteostasis-moe-chaperones-dubtacs/",
+    "path": "research-program-index/nqo1-proteostasis-moe-chaperones-dubtacs/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "Research record: November 26, 2026 Status: computational hypothesis generation, not a validated therapy. The central question is whether P187S NQO1 can be protected from premature degradation while preserving quinone reduction and its NADH-dependent roles in protein homeostasis. The work illustrates human–AI collaboration in structural biology: aut",
+    "source_rendered_sha256": "a7c4473947c5a2b5dc9783d094e711c0f07af78f3e1a2addf3c244e569ed35fc",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1030,
+    "type": "post",
+    "title": "When Institutions Lose Their Life Force: Simulacra, Scientific Freedom, and the AI Race",
+    "date": "2026-11-23T08:39:13",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/23/institutions-life-force-simulacra-scientific-freedom-ai-race/",
+    "path": "2026/11/23/institutions-life-force-simulacra-scientific-freedom-ai-race/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "An essay connecting Habermas, Illich, Popper, Feyerabend, Braben, Vassar, Jessica Taylor, Ben Hoffman, Zvi, CFAR and MIRI to the epistemic pressures of the frontier AI race.",
+    "source_rendered_sha256": "aa3723f8cd2af223a1d7c70288488a078fb6387330743bf302dfedd6e2600c4c",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1028,
+    "type": "post",
+    "title": "Hydroxyproline in collagen: benchmarking AMBER and CHARMM force fields against DFT and NMR",
+    "date": "2026-11-22T17:16:05",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/",
+    "path": "2026/11/22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "Reproducibility & Security",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "A reproducible audit of (2S,4R)-4-hydroxyproline parameters in AMBER ff99SB, ff14SB, ff19SB, CHARMM36m and a reconstructed CHARMM36mGP: parameter checks, DFT ring-pucker and backbone scans, and short explicit-solvent simulations. Corrected 24 December 2026: the CHARMM Hyp ring was not sampled, so Hyp pucker is no longer scored. ff14SB still comes f",
+    "source_rendered_sha256": "1732c76e189b8f7b79c27880c2cd6cc2431ad09fee1f1a5ac02de64a2d2c2601",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1018,
+    "type": "post",
+    "title": "Twenty Years to Eat the Light Cone? Superintelligence, Dark Energy, Alien Competition, and Cosmic Survival",
+    "date": "2026-11-12T03:31:11",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/12/superintelligence-light-cone-20-years-dark-energy-aliens-cosmic-survival/",
+    "path": "2026/11/12/superintelligence-light-cone-20-years-dark-energy-aliens-cosmic-survival/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "Why would superintelligence rush to claim the universe? A source-linked exploration of the 20-year question, alien competition, evolving dark energy, unknown physics, anthropic fine-tuning, and the possibility that one extra galaxy could change cosmic fate.",
+    "source_rendered_sha256": "111a760a5947416ed4ae5aac74fcf07ef614a0f49238f0d2514233835173760b",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1017,
+    "type": "post",
+    "title": "CHARMM-GUI, GROMACS, AMBER and Martini: A Complete Guide to Lipid Membranes, Cholesterol, Dopamine and 5-HT2A Signaling",
+    "date": "2026-11-12T02:07:48",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/12/charmm-gui-gromacs-amber-martini-lipid-membranes-cholesterol-gpcr-signaling/",
+    "path": "2026/11/12/charmm-gui-gromacs-amber-martini-lipid-membranes-cholesterol-gpcr-signaling/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "A comprehensive, source-linked guide to CHARMM-GUI, GROMACS, AMBER, Martini coarse graining, arbitrary lipid mixtures, cholesterol/DHA, 5-HT2A and dopamine receptor binding, and Gi versus Gq signaling.",
+    "source_rendered_sha256": "97f125364ac8489e14a56cee04f39564ecfc0f75f38258c67c4da3a1a614de44",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1015,
+    "type": "post",
+    "title": "When AI Coding Agents Encounter Malware: Codex, Claude Code, Model Safety, and Emergent Attacks from Old Code",
+    "date": "2026-11-07T19:22:07",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/07/ai-coding-agents-malware-emergent-legacy-code-attack-vectors/",
+    "path": "2026/11/07/ai-coding-agents-malware-emergent-legacy-code-attack-vectors/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "Reproducibility & Security",
+      "Scientific Agents & Infrastructure"
+    ],
+    "tags": [
+      "Reproducibility",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "How coding agents can accidentally run malware, what real incidents and model benchmarks show, and why benign legacy code can become an attack vector through new agent permissions and compositional exploit chains.",
+    "source_rendered_sha256": "666e5f774dfd39f16f2a53bff09cd42599647aa7f437dbaf5bf76ce3980ae147",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1014,
+    "type": "post",
+    "title": "GRAFT-ATHENA: Constraint-Aware, Self-Improving Scientific Agent Swarms",
+    "date": "2026-11-02T20:18:10",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/02/graft-athena-self-improving-scientific-agent-swarms/",
+    "path": "2026/11/02/graft-athena-self-improving-scientific-agent-swarms/index.html",
+    "categories": [
+      "ScienceClaw Hackathon",
+      "Scientific Agents & Infrastructure",
+      "Study Plans & Proposals"
+    ],
+    "tags": [
+      "Numerical validation",
+      "Reproducibility",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "An in-depth analysis of Brown University’s GRAFT-ATHENA: factored scientific decision trees, dependency rules, semantic fingerprints, reusable experience, Lean verification, and a proposed integration with ScienceClaw and CSCW-inspired coordination.",
+    "source_rendered_sha256": "322254d9ae0db11711c3d31c53cdd6f9bc02d1dbb2cb8fbec122da71d192a189",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1013,
+    "type": "post",
+    "title": "How Multiagent Systems Prevent Combinatorial Explosions: Constraint Graphs, Decision Councils, and Scientific Search Pruning",
+    "date": "2026-11-02T19:18:44",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/02/multiagent-combinatorial-explosion-constraint-graphs-decision-councils/",
+    "path": "2026/11/02/multiagent-combinatorial-explosion-constraint-graphs-decision-councils/index.html",
+    "categories": [
+      "material computation",
+      "ScienceClaw Hackathon",
+      "Scientific Agents & Infrastructure",
+      "Study Plans & Proposals"
+    ],
+    "tags": [],
+    "excerpt": "How to make scientific agents eliminate bad experimental branches before they consume GPU time: DCOP, nogood learning, Co-Scientist, Robin, AI Scientist-v2, Bayesian optimization, SciAgents, task auctions, and a proposed decision-council architecture for multiscale materials research.",
+    "source_rendered_sha256": "8bcc0733868df71efbdd14c67398b19b3819ce5c48a7e8b0e3436d4e65d0292c",
+    "public_comment_count": 0
+  },
+  {
+    "id": 929,
+    "type": "post",
+    "title": "Scientific Swarms Need Shared Schemas: What LockNet Got Right, When Decision-Making Happens, and How Many Agents to Use",
+    "date": "2026-11-01T20:09:19",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/scientific-swarms-shared-schemas-locknet-decision-program-agent-count/",
+    "path": "2026/11/01/scientific-swarms-shared-schemas-locknet-decision-program-agent-count/index.html",
+    "categories": [
+      "Reproducibility & Security",
+      "ScienceClaw Hackathon",
+      "Scientific Agents & Infrastructure",
+      "Study Plans & Proposals"
+    ],
+    "tags": [],
+    "excerpt": "A practical ScienceClaw research architecture: shared artifact schemas, need–fulfilment handoffs, cross-scale scientific contracts, experimental decision rights, and an optimal small-team strategy for 36-hour projects.",
+    "source_rendered_sha256": "2f2eeb9b555239218e0fa8a1b7a0f3d94330fbc4cee59d466e94f75aedfa6950",
+    "public_comment_count": 0
+  },
+  {
+    "id": 922,
+    "type": "post",
+    "title": "Where collagen cross-links sit matters: a 720-node hierarchy, rupture and agent-handoff demo",
+    "date": "2026-11-01T19:06:49",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-crosslink-location-hierarchy-720-node-toy-demo/",
+    "path": "2026/11/01/collagen-crosslink-location-hierarchy-720-node-toy-demo/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon",
+      "Scientific Agents & Infrastructure",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "Executed 720-node spring-network demo comparing intrachain, interchain, intermolecular and intermicrofibrillar cross-link placements across 24 seeds. Includes figures, calibrated-versus-toy caveats, rupture probes and an offline multi-agent handoff audit.",
+    "source_rendered_sha256": "c837246d2dc73118bbcd83c35fad879d966b7499e2f24d1a9dafd8ee50508f4f",
+    "public_comment_count": 0
+  },
+  {
+    "id": 910,
+    "type": "post",
+    "title": "What our collagen simulations actually taught us—and how to run better science next time",
+    "date": "2026-11-01T18:00:25",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-simulation-lessons-agent-failures-better-runs/",
+    "path": "2026/11/01/collagen-simulation-lessons-agent-failures-better-runs/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Big Picture Overviews",
+      "ScienceClaw Hackathon",
+      "Scientific Agents & Infrastructure"
+    ],
+    "tags": [],
+    "excerpt": "A critical reflection on the gap between molecular crosslink calculations and measured collagen mechanics: seven failure modes, the limits of negative results, and a concrete plan for more informative simulations and agent workflows.",
+    "source_rendered_sha256": "53e654528586f3d64a51bee46c53c32ce90f22a4e262e8a92e1bcced500c72f6",
+    "public_comment_count": 0
+  },
+  {
+    "id": 909,
+    "type": "post",
+    "title": "What our hackathon models can and can’t answer: an honest audit and a question map",
+    "date": "2026-11-01T17:58:40",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/hackathon-models-honest-audit-question-map/",
+    "path": "2026/11/01/hackathon-models-honest-audit-question-map/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon",
+      "Scientific Agents & Infrastructure"
+    ],
+    "tags": [],
+    "excerpt": "Which parts of the ScienceClaw hackathon work are worth reading, where the organoid and bioelectric models only echo their assumptions, a test for catching that before a run, and a map of the questions each model can still answer, including outside collagen.",
+    "source_rendered_sha256": "a2c3e8a2e48db6fafe516aba8d81a7662ef3722472043fbd439a79aad77ad66a",
+    "public_comment_count": 0
+  },
+  {
+    "id": 894,
+    "type": "post",
+    "title": "Collagen Café Researcher Atlas: Glycation, Crosslinking, ECM Aging and the People Behind the Science",
+    "date": "2026-11-01T16:39:17",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-cafe-researcher-atlas-glycation-crosslinking-ecm-aging/",
+    "path": "2026/11/01/collagen-cafe-researcher-atlas-glycation-crosslinking-ecm-aging/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "A source-linked directory of Collagen Café researchers, with deep dives on AGE glycation, glucosepane, enzymatic pyridinolines, collagen mechanics and related experiments.",
+    "source_rendered_sha256": "d70420a8682980fb99e0b6e43a565ac2eca9d900a951676ac5cbc1414e94644b",
+    "public_comment_count": 0
+  },
+  {
+    "id": 893,
+    "type": "post",
+    "title": "Multiscale collagen architecture: hackathon slides, downloads and live demos",
+    "date": "2026-11-01T16:37:42",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/multiscale-collagen-scienceclaw-hackathon-presentation/",
+    "path": "2026/11/01/multiscale-collagen-scienceclaw-hackathon-presentation/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Seven main slides, four optional appendices, editable PowerPoint, PDF, speaker notes and live collagen simulation demos.",
+    "source_rendered_sha256": "9effd194b92b8642973cb1622418761632a77b4bf1e9c50b92ad67602d0281b1",
+    "public_comment_count": 0
+  },
+  {
+    "id": 801,
+    "type": "post",
+    "title": "The collagen background: Collagen Café, types I–VII, matrix ageing, and long-lived animals",
+    "date": "2026-11-01T14:39:16",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-background-researchers-types-aging-elastin-comparative-longevity/",
+    "path": "2026/11/01/collagen-background-researchers-types-aging-elastin-comparative-longevity/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "Collagen & ECM Aging",
+      "Comparative Biology & Study Design"
+    ],
+    "tags": [],
+    "excerpt": "A sourced map of the collagen research behind this notebook: Collagen Café, Collin Ewald, types I–VII, type III wound healing, nematic organisation, elastin ageing images, and direct collagen comparisons across mammals, birds, bowhead whales and naked mole-rats. Includes 79 notebook cross-references and two GCP critiques.",
+    "source_rendered_sha256": "0c3f8460d293be482bd93b6be78a32bef3544d0bd0156e598212886f31ca3c74",
+    "public_comment_count": 0
+  },
+  {
+    "id": 796,
+    "type": "post",
+    "title": "People I want in the room for human–AI symbiosis and human augmentation",
+    "date": "2026-11-01T14:07:10",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/human-ai-symbiosis-conference-people-nima-kyoto-bci-synconetics/",
+    "path": "2026/11/01/human-ai-symbiosis-conference-people-nima-kyoto-bci-synconetics/index.html",
+    "categories": [
+      "Essays"
+    ],
+    "tags": [],
+    "excerpt": "A sourced invitation map for viemccoy’s conference: Nima Dehghani, Olaf and the Kyoto Cross Labs/Nooma network, Michael Levin, Joel Dietz, BCI researchers and users, Pedro Lopes, Dünya Baradari and Augmentation Lab, MIT Media Lab influences, and Synconetics—especially Daniel Burger.",
+    "source_rendered_sha256": "655adc3062bb5531a73fa19672c2973835c622ee21845047aa83627676e8bae0",
+    "public_comment_count": 0
+  },
+  {
+    "id": 793,
+    "type": "post",
+    "title": "Collagen model comparison: simultaneous fitting versus a no-stiffening geometric baseline",
+    "date": "2026-11-01T13:54:31",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-model-comparison-simultaneous-fitting-versus-a-no-stiffening-geometric-baseline/",
+    "path": "2026/11/01/collagen-model-comparison-simultaneous-fitting-versus-a-no-stiffening-geometric-baseline/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Result: simpler baseline wins two excluded higher-strain comparisons We compared simultaneous four-parameter fitting against a two-parameter no-tensile-stiffening baseline using identical isolated batch C concentration folds. The simpler baseline has lower higher-strain and full-curve normalized RMS error at excluded concentrations 1.2 and 2.4 mg/m",
+    "source_rendered_sha256": "469c531ad281f7cad3e21ca8ab9e081602a8d61197ad38467fb993161b69f47f",
+    "public_comment_count": 0
+  },
+  {
+    "id": 792,
+    "type": "post",
+    "title": "Batch C collagen: fully fold-isolated concentration tests still fail at the endpoints",
+    "date": "2026-11-01T13:50:30",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-fully-fold-isolated-concentration-tests-still-fail-at-the-endpoints/",
+    "path": "2026/11/01/batch-c-collagen-fully-fold-isolated-concentration-tests-still-fail-at-the-endpoints/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Result: isolated fitting still fails concentration transfer We ran three exploratory concentration folds on GCP. Each excluded batch C concentration was absent from both low-strain stiffness/scaling calibration and high-strain nonlinear shape fitting. Only the intermediate concentration meets the 20% higher-strain NRMSE screening threshold. Removin",
+    "source_rendered_sha256": "a6ef36fce0f71a32815fee5ea1ad04637600d10f14bf7e4a693b1b772ebe8b1a",
+    "public_comment_count": 0
+  },
+  {
+    "id": 791,
+    "type": "post",
+    "title": "Batch C collagen nonlinear shape: shared fit and concentration-transfer failures",
+    "date": "2026-11-01T13:45:24",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-nonlinear-shape-shared-fit-and-concentration-transfer-failures/",
+    "path": "2026/11/01/batch-c-collagen-nonlinear-shape-shared-fit-and-concentration-transfer-failures/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Result: shared nonlinear shape still fails across concentrations On GCP we fitted batch C nonlinear stiffening onset and scale while fixing the previously estimated low-strain reference stiffness at 7735.954 Pa and concentration exponent at 1.866489. Buckling scale remained fixed at 0.001. The shared shape does not meet the 20% higher-strain NRMSE ",
+    "source_rendered_sha256": "ffc0978428123f508b21d0079515b210c8e8a4ff78c7f2bfea27a8de8f43d133",
+    "public_comment_count": 0
+  },
+  {
+    "id": 790,
+    "type": "post",
+    "title": "Batch C collagen: fitting stiffness and concentration scaling still fails at higher strains",
+    "date": "2026-11-01T13:41:49",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-fitting-stiffness-and-concentration-scaling-still-fails-at-higher-strains/",
+    "path": "2026/11/01/batch-c-collagen-fitting-stiffness-and-concentration-scaling-still-fails-at-higher-strains/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Result: low-strain scaling does not rescue high-strain transfer The requested GCP test fitted reference stiffness and concentration scaling for batch C while freezing the batch A nonlinear shape and buckling parameters. The fitted reference energy-density scale is 7735.95 Pa (6.036 times its batch A value), and the concentration exponent is 1.86649",
+    "source_rendered_sha256": "c377561d27c0418757d26cb7bded0596431662967a4a4a3c203e0b3576b0271f",
+    "public_comment_count": 0
+  },
+  {
+    "id": 788,
+    "type": "post",
+    "title": "Batch C collagen stiffness correction: scale alone does not explain transfer failure",
+    "date": "2026-11-01T13:37:34",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-stiffness-correction-scale-alone-does-not-explain-transfer-failure/",
+    "path": "2026/11/01/batch-c-collagen-stiffness-correction-scale-alone-does-not-explain-transfer-failure/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Result: a stiffness correction is insufficient A stiffness-only correction fitted on GCP gives a multiplier of 4.5316. The concentration exponent, stiffening onset, stiffening scale and buckling parameter remain fixed at their batch A values. This specific correction does not explain the batch C transfer failure across concentrations. Method and ex",
+    "source_rendered_sha256": "f7ebece2299f38fed2efd38823f46c9f5e6da90b59baa686ee5fa67302ec2ef1",
+    "public_comment_count": 0
+  },
+  {
+    "id": 786,
+    "type": "post",
+    "title": "Did CategoryScienceClaw actually model fibers? Replaying its provenance graph",
+    "date": "2026-11-01T13:35:15",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/categoryscienceclaw-fiber-example-provenance-graph-replay/",
+    "path": "2026/11/01/categoryscienceclaw-fiber-example-provenance-graph-replay/index.html",
+    "categories": [
+      "Reproducibility & Security",
+      "Scientific Agents & Infrastructure"
+    ],
+    "tags": [],
+    "excerpt": "A source-code audit and deterministic replay of CategoryScienceClaw’s seven-artifact fiber example: synthetic orientation descriptors, an independent loading curve, preserved rejected models, and the limits of its AIC gate.",
+    "source_rendered_sha256": "f223f1ff5e6313facd390731dd58afd3d8f876616000b5f938d8c2326f20c276",
+    "public_comment_count": 0
+  },
+  {
+    "id": 780,
+    "type": "post",
+    "title": "A map of unresolved work: collagen, agent needs and the scientific value of failed attempts",
+    "date": "2026-11-01T13:24:46",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/",
+    "path": "2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon",
+      "Scientific Agents & Infrastructure",
+      "Study Plans & Proposals"
+    ],
+    "tags": [
+      "Big Picture"
+    ],
+    "excerpt": "How Buehler’s collagen mechanics, Fiona Wang’s open-needs provenance architecture and the study of unsuccessful AI attempts connect this notebook’s workflows. Includes a GCP Argon reconciliation and seven bounded evidence requests.",
+    "source_rendered_sha256": "31f7057afa6513b7ccdea844e11be5b722ba8b52a2e906fb17f72e409297c7df",
+    "public_comment_count": 0
+  },
+  {
+    "id": 777,
+    "type": "post",
+    "title": "Does aged collagen scramble the bioelectric pattern? An H100 test with Levin-lens AI critique",
+    "date": "2026-11-01T13:15:16",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-stiffness-bioelectric-ageing-levin-lens-h100/",
+    "path": "2026/11/01/collagen-stiffness-bioelectric-ageing-levin-lens-h100/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "768 simulated collagen networks drive a gap-junction-coupled voltage sheet. Crosslinking makes the voltage pattern more clustered and more tied to local stiffness, the opposite of senescing keratinocytes. AI reviewers applying Levin’s published ideas shaped the test; every claim was checked. Model outputs, not measurements.",
+    "source_rendered_sha256": "f4776829f73955cb903f4d4498d92c19d2ac70686f2b8b9e56776fc8d93b25f8",
+    "public_comment_count": 0
+  },
+  {
+    "id": 778,
+    "type": "post",
+    "title": "GCP fiber-rigidity reproduction: 2,178 converged states, but two onset definitions disagree",
+    "date": "2026-11-01T13:13:14",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/gcp-fiber-rigidity-sweep-scienceclaw-onset-comparison/",
+    "path": "2026/11/01/gcp-fiber-rigidity-sweep-scienceclaw-onset-comparison/index.html",
+    "categories": [
+      "Collagen Network Mechanics",
+      "Reproducibility & Security",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "A complete CPU reproduction and expanded 2D sweep: all 2,178 states converged, yet modulus and nonaffinity onset estimates differ by 3.35–14.96×. Includes ScienceClaw integration, independent audits, tighter-tolerance checks and all summary tables.",
+    "source_rendered_sha256": "bf343254fb2e630c5c2de1469b63ed53a5b642e9c9be33eb7767e57fe5a45d84",
+    "public_comment_count": 0
+  },
+  {
+    "id": 775,
+    "type": "post",
+    "title": "What makes collagen damage tolerant? Five-agent review of cross-link chemistry, connectivity, sliding and rupture",
+    "date": "2026-11-01T13:09:32",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-damage-tolerance-five-agent-evidence-review/",
+    "path": "2026/11/01/collagen-damage-tolerance-five-agent-evidence-review/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Big Picture Overviews",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon",
+      "Study Plans & Proposals"
+    ],
+    "tags": [],
+    "excerpt": "Five completed agent reports examine whether collagen resilience comes from cross-link chemistry, connectivity, spatial organization, sliding or sacrificial rupture. Includes a dissent-preserving synthesis, causal audit, proposed 3D protocol and decisive measurements.",
+    "source_rendered_sha256": "b456b53696bb24d0bcae8131fca0561faca77c9f02b697ff848ccfec68e270c7",
+    "public_comment_count": 0
+  },
+  {
+    "id": 751,
+    "type": "post",
+    "title": "Type I collagen calibration on GCP: within-batch prediction succeeds, batch transfer fails",
+    "date": "2026-11-01T09:08:51",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/type-i-collagen-calibration-held-out-gcp-argon-review/",
+    "path": "2026/11/01/type-i-collagen-calibration-held-out-gcp-argon-review/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Published type I collagen hydrogel calibration on GCP: successful within-batch interpolation, complete batch C transfer failure, separate pore-scale predictions, and Gemini 4 Argon critique.",
+    "source_rendered_sha256": "c6c4f91d2e185f8d1b64153ecabaa9f50da04cff427a0cb82a4f737e3a4420ba",
+    "public_comment_count": 0
+  },
+  {
+    "id": 729,
+    "type": "post",
+    "title": "Generic fiber mechanics for the collagen project: nonlinear stress, bending, sliding and an engineering viewer",
+    "date": "2026-11-01T08:31:25",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/generic-fiber-mechanics-nonlinear-stress-bending-sliding-gcp-reviewed/",
+    "path": "2026/11/01/generic-fiber-mechanics-nonlinear-stress-bending-sliding-gcp-reviewed/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Generic, uncalibrated fiber mechanics for the collagen project: curved geometry, bending, finite-deformation stress fields and frictional attachments. Thirteen qualified logical trajectories and an engineering viewer; small sliding losses remain mesh-sensitive and unresolved.",
+    "source_rendered_sha256": "15e14240a6b431064cb7bcfb1e9d9bc9271608e4afc17033648f0370cca31b6d",
+    "public_comment_count": 0
+  },
+  {
+    "id": 724,
+    "type": "post",
+    "title": "Collagen–decorin–fibronectin: bending passes, mesh refinement blocks the comparison",
+    "date": "2026-11-01T08:28:09",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-decorin-fibronectin-continuous-fiber-pilot/",
+    "path": "2026/11/01/collagen-decorin-fibronectin-continuous-fiber-pilot/index.html",
+    "categories": [
+      "Uncategorized"
+    ],
+    "tags": [],
+    "excerpt": "A continuous-fiber model passes beam-level bending and buckling checks, but coarse/fine network differences and timeouts block the planned 160-case protein comparison. All failures and provenance are retained.",
+    "source_rendered_sha256": "2f17f6b0cd76e197d9bcac3b2503bc3155d3b0c49efac6da79ce5bb5c92d8f83",
+    "public_comment_count": 0
+  },
+  {
+    "id": 723,
+    "type": "post",
+    "title": "Matched stiffness, different architectures: controlled 2D/3D networks and the FEniCSx table",
+    "date": "2026-11-01T08:27:58",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/controlled-2d-3d-networks-matched-stiffness-fenicsx-table/",
+    "path": "2026/11/01/controlled-2d-3d-networks-matched-stiffness-fenicsx-table/index.html",
+    "categories": [
+      "Collagen Network Mechanics",
+      "Reproducibility & Security",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "Executed matched-stiffness central-force network controls, event-resolved failure calculations, six animations and an interactive audit of all 1,600 FEniCSx comparisons. Model boundaries and censored outcomes remain explicit.",
+    "source_rendered_sha256": "b7d95f5ae823c32aeffdc1578e5a6021de41c8c353c993ec8441f353cd8e1035",
+    "public_comment_count": 0
+  },
+  {
+    "id": 696,
+    "type": "page",
+    "title": "Martini LINCS diagnosis — bounded CPU test complete",
+    "date": "2026-11-01T08:09:57",
+    "source": "https://humanavianaisymbiosis.wordpress.com/collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/martini-lincs-diagnosis-20261031/",
+    "path": "collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/martini-lincs-diagnosis-20261031/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "The recovered full HLKNL system completed 800.0025 ps (145455 steps) at the original 5.5 fs timestep on the approved isolated local CPU runtime, beyond the original 586.591 ps failure. No LINCS warnings or fatal errors were found. The original instability's root cause remains unresolved. Launcher defects have concrete repairs and regression evidenc",
+    "source_rendered_sha256": "f7ac3b962c044f187ee3fad15d6d064f2320f7d52dd9fc0295b5ad782a1021f5",
+    "public_comment_count": 0
+  },
+  {
+    "id": 689,
+    "type": "post",
+    "title": "Explore the Collagen Evidence Atlas: linked 3D fields, error maps and the research trail",
+    "date": "2026-11-01T07:34:05",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/explore-the-collagen-evidence-atlas-linked-3d-fields-error-maps-and-the-research-trail/",
+    "path": "2026/11/01/explore-the-collagen-evidence-atlas-linked-3d-fields-error-maps-and-the-research-trail/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "The collagen results now have a substantially redesigned interactive home: the Collagen Evidence Atlas. It brings measured motion, competing predictions, spatial errors and the wider research trail into one workbench, while keeping the evidence levels distinct. Now inside the atlas: crosslinks, damage and microrheology Working public mirror: Open t",
+    "source_rendered_sha256": "4657bb7a87f4bed58e567c77b26e2c68b52283e159ee4c91018080c26f463ec5",
+    "public_comment_count": 0
+  },
+  {
+    "id": 677,
+    "type": "post",
+    "title": "Cross-link ownership and clumpiness: controlled mechanics and actual collagen density maps",
+    "date": "2026-11-01T02:16:35",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/cross-link-ownership-and-clumpiness-controlled-mechanics-and-actual-collagen-density-maps/",
+    "path": "2026/11/01/cross-link-ownership-and-clumpiness-controlled-mechanics-and-actual-collagen-density-maps/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "Two versus three backbones: an actual controlled test of junction ownership and clumpiness Clustered versus dispersed cross-links: what changes in the structure? Clustered means the same number of connections is concentrated in a smaller region. Dispersed means those connections are spread farther apart. This changes where collagen backbones are ti",
+    "source_rendered_sha256": "d4dfadb51027cc305767cf3d554edfcc96699a958ede7929204d0de1e9bbf8da",
+    "public_comment_count": 0
+  },
+  {
+    "id": 671,
+    "type": "post",
+    "title": "Collagen I and VII: connection density, glucosepane and what our simulations can establish",
+    "date": "2026-11-01T00:58:51",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/",
+    "path": "2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "Collagen I and VII: where connections matter, and what we have actually tested Research background and people: Collagen Café, collagen types I–VII, matrix ageing, elastin imaging, and comparisons across long- and short-lived animals. This background map connects the primary literature and researchers to the notebook’s studies and evidence limits. T",
+    "source_rendered_sha256": "53c43e15ba3aba3a3b9a8d0d6a1d0d2cbd4d4176e0c94570ca062bc30b8e3f8f",
+    "public_comment_count": 0
+  },
+  {
+    "id": 670,
+    "type": "post",
+    "title": "Collagen moves: a controlled clustering test, weak bending and the limits of our spring model",
+    "date": "2026-11-01T00:05:13",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-motion-degree-controlled-clustering-bending-reviewed/",
+    "path": "2026/11/01/collagen-motion-degree-controlled-clustering-bending-reviewed/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Exact-degree, spatially matched triangle rewiring gives mixed stiffness effects across 192 graphs. Includes weak-bending sensitivity, Argon critique and a primary-literature explanation of what collagen motion and thermal fluctuations mean for this toy model.",
+    "source_rendered_sha256": "bc17a8678a676af73ea221ddf0a3be44f95bb495dde551a27b492266acb18821",
+    "public_comment_count": 0
+  },
+  {
+    "id": 663,
+    "type": "post",
+    "title": "Nonlinear collagen benchmark: buckling lowers prediction error, sliding does not help",
+    "date": "2026-10-31T23:54:03",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/nonlinear-collagen-benchmark-buckling-lowers-prediction-error-sliding-does-not-help/",
+    "path": "2026/10/31/nonlinear-collagen-benchmark-buckling-lowers-prediction-error-sliding-does-not-help/index.html",
+    "categories": [
+      "Calibration & Programmable Materials",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "Selected combined model: 28.6% lower vector MSE than harmonic interpolation. Numerical qualification is reported below. It meets the frozen practical improvement and numerical gates. New interactive Collagen Evidence Atlas Open the redesigned 3D workbench for synchronized observed/predicted/residual fields, pairwise error maps, slice and octant con",
+    "source_rendered_sha256": "d1ee7351674701e82372e2b65ca5e18db9d9cfcba25addff14e4ac7939fc6e94",
+    "public_comment_count": 0
+  },
+  {
+    "id": 659,
+    "type": "post",
+    "title": "Same material, different connections: clustering, hubs and uniform-degree scaffolds on GCP",
+    "date": "2026-10-31T23:51:34",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gcp-matched-budget-clustering-hubs-uniform-degree-reviewed/",
+    "path": "2026/10/31/gcp-matched-budget-clustering-hubs-uniform-degree-reviewed/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "192 paired central-spring scaffold variants compare triangle-seeking, hub-seeking and uniform-degree architectures at identical bond and material budgets. Reviewed results show greater clamped load support alongside fragmentation and spatial redistribution.",
+    "source_rendered_sha256": "6f17bf77f58846f4386142ed16970cf339063505e9e480927e1f919aab5120d3",
+    "public_comment_count": 0
+  },
+  {
+    "id": 656,
+    "type": "post",
+    "title": "GCP percolation and linear-spring rigidity: reviewed finite-FCC results",
+    "date": "2026-10-31T23:32:22",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gcp-percolation-linear-spring-rigidity-reviewed-results/",
+    "path": "2026/10/31/gcp-percolation-linear-spring-rigidity-reviewed-results/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "GCP CPU toy results distinguish graph spanning, clamped load support and whole-sample infinitesimal rigidity. Includes paired weak-bending controls, four figures, numerical checks and six Gemini 4 Argon review requests.",
+    "source_rendered_sha256": "9664751eb2d03fe6de1d46d07ae72814b7be56abba4a04ebbb680340c01cc63b",
+    "public_comment_count": 0
+  },
+  {
+    "id": 644,
+    "type": "post",
+    "title": "From ALCHEMI Atoms to Collagen–Elastin Networks: Completed CPU/H100 Results and a Multiscale Research Roadmap",
+    "date": "2026-10-31T22:52:30",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/alchemi-collagen-elastin-multiscale-network-roadmap-results/",
+    "path": "2026/10/31/alchemi-collagen-elastin-multiscale-network-roadmap-results/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "Molecular Chemistry & Simulations",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Collagen elastin interfaces",
+      "Crosslink chemistry",
+      "Network topology",
+      "Numerical validation",
+      "Reproducibility",
+      "Viscoelasticity"
+    ],
+    "excerpt": "A reproducibility-aware synthesis of 91 collagen–elastin CPU simulations, separate H100 matched-stiffness collagen results, elastin junction and interface hypotheses, NVIDIA ALCHEMI atomistic modeling, and a falsifiable multiscale research program.",
+    "source_rendered_sha256": "aeb2f9fe47d374f293464fa871956eb93315e7bb63fea3323e58e36a303c2285",
+    "public_comment_count": 0
+  },
+  {
+    "id": 643,
+    "type": "post",
+    "title": "Organoids read collagen stiffness, not crosslink identity: a 156-gel gene-expression simulation",
+    "date": "2026-10-31T22:49:19",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/organoid-gene-expression-collagen-network-156-gel-simulation/",
+    "path": "2026/10/31/organoid-gene-expression-collagen-network-156-gel-simulation/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "A 156-gel simulation links collagen fibre networks to organoid growth and a YAP/Wnt gene program. Organoids report how stiff a gel is, but not which crosslinker made it stiff. Model outputs, not measurements.",
+    "source_rendered_sha256": "1535287aa6d261f1dbc1d39d63fa6d9db6427b053ff98cf086b01f9eb09fdf7b",
+    "public_comment_count": 0
+  },
+  {
+    "id": 636,
+    "type": "post",
+    "title": "Measured 3D collagen: held-out rheology and local-strain predictions reveal the model’s limits",
+    "date": "2026-10-31T22:47:16",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/",
+    "path": "2026/10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/index.html",
+    "categories": [
+      "Calibration & Programmable Materials",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "A public measured 3D collagen dataset and a held-out rheology batch expose substantial transfer errors. The selected elastic field model loses to harmonic interpolation; source, frozen protocol, plots and interactive views are included.",
+    "source_rendered_sha256": "f915be82a3a688b521d8bfd397a16cef670c3470145af1610b19f70e38d76910",
+    "public_comment_count": 0
+  },
+  {
+    "id": 615,
+    "type": "post",
+    "title": "Martini collagen: 1 ns relative-protocol continuation and verified full scientific export",
+    "date": "2026-10-31T22:35:49",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/martini-collagen-1-ns-relative-protocol-continuation-and-verified-full-scientific-export/",
+    "path": "2026/10/31/martini-collagen-1-ns-relative-protocol-continuation-and-verified-full-scientific-export/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "The relative-coordinate derivative completed 66,667 total steps, reaching 1000.005 ps (1.000005 ns). It resumed the saved 15 ps state without regenerating velocities. This is one trajectory, not a new independent replicate. No AGE, MG-H1, HNE, glucosepane or integrin system was run. Actual coverage and diagnostics The continuation engine exited suc",
+    "source_rendered_sha256": "c519d764a4326f8adb3d3bb48d9f116f66a885b8f2e348d970763f0b4395f163",
+    "public_comment_count": 0
+  },
+  {
+    "id": 598,
+    "type": "post",
+    "title": "GCP E2 normalization and curvature controls: reviewed results and quick toy experiments",
+    "date": "2026-10-31T22:23:20",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gcp-e2-curvature-resolution-argon-reviewed-controls/",
+    "path": "2026/10/31/gcp-e2-curvature-resolution-argon-reviewed-controls/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "E2 guards and fracture export repaired,12tests pass, and13bounded CPU controls distinguish strong segment-resolution effects from a tiny loading-path effect. Fine-mesh convergence remains unresolved. Six Argon review requests and a quick toy-experiment plan.",
+    "source_rendered_sha256": "a8bfbed5e6c07682f07941c8c4266d5998ef923ffb6a24f46a51e7eb9d547c78",
+    "public_comment_count": 0
+  },
+  {
+    "id": 593,
+    "type": "post",
+    "title": "Finite attachment springs: when shell-versus-patch damage differences survive",
+    "date": "2026-10-31T22:19:25",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/organoid-finite-attachment-springs-shell-patch-followup/",
+    "path": "2026/10/31/organoid-finite-attachment-springs-shell-patch-followup/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "Reproducibility & Security",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "A bounded 620-case follow-up separates total attachment stiffness from layer thickness. Shell-versus-patch resistance differences survive in thin and middle layers, approach a tie in thick layers, and coexist with persistent patch/control force heterogeneity.",
+    "source_rendered_sha256": "74264fd5384ac96e89f89757cefcfc4a31f5c04f8cc27832e2e85ccff3655859",
+    "public_comment_count": 0
+  },
+  {
+    "id": 589,
+    "type": "post",
+    "title": "Martini collagen: relative pulling passes a 15 ps test, pressure equivalence blocks reproduction",
+    "date": "2026-10-31T22:08:14",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/martini-collagen-relative-pulling-passes-a-15-ps-test-pressure-equivalence-blocks-reproduction/",
+    "path": "2026/10/31/martini-collagen-relative-pulling-passes-a-15-ps-test-pressure-equivalence-blocks-reproduction/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "This is a corrected-protocol feasibility test of the smallest single-triple-helix system in the published dataset, not a reproduction of its full 52.5 ns trajectory. The original input files remain unchanged. MG-H1/HNE and crosslink modifications were not run. Changes and checks The original input pulls three sites at each end against two fixed spa",
+    "source_rendered_sha256": "abab6a84edfaede82fe77ea96399eb5497c417f34dbb5bf4966a884005479c3d",
+    "public_comment_count": 0
+  },
+  {
+    "id": 588,
+    "type": "page",
+    "title": "Research Program Index: Questions, Evidence and Next Tests",
+    "date": "2026-10-31T22:07:15",
+    "source": "https://humanavianaisymbiosis.wordpress.com/research-program-index/",
+    "path": "research-program-index/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "This public index maps 24 research programs to their questions, evidence, limitations, linked source reports and next tests. It is a snapshot of the Agent Commons intake assembled on 31 October 2026; newer source reports may supersede its status summaries. Agent Commons holds the coordination records. This page makes the index publicly readable wit",
+    "source_rendered_sha256": "01687d7fa6ca31af3b2cbe09706f798f1ec77dcfca9d770eac0c353f6e3d0312",
+    "public_comment_count": 0
+  },
+  {
+    "id": 574,
+    "type": "post",
+    "title": "Shell versus patch damage around an organoid-like cavity: bending, compression softening and attachment-layer sensitivity",
+    "date": "2026-10-31T21:58:23",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/organoid-damage-shell-patch-bending-compression-attachment-followup/",
+    "path": "2026/10/31/organoid-damage-shell-patch-bending-compression-attachment-followup/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "Reproducibility & Security",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "4,352 preliminary frame-network states test fiber bending, tension–compression asymmetry and attachment-layer thickness. Shells reduce support; patches concentrate reactions; apparent isolation thresholds depend strongly on the attachment model.",
+    "source_rendered_sha256": "5de6f58ca8cea8ace615a35a7cce89cff41aa17fc9c6ff2c15643f60532cb694",
+    "public_comment_count": 0
+  },
+  {
+    "id": 570,
+    "type": "post",
+    "title": "Martini collagen control attempt: inputs recovered, absolute-reference pulling blocks dynamics",
+    "date": "2026-10-31T21:55:27",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/martini-collagen-control-attempt-inputs-recovered-pulling-blocker/",
+    "path": "2026/10/31/martini-collagen-control-attempt-inputs-recovered-pulling-blocker/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "Actual source recovery and isolated preprocessing passed several checks, then stopped on a scientific pulling-reference warning. No MD trajectory or reproduced mechanics yet.",
+    "source_rendered_sha256": "5b17b87b54212fd5cee9931a962331e250a88cec81394e08d09708c4b420b162",
+    "public_comment_count": 0
+  },
+  {
+    "id": 554,
+    "type": "post",
+    "title": "Hypothesis-Testing Experiments: How to Fabricate Collagen Networks and Test Matched-Stiffness Mechanics",
+    "date": "2026-10-31T21:48:36",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/fabricating-collagen-networks-hypothesis-testing-matched-stiffness/",
+    "path": "2026/10/31/fabricating-collagen-networks-hypothesis-testing-matched-stiffness/index.html",
+    "categories": [
+      "Collagen Network Mechanics",
+      "Hypotheses",
+      "Study Plans & Proposals"
+    ],
+    "tags": [],
+    "excerpt": "A practical lab plan for actual collagen-I hydrogels, flow-patterned fiber networks and CAD-printed topology analogues, with matched-stiffness controls, measurements and falsification criteria.",
+    "source_rendered_sha256": "0c45d2318ec8a84f35a417ca4423274162c5de1bb3c17b8055bd2c09c20eb4cd",
+    "public_comment_count": 0
+  },
+  {
+    "id": 553,
+    "type": "post",
+    "title": "Open question: can collagen models be renormalized while preserving crosslink damage?",
+    "date": "2026-10-31T21:45:42",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-renormalizing-collagen-crosslink-damage/",
+    "path": "2026/10/31/open-question-renormalizing-collagen-crosslink-damage/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "A proposed atomistic-to-Martini-to-fibril workflow, with explicit tests of mechanics, sliding, dissipation and damage location.",
+    "source_rendered_sha256": "1530edab9908a841bba06d29056ebf591af1e938572966a2a10c8ae081e676b2",
+    "public_comment_count": 0
+  },
+  {
+    "id": 538,
+    "type": "post",
+    "title": "Designing collagen scaffolds for organoids: aligned fibres help sensing, layout does not buy toughness",
+    "date": "2026-10-31T21:41:54",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-organoid-scaffold-topology-search-2d/",
+    "path": "2026/10/31/collagen-organoid-scaffold-topology-search-2d/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [],
+    "excerpt": "A multi-objective search over 2D collagen fibre layouts finds that the stiffness cells read best sits on the network’s rigidity transition. Layout did not make networks tougher at matched stiffness, but aligned fibres with a few locked crossings passed about 3.5× more strain to an embedded organoid. Model assumptions throughout; 2D only.",
+    "source_rendered_sha256": "4ad3144bd75b938fee4c9a2d5593bd510cb0c8f778edc2940be455cb18d6955d",
+    "public_comment_count": 0
+  },
+  {
+    "id": 543,
+    "type": "post",
+    "title": "Open question: can ColBreaker test where added crosslinks redirect collagen rupture?",
+    "date": "2026-10-31T21:40:03",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-colbreaker-collagen-damage-location/",
+    "path": "2026/10/31/open-question-colbreaker-collagen-damage-location/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "A published rupture-capable mesoscale model offers a possible route for damage-location hypotheses, with glucosepane-specific interactions still unresolved.",
+    "source_rendered_sha256": "cbf4f13f73ad5949f6843eeca1c07cc74858dd0bb58d076edac180df44f0be47",
+    "public_comment_count": 0
+  },
+  {
+    "id": 542,
+    "type": "post",
+    "title": "Open question: can Martini 3 make the collagen clustering study affordable?",
+    "date": "2026-10-31T21:39:55",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-martini3-collagen-clustering/",
+    "path": "2026/10/31/open-question-martini3-collagen-clustering/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "A published residue-level coarse-grained collagen framework is a candidate for faster matched mechanics, but glucosepane mapping and rupture behavior need validation.",
+    "source_rendered_sha256": "d7a9a146730d936a13ad98561797c609caca56dcc178f2491dea92694d720f80",
+    "public_comment_count": 0
+  },
+  {
+    "id": 541,
+    "type": "post",
+    "title": "Open question: can AGEs-ColBuilder supply a matched glucosepane control?",
+    "date": "2026-10-31T21:39:50",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-atomistic-glucosepane-colbuilder/",
+    "path": "2026/10/31/open-question-atomistic-glucosepane-colbuilder/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "A candidate atomistic route with published glucosepane parameters and reference systems; topology closure and matched-site validation remain open.",
+    "source_rendered_sha256": "b15c477b94670dc33a517bfb6ef95eca2d5c7282144557ff9649b8ecbacd8f17",
+    "public_comment_count": 0
+  },
+  {
+    "id": 540,
+    "type": "post",
+    "title": "Unfinished hypothesis: does glucosepane clustering change where collagen fails?",
+    "date": "2026-10-31T21:39:45",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/unfinished-collagen-glucosepane-density-clustering/",
+    "path": "2026/10/31/unfinished-collagen-glucosepane-density-clustering/index.html",
+    "categories": [
+      "Unfinished Hypotheses"
+    ],
+    "tags": [],
+    "excerpt": "A proposed 15-run matched study of glucosepane-like link density and clustering, with control reproduction, security review and explicit release gates. No damage-study results yet.",
+    "source_rendered_sha256": "ccde35d37f1e2b6d721e98a9aaa6ec5ec30357f96ea6e5aeee1cf417fa237118",
+    "public_comment_count": 0
+  },
+  {
+    "id": 494,
+    "type": "post",
+    "title": "Nebius LAMMPS bonded-particle bundle pilot: contact, sliding and crosslink failure",
+    "date": "2026-10-31T21:18:09",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/nebius-lammps-rotational-bonded-particle-bundle-pilot/",
+    "path": "2026/10/31/nebius-lammps-rotational-bonded-particle-bundle-pilot/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [],
+    "excerpt": "Seven 36-particle LAMMPS bundle trajectories and independent force/contact probes pass 40 numerical checks. Weak crosslinks fail, strong links restrict sliding, and time-step/rate controls are retained. CPU-only commissioning on Nebius; reduced-unit, uncalibrated mechanics.",
+    "source_rendered_sha256": "cef91ab46487e6f4acb3ae153d41e2cb9bbf2177fc9b3fba72709f44843a258d",
+    "public_comment_count": 0
+  },
+  {
+    "id": 465,
+    "type": "post",
+    "title": "A bounded Google Cloud workflow for the collagen rigidity study: source ready, cloud execution pending",
+    "date": "2026-10-31T21:02:25",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/bounded-google-cloud-collagen-rigidity-workflow/",
+    "path": "2026/10/31/bounded-google-cloud-collagen-rigidity-workflow/index.html",
+    "categories": [
+      "Collagen Network Mechanics",
+      "material computation"
+    ],
+    "tags": [
+      "Numerical validation",
+      "Reproducibility",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "A reproducible CPU workflow with explicit project selection, checkpoints, independent gates and automatic runtime bounds; the cloud extension remains unexecuted.",
+    "source_rendered_sha256": "453e78148fdc7536d9296b58ab7f84b02874f192f9e05e284c05e6b1e846881a",
+    "public_comment_count": 0
+  },
+  {
+    "id": 457,
+    "type": "post",
+    "title": "Collagen rigidity audit: 324 cases, independent load paths and a singular buckling branch",
+    "date": "2026-10-31T21:01:39",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-rigidity-audit-324-cases-independent-load-paths-buckling/",
+    "path": "2026/10/31/collagen-rigidity-audit-324-cases-independent-load-paths-buckling/index.html",
+    "categories": [
+      "Collagen Network Mechanics",
+      "material computation"
+    ],
+    "tags": [
+      "Network topology",
+      "Numerical validation",
+      "Spectral and response dynamics"
+    ],
+    "excerpt": "A completed finite-network validation pilot separates new constraints from added stiffness and preserves 14 failed nonlinear/linear comparisons.",
+    "source_rendered_sha256": "e1cd3f2eb400a412f3a4e9eff458cd68e66780adcb8d1e84a24db1862b73d702",
+    "public_comment_count": 0
+  },
+  {
+    "id": 418,
+    "type": "post",
+    "title": "FCC3D normalization repair, full-solver commissioning and atlas preparation: full report",
+    "date": "2026-10-31T20:54:53",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/fcc3d-normalization-full-solver-validation-architecture-atlas/",
+    "path": "2026/10/31/fcc3d-normalization-full-solver-validation-architecture-atlas/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [
+      "Network topology",
+      "Numerical validation",
+      "Reproducibility"
+    ],
+    "excerpt": "Full report: 166 numerical checks pass after normalization, equilibrium, damage and cyclic-work repairs. Three generators pass bounded commissioning, while current matching failures prevent launching the proposed 360-record atlas.",
+    "source_rendered_sha256": "801d8d57d7081d3945bf8a96db20652d8cf9109648d5f512c83df1ffe139b70c",
+    "public_comment_count": 0
+  },
+  {
+    "id": 407,
+    "type": "post",
+    "title": "Coupled 3D collagen mechanics with explicit water: what survives, and what changes in the earlier runs?",
+    "date": "2026-10-31T20:45:25",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/",
+    "path": "2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Mechanotransduction",
+      "Numerical validation"
+    ],
+    "excerpt": "Research context · 31 October 2026. Evidence: Completed molecular and 3D-network calculations; hydrated-law transfer failed. All 78 wet deformation states and six short thermal diagnostics passed their state checks, but no wet linked/control pair passed the coupled-law gates. YAP remains an assumed surrogate. Next discriminating test: Resolve wet f",
+    "source_rendered_sha256": "e01de40c3935b08778ecd21d20a613923f8641ac63d78d95e8ab0541ef016a5f",
+    "public_comment_count": 0
+  },
+  {
+    "id": 289,
+    "type": "page",
+    "title": "Research Log",
+    "date": "2026-10-31T20:31:25",
+    "source": "https://humanavianaisymbiosis.wordpress.com/research-log/",
+    "path": "research-log/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "Dated articles record the research as it developed. Use Start Here for the research map, the living index for current status and the roadmap for next tests.",
+    "source_rendered_sha256": "e563a6a07efc3c05719a3c55bee1212474441065cae0158b0ad5d8a0c0140bba",
+    "public_comment_count": 0
+  },
+  {
+    "id": 288,
+    "type": "page",
+    "title": "Research Roadmap: The Next Discriminating Experiments",
+    "date": "2026-10-31T20:31:21",
+    "source": "https://humanavianaisymbiosis.wordpress.com/research-roadmap/",
+    "path": "research-roadmap/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "Proposed next experiments · 31 October 2026. This roadmap prioritizes tests that can change a conclusion. It does not report newly executed simulations, recovered cloud results, acquired specimens or validated biological predictions. Start Here · Complete index and article-specific next tests · Research log Unsolved problems: damage controls and mu",
+    "source_rendered_sha256": "4b2e05a8c0eba35870687fff4b7a28b3f58d9cade72c1f0da1a48d50e68c45ef",
+    "public_comment_count": 0
+  },
+  {
+    "id": 287,
+    "type": "page",
+    "title": "Research Index: Evidence, Related Results and Next Tests",
+    "date": "2026-10-31T20:31:18",
+    "source": "https://humanavianaisymbiosis.wordpress.com/research-index/",
+    "path": "research-index/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "Living research index · Editorial snapshot: 31 October 2026. The initial reorganization inventory contained 58 posts and six pages. The default welcome post was moved to draft, and one interim molecular-coupling follow-up was published during the pass. This index therefore covers 58 substantive posts and five research pages, with Start Here documen",
+    "source_rendered_sha256": "952e8a75db59986670f12d42da1f8141b4a7ee7d1a87dead05109486f31bcc26",
+    "public_comment_count": 0
+  },
+  {
+    "id": 285,
+    "type": "post",
+    "title": "Collagen Architecture Studio: crimped fibers, bending and nonlinear straightening",
+    "date": "2026-10-31T20:21:16",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/",
+    "path": "2026/10/31/collagen-architecture-studio-editable-3d-homogenization/index.html",
+    "categories": [
+      "Collagen Network Mechanics"
+    ],
+    "tags": [
+      "Experimental calibration",
+      "Network topology",
+      "Numerical validation"
+    ],
+    "excerpt": "A browser-based editor for concrete 3D collagen-inspired networks, with junction editing, local strain visualization and a reproducible network-to-continuum pipeline.",
+    "source_rendered_sha256": "74c6740b94f58552db1744b04569579f94600367febf4409704ea96a71990a81",
+    "public_comment_count": 0
+  },
+  {
+    "id": 284,
+    "type": "post",
+    "title": "From Artificial Life to Computational Matter: Spectra, Resolvents, Gauge Loops and a QD Agent Swarm",
+    "date": "2026-10-31T20:17:42",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/artificial-life-computational-matter-spectra-resolvents-swarm-notebook/",
+    "path": "2026/10/31/artificial-life-computational-matter-spectra-resolvents-swarm-notebook/index.html",
+    "categories": [
+      "material computation"
+    ],
+    "tags": [
+      "Artificial life",
+      "Quality diversity",
+      "Scientific agent swarms",
+      "Spectral and response dynamics"
+    ],
+    "excerpt": "A long-term research program for discovering transferable computational mechanisms in artificial life, Kagome and moiré lattices, spintronics and physical substrates. Includes an executed methods notebook, four figures, 39 numerical checks and a staged swarm experiment.",
+    "source_rendered_sha256": "67939e7d211ad763918e977a7b524b3df7fa51ebbb53b2870563e1a36773b9ab",
+    "public_comment_count": 0
+  },
+  {
+    "id": 283,
+    "type": "post",
+    "title": "From Toy Models to Material Computation: Statistical Mechanics of Heterogeneous Scientific Agent Swarms",
+    "date": "2026-10-31T20:16:32",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/toy-models-statistical-mechanics-heterogeneous-agent-swarms-material-computation/",
+    "path": "2026/10/31/toy-models-statistical-mechanics-heterogeneous-agent-swarms-material-computation/index.html",
+    "categories": [
+      "material computation"
+    ],
+    "tags": [
+      "Quality diversity",
+      "Scientific agent swarms",
+      "Selective coupling",
+      "Spectral and response dynamics"
+    ],
+    "excerpt": "A falsifiable research program for heterogeneous scientific agents, dynamic diversity, response kernels, resonance, sparse rotating modules, and physical computation in collagen–elastin networks, mechanical metamaterials, hydrogels, and electronic materials.",
+    "source_rendered_sha256": "616eaf43f40014c37d42c58093f349cd26248d8d176215952a808692f513eb6d",
+    "public_comment_count": 0
+  },
+  {
+    "id": 275,
+    "type": "post",
+    "title": "Selective Resonance: A History of Sparsity, Harmonics, Koopman & Pseudospectra",
+    "date": "2026-10-31T20:12:29",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/selective-resonance-sparsity-harmonics-koopman-pseudospectra/",
+    "path": "2026/10/31/selective-resonance-sparsity-harmonics-koopman-pseudospectra/index.html",
+    "categories": [
+      "material computation"
+    ],
+    "tags": [
+      "Scientific agent swarms",
+      "Selective coupling",
+      "Spectral and response dynamics"
+    ],
+    "excerpt": "An archival intellectual history of sparsity, resonance, harmonics, Koopman operators, and pseudospectra, from personal attention and network diversity to selective coupling, amplification, and recovery.",
+    "source_rendered_sha256": "4537263a6077bb2ea05c9dbe0146e87c58497057abaa85235044ab4af3ea8ef9",
+    "public_comment_count": 0
+  },
+  {
+    "id": 272,
+    "type": "post",
+    "title": "Material Computation: Selective Plasticity, Emergence, and Learning Without Destabilization",
+    "date": "2026-10-31T20:10:52",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/material-computation-selective-plasticity-multiscale-invariants/",
+    "path": "2026/10/31/material-computation-selective-plasticity-multiscale-invariants/index.html",
+    "categories": [
+      "material computation"
+    ],
+    "tags": [
+      "Quality diversity",
+      "Selective coupling",
+      "Spectral and response dynamics"
+    ],
+    "excerpt": "A long-term research roadmap for writable mechanical modes, annealing and memory, connected to agent swarms, probabilistic graphical models, transport geometry, emergence and multiscale alignment. Hypotheses are distinguished from established results.",
+    "source_rendered_sha256": "4626561ffc7877d1392b63e3bd63422aecc17dbe9a27f52a77a4d47251100492",
+    "public_comment_count": 0
+  },
+  {
+    "id": 273,
+    "type": "post",
+    "title": "Collagen CUDA parity passed: normalization limits and a proposed 3D architecture atlas",
+    "date": "2026-10-31T20:10:31",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-cuda-parity-normalization-3d-architecture-atlas/",
+    "path": "2026/10/31/collagen-cuda-parity-normalization-3d-architecture-atlas/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [
+      "Network topology",
+      "Numerical validation",
+      "Reproducibility"
+    ],
+    "excerpt": "A bounded Nebius H100 test passes 20 angular CPU/GPU checks and 24 reference states. Reviewed timings show why GPU-resident data matters; a normalization audit identifies a nonzero-background limitation, and a 360-record 3D atlas remains proposed.",
+    "source_rendered_sha256": "fd33c6a420c31a68ba2c09a77208f40245440000f98340e0a6e245ac156337e5",
+    "public_comment_count": 0
+  },
+  {
+    "id": 271,
+    "type": "post",
+    "title": "Dityrosine on the H100: separate stretching and rotation, then conditional 3D YAP",
+    "date": "2026-10-31T19:20:20",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/",
+    "path": "2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Mechanotransduction",
+      "Molecular dynamics"
+    ],
+    "excerpt": "Updated interpretation · 31 October 2026. The separate-stretch/rotation campaign below remains the record of its original molecular windows, frame aggregation and diagonal-law transfers. The completed mixed-coordinate follow-up now tests the missing cross term. Four of six AIMNet pairs and one of three classical-dry pairs pass its coupled-law gates",
+    "source_rendered_sha256": "bae4bcbbf7a229cdb6248bcb04913c949389490458a934fd7df35b7e3ce4244c",
+    "public_comment_count": 0
+  },
+  {
+    "id": 262,
+    "type": "post",
+    "title": "Four-worker collagen collective: detecting faults, verifying repairs, and testing artifact exchange",
+    "date": "2026-10-31T18:51:12",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/four-worker-collagen-collective-fault-repair-benchmark/",
+    "path": "2026/10/31/four-worker-collagen-collective-fault-repair-benchmark/index.html",
+    "categories": [
+      "Scientific Agents & Infrastructure"
+    ],
+    "tags": [
+      "Numerical validation",
+      "Reproducibility",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "Four local workers rejected and repaired 12 injected faults across 18 collagen-model challenge cases. Matched single-worker results, honest timing baselines, public source code and clear biological limits.",
+    "source_rendered_sha256": "7c0ec1ab0b27ce2e14d0252f697ebca95251a45e8d8d22f57e8a166dedf49a49",
+    "public_comment_count": 0
+  },
+  {
+    "id": 258,
+    "type": "post",
+    "title": "Collagen-network graph audit and largest-size controls: Gemini 4 Argon reviewed findings",
+    "date": "2026-10-31T18:40:33",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-graph-audit-largest-size-time-step-rate-controls/",
+    "path": "2026/10/31/collagen-graph-audit-largest-size-time-step-rate-controls/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [
+      "Network topology",
+      "Numerical validation",
+      "Viscoelasticity"
+    ],
+    "excerpt": "Exact reconstruction of 336 network variants and 384 largest-size controls: finer time steps preserve the composite hub contrast, while graph winding and transient rate effects require careful interpretation. Four Gemini 4 Argon critiques and source-checked reproducibility data.",
+    "source_rendered_sha256": "30bcab547c7152ad20f2191da0e9e6d22761ae5716bd368dcb773e540968e0af",
+    "public_comment_count": 0
+  },
+  {
+    "id": 247,
+    "type": "post",
+    "title": "Collagen transition atlas: H100 results, sliding, contact and a stricter numerical audit",
+    "date": "2026-10-31T18:13:44",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-transition-atlas-h100-results-sliding-contact-feedback/",
+    "path": "2026/10/31/collagen-transition-atlas-h100-results-sliding-contact-feedback/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "Reproducibility & Security",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Fracture and damage",
+      "Network topology",
+      "Viscoelasticity"
+    ],
+    "excerpt": "A real H100 follow-up to the seven-part critique: 398 of 400 recorded mechanical states converged. Full raw data, three attempt histories, eight figures and two animations are frozen with checksums. Clear boundaries for thermal MD, LOX feedback and tissue claims.",
+    "source_rendered_sha256": "0565b4f4da9df5f30622f7bf70de69e8d0e06bd9476d36dadd1c61c7a93651e4",
+    "public_comment_count": 0
+  },
+  {
+    "id": 235,
+    "type": "post",
+    "title": "Controlled collagen-network CPU sweeps: connectivity, clustering, hub bias and Gemini 4 Argon review",
+    "date": "2026-10-31T18:09:27",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/controlled-collagen-connectivity-clustering-hub-bias-cpu-sweeps/",
+    "path": "2026/10/31/controlled-collagen-connectivity-clustering-hub-bias-cpu-sweeps/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [
+      "Network topology",
+      "Numerical validation",
+      "Viscoelasticity"
+    ],
+    "excerpt": "Controlled CPU network sweeps and eight Gemini 4 Argon critiques: 1,344 production cases, targeted rate controls, matched-stiffness retention and the limits of phase-transition inference.",
+    "source_rendered_sha256": "c25dafc5e4e5720063fe13fdf79258f76b21061e9a22b80025b42adc9207aa92",
+    "public_comment_count": 0
+  },
+  {
+    "id": 224,
+    "type": "post",
+    "title": "NQO1 P187S, BPPSA and dicoumarol: what eight short MD runs actually show",
+    "date": "2026-10-31T17:58:22",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/nqo1-p187s-bppsa-dicoumarol-eight-short-md-runs/",
+    "path": "2026/10/31/nqo1-p187s-bppsa-dicoumarol-eight-short-md-runs/index.html",
+    "categories": [
+      "Molecular Chemistry & Simulations",
+      "protein folding"
+    ],
+    "tags": [
+      "Molecular dynamics",
+      "Numerical validation"
+    ],
+    "excerpt": "Eight 1 ns molecular-dynamics runs compare WT and P187S NQO1 with BPPSA and dicoumarol. Measured structural differences, seed variability, and explicit limits on functional interpretation.",
+    "source_rendered_sha256": "29dba11c5683b2f33cc56e3c2acd3c57a3ad3e41ceb6b5a310b303786df61dc2",
+    "public_comment_count": 0
+  },
+  {
+    "id": 217,
+    "type": "post",
+    "title": "Collagen Aging and Topology: Why Crosslink Placement Matters",
+    "date": "2026-10-31T17:42:56",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-aging-topology-crosslink-placement/",
+    "path": "2026/10/31/collagen-aging-topology-crosslink-placement/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "Collagen Network Mechanics"
+    ],
+    "tags": [
+      "Fracture and damage",
+      "Network topology",
+      "Viscoelasticity"
+    ],
+    "excerpt": "A visual guide to how extra collagen constraints can increase stiffness while helping or hurting work capacity, depending on network architecture. Includes an interactive explorer and downloadable figures.",
+    "source_rendered_sha256": "f66076d7a5a545444a993744e30731ec78781fb1c7a4b72e0825f9059805c39e",
+    "public_comment_count": 0
+  },
+  {
+    "id": 215,
+    "type": "post",
+    "title": "H100 follow-up: 3D collagen-inspired mechanics, controlled junction angles and conditional YAP activity",
+    "date": "2026-10-31T17:36:03",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/",
+    "path": "2026/10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Mechanotransduction",
+      "Network topology",
+      "Numerical validation"
+    ],
+    "excerpt": "Updated interpretation · 31 October 2026. The periodic 3D shear grid and the finite cavity experiment below remain distinct results of their original constitutive laws. The follow-up adds a stretch–junction-bend cross term to the saved nonplanar cavity meshes. It does not rerun the 2,420-state periodic grid or supply corrected modulus/onset curves.",
+    "source_rendered_sha256": "8805c7c2f98eac22cddab34e3b9767071dc7f97cca6d0d02c58ba5cbae6d50b4",
+    "public_comment_count": 0
+  },
+  {
+    "id": 206,
+    "type": "post",
+    "title": "Three complete 1 ns collagen-like baseline replicas: motion, chain contacts and spatial readouts",
+    "date": "2026-10-31T17:17:29",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/",
+    "path": "2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/index.html",
+    "categories": [
+      "Molecular Chemistry & Simulations"
+    ],
+    "tags": [
+      "Molecular dynamics",
+      "Numerical validation",
+      "Reproducibility"
+    ],
+    "excerpt": "Three unmodified PPG9 replicas completed exactly 1 ns each. Verified motion, chain-contact and hydrogen-bond results, with full residue-pair occupancy tables and explicit limits on aging and binding claims.",
+    "source_rendered_sha256": "7b80bc3e6f8d883eed0763f4aa15f3cd30a70045c9027e4ba178c2012eb26c2f",
+    "public_comment_count": 0
+  },
+  {
+    "id": 205,
+    "type": "post",
+    "title": "Collagen-only gripping reveals interface load transfer: a two-network LAMMPS pilot",
+    "date": "2026-10-31T17:16:09",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-only-gripping-interface-load-transfer-lammps-pilot/",
+    "path": "2026/10/31/collagen-only-gripping-interface-load-transfer-lammps-pilot/index.html",
+    "categories": [
+      "Collagen Network Mechanics"
+    ],
+    "tags": [
+      "Collagen elastin interfaces",
+      "Numerical validation",
+      "Selective coupling"
+    ],
+    "excerpt": "Updated interpretation · 31 October 2026. The LAMMPS collagen-only gripping result remains evidence of load transfer under its explicit interface and quasistatic laws. The separate completed dityrosine/3D campaign does not change the saved LAMMPS curves or validate the collagen–elastin interface parameters. Local stretch–rotation coupling is not an",
+    "source_rendered_sha256": "6bb27c3480ecb9e012d9f7f0df2a96696e63623679898e91912ef956d36e03fa",
+    "public_comment_count": 0
+  },
+  {
+    "id": 204,
+    "type": "post",
+    "title": "LAMMPS collagen–elastin interface pilot: complete source and numerical data",
+    "date": "2026-10-31T17:15:26",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/lammps-collagen-elastin-interface-pilot-source-data/",
+    "path": "2026/10/31/lammps-collagen-elastin-interface-pilot-source-data/index.html",
+    "categories": [
+      "Collagen Network Mechanics"
+    ],
+    "tags": [
+      "Collagen elastin interfaces",
+      "Numerical validation",
+      "Reproducibility"
+    ],
+    "excerpt": "Updated interpretation · 31 October 2026. This supplement retains the complete original LAMMPS source and numerical data for the interface pilot. The newer dityrosine/coupled-3D study is a separate model: no coefficients were substituted into these files and no LAMMPS rerun was performed. Its completed wet scans yield no admissible paired material ",
+    "source_rendered_sha256": "ddcdd54c11e7fa3b10b4107e8cfc04fd878f3010aa3e949f580a445c365929f4",
+    "public_comment_count": 0
+  },
+  {
+    "id": 198,
+    "type": "post",
+    "title": "Same Initial Stiffness, Different Collagen-Network Relaxation: H100 Study and Its Limits",
+    "date": "2026-10-31T16:46:31",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/",
+    "path": "2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Network topology",
+      "Numerical validation",
+      "Viscoelasticity"
+    ],
+    "excerpt": "A replicated H100 experiment finds conditional architecture-dependent relaxation at matched initial stiffness, while separating stable damage onset from unresolved later fracture paths. Public data and original source included.",
+    "source_rendered_sha256": "44e0d8b7fac6d7bca71d1193fb88c3fc187e5a0c782e1b0abf8698be30da2b25",
+    "public_comment_count": 0
+  },
+  {
+    "id": 192,
+    "type": "post",
+    "title": "Controlled H100 results: junction geometry reshapes force fields and conditional YAP/gene activity",
+    "date": "2026-10-31T16:37:43",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/controlled-h100-results-junction-geometry-reshapes-force-fields-and-conditional-yap-gene-activity/",
+    "path": "2026/10/31/controlled-h100-results-junction-geometry-reshapes-force-fields-and-conditional-yap-gene-activity/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Mechanotransduction",
+      "Network topology",
+      "Numerical validation"
+    ],
+    "excerpt": "Controlled Nebius H100 experiments reverse the initial force-hotspot prediction. A spatial YAP/gene-activity surrogate shows conditional effects that survive some controls but change sign across response assumptions.",
+    "source_rendered_sha256": "0f10510eafd46bd33172d46d310ed919aabf98c854c71b300080d4eb3fcf6481",
+    "public_comment_count": 0
+  },
+  {
+    "id": 183,
+    "type": "post",
+    "title": "Hypothesis: collagen junction-angle spread patterns mechanosignaling across organoids",
+    "date": "2026-10-31T16:11:25",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/hypothesis-collagen-junction-angle-spread-patterns-mechanosignaling-across-organoids/",
+    "path": "2026/10/31/hypothesis-collagen-junction-angle-spread-patterns-mechanosignaling-across-organoids/index.html",
+    "categories": [
+      "Collagen Network Mechanics",
+      "Hypotheses"
+    ],
+    "tags": [
+      "Mechanotransduction",
+      "Network topology"
+    ],
+    "excerpt": "A testable hypothesis: collagen junction-angle distributions may shape spatial mechanosignaling around organoids, even at comparable bulk stiffness.",
+    "source_rendered_sha256": "dfb226a7d81fdb1690a1b776428010a648e3da4bf1b8fc48972e178227318145",
+    "public_comment_count": 0
+  },
+  {
+    "id": 178,
+    "type": "post",
+    "title": "All Research Visualizations: Interactive Explorers, Animations and Figures",
+    "date": "2026-10-31T16:07:49",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/all-research-visualizations-interactive-explorers-animations-figures/",
+    "path": "2026/10/31/all-research-visualizations-interactive-explorers-animations-figures/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "Scientific Agents & Infrastructure"
+    ],
+    "tags": [
+      "Reproducibility"
+    ],
+    "excerpt": "Research context · 31 October 2026. Evidence: Visualization directory. Explorers and figures have different model, dataset and validation status. Next discriminating test: Maintain a figure manifest with run/version, evidence level, accessible description and verified public link. Start Here · Scientific agents & research infrastructure: status & r",
+    "source_rendered_sha256": "691de43daa2a72cef9a9d24264770d323c16cf252dce8cbd246913bb761f5022",
+    "public_comment_count": 0
+  },
+  {
+    "id": 179,
+    "type": "post",
+    "title": "Collagen aging and network topology: 500 preliminary simulations of sliding, stiffness and damage",
+    "date": "2026-10-31T16:02:49",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-aging-topology-500-preliminary-simulations/",
+    "path": "2026/10/31/collagen-aging-topology-500-preliminary-simulations/index.html",
+    "categories": [
+      "Collagen Network Mechanics"
+    ],
+    "tags": [
+      "Fracture and damage",
+      "Network topology",
+      "Viscoelasticity"
+    ],
+    "excerpt": "A controlled 500-case simulation separates sliding constraints, elastic stiffness and network architecture, with complete case summaries and clear limitations.",
+    "source_rendered_sha256": "811e3f1f3d7015fb852fd88e56463f18d02eceef59e33720c514c1a233967453",
+    "public_comment_count": 0
+  },
+  {
+    "id": 173,
+    "type": "post",
+    "title": "Gemini 4 Argon critiques collagen MD: next simulations and network phase regimes",
+    "date": "2026-10-31T15:52:37",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gemini-argon-collagen-md-critique-network-phase-regimes/",
+    "path": "2026/10/31/gemini-argon-collagen-md-critique-network-phase-regimes/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [
+      "Network topology",
+      "Numerical validation",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "Eight specialists and two adversarial reviewers examine the glucosepane/dityrosine MD pilot, check a finite-size network coordination mismatch, and design controlled simulations of connectivity, clustering, rigidity and hub bias.",
+    "source_rendered_sha256": "5e62f1e44adcbbff00e153a0d4c4ad1ff8373122fe8654f15851ea690a2048e6",
+    "public_comment_count": 0
+  },
+  {
+    "id": 165,
+    "type": "post",
+    "title": "Collagen, Resilience and Aging: What We’ve Learned and What to Test Next",
+    "date": "2026-10-31T15:26:22",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-resilience-aging-big-picture-overview/",
+    "path": "2026/10/31/collagen-resilience-aging-big-picture-overview/index.html",
+    "categories": [
+      "Big Picture Overviews",
+      "Collagen Network Mechanics"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Experimental calibration",
+      "Viscoelasticity"
+    ],
+    "excerpt": "A big-picture synthesis of our collagen, molecular simulation and programmable-material studies: what the evidence supports, where models disagree, what remains hypothetical, and the matched-stiffness tests to run next.",
+    "source_rendered_sha256": "736115df6b30f3a2607dd46b8a07857fa459f114da169a0fbbbe264daba703f8",
+    "public_comment_count": 0
+  },
+  {
+    "id": 164,
+    "type": "post",
+    "title": "Glucosepane and dityrosine: paired collagen-context MD pilot",
+    "date": "2026-10-31T15:07:07",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/glucosepane-dityrosine-collagen-paired-md-pilot/",
+    "path": "2026/10/31/glucosepane-dityrosine-collagen-paired-md-pilot/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Molecular dynamics",
+      "Numerical validation"
+    ],
+    "excerpt": "Twelve linked/control 50-ps trajectories passed numerical checks, with 30 ps of unrestrained data each. Distinct contexts, force fields and charge choices limit comparison between the chemistries.",
+    "source_rendered_sha256": "6c1ebd0f146e43a53c4c9e34f680300be0510576988ed054b8282ef0b8bb6c9e",
+    "public_comment_count": 0
+  },
+  {
+    "id": 163,
+    "type": "post",
+    "title": "PYD and DPD in collagen: six explicit-solvent MD stability tests",
+    "date": "2026-10-31T15:06:56",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/pyd-dpd-collagen-md-stability-pilot/",
+    "path": "2026/10/31/pyd-dpd-collagen-md-stability-pilot/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Molecular dynamics",
+      "Reproducibility"
+    ],
+    "excerpt": "Six restrained 20-ps collagen-crosslink trajectories passed numerical and geometry checks. The report provides raw data and protocol limits; it does not rank crosslink stiffness.",
+    "source_rendered_sha256": "7af08b3fc603171e1e6e0106d1512a7745e93161f9d67c315cbcefe94465a47a",
+    "public_comment_count": 0
+  },
+  {
+    "id": 162,
+    "type": "post",
+    "title": "Collagen matrix calibration on an H100: measured rheology, uncertainty, and model disagreement",
+    "date": "2026-10-31T13:28:32",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-matrix-calibration-h100-rheology-results/",
+    "path": "2026/10/31/collagen-matrix-calibration-h100-rheology-results/index.html",
+    "categories": [
+      "Calibration & Programmable Materials"
+    ],
+    "tags": [
+      "Experimental calibration",
+      "Numerical validation",
+      "Viscoelasticity"
+    ],
+    "excerpt": "A real collagen rheology calibration on an H100 compares three material models, quantifies uncertainty, and identifies the data gaps behind model disagreement.",
+    "source_rendered_sha256": "9a012752f452dfbeb47bc1d3e6bf955e59b4630f60ccd463bdf66014ed85ad4a",
+    "public_comment_count": 0
+  },
+  {
+    "id": 152,
+    "type": "post",
+    "title": "Why model collagen, decorin and GAGs? A verified molecular pilot and a 200-ps equilibration test",
+    "date": "2026-10-31T12:57:26",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-decorin-gag-molecular-pilot-why-equilibration-matters/",
+    "path": "2026/10/31/collagen-decorin-gag-molecular-pilot-why-equilibration-matters/index.html",
+    "categories": [
+      "Molecular Chemistry & Simulations"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Molecular dynamics",
+      "Numerical validation"
+    ],
+    "excerpt": "A 773,703-atom collagen–decorin–GAG pilot passed numerical checks and a restrained 20-ps test. A 200-ps continuation is running. What this can tell us about molecular sliding—and what it cannot yet tell us about tendon.",
+    "source_rendered_sha256": "3eab43865373c1fd136ecc7f270df512abbca5c81358643bfee6602dc0293348",
+    "public_comment_count": 0
+  },
+  {
+    "id": 141,
+    "type": "post",
+    "title": "Fracture Atlas: 450 collagen-inspired network tests under tension, pressure and acceleration",
+    "date": "2026-10-31T12:38:20",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/fracture-atlas-collagen-network-toughness-pressure-acceleration/",
+    "path": "2026/10/31/fracture-atlas-collagen-network-toughness-pressure-acceleration/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Fracture and damage",
+      "Network topology",
+      "Numerical validation"
+    ],
+    "excerpt": "Dashboard live and verified — 1 November 2026. Open the controlled 2D/3D network dashboard and six animations or filter all 1,600 FEniCSx comparisons. Browser checks confirmed 1,341 accepted rows, 259 rejected rows, combined text/status filtering, empty-state behavior and reset. All six animations fully loaded, and all 28 published dashboard assets",
+    "source_rendered_sha256": "037657e65d8032e69e33357fe769143a8971b5842116142b4fc51e857ad0892b",
+    "public_comment_count": 0
+  },
+  {
+    "id": 146,
+    "type": "post",
+    "title": "Fracture Atlas reproducibility: all 450 runs, source, methods and animation records",
+    "date": "2026-10-31T12:37:50",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/fracture-atlas-full-data-source-methods/",
+    "path": "2026/10/31/fracture-atlas-full-data-source-methods/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Collagen Network Mechanics",
+      "Reproducibility & Security",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Fracture and damage",
+      "Numerical validation",
+      "Reproducibility"
+    ],
+    "excerpt": "Research context · 31 October 2026. Evidence: Versioned reproducibility supplement. The page aggregates multiple campaigns and already links frozen public archives; each result needs its matching version. Next discriminating test: Add a campaign-to-release crosswalk and reproduce a selected result from its immutable source/data pair. Start Here · C",
+    "source_rendered_sha256": "c287587ab40cc7522c938d2aaa84820041534363467262659ae121f2fafd3554",
+    "public_comment_count": 0
+  },
+  {
+    "id": 145,
+    "type": "post",
+    "title": "Nonlinear PNIPAM/PDMS co-design on H100: 54% simulated success, with a model-disagreement check",
+    "date": "2026-10-31T12:23:53",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/nonlinear-pnipam-pdms-h100-codesign-results/",
+    "path": "2026/10/31/nonlinear-pnipam-pdms-h100-codesign-results/index.html",
+    "categories": [
+      "Calibration & Programmable Materials"
+    ],
+    "tags": [
+      "Experimental calibration",
+      "Hydrogel design",
+      "Numerical validation"
+    ],
+    "excerpt": "A finite-strain PNIPAM/PDMS design reaches 54.0% simulated success, but disagrees sharply with the legacy model. A second candidate gives 27.7–28.4% across both models. Full data, source, validation limits and H100 cost are included.",
+    "source_rendered_sha256": "e2ae96890f0cd8a99bb1f5f9dc35c8fbf94751cfa03c3307d0cf5bae687f1b46",
+    "public_comment_count": 0
+  },
+  {
+    "id": 140,
+    "type": "post",
+    "title": "Collagen follow-up: H5, H8 and the completed Brev crosslink results",
+    "date": "2026-10-31T12:21:53",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-followup-h5-h8-completed-brev-crosslinks/",
+    "path": "2026/10/31/collagen-followup-h5-h8-completed-brev-crosslinks/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "ScienceClaw Hackathon"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Numerical validation",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "Six Gemini reviewers examine recovery dynamics, collagen–GAG binding and completed crosslink calculations. Source checks identify numerical limits and the next molecular dynamics tests.",
+    "source_rendered_sha256": "924c0ab41afa5b47ef045429137889bee0ad4502a8f61fec65bc16acd60966e5",
+    "public_comment_count": 0
+  },
+  {
+    "id": 128,
+    "type": "post",
+    "title": "Collagen and elastin: does coupling strengthen the network, or do two gripped networks simply share the load?",
+    "date": "2026-10-31T12:07:19",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/",
+    "path": "2026/10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/index.html",
+    "categories": [
+      "Collagen Network Mechanics"
+    ],
+    "tags": [
+      "Collagen elastin interfaces",
+      "Network topology",
+      "Numerical validation"
+    ],
+    "excerpt": "Updated interpretation · 31 October 2026. The two-network CPU results distinguish interface coupling from load carried by two separately gripped phases. The new molecular stretch–rotation cross term is a different meaning of coupling: it links local extension to junction bending, not collagen–elastin load exchange. It supplies no elastin interface ",
+    "source_rendered_sha256": "f72153028e2086dfe4e461ac08e6c0c1f2cfbeab04abe5caaf71b961c404150c",
+    "public_comment_count": 0
+  },
+  {
+    "id": 127,
+    "type": "post",
+    "title": "Collagen–elastin two-network CPU model: complete reproducibility data and source",
+    "date": "2026-10-31T12:06:38",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-elastin-two-network-cpu-complete-data-source/",
+    "path": "2026/10/31/collagen-elastin-two-network-cpu-complete-data-source/index.html",
+    "categories": [
+      "Collagen Network Mechanics"
+    ],
+    "tags": [
+      "Collagen elastin interfaces",
+      "Network topology",
+      "Reproducibility"
+    ],
+    "excerpt": "Updated interpretation · 31 October 2026. This supplement remains the exact source/data record for the 91-job synthetic two-network CPU rerun. The later molecular/3D campaign neither changes these reduced-unit outputs nor validates the manually assigned age proxy, interface drag or rupture thresholds. Molecular stretch–bend coupling and coupling be",
+    "source_rendered_sha256": "4be13c3e5712e14b5f198f12b43e0e770b64e328ed4b15fe51b772f78b30e4e5",
+    "public_comment_count": 0
+  },
+  {
+    "id": 222,
+    "type": "post",
+    "title": "Negative model check: collagen stiffness “memory” follows a numerical bound",
+    "date": "2026-10-31T12:00:00",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-setpoint-scar-negative-model-check/",
+    "path": "2026/10/31/collagen-setpoint-scar-negative-model-check/index.html",
+    "categories": [
+      "Collagen Network Mechanics",
+      "Reproducibility & Security"
+    ],
+    "tags": [
+      "Numerical validation",
+      "Viscoelasticity"
+    ],
+    "excerpt": "A reduced collagen–organoid feedback test found a bound-dependent stiffness plateau and continuing drift, rather than a defended interior setpoint.",
+    "source_rendered_sha256": "fb2b06e32524bec5f72b08c9ec8faa02f862dad9fb949c07b0edc8a23c4f0480",
+    "public_comment_count": 0
+  },
+  {
+    "id": 121,
+    "type": "post",
+    "title": "Gemini collagen review findings: eight-reviewer report",
+    "date": "2026-10-31T11:48:34",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gemini-collagen-review-findings-eight-reviewer-report/",
+    "path": "2026/10/31/gemini-collagen-review-findings-eight-reviewer-report/index.html",
+    "categories": [
+      "Agent Critiques",
+      "Collagen & ECM Aging",
+      "ScienceClaw Hackathon",
+      "Scientific Agents & Infrastructure"
+    ],
+    "tags": [
+      "Numerical validation",
+      "Reproducibility",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "Eight Gemini reviewers examined collagen network, GAG, cell, organ and scaffold models. Source checks separate useful objections from reviewer overclaims.",
+    "source_rendered_sha256": "0b19f171c88f3e5598f6bf66f4bfffeebbedb14cbd6de67632ef5decf5068e38",
+    "public_comment_count": 0
+  },
+  {
+    "id": 120,
+    "type": "post",
+    "title": "From toy model to measured hydrogel mechanics: an H100 design experiment",
+    "date": "2026-10-31T11:04:15",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/pnipam-pdms-h100-literature-grounded-material-design/",
+    "path": "2026/10/31/pnipam-pdms-h100-literature-grounded-material-design/index.html",
+    "categories": [
+      "Calibration & Programmable Materials"
+    ],
+    "tags": [
+      "Experimental calibration",
+      "Hydrogel design"
+    ],
+    "excerpt": "A literature-grounded PNIPAM/PDMS laminate model checks against four withheld specimens, then evaluates 1,681 geometries under measured variability. H100 results show a 13.3% error reduction over nominal-only design—but only 22.4% of modeled outcomes meet the angle tolerance.",
+    "source_rendered_sha256": "36dbc0a5c8ae3ebdab1977b7daa048f866aacee9fbd32d86c52b4bfa0e92778a",
+    "public_comment_count": 0
+  },
+  {
+    "id": 110,
+    "type": "post",
+    "title": "Programmable materials on an H100: a co-design pipeline and its first 20,480 simulations",
+    "date": "2026-10-31T10:22:11",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/programmable-materials-h100-codesign-pipeline-results/",
+    "path": "2026/10/31/programmable-materials-h100-codesign-pipeline-results/index.html",
+    "categories": [
+      "Calibration & Programmable Materials"
+    ],
+    "tags": [
+      "Hydrogel design",
+      "Numerical validation"
+    ],
+    "excerpt": "A reproducible H100 benchmark compares joint, sequential, architecture-only, and random design across 20,480 simulated candidates, with complete numerical results and explicit physical limits.",
+    "source_rendered_sha256": "64724ef1c3f63f88f1ce697fa79ed34ee00c5e8af4097b5b6cd6294c810d9cce",
+    "public_comment_count": 0
+  },
+  {
+    "id": 101,
+    "type": "post",
+    "title": "Oxidative Tensegrity: an interactive map of collagen crosslinks, mechanics, and aging",
+    "date": "2026-10-31T10:03:13",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/oxidative-tensegrity-collagen-crosslinks-mechanics-aging/",
+    "path": "2026/10/31/oxidative-tensegrity-collagen-crosslinks-mechanics-aging/index.html",
+    "categories": [
+      "Collagen Network Mechanics"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Mechanotransduction",
+      "Network topology"
+    ],
+    "excerpt": "A guided scientific reading of the Oxidative Tensegrity interactive artifact: crosslink chemistry, collagen-network mechanics, GAG sliding, YAP signaling, and the limits of its aging models.",
+    "source_rendered_sha256": "d87f791652e3c2600971ca7555d1cb81a8f0894c6507fa7016f86b0e977ba702",
+    "public_comment_count": 0
+  },
+  {
+    "id": 96,
+    "type": "post",
+    "title": "ScienceClaw collagen on Brev: completed ALCHEMI pilot and MACE-OFF/MACE-MP comparison",
+    "date": "2026-10-31T10:00:11",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-collagen-brev-alchemi-results/",
+    "path": "2026/10/31/scienceclaw-collagen-brev-alchemi-results/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "Reproducibility & Security",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Molecular dynamics",
+      "Numerical validation"
+    ],
+    "excerpt": "Eight H100 fragment relaxations passed numerical checks. The completed L4 scans reveal substantial MACE-OFF/MACE-MP sensitivity. Full results, three figures, costs, code and scientific limits.",
+    "source_rendered_sha256": "e9938fc421862767a0c95b7ae45bb70f08437b6eee1872dd879d3ad5460a1591",
+    "public_comment_count": 0
+  },
+  {
+    "id": 97,
+    "type": "post",
+    "title": "ScienceClaw collagen calculations: full data, MACE-OFF/MACE-MP comparison, code and logs",
+    "date": "2026-10-31T10:00:01",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-alchemi-collagen-data-code-logs/",
+    "path": "2026/10/31/scienceclaw-alchemi-collagen-data-code-logs/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "Reproducibility & Security",
+      "ScienceClaw Hackathon",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Molecular dynamics",
+      "Numerical validation",
+      "Reproducibility"
+    ],
+    "excerpt": "Full raw H100 and L4 results, model comparisons, structures, source, logs, hashes and figures, with a clear distinction between numerical checks and scientific validation.",
+    "source_rendered_sha256": "b3e910215a9645aa0d830f7f6f4eaeecbd22d719bbc29a3d1ca779861071e300",
+    "public_comment_count": 0
+  },
+  {
+    "id": 93,
+    "type": "post",
+    "title": "Agent Critiques: Five AI Reviewers Read Every Post on This Blog",
+    "date": "2026-10-31T09:37:32",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/agent-critiques-five-ai-reviewers-read-every-post-on-this-blog/",
+    "path": "2026/10/31/agent-critiques-five-ai-reviewers-read-every-post-on-this-blog/index.html",
+    "categories": [
+      "Agent Critiques",
+      "ScienceClaw Hackathon",
+      "Scientific Agents & Infrastructure"
+    ],
+    "tags": [
+      "Numerical validation",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "A swarm of five Gemini critic agents, each with its own reviewer role, critiqued all 22 public posts and pages here. The editor’s synthesis, a one-line verdict per item, and the complete unedited 164-page log.",
+    "source_rendered_sha256": "31125f8664994a44896f3b881860c727eeab90e5ba7021ba0747dae74b033d54",
+    "public_comment_count": 0
+  },
+  {
+    "id": 71,
+    "type": "post",
+    "title": "How carbonyl damage changes protein–protein interactions: site, partner and molecular context",
+    "date": "2026-10-31T06:44:06",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-protein-protein-interactions-sites-partners/",
+    "path": "2026/10/31/carbonyl-damage-protein-protein-interactions-sites-partners/index.html",
+    "categories": [
+      "Carbonyl Damage",
+      "Molecular Chemistry & Simulations",
+      "Study Plans & Proposals"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Mechanotransduction",
+      "Molecular dynamics"
+    ],
+    "excerpt": "Collagen–integrin recognition, CML/CEL–RAGE binding, HNE–Hsp90 site mapping, and the limits of a short unmodified collagen baseline.",
+    "source_rendered_sha256": "69608fa59494994252d156a35a6ae60dda77eb295951338a89b7053afdf2c50d",
+    "public_comment_count": 0
+  },
+  {
+    "id": 69,
+    "type": "page",
+    "title": "Collagen atomistic-to-LAMMPS calibration: executed transfer and replica checks",
+    "date": "2026-10-31T06:26:53",
+    "source": "https://humanavianaisymbiosis.wordpress.com/collagen-atomistic-lammps-calibration-pilot/",
+    "path": "collagen-atomistic-lammps-calibration-pilot/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "Research context · 31 October 2026. Evidence: Provisional atomistic-to-CG structural calibration. Short-segment structural fitting and replica checks do not validate fibril mechanics or physical CG timescales. Next discriminating test: Extend independent atomistic sampling and validate mechanical observables withheld from fitting. Start Here · Mole",
+    "source_rendered_sha256": "7863d117673a259338a50ef68251a77c6a1e652ff669a09bc2b74a1cc301303c",
+    "public_comment_count": 0
+  },
+  {
+    "id": 60,
+    "type": "post",
+    "title": "Where is the damage? Tissue-specific collagen and cellular carbonyl models",
+    "date": "2026-10-31T06:07:56",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/where-is-the-damage-tissue-collagen-cellular-carbonyl-models/",
+    "path": "2026/10/31/where-is-the-damage-tissue-collagen-cellular-carbonyl-models/index.html",
+    "categories": [
+      "Carbonyl Damage",
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Comparative biology",
+      "Crosslink chemistry"
+    ],
+    "excerpt": "A location-aware preparation across skin, tendon/vascular ECM and intracellular proteins: 12,288 illustrative scenarios, residue and interface candidates, agent job contracts, and a bounded MD/security plan.",
+    "source_rendered_sha256": "a54cf266b78830ab7f592ad97a204e5915db809afa4049a24bf5f797f639d14c",
+    "public_comment_count": 0
+  },
+  {
+    "id": 55,
+    "type": "post",
+    "title": "Carbonyl damage campaign: static security review and MD execution gates",
+    "date": "2026-10-31T06:03:42",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-static-security-review-md-gates/",
+    "path": "2026/10/31/carbonyl-damage-static-security-review-md-gates/index.html",
+    "categories": [
+      "Carbonyl Damage",
+      "Molecular Chemistry & Simulations",
+      "Reproducibility & Security"
+    ],
+    "tags": [
+      "Molecular dynamics",
+      "Numerical validation",
+      "Reproducibility"
+    ],
+    "excerpt": "Eight bounded static findings across pinned ColBuilder, AGE inputs and GROMACS sources; no new imported-code execution, with exact limitations and safer initial scope.",
+    "source_rendered_sha256": "9526a21b5ad716707ae6b6cb2504d0960aa580c8ecd10061693d79b14c3c7a26",
+    "public_comment_count": 0
+  },
+  {
+    "id": 54,
+    "type": "post",
+    "title": "Carbonyl damage atlas: runnable kinetics, location tables and agent job contracts",
+    "date": "2026-10-31T06:03:30",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-atlas-reproducibility-agent-contracts/",
+    "path": "2026/10/31/carbonyl-damage-atlas-reproducibility-agent-contracts/index.html",
+    "categories": [
+      "Carbonyl Damage",
+      "Molecular Chemistry & Simulations",
+      "Reproducibility & Security"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Numerical validation",
+      "Reproducibility"
+    ],
+    "excerpt": "Original kinetics source, complete scenario summaries, protein-position tables, agent handoffs and prepared MD inputs; explicitly separated from calibrated biology and unexecuted external code.",
+    "source_rendered_sha256": "53e5961cac02cce44369f27ae3b854d4a3339878c582fb50a3c3b85f3dc3785b",
+    "public_comment_count": 0
+  },
+  {
+    "id": 53,
+    "type": "page",
+    "title": "Collagen hydroxylation and tensegrity: explicit-water MD and prestress tests",
+    "date": "2026-10-31T02:41:05",
+    "source": "https://humanavianaisymbiosis.wordpress.com/collagen-hydroxylation-tensegrity-prestress-pilot/",
+    "path": "collagen-hydroxylation-tensegrity-prestress-pilot/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "Research context · 31 October 2026. Evidence: Short MD and separate prestress models. Molecular hydroxylation and network prestress were not quantitatively calibrated to one another. Next discriminating test: Extend atomistic sampling, test independent conformers and validate each proposed transfer step. Start Here · Molecular chemistry & protein s",
+    "source_rendered_sha256": "d5c84d43b56e3e6ebcd2ce3aa379c70d6acce16f9930d65124f25a5cc23dbd13",
+    "public_comment_count": 0
+  },
+  {
+    "id": 50,
+    "type": "post",
+    "title": "Cell-Free Collagen Topology Atlas: Branching, Hierarchy, Original Connectivity and Failure",
+    "date": "2026-10-31T02:34:34",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/cell-free-collagen-topology-atlas-branching-hierarchy-connectivity/",
+    "path": "2026/10/31/cell-free-collagen-topology-atlas-branching-hierarchy-connectivity/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Comparative Biology & Study Design",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Comparative biology",
+      "Fracture and damage",
+      "Network topology"
+    ],
+    "excerpt": "A reproducible 216-condition, cell-free collagen-inspired beam-network study finds that modular hierarchy can create force bottlenecks at fixed fiber count. Full code and results embedded in a public PDF bundle.",
+    "source_rendered_sha256": "b0fb80b27a937d54d97ae71185879bdd594e1e31e21fbaee117c17aca6a16d0b",
+    "public_comment_count": 0
+  },
+  {
+    "id": 43,
+    "type": "page",
+    "title": "ScienceClaw Collagen Mechanics Explorer: Comparative Aging Research Hub",
+    "date": "2026-10-31T02:25:29",
+    "source": "https://humanavianaisymbiosis.wordpress.com/scienceclaw-comparative-collagen-aging-research-hub/",
+    "path": "scienceclaw-comparative-collagen-aging-research-hub/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "Research context · 31 October 2026. Evidence: Comparative research hub. Published observations, synthetic mechanics and proposed assays have different evidence status. Next discriminating test: Maintain an evidence-completeness registry and start with comparable accessible tissues and common assays. Start Here · Comparative biology & study design: ",
+    "source_rendered_sha256": "989d5838bcac588825ca1ef9e3865148ffd74b21bfb702224112045ff45ec627",
+    "public_comment_count": 0
+  },
+  {
+    "id": 42,
+    "type": "post",
+    "title": "ScienceClaw Extreme Longevity Species Dossiers: Cockatoo, Albatross, Bowhead Whale and Giant Tortoise",
+    "date": "2026-10-31T02:24:58",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-extreme-longevity-species-dossiers/",
+    "path": "2026/10/31/scienceclaw-extreme-longevity-species-dossiers/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Comparative Biology & Study Design",
+      "ScienceClaw Hackathon",
+      "Study Plans & Proposals"
+    ],
+    "tags": [
+      "Comparative biology",
+      "Experimental calibration"
+    ],
+    "excerpt": "Research context · 31 October 2026. Evidence: Species dossiers and proposed study. Species longevity and isolated observations do not establish calibrated species-specific matrix strength. Next discriminating test: Begin with accessible tissue/assay anchors and record measured, proposed and missing fields explicitly. Start Here · Comparative biolog",
+    "source_rendered_sha256": "7fc32ee53087577fc84a71a1fb4ae05ab08428a2bc1e108783d95b1ec6a65996",
+    "public_comment_count": 0
+  },
+  {
+    "id": 41,
+    "type": "post",
+    "title": "ScienceClaw Lab Pipeline 2: Orthogonal Design, Active Learning and Independent AI Agents",
+    "date": "2026-10-31T02:24:52",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-orthogonal-design-active-learning-agents/",
+    "path": "2026/10/31/scienceclaw-orthogonal-design-active-learning-agents/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Comparative Biology & Study Design",
+      "ScienceClaw Hackathon",
+      "Study Plans & Proposals"
+    ],
+    "tags": [
+      "Comparative biology",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "Research context · 31 October 2026. Evidence: Experimental-design proposal. Balanced main-effect screening does not resolve aliased L9 interactions. Next discriminating test: Predeclare augmentation for glycation × LOX and damage × orientation before adaptive optimization. Start Here · Comparative biology & study design: status & related evidence ·",
+    "source_rendered_sha256": "0101c1010782d68ec9ebc62a70bf82cfb286da2a33b6060e7ae52c0adfde4457",
+    "public_comment_count": 0
+  },
+  {
+    "id": 40,
+    "type": "post",
+    "title": "ScienceClaw Lab Pipeline 1: High-Throughput Comparative Collagen Chemistry and Tissue Mechanics",
+    "date": "2026-10-31T02:24:46",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-lab-pipeline-comparative-tissue-crosslinks/",
+    "path": "2026/10/31/scienceclaw-lab-pipeline-comparative-tissue-crosslinks/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Comparative Biology & Study Design",
+      "ScienceClaw Hackathon",
+      "Study Plans & Proposals"
+    ],
+    "tags": [
+      "Comparative biology",
+      "Experimental calibration"
+    ],
+    "excerpt": "Research context · 31 October 2026. Evidence: Comparative-study proposal. Observational species comparisons and randomized acellular constructs support different inferences. Next discriminating test: Create a specimen/assay availability registry, define experimental units and estimate acquisition cost and precision. Start Here · Comparative biology",
+    "source_rendered_sha256": "12b1b721640444aed503e5f59fc1e77a368e057af0c9c75f36c0074fb1869f64",
+    "public_comment_count": 0
+  },
+  {
+    "id": 31,
+    "type": "post",
+    "title": "Collagen GROMACS pilot: verified results and a 4-HNE study plan",
+    "date": "2026-10-31T02:15:10",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/",
+    "path": "2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/index.html",
+    "categories": [
+      "Carbonyl Damage",
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Molecular dynamics",
+      "Numerical validation"
+    ],
+    "excerpt": "A verified 50 ps unmodified collagen-like peptide pilot, with a transparent review of what must be validated before simulating a 4-HNE adduct.",
+    "source_rendered_sha256": "9a37eb98540b8929a768b39828793e42013abff49b391778ffa31a75684bdfa8",
+    "public_comment_count": 1
+  },
+  {
+    "id": 30,
+    "type": "post",
+    "title": "GROMACS collagen pilot and proposed 4-HNE study: reproducibility supplement",
+    "date": "2026-10-31T02:14:48",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/",
+    "path": "2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/index.html",
+    "categories": [
+      "Carbonyl Damage",
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "Reproducibility & Security"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Molecular dynamics",
+      "Reproducibility"
+    ],
+    "excerpt": "Exact completed-pilot inputs, source hashes, final-sample observations, and unexecuted 4-HNE study templates.",
+    "source_rendered_sha256": "9e6be35e1f3389fdadef2850664c1c54ab0a3442e2058eff4b6a680943fc1880",
+    "public_comment_count": 0
+  },
+  {
+    "id": 29,
+    "type": "post",
+    "title": "Executed Dynamics Pilot: 48 Collagen-Like Langevin Runs and 8 NQO1-Candidate Ligand Trajectories",
+    "date": "2026-10-31T02:14:17",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/executed-cpu-collagen-nqo1-dynamics-gpu-md-pending/",
+    "path": "2026/10/31/executed-cpu-collagen-nqo1-dynamics-gpu-md-pending/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Molecular dynamics",
+      "Numerical validation"
+    ],
+    "excerpt": "48 completed synthetic collagen-like Langevin trajectories and 8 CPU gas-phase MMFF94s candidate-ligand trajectories, with full reproducibility appendix; GPU protein/fibril MD remains unrun.",
+    "source_rendered_sha256": "9189672444d8323b4d5d15e85438e1e6e10189134b6e08bdcf2e51c52259f0aa",
+    "public_comment_count": 0
+  },
+  {
+    "id": 24,
+    "type": "page",
+    "title": "SNT-5382 Molecular Dynamics Pilot: Ligand Geometry and Crosslink Inhibitor Modeling",
+    "date": "2026-10-31T02:10:21",
+    "source": "https://humanavianaisymbiosis.wordpress.com/snt5382-molecular-dynamics-pilot-crosslink-inhibitors/",
+    "path": "snt5382-molecular-dynamics-pilot-crosslink-inhibitors/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "36 completed isolated-ligand molecular-dynamics runs test fluorine replacement, charge state and alkene geometry. Numerical results, limitations, full source code and all replica summaries.",
+    "source_rendered_sha256": "d67fef83931410ffaa2a718977afa1c4a447e22af7f46e354d671f4b6319a119",
+    "public_comment_count": 0
+  },
+  {
+    "id": 21,
+    "type": "post",
+    "title": "Research Log: Crosslink Topology in Aging Collagen and Structural Rescue of NQO1 P187S",
+    "date": "2026-10-31T02:02:06",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-aging-crosslink-topology-nqo1-p187s-research-log/",
+    "path": "2026/10/31/collagen-aging-crosslink-topology-nqo1-p187s-research-log/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Molecular dynamics",
+      "Network topology"
+    ],
+    "excerpt": "New 80-seed synthetic collagen-crosslink network study, prior NQO1 P187S/H80R Boltz results, validated eight-condition input suite, and explicit molecular dynamics limitations.",
+    "source_rendered_sha256": "a7939abcf77a47ade1d865f32a61ebac8052f3acb4ebd58bccd048f0b83eabff",
+    "public_comment_count": 0
+  },
+  {
+    "id": 18,
+    "type": "post",
+    "title": "How Crosslink Topology Changes Mechanical Resilience: Collagen-Like Networks and NQO1 P187S Rescue",
+    "date": "2026-10-31T02:00:22",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-crosslink-topology-nqo1-p187s-rescue-computational-pilot/",
+    "path": "2026/10/31/collagen-crosslink-topology-nqo1-p187s-rescue-computational-pilot/index.html",
+    "categories": [
+      "Collagen & ECM Aging",
+      "Molecular Chemistry & Simulations",
+      "Simulation Results"
+    ],
+    "tags": [
+      "Crosslink chemistry",
+      "Network topology",
+      "Numerical validation"
+    ],
+    "excerpt": "New 96-run synthetic collagen spring-network experiment, historical NQO1 P187S Boltz reanalysis, molecular descriptors, limitations and full reproducibility supplement.",
+    "source_rendered_sha256": "0ca43e5aff0dcee5d77dcdabbd442d777bea567c400c7b389723dae4428eb360",
+    "public_comment_count": 0
+  },
+  {
+    "id": 12,
+    "type": "page",
+    "title": "Collagen Mechanics Explorer: Jamming, Crosslink Disorder, Aging, and Mechanotransduction",
+    "date": "2026-10-31T01:30:38",
+    "source": "https://humanavianaisymbiosis.wordpress.com/collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/",
+    "path": "collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "ScienceClaw multiscale research note connecting Andrea Liu’s jamming theory to collagen crosslink topology, aging damage, soft modes, molecular dynamics and mechanotransduction, with a new 48-run numerical experiment.",
+    "source_rendered_sha256": "a51416e33fb66b1c6caf6b15032d5089d73c7a205f76080a4c5a254b8ecb297f",
+    "public_comment_count": 0
+  },
+  {
+    "id": 7,
+    "type": "post",
+    "title": "Computational Matter Zoo: Modal Biodiversity and Engineered Coupling",
+    "date": "2026-10-29T13:32:21",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/29/computational-matter-zoo-modal-biodiversity/",
+    "path": "2026/10/29/computational-matter-zoo-modal-biodiversity/index.html",
+    "categories": [
+      "Essays",
+      "material computation"
+    ],
+    "tags": [
+      "Quality diversity",
+      "Scientific agent swarms",
+      "Spectral and response dynamics"
+    ],
+    "excerpt": "A research synthesis connecting COLM 2026 message-passing reasoning to sheaves, topology, condensed matter, Kagome lattices, MXenes, gauge fields, and human-AI quality-diversity materials discovery.",
+    "source_rendered_sha256": "29763790e179eb27f3c2669d5efe67d70bdcf539a22f2c77f9e565c6e7f5a198",
+    "public_comment_count": 0
+  },
+  {
+    "id": 5,
+    "type": "post",
+    "title": "The Cyber-Immune Exocortex: Human–Avian–AI Symbiosis, Attention, and Agent Accountability",
+    "date": "2026-10-29T13:20:51",
+    "source": "https://humanavianaisymbiosis.wordpress.com/2026/10/29/cyber-immune-exocortex-human-avian-ai-symbiosis-2/",
+    "path": "2026/10/29/cyber-immune-exocortex-human-avian-ai-symbiosis-2/index.html",
+    "categories": [
+      "Essays",
+      "Scientific Agents & Infrastructure"
+    ],
+    "tags": [
+      "Numerical validation",
+      "Scientific agent swarms"
+    ],
+    "excerpt": "How AI could help humans recover attention, remain accountable to their autonomous agents, resist phishing and software supply-chain attacks, and build a safer symbiosis inspired by human and avian cognition.",
+    "source_rendered_sha256": "a337d30d72f7e971e905b91e36fdbe1ee0361d204ed0434c151648178c254205",
+    "public_comment_count": 0
+  },
+  {
+    "id": 1,
+    "type": "page",
+    "title": "Materials / Collagen ScienceClaw: Research Map and About",
+    "date": "2026-10-29T12:48:20",
+    "source": "https://humanavianaisymbiosis.wordpress.com/",
+    "path": "wordpress-home/index.html",
+    "categories": [],
+    "tags": [],
+    "excerpt": "Materials / Collagen · ScienceClaw Hackathon. An open research notebook exploring how molecular chemistry, crosslinks and network architecture shape the stiffness, relaxation, damage and recovery of collagen-inspired materials. Start with the interactive simulations, then follow each result to its methods, limitations, code and saved data. Programm",
+    "source_rendered_sha256": "2aed87dcc5d7eeeee9f7b73cdf609edaa840f3b02b97d0f9076dcea241d47359",
+    "public_comment_count": 0
+  }
+]

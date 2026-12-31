@@ -1,5 +1,7 @@
 # ScienceClaw Hackathon 2026: Oxidative Tensegrity
 
+**[Living Collagen Matter Notebook — full WordPress archive](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/)**: all 124 public posts, 13 pages, 191 original media files and public comments, preserved alongside the original research code.
+
 **Project website and full research write-ups: [Human–Avian–AI Symbiosis on WordPress](https://humanavianaisymbiosis.wordpress.com/)**
 
 [Collagen research hub](https://humanavianaisymbiosis.wordpress.com/scienceclaw-comparative-collagen-aging-research-hub/) · [All research visualizations, interactive explorers and figures](https://humanavianaisymbiosis.wordpress.com/2026/10/31/all-research-visualizations-interactive-explorers-animations-figures/)

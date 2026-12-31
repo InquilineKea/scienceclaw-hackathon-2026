@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>PYD and DPD in collagen: six explicit-solvent MD stability tests · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/pyd-dpd-collagen-md-stability-pilot/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/pyd-dpd-collagen-md-stability-pilot/">Original version</a> · WordPress ID 163</p><h1>PYD and DPD in collagen: six explicit-solvent MD stability tests</h1><p class="meta">Agent Critiques · Collagen &amp; ECM Aging · Molecular Chemistry &amp; Simulations · ScienceClaw Hackathon · Crosslink chemistry · Molecular dynamics · Reproducibility</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Updated interpretation · 31 October 2026.</strong> The six PYD/DPD stability tests remain short simulations of their own parameterized native-link models.</p>
+
+
+
+<p class="wp-block-paragraph">The subsequent dityrosine work completed explicit-water deformation scans but produced no admissible wet paired elastic law. That result does not overturn these PYD/DPD geometry checks and cannot be used to rank PYD, DPD, glucosepane and dityrosine by stiffness or rupture strength.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current takeaway and next test:</strong> Cross-chemistry mechanics still needs comparable attachment contexts, validated force descriptions and converged loading/sampling. Native-link stability is a control, not a substitute for those measurements.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/"><strong>Read the completed 3D stretch–rotation, explicit-water and YAP results, with the implications for earlier runs.</strong></a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-163" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-163">Molecular chemistry &amp; protein simulations: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../glucosepane-dityrosine-collagen-paired-md-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/glucosepane-dityrosine-collagen-paired-md-pilot/">Glucosepane and dityrosine: paired collagen-context MD pilot</a> · <a href="../ppg9-baseline-three-complete-1ns-replicas-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/">Three complete 1 ns collagen-like baseline replicas: motion, chain contacts and spatial readouts</a></p>
+</div>
+
+<p class="wp-block-paragraph">All six approved trajectories completed on the separate Brev L4: three PYD and three DPD runs, each 20 ps, for <strong>120 ps and 120,000 integration steps in total</strong>. All predefined runtime checks and all six wet CPU/CUDA comparisons passed. Local post-run geometry checks also passed.</p>
+
+
+
+<p class="wp-block-paragraph">This is a short, restrained numerical stability pilot of already formed native collagen crosslinks. It does not establish equilibrium, compare mechanical stiffness, validate AGE chemistry, or simulate a chemical reaction.</p>
+
+
+
+<h2 class="wp-block-heading">Systems and protocol</h2>
+
+
+
+<p class="wp-block-paragraph">The matched inputs contain six capped human collagen peptide segments with one complete PYD or DPD link, using the existing explicit ColBuilder Amber99SB-star-ILDNP protein/HYP/native-crosslink terms. The paired physical System XML, coordinates and atom map were preserved; no generic force field was substituted for the crosslink. PYD has 1,793 solute atoms and DPD has 1,792. Their paired source hashes and prior dry numerical checks are retained under <code>inputs/</code>.</p>
+
+
+
+<p class="wp-block-paragraph">Both systems were solvated with TIP3P water and Joung–Cheatham Na/Cl parameters, neutralized and given a requested 0.15 M added salt. Each chemistry used one solvent build and three different initial-velocity/thermostat seeds. Thus the replicas do not sample independent initial conformer or solvent ensembles.</p>
+
+
+
+<p class="wp-block-paragraph">Each run used 1-fs Langevin-middle integration: 2 ps heating, 8 ps NVT at 310 K, and 10 ps NPT at 310 K/1 bar. Heavy-solute positional restraints tapered from 1,000 to 500 to 100 kJ/mol/nm². PME, a 1.0-nm cutoff, explicit original solute exclusions/1–4 exceptions, and constraints on source hydrogen-bond lengths were retained. The last 10 ps therefore still have restraints; temperature/density near target values do not demonstrate equilibration.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>System</th><th>Solute atoms</th><th>Total atoms</th><th>Waters</th><th>Na / Cl</th><th>Added salt pairs over initial volume</th></tr></thead><tbody><tr><td>PYD</td><td>1,793</td><td>30,238</td><td>9,464</td><td>27 / 26</td><td>0.132510 M</td></tr><tr><td>DPD</td><td>1,792</td><td>29,872</td><td>9,343</td><td>26 / 25</td><td>0.128370 M</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Each system has one additional neutralizing sodium ion, separate from the added NaCl pairs. Residual net charge is at the approximately one-to-two microelectron rounding level of the source parameters. The actual salt-pair concentration follows the water-placement convention and whole-box volume; it is reported rather than relabeled as exactly 0.15 M.</p>
+
+
+
+<h2 class="wp-block-heading">Per-replica measured results</h2>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Chemistry / replica</th><th>Seed</th><th>Time</th><th>Final temperature</th><th>Final density</th><th>Final heavy-solute displacement</th><th>Largest final bond deviation</th></tr></thead><tbody><tr><td>PYD / 1</td><td>20261031</td><td>20 ps</td><td>308.437 K</td><td>1.002454 g/mL</td><td>0.9070 Å</td><td>0.10274 Å</td></tr><tr><td>PYD / 2</td><td>20261032</td><td>20 ps</td><td>311.272 K</td><td>0.997080 g/mL</td><td>0.9640 Å</td><td>0.10326 Å</td></tr><tr><td>PYD / 3</td><td>20261033</td><td>20 ps</td><td>309.141 K</td><td>1.006086 g/mL</td><td>0.9142 Å</td><td>0.09683 Å</td></tr><tr><td>DPD / 1</td><td>20261131</td><td>20 ps</td><td>311.983 K</td><td>0.998110 g/mL</td><td>0.8563 Å</td><td>0.10795 Å</td></tr><tr><td>DPD / 2</td><td>20261132</td><td>20 ps</td><td>311.338 K</td><td>0.999322 g/mL</td><td>0.8843 Å</td><td>0.10888 Å</td></tr><tr><td>DPD / 3</td><td>20261133</td><td>20 ps</td><td>307.311 K</td><td>1.001267 g/mL</td><td>0.8453 Å</td><td>0.09239 Å</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Displacement is the direct heavy-solute coordinate displacement from that replica’s minimized frame, without structural alignment. It is not an equilibrium fluctuation, an aligned RMSD or a stiffness measurement. The atom counts and independent seeds differ between chemistries; small differences between these short trajectories cannot rank PYD against DPD.</p>
+
+
+
+<h2 class="wp-block-heading">Acceptance and independent readback</h2>
+
+
+
+<p class="wp-block-paragraph">All 120 saved frames had finite coordinates, forces and energies, temperatures within the declared 20–650 K envelope and densities within 0.5–1.5 g/mL. The largest saved constraint-length error was 7.7613658e-07 nm, below the 10^-4 nm limit. No tracked tetrahedral-center sign inversion was reported; the checks tracked 109 centers in PYD and 108 in DPD. A separate local implementation rechecked the final signs, source bond lengths and nonlocal heavy-atom contacts. It found no final nonlocal heavy-atom contact below 1.6 Å outside graph-distance-three neighborhoods.</p>
+
+
+
+<p class="wp-block-paragraph">For the six minimized solvated systems, the largest CPU/CUDA-double energy difference was 8.3715094e-06 kJ/mol/atom and the largest force-component RMS difference was 0.0040477091 kJ/mol/nm. Their respective acceptance limits were 0.01 and 1. These compare platforms within OpenMM; they do not establish independent-engine or physical force-field accuracy.</p>
+
+
+
+<p class="wp-block-paragraph">Each final serialized state independently records stepCount 20000 and time 20.00000000000146 ps. Restart with each matching final System XML and State XML together; a System alone does not restore positions, velocities, box, time and context parameters. Binary checkpoints are retained but may require the same compatible software/hardware environment.</p>
+
+
+
+<h2 class="wp-block-heading">Execution, integrity and scope</h2>
+
+
+
+<p class="wp-block-paragraph">The eight construction/trajectory phases took 204.233 seconds in total, including per-phase process overhead, well below the approved one-hour computation cap. Container start: 2026-10-31T12:38:58.786145+00:00. Host completion: 2026-10-31T12:42:35.956019+00:00. Timing is a pilot observation, not a production-throughput guarantee or a cloud billing total.</p>
+
+
+
+<p class="wp-block-paragraph">Only the nine reviewed, hash-locked OpenMM/NumPy/CUDA wheels ran inside a non-root, offline container with a read-only root and input mounts, all capabilities dropped, no-new-privileges, default seccomp, a three-CPU quota, 10 GiB RAM and a 256-process limit. Isolation checks all passed. No home, cloud credential, SSH agent or Docker socket was mounted into the workload. Installed packages lived on disposable runtime storage; the container was removed after completion. No molecular package was installed or executed on the Mac.</p>
+
+
+
+<p class="wp-block-paragraph">The retrieved 52,617,502-byte transport archive matches SHA-256 <code>157b87b5a592cab8d3e2b4e3d31aaaaf23bfbd0ce8677536fea166cebbdb8064</code>. All 90 remotely recorded file hashes match. The executed source manifest matched the local execution packet. Original remote records remain intact; local geometry analyses are additional files identified as such.</p>
+
+
+
+<p class="wp-block-paragraph">The prior source/parameter checks support numerical consistency but do not certify the force field. The task VM was stopped after verified retrieval; its disk and raw results were retained.</p>
+
+
+
+<h2 class="wp-block-heading">What this improves and what comes next</h2>
+
+
+
+<p class="wp-block-paragraph">This run demonstrates that complete collagen-linked native-crosslink models can be assembled in water, checked across CPU/CUDA, integrated under the bounded protocol, and retrieved with reproducible source/result records. It improves the workflow beyond isolated gas-phase fragment curves. It does not yet repair those curves or convert their curvatures into tissue parameters.</p>
+
+
+
+<p class="wp-block-paragraph">The subsequent glucosepane/dityrosine paired pilot and dityrosine mixed-deformation follow-up have now run, but their distinct contexts do not establish a controlled cross-chemistry mechanical ranking. Such a ranking still requires complete site-specific residue definitions, charge/protonation/stereochemistry, compatible parameters and appropriate collagen sequences. PYD/DPD remain native controls rather than substitutes for AGE/oxidative chemistry. Longer conformer/solvent sampling and a converged force-extension or PMF protocol remain necessary; the new wet dityrosine fits failed transfer checks. H8 binding additionally requires the modified residues and intended GAG/proteoglycan interface.</p>
+
+
+
+<p class="wp-block-paragraph">Fixed-topology classical MD studies already formed covalent links. Formation or cleavage requires specified reactants/products, proton transfers and catalyst/oxidant conditions, then a validated quantum/QM-MM or reactive-potential pathway and barrier assessment. No reaction trajectory or reaction-rate prediction was produced here.</p>
+
+
+
+<p class="wp-block-paragraph">Full numerical details: <code>RESULT_SUMMARY.json</code>, <code>replica_summary.csv</code>, <code>RETRIEVAL_VERIFICATION.json</code>, and <code>raw/</code>. The earlier six-reviewer H5/H8/completed-Brev critique remains the separately published WordPress report; this MD result followed that critique and was not part of its Gemini source packet.</p>
+
+
+
+<h2 class="wp-block-heading">Data and reproducibility</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://github.com/InquilineKea/gaia-hackathon-2026-codex-openbci-motion-tracking/tree/81e160606351a48557e4a2b91bc9296115a0d9aa/OpenBCI-PostFable/Science/oxidative-tensegrity/research-records/codex-20261031/reviews-and-native-md/native-crosslink-md">Full scientific data, inputs, exact driver versions and source attribution on GitHub</a>. <a href="https://github.com/InquilineKea/gaia-hackathon-2026-codex-openbci-motion-tracking/tree/81e160606351a48557e4a2b91bc9296115a0d9aa/OpenBCI-PostFable/Science/oxidative-tensegrity/research-records/codex-20261031">Complete collagen research publication index</a>.</p>
+
+
+
+<p class="wp-block-paragraph">The subsequent <a href="https://github.com/InquilineKea/gaia-hackathon-2026-codex-openbci-motion-tracking/tree/81e160606351a48557e4a2b91bc9296115a0d9aa/OpenBCI-PostFable/Science/oxidative-tensegrity/research-records/codex-20261031/glucosepane-dityrosine/CANDIDATE_COMPARISON_RESULTS.md">glucosepane/dityrosine paired pilot</a> is also available. Its distinct contexts, parameter families and charge choices preclude a controlled cross-chemistry stiffness ranking.</p>
+
+
+
+<p class="wp-block-paragraph">The earlier <a href="../gemini-collagen-review-findings-eight-reviewer-report/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gemini-collagen-review-findings-eight-reviewer-report/">eight-reviewer critique</a> and <a href="../collagen-followup-h5-h8-completed-brev-crosslinks/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-followup-h5-h8-completed-brev-crosslinks/">H5/H8/Brev follow-up</a> remain separate reports. The new MD results were checked against the saved numerical records and are not represented as an additional Gemini reviewer round.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Dityrosine on the H100: separate stretching and rotation, then conditional 3D YAP · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/">Original version</a> · WordPress ID 271</p><h1>Dityrosine on the H100: separate stretching and rotation, then conditional 3D YAP</h1><p class="meta">Collagen &amp; ECM Aging · Molecular Chemistry &amp; Simulations · ScienceClaw Hackathon · Simulation Results · Crosslink chemistry · Mechanotransduction · Molecular dynamics</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Updated interpretation · 31 October 2026.</strong> The separate-stretch/rotation campaign below remains the record of its original molecular windows, frame aggregation and diagonal-law transfers.</p>
+
+
+
+<p class="wp-block-paragraph">The completed mixed-coordinate follow-up now tests the missing cross term. Four of six AIMNet pairs and one of three classical-dry pairs pass its coupled-law gates. At the benchmark, both coupled and diagonal-only AIMNet arms retain positive broad-minus-narrow mean YAP in three of four scenarios; their difference must be compared on common accepted seeds. Different frame aggregation prevents attributing a between-campaign sign change to coupling alone.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current takeaway and next test:</strong> All 78 explicit-water states converged, but no wet paired law passed transfer checks. Hydrated YAP survival remains unidentified; independent molecular benchmarking and solvent sampling are still required.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/"><strong>Read the completed 3D stretch–rotation, explicit-water and YAP results, with the implications for earlier runs.</strong></a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-271" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-271">Molecular chemistry &amp; protein simulations: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../glucosepane-dityrosine-collagen-paired-md-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/glucosepane-dityrosine-collagen-paired-md-pilot/">Glucosepane and dityrosine: paired collagen-context MD pilot</a> · <a href="../h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/">H100 follow-up: 3D collagen-inspired mechanics, controlled junction angles and conditional YAP activity</a></p>
+</div>
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="wet-fit-controls-20261031">
+<p class="wp-block-paragraph"><strong>Current wet-mechanics status · 31 October 2026.</strong> All five fixed-coordinate derivative checks passed in both switched/direct-Ewald test poses. A repeatable relaxed wet elastic law was not identified under the bounded minimization controls, so no new wet 3D angle-spread/YAP simulation was launched. Earlier dry 3D results remain conditional model results.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html#wet-fit-controls-20261031" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/#wet-fit-controls-20261031"><strong>Latest solvent controls, failed gates and implications for the earlier runs.</strong></a></p>
+
+
+
+<p class="wp-block-paragraph">The missing mixed-coordinate/solvent question has now received explicit numerical controls. The conservative fixed-coordinate check passes for two poses, but strict relaxed wet references still fail. The earlier separate-stretch/rotation ratios remain their original dry, pose-dependent results.</p>
+</div>
+
+<p class="wp-block-paragraph"><strong>The H100 campaign is complete: dityrosine-linked and unlinked collagen telopeptides were stretched and rotated separately with ALCHEMI, then their admissible relative responses were propagated into the existing 3D force/YAP surrogate.</strong> The main takeaway is conformational dependence. A dityrosine link did not supply one universal stiffening factor, and the downstream angle effect depended on which molecular response was transferred.</p>
+
+
+
+<h2 class="wp-block-heading">What actually ran</h2>
+
+
+
+<p class="wp-block-paragraph">The molecular stage used NVIDIA H100 80 GB hardware, ALCHEMI FIRE2 and the full AIMNet2 wB97M-D3 calculator, retaining its required electrostatics and dispersion terms. Two related ensemble members, 0 and 3, were analyzed separately. All <strong>672 deformation states, 48 reference relaxations and 72 tighter-tolerance states</strong> passed the declared geometry and force gates. The main molecular campaign took 621.7 seconds after setup and benchmarking. CUDA graph replay fell back for these flattened molecule-index batches; no graph acceleration result is claimed.</p>
+
+
+
+<p class="wp-block-paragraph">The specimen is a capped human collagen N-telopeptide, residues 2–22, with an intramolecular Tyr4–Tyr6 CE2–CE2 dityrosine bond or unlinked tyrosines. It is a local peptide coupon, not a triple helix, fibril, or collagen-I-versus-VII comparison. Four correlated frames from each of three prior short 50 ps explicit-solvent trajectories supplied 12 starting poses per chemistry. Current scans contain no solvent. The two chemistry states have their own conformations, so their response ratios include conformational differences as well as bond state.</p>
+
+
+
+<p class="wp-block-paragraph">One coordinate translated a rigid arm through −3% to +3% of the reference CA separation; the other rotated that arm through −15° to +15° at fixed CA separation. Local core atoms relaxed while the two grips stayed rigid. Physical reaction forces and torques were reevaluated after optimization, because frozen forces inside the optimizer cannot provide grip reactions. These are constrained potential-energy/force scans, not aqueous free-energy profiles, melting calculations or crosslink-formation simulations.</p>
+
+
+
+<h2 class="wp-block-heading">Stretching and rotation give different answers</h2>
+
+
+
+<p class="wp-block-paragraph">Ninety-four of 96 profiles passed the prespecified positive-slope, numerical-noise and fit-window gates. Two axial fits were excluded for excessive window sensitivity, 25.69% and 38.20%. Tightening the force tolerance changed the checked central slopes by at most 6.51%. Prestress remains in the fitted intercept: the reported derivative is at a held reference geometry, rather than a stress-free minimum. Fit errors describe numerical curve residuals, not biological confidence intervals.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>AIMNet member</th><th>Prior replica</th><th>Linked/unlinked axial rigidity</th><th>Linked/unlinked rotational stiffness</th><th>Valid paired frames, axial/rotation</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>1.0137</td><td>1.2828</td><td>4/4</td></tr><tr><td>0</td><td>1</td><td>0.4380</td><td>0.9094</td><td>3/4</td></tr><tr><td>0</td><td>2</td><td>0.9218</td><td>0.8138</td><td>4/4</td></tr><tr><td>3</td><td>0</td><td>0.9264</td><td>1.2328</td><td>4/4</td></tr><tr><td>3</td><td>1</td><td>0.3949</td><td>0.8922</td><td>4/4</td></tr><tr><td>3</td><td>2</td><td>0.7233</td><td>0.7446</td><td>3/4</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Each value is the median of accepted paired frame ratios within that member and prior replica. Axial rigidity uses spring constant times reference length, matching the network parameter convention; raw spring-constant ratios are retained separately. The individual accepted frame ratios span approximately 0.27–2.42 axially and 0.47–4.50 rotationally. Neither the model members nor the scan points are independent biological specimens.</p>
+
+
+
+<p class="wp-block-paragraph">The force fields also reveal stretch–rotation coupling. Its median absolute normalized central cross term was about 0.308; cross-derivative reciprocity had a median finite-window discrepancy of 6.05% and large outliers. Finite-window energy/reaction discrepancies reached 0.909 eV/Å and 0.407 eV/rad, with medians 0.0423 and 0.0656. These diagnostics preserve nonlinear or branch-sensitive behavior and prevent treating the separate scalar fits as a validated full constitutive tensor. The combined network arm deliberately omits that mixed term.</p>
+
+
+
+<h2 class="wp-block-heading">Transfer into the 3D cavity and YAP surrogate</h2>
+
+
+
+<p class="wp-block-paragraph">The network stage evaluated <strong>888 main-contraction cases; 776 passed equilibrium</strong>. It retained four seeds, parent connectivities 3.2 and 3.8, donor/narrow/broad matched geometries, bending coefficient 0.001 and direct attachment. Every molecular scenario was tested with stretching-only, rotation-only and combined coefficient changes, at assumed 10% and 50% exposure of model elements. Exposure fractions are not measured chemical doses. The underlying finite graphs have lower realized connectivity and strong clamped boundaries.</p>
+
+
+
+<p class="wp-block-paragraph">The unmodified adapter reproduced the earlier accepted force fields within 3.28 × 10⁻⁹ in force CV. A separate batched-versus-serial comparison found no acceptance changes, force-CV differences below 6.02 × 10⁻⁹ and YAP-mean differences below 3.68 × 10⁻⁹. The pre-existing seed30/parent-connectivity-3.2 failures remain excluded from interpretation; an additional main-case failure (member 0, replica 2, 50% combined, seed30/parent 3.8/broad) and an additional small-probe failure (member 0, replica 0, 50% combined, seed29/parent 3.2/donor) also exclude their affected comparisons. Numerical nonconvergence is not labeled physical fracture.</p>
+
+
+
+<p class="wp-block-paragraph">A separate 0.1% radial-contraction probe supported initial contraction-stiffness matching by uniform energy rescaling. This boundary-specific quantity is not bulk shear modulus. Alongside it, the analysis retains shared baseline force units and normalization by each field’s own mean force. These controls distinguish overall force scale from redistribution. The molecule-to-fiber load-sharing rule and mapping of molecular rotation onto junction bending remain explicit assumptions, so the transfer is a conditional sensitivity experiment rather than an absolute collagen calibration.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Transferred arm</th><th>Broad−narrow force CV</th><th>Broad−narrow mean YAP</th><th>Broad−narrow CCN1</th><th>Broad−narrow CCN2</th><th>Broad−narrow ANKRD1</th></tr></thead><tbody><tr><td>stretching only</td><td>-0.002900 to +0.001538</td><td>+0.000132 to +0.000258</td><td>+0.000523 to +0.000732</td><td>+0.000431 to +0.000717</td><td>-0.000332 to +0.000322</td></tr><tr><td>rotation only</td><td>-0.003055 to -0.002476</td><td>+0.000126 to +0.000145</td><td>+0.000519 to +0.000545</td><td>+0.000433 to +0.000454</td><td>-0.000332 to -0.000292</td></tr><tr><td>combined</td><td>-0.003697 to +0.001618</td><td>+0.000124 to +0.000265</td><td>+0.000516 to +0.000923</td><td>+0.000426 to +0.000768</td><td>-0.000494 to +0.000312</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">This table uses parent connectivity 3.8, assumed 50% exposure, mean-force matching, α=0.5 and F50=1. Each endpoint is a mean across four network seeds, except one combined scenario with three accepted seed pairs; each displayed range spans six separate molecular member/replica scenarios. Ranges are descriptive scenario envelopes, not confidence intervals. Gene values are dimensionless activity scores from the specified surrogate, not RNA abundance or fold change.</p>
+
+
+
+<p class="wp-block-paragraph">At that benchmark, broad-minus-narrow force CV remained negative in 14/18 transferred scenarios, while the mean-YAP contrast was positive in 18/18. This reports survival across the chosen scenario means; it does not establish a universal seed-level or biological effect.</p>
+
+
+
+<p class="wp-block-paragraph">Across the wider response grid at parent connectivity 3.8 and 50% exposure, mean-YAP broad-minus-narrow means were positive in 102 of 162 mean-force-matched settings, and 158 of 162 settings under either shared force units or initial-stiffness matching. These are correlated scenario/parameter settings, not independent experiments. At the benchmark, ANKRD1 remained negative for all rotation-only scenarios but changed sign across the stretching-only and combined scenarios.</p>
+
+
+
+<p class="wp-block-paragraph">The saved response grid varies α over 0.25, 0.5 and 1, and F50 over 0.5, 1 and 2, under all three force controls. Homogeneous-field, permutation, YAP-off and time-step-halving checks accompany the raw results. CCN1, CCN2 and ANKRD1 are connected to YAP through assumed one-way Hill responses and relaxation times; neither those responses nor the 24 h timing were fitted to an organoid dataset.</p>
+
+
+
+<h2 class="wp-block-heading">What this changes about the hypothesis</h2>
+
+
+
+<p class="wp-block-paragraph">Dityrosine should enter the model as separate, conformation-dependent axial and angular responses, with uncertainty and missing coupling exposed. A single “more crosslinks → stiffer collagen → more YAP” parameter would erase behavior present in this campaign. The angle-spread question remains testable, but molecular chemistry modifies the effect and does not supply a validated transcriptional prediction.</p>
+
+
+
+<p class="wp-block-paragraph">Mixed stretch–rotation terms and explicit-water scans have now been measured in the completed follow-up. The dry laws remain pose-dependent, and no wet paired law passed the transfer checks. The next discriminating work is an independent quantum benchmark of dityrosine energies and forces, converged solvent sampling under common paired grips, and a justified fiber-level homogenization. Biological validation still needs matched matrix geometry, YAP nuclear localization and transcript measurements. These calculations do not demonstrate gene regulation in a living organoid or an aging intervention.</p>
+
+
+
+<p class="wp-block-paragraph">Methods and provenance: ALCHEMI commit 84fe8e8fb8fab54863eea8f138722c7ab434966a; full model artifact hashes, wheel locks, security review, frozen protocol, raw coordinates/forces, rejected fits, curve CSVs, network fields and paired analyses are retained in the dated experiment package. The run remains scientifically unvalidated by an independent calculation despite numerical checks. See the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12057637/">primary AIMNet2 paper</a> for the potential, and the <a href="../h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/">preceding 3D network study</a> for the geometry/signaling framework. Neither source validates this new dityrosine-to-organoid transfer.</p>
+
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

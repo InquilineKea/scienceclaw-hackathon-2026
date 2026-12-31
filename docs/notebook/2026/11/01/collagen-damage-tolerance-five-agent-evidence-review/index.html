@@ -1,0 +1,588 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>What makes collagen damage tolerant? Five-agent review of cross-link chemistry, connectivity, sliding and rupture · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-damage-tolerance-five-agent-evidence-review/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-damage-tolerance-five-agent-evidence-review/">Original version</a> · WordPress ID 775</p><h1>What makes collagen damage tolerant? Five-agent review of cross-link chemistry, connectivity, sliding and rupture</h1><p class="meta">Agent Critiques · Big Picture Overviews · Collagen &amp; ECM Aging · ScienceClaw Hackathon · Study Plans &amp; Proposals</p><article><p class="wp-block-paragraph"><strong>Research discussion completed 1 November 2026.</strong> Can collagen networks gain damage tolerance through strategically heterogeneous cross-link chemistry, spatial organization and selective rupture, rather than simply maximizing cross-link density or strength?</p>
+
+
+
+<p class="wp-block-paragraph">Four agents separately reviewed competing mechanisms, causal confounds, a proposed 3D simulation protocol and decisive measurements. Only after all four reports were complete did a fifth agent read their full outputs and synthesize them. All five analytical reports are published below, with the synthesis first. The agents shared an inherited model: separate contexts and roles do not establish independent errors or scientific consensus.</p>
+
+
+
+<p class="wp-block-paragraph">The evidence does not yet identify a universally dominant mechanism. The most immediate proposed model test is a paired brittleness-on/off × GAG-pinning-on/off comparison, including the joint-off condition. Failed wet dityrosine transfer gates indicate non-identification under that workflow; they do not demonstrate biological ineffectiveness. Equal chemical budgets differ from matched initial modulus, and stress–strain work density differs from crack-growth fracture energy.</p>
+
+
+
+<p class="wp-block-paragraph">This work contains literature analysis, static inspection of existing source/data and unexecuted research protocols. No new simulation, wet experiment or cloud computation was performed for this discussion. Existing experimental and simulation findings retain their original scope. All proposed sample sizes, effect thresholds and compute estimates remain provisional.</p>
+
+
+
+<p class="wp-block-paragraph">The scientific content of each report is retained. Publication edits replace private filesystem links with repository-relative source references and remove workspace approval bookkeeping. Source references describe the inspected local working checkout; parity with the <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/tree/main/oxidative-tensegrity">public collagen repository</a> has not been verified for every file. Start with <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4653952/">Depalle et al. (2015)</a> and its <a href="https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4653952/fullTextXML">full-text XML</a>.</p>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="broader-motivations">
+
+<h2 class="wp-block-heading">How this connects to Buehler’s wider work and the notebook’s purpose</h2>
+
+
+<p class="wp-block-paragraph">The <a href="../map-of-unresolved-work-collagen-agent-needs-provenance/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/">companion reconciliation</a> connects this review to Buehler’s 2006–2015 collagen models, Fiona Wang’s open-needs provenance architecture and the scientific value of unsuccessful attempts. It includes the project-supplied mathematics quotation, a map across the research workflows and seven bounded evidence requests. GCP Gemini 4 Argon reviewed the source packet; the final completion returned normally after two retained output-limit failures. Literature consistency does not validate our implementation or biological transfer.</p>
+
+</div>
+
+<h3 class="wp-block-heading">Read the five reports</h3>
+
+
+
+<ul class="wp-block-list">
+<li><a href="#synthesizer">Synthesis and prioritized next controls</a></li>
+
+<li><a href="#explorer">Explorer: competing causal hypotheses</a></li>
+
+<li><a href="#skeptic">Skeptic: falsification and confound audit</a></li>
+
+<li><a href="#builder">Builder: proposed 3D protocol</a></li>
+
+<li><a href="#evaluator">Evaluator: decisive measurements</a></li>
+</ul>
+
+
+
+<h2 class="wp-block-heading" id="synthesizer">Synthesis: what the evidence supports and what to test next</h2>
+
+
+
+<p class="wp-block-paragraph">Prepared 2026-11-01. The four completed reports support a discriminating research program, but do not identify a universally superior cross-link or architecture. Mechanically engaged connectivity, junction mechanics, hydration and loading history remain competing, potentially interacting explanations. Role agreement is not independent corroboration: all agents share a parent model, limiting error independence.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Input checklist: all four files read in full before synthesis.</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="#explorer">Explorer</a>: seven hypotheses, connected-core preference, clustering counterpredictions, historical retention limitation.</li>
+
+<li><a href="#skeptic">Skeptic</a>: prescribed embrittlement/pinning, attachment counterfactuals, normalization and transfer objections.</li>
+
+<li><a href="#builder">Builder</a>: proposed molecular representation, force/event contracts, factorial, numerical gates and budget.</li>
+
+<li><a href="#evaluator">Evaluator</a>: observable-to-mechanism mapping, chemistry controls, experimental priorities and provisional statistical planning.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The four predecessor reports were completed before the Synthesizer was dispatched. Analytical completion is distinct from human review or scientific validation.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Evidence and corrected claims.</strong> Published results, local implementation facts and future proposals have different status throughout this document. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4653952/">Depalle et al. (2015)</a> is a coarse-grained axial fibril simulation, with hydration effects in fitted parameters, no viscosity, and loading around 10⁷ s⁻¹. Explorer reports similar first-regime moduli despite post-yield changes, and nearly equal ultimate stresses for 40% divalent versus 20% trivalent links. Different equilibrium distances, stiffnesses and rupture distances accompany topology changes; these comparisons do not isolate valence. Explorer and Skeptic accessed <a href="https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4653952/fullTextXML">full-text XML</a>; Builder disclosed incomplete equation/coordinate access. My attempted fresh access failed, so detailed Depalle values remain report-supported rather than newly reproduced here.</p>
+
+
+
+<p class="wp-block-paragraph">Chemical valence counts participating chemical groups; mechanical valence depends on the objects and constraints represented. Depalle's three-molecule trivalent construction differs from the later <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10097693/">PYD/DPD study</a>, where two arms from one triple helix connect to another triple helix. That study predicts first-arm rupture with retained connectivity and stress relaxation. Experiments support mechanically induced molecular damage without identifying every predicted primary rupture site. These representations require separate arms in a comparison; neither is a universal translation of “trivalent.” Builder's three-member hyperedge default leaves the two-helix rival insufficiently represented.</p>
+
+
+
+<p class="wp-block-paragraph">LOX-initiated maturation, nonenzymatic AGEs and NCP/GAG interfaces also require separate mechanisms. <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0110948">Fessel et al.</a> report reduced molecular sliding after MGO treatment without increased inferred fibril stiffness; the stiffness inference uses structural/model assumptions. MGO does not selectively add glucosepane. <a href="https://pubmed.ncbi.nlm.nih.gov/19698786/">Fessel and Snedeker</a> found no storage-modulus difference after at least 93% GAG depletion in rat-tail fascicles under tested conditions. This challenges universal GAG dominance while preserving tissue-specific alternatives. <a href="https://web.physics.ucsb.edu/~pechenik/papers/nmat1428.pdf">Fantner et al.</a>, as described by Explorer/Evaluator, demonstrate calcium- and waiting-time-dependent bone-interface dissipation, not dityrosine-specific sacrificial behavior.</p>
+
+
+
+<p class="wp-block-paragraph">Static reads freshly confirm six wet control/linked rows with rejected transfer in <code>fit-gates.csv:20–25</code>: <strong>non-identification under that workflow, not a biological null</strong>, absence, or equivalence. They also confirm <code>materials.py:68–133</code> prescribes <code>brittle=0.45</code>, potentially compounded on overlapping selections, and <code>gag.py:25–70</code> imposes infinite slip thresholds at locked endpoints. Thus part of modeled embrittlement/sliding suppression is prescribed. These are implementation facts, not observed tissue mechanisms. Source root: <code>oxidative-tensegrity/</code>.</p>
+
+
+
+<p class="wp-block-paragraph">Work density W=∫σdε is J/m³; crack-growth resistance Gc is J/m². Work to peak, loop loss, recoverable work and cyclic survival are separate endpoints. Gc needs crack extension, area, geometry and an energy balance; traction–separation integration needs justified localization. Likewise, G₀, tensile E₀ and finite-strain tangent modulus cannot substitute for each other.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Hypothesis matrix — conditional predictions, all unexecuted.</strong></p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Candidate</th><th>Discriminator</th><th>Result challenging dominance</th></tr></thead><tbody><tr><td>Effective-mechanics null</td><td>Held-out response after predefined mechanics/geometry matching</td><td>Chemistry or architecture predicts reproducible residuals beyond a declared margin</td></tr><tr><td>Bond-law dominance</td><td>Swap laws on fixed attachment graphs</td><td>Fixed-law rewiring dominates large law changes</td></tr><tr><td>Mechanical valence</td><td>Compare three-molecule junctions, two-helix redundant arms and pairwise substitutes</td><td>Response collapses after separately matching constraints and energy</td></tr><tr><td>Density dominance</td><td>Change occupancy; separately relocate equal counts</td><td>Persistent equal-count effects exceed uncertainty</td></tr><tr><td>Cluster stress concentration</td><td>Map force/slip near cluster–gap boundaries</td><td>Clustering improves survival through redundant spanning paths</td></tr><tr><td>Connected-core dominance</td><td>Remove backbone versus peripheral attachments</td><td>Equal damage has equal effects despite verified load participation</td></tr><tr><td>Sacrificial rupture/rebinding</td><td>Force drops, released extension, damage and rest-dependent recovery</td><td>Grip motion explains drops, or specified recovery fails</td></tr><tr><td>Hydrated/interface kinetics</td><td>Rate, bath recovery, thickness and deformation partition</td><td>Irreversible damage explains response; no predicted reversible component</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Explorer favors the connected core but preserves harmful-clustering predictions. Skeptic prioritizes the prescription null. Builder offers an implementable abstraction; Evaluator emphasizes that bulk mechanics rarely uniquely identifies bond chemistry. Their useful agreement concerns identification requirements, not a voted causal conclusion. Whether clustering concentrates damaging loads or creates redundancy remains unresolved, as does whether mature junctions primarily constrain motion or sacrificially release it. A large connected component alone establishes neither load participation nor crack resistance.</p>
+
+
+
+<p class="wp-block-paragraph">The historical 576-node matched-G₀ result—64.40% clustered versus 67.15% uniform retention at model t=5—remains <strong>unreconstructed</strong>. Its arithmetic difference is −2.75 percentage points, without recovered paired uncertainty, clock calibration or generating provenance. It cannot choose among these mechanisms or establish fatigue resistance.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Design and budget review.</strong> Equal chemistry budgets preserve species, conversion, residues and counts within a defined comparison. Matched G₀ instead fixes an initial response, often changing those quantities or microscopic laws. Fresh inspection of <code>oxt/normalization.py:24–43</code> confirms explicit posthoc uniform stiffness scaling, not reruns. Whole-energy scaling preserves displacement-controlled equilibria and strain-triggered event ordering only under the relevant homogeneous-law assumptions; independent friction or force-dependent kinetics can invalidate that argument.</p>
+
+
+
+<p class="wp-block-paragraph">Builder correctly counts 8 seeds × 8 factorial cells × 2 estimands × 2 placement blocks = 256 cases, doubling to 512 with 16 seeds. However, fixed B arms means B divalent moieties versus B/2 trivalent moieties: this is an equal-arm budget, not equal chemistry. Density is fixed rather than factorially varied. Doubling both slopes changes stiffness, peak force and energy together, rather than isolated rupture strength. The “separate strength sensitivities” wording is ambiguous because strength already occupies a factorial axis. Equal-moiety, alternative valence geometry, partial/all-or-none failure, numerical convergence and size studies are outside the stated count. Reject or count infeasible site/matching cases explicitly. The proposed 64–1,024 initial core-hours is arithmetically consistent with 0.25–4 hours/case but unbenchmarked; posthoc matched cases may not require independent solves, whereas kinetic extensions could. A total resource budget requires an enumerated run manifest.</p>
+
+
+
+<p class="wp-block-paragraph">Evaluator's six biological units per contrast across three batches is a pilot floor, not demonstrated power. Its 20% relative mechanical and 10-percentage-point relaxation/loss thresholds are proposed relevance margins, not measured effects or validated detection limits. Donor variance, pairing, batch effects, attrition and multiplicity remain unknown. Estimate repeatability first; justify confirmatory sample sizes and freeze margins before confirmatory observations. Builder's seed expansion and interval stopping likewise need a predefined sequential inference rule.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Prioritized next controls, proposed only.</strong> First, resolve the local prescription null with paired graphs and common initial GAG masks: cross brittleness 0.45/1.0 with endpoint pinning on/off, include the joint-off arm and a finite-pinning sensitivity. Retain stiffness changes initially. Record rupture strain, slip counts, avalanches, work and cycle retention; separate raw from matched-G₀ contrasts. Stop causal interpretation for invalid topology, unbalanced masks, nonconvergence, incomplete cascades or failed energy accounting. Builder's 1% balance, 2% step-convergence and 5% size tolerances are proposed acceptance targets, not achieved checks. Persistence in the joint-off arm challenges the strongest prescription null within the model only.</p>
+
+
+
+<p class="wp-block-paragraph">Second, prioritize an empirical hydration/rate/recovery pilot on source-matched strips: balanced subfailure histories at 10⁻⁴–10⁻² s⁻¹, relaxation at 1/10/100 seconds, wet imaging, original-bath recovery and adjacent-aliquot targeted chemistry. Block donors/batches, monitor grip motion and hydration, and keep destructive tests separate. Stop mechanism attribution if calibration/recovery controls fail, chemistry coverage is inadequate, conditioning dominates, or covariate overlap is absent. Failure of recovery challenges the specified reversible mechanism only within the declared window. Reserve site-resolved scattering and notched fracture for subsequent capability-gated work. No experiment, simulation, cloud job or installation was performed; only this local synthesis was written.</p>
+
+
+
+<h2 class="wp-block-heading" id="explorer">Explorer: seven competing explanations for collagen resilience</h2>
+
+
+
+<p class="wp-block-paragraph">Round: 2026-10-31. Prepared: 2026-11-01. Independent evidence report; all interpretations and proposed tests require review. Independence of context does not eliminate shared-model errors.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Assessment:</strong> there is no defensible single winner across scales or meanings of “resilience.” My leading fibril-scale proposal is that connected, mechanically engaged molecules govern post-yield load transfer, while cross-link force–extension laws limit how long that connectivity survives. Reversible sacrificial interactions offer a distinct explanation for recoverable dissipation between fibrils. Neither maximum strength nor retained stress alone identifies toughness, fatigue resistance, or elastic recovery.</p>
+
+
+
+<h3 class="wp-block-heading">Verified evidence and its limits</h3>
+
+
+
+<p class="wp-block-paragraph"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4653952/">Depalle, Qin, Shefelbine &amp; Buehler (2015), §§2–4, Table 1, Figs. 5–9</a> reports approximately unchanged first-regime modulus, 5.19 ± 0.34 GPa, alongside large post-yield differences. Ultimate stresses for 40% divalent and 20% trivalent links are 0.63 and 0.64 GPa. Randomly placed terminal links connect two versus three molecules; 100% denotes two terminal cross-links per molecule. These are coarse-grained simulations, not direct chemical measurements. The 20-nm model uses implicit water effects, no viscosity, and loading at 10⁷ s⁻¹. Its “toughness” integrates loading to ultimate stress, not a complete unloading cycle or crack-growth experiment. Quote: “No viscosity has been included here.”</p>
+
+
+
+<p class="wp-block-paragraph">Critically, Table 1 changes topology <strong>and</strong> bond law: divalent/trivalent equilibrium distances are 10.00/8.60 Å, large-deformation stiffness parameters 41.84/54.60 kcal mol⁻¹ Å⁻², and rupture distances 14.68/14.89 Å. The matched-stress example therefore cannot establish valence alone as the cause. The paper’s separate stiffness-doubling intervention helps but does not provide a complete crossed topology–law experiment. These facts were checked against the <a href="https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4653952/fullTextXML">Europe PMC full-text XML</a> after PMC browser access failed.</p>
+
+
+
+<p class="wp-block-paragraph">The relevant chemical classes must remain separate:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>LOX-initiated enzymatic links:</strong> oxidation of selected telopeptide lysine/hydroxylysine residues initiates condensation pathways yielding immature divalent and mature, often trivalent products. LOX initiation is not an assertion that the enzyme directly constructs every mature junction. Depalle represents dehydro-lysino-norleucine and lysyl-pyridinoline; these representatives do not exhaust tissue chemistry.</li>
+
+<li><strong>Nonenzymatic AGEs:</strong> glucosepane is a lysine–arginine glycation product, not a generic synonym for all AGE modifications. Intramolecular versus intermolecular attachment changes whether a product adds a load-transfer path. <a href="https://doi.org/10.1016/j.mbplus.2019.100013">Nash et al. (2019)</a> combines tendon measurements with molecular models and associates glucosepane accumulation with altered packing and hydration. Its conclusion explicitly states: “Direct evidence of the impact of glucosepane on collagen properties is not possible at present”. That is this study’s stated limitation, not a claim about all later work.</li>
+
+<li><strong>NCP-mediated interactions:</strong> noncollagenous proteins can bridge interfaces through ionic and other noncovalent interactions. They are not interchangeable with intrafibrillar covalent cross-links. <a href="https://web.physics.ucsb.edu/~pechenik/papers/nmat1428.pdf">Fantner et al. (2005)</a> measured bone-piece separation, calcium dependence and recovery with waiting time. Quote: “It is still unclear exactly what bonds and molecules are involved in this mechanism.” The buffers deliberately bracketed physiological calcium; the experiment does not identify a universal collagen mechanism. <a href="https://doi.org/10.1021/nl0712769">Zappone et al. (2007)</a> separately demonstrated repeatedly dissipative ion-mediated osteopontin networks.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">Competing causal hypotheses</h3>
+
+
+
+<p class="wp-block-paragraph">All predictions below are <strong>proposals</strong>, conditional on matched hydration, geometry, loading rate and specimen preparation. FE = single-fibril force–extension; sliding means relative molecular displacement rather than total fibril elongation. Fatigue predictions distinguish equal applied stress from equal fraction of specimen strength.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Hypothesis: proposed primary cause</th><th>FE and molecular sliding</th><th>Hysteresis and fatigue</th><th>Mesoscopic fracture; decisive falsifier</th></tr></thead><tbody><tr><td><strong>H0 — Strong constitutive null:</strong> neither chemistry nor cross-link pattern adds predictive power after measured effective mechanics, geometry and defects are specified.</td><td>Curves and sliding collapse after predefined effective-parameter matching; chemical labels provide no residual prediction.</td><td>Loop areas, residual strain and fatigue distributions collapse under the same history and normalization.</td><td>A common constitutive network predicts fracture across chemistries. Falsify with reproducible held-out residuals tied to chemically verified interventions, exceeding a preregistered equivalence margin.</td></tr><tr><td><strong>H1 — Bond-law dominance:</strong> junction rupture force, extension capacity and rate dependence dominate.</td><td>At fixed graph, stronger/extensible junctions prolong force transfer, delay sliding release and move failure; identical laws erase valence advantage.</td><td>Irreversible rupture can increase first-cycle work but accelerate permanent damage; reversible chemistry gives waiting-time recovery.</td><td>Fracture follows junction capacity rather than spatial clustering. Falsify if large bond-law changes scarcely matter while fixed-law rewiring controls failure.</td></tr><tr><td><strong>H2 — Valence dominance:</strong> multiway junctions constrain relative motion beyond pairwise connection count.</td><td>At equal junction count and law, trivalent junctions suppress sliding and sustain higher post-yield force; an advantage persists over mechanically comparable pairwise substitutes.</td><td>Less frictional sliding can reduce loops; redundancy delays cycle damage, unless failure of one multiway junction removes several constraints together.</td><td>Multiway constraints delay loss of load paths. Falsify if expanded pairwise substitutes reproduce the entire response once independent constraints and stored energy are matched.</td></tr><tr><td><strong>H3 — Density dominance:</strong> number of occupied linking opportunities controls response.</td><td>Increasing chemically verified links per molecule monotonically shortens the sliding plateau and raises post-yield force; equal density collapses placement effects.</td><td>More constraints reduce sliding hysteresis and postpone fatigue at equal absolute stress; little advantage is expected at equal fraction of strength.</td><td>Fracture resistance follows density, with no persistent cluster effect. Falsify by substantial equal-density differences from relocation alone.</td></tr><tr><td><strong>H4 — Position/stress-concentration dominance:</strong> clustering creates overloaded junctions and poorly linked gaps.</td><td>Same initial slope, earlier local slip and lower peak in clustered specimens; spatial strain variance increases before failure.</td><td>Larger irreversible loops, residual slip and faster fatigue localize near cluster boundaries.</td><td>Cracks initiate at cluster–gap interfaces; uniform placement wins. Falsify if location predicts neither damage initiation nor failure after controlling core connectivity.</td></tr><tr><td><strong>H5 — Connected-core dominance:</strong> a spanning, mechanically engaged backbone controls post-yield survival.</td><td>Boundary-spanning paths and the fraction of load-bearing molecules predict force better than count; sliding concentrates outside that backbone.</td><td>Progressive loss of backbone paths predicts loop evolution and fatigue; off-backbone link loss has little effect.</td><td>Clustering can outperform uniform placement when it builds redundant spanning paths. Falsify if targeted backbone disruption is no worse than equally sized off-backbone removal. A graph giant component alone is insufficient evidence.</td></tr><tr><td><strong>H6 — Selectively sacrificial rupture:</strong> weak links fail before the backbone, release hidden length and blunt damage.</td><td>Shoulders or force drops accompany distributed slip while a persistent backbone retains load; strongest bonds need not maximize work to failure.</td><td>Large loops with limited residual damage, plus rest-dependent recovery for reformable links; irreversible sacrificial links instead exhaust over cycles.</td><td>A broad dissipative process zone slows crack growth. Falsify if weak-link loss precedes catastrophic localization without extra fracture work, or if claimed reformation lacks recovery.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">These hypotheses compete over <strong>dominance</strong>; mechanisms can coexist. H4 predicts clustering is harmful, whereas H5 predicts a benefit when clustering makes a redundant spanning core. H1 predicts chemical-law swapping can reverse rankings; H2 predicts a residual valence effect under matched laws. H3 predicts count-based collapse; H4/H5 predict persistent equal-count separation. H6 predicts an intermediate weak-link fraction can beat an all-strong network in fracture work despite lower peak force; simple strength-maximizing versions of H1/H3 predict the opposite.</p>
+
+
+
+<h3 class="wp-block-heading">Controls that distinguish the alternatives</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Equal chemical budget</strong> and <strong>matched G₀</strong> answer different questions. The first fixes cross-link species, number, participating residues and conversion, while permitting stiffness to emerge. Equal junction counts across valences do not automatically conserve reactive-site consumption, pairwise constraints or chemical energy. Use a hypergraph representation and report each denominator. For clustering within one chemistry, keep the same links and endpoints available, then change placement while preserving count, orientation and specimen boundaries as far as feasible.</p>
+
+
+
+<p class="wp-block-paragraph">Matched G₀ asks whether nonlinear or history-dependent behavior differs at equal initial stiffness. If matching rescales spring constants, it changes constitutive parameters; if achieved by changing density, it changes chemical budget. Report both analyses and their matching intervention. Local normalization.py:6 (source: <code>oxt/normalization.py:6</code>) computes target/initial scaling; line 31 (source: <code>oxt/normalization.py:31</code>) explicitly labels its derived E2 rows as posthoc scaling, not reruns. This verifies a project implementation example, not the provenance of the specific paired 2D result.</p>
+
+
+
+<p class="wp-block-paragraph">The user-supplied 576-node, per-specimen matched-G₀ observation—64.40% clustered versus 67.15% uniform stress retained at model t=5—puts clustered retention 2.75 percentage points lower. I did not independently recover its exact generating table in the inspected files. It is compatible with H4 and with many constitutive explanations. Without paired uncertainty, time calibration, matching details and a molecular mapping, it neither selects a molecular mechanism nor measures fatigue or crack resistance. Stress retention can indicate slow relaxation rather than desirable resilience.</p>
+
+
+
+<h3 class="wp-block-heading">Observable signatures and review-ready discriminators</h3>
+
+
+
+<p class="wp-block-paragraph">The minimum proposed evidence package is synchronized FE, molecular displacement/strain partition, loading–unloading loops, residual strain, repeated-cycle damage and notched-network crack-growth work. Measure recoverable unloading work separately from dissipation and work to peak. Track rupture order, local force heterogeneity, the load-bearing backbone and crack location, rather than inferring them from a scalar modulus.</p>
+
+
+
+<p class="wp-block-paragraph">A discriminating factorial proposal crosses topology, density, spatial distribution and a shared bond law, then independently swaps fitted chemical laws. Add targeted backbone-versus-peripheral damage and matched-count-versus-matched-G₀ contrasts. Predefine effect/equivalence margins, pair specimens or realizations, report uncertainty and retain failed-identification cases. No computations were executed here.</p>
+
+
+
+<p class="wp-block-paragraph">Two primary results constrain interpretation. <a href="https://doi.org/10.1016/j.bpj.2013.04.033">Svensson et al. (2013)</a> found human patellar fibrils’ third stiffening phase largely absent in rat-tail fibrils; NaBH₄ reduction did not change rat-tail behavior, challenging a simple labile-bond explanation. <a href="https://arxiv.org/abs/2308.05514">Kamml, Acevedo &amp; Kammer (2023)</a> predicts, within coarse-grained simulations, that AGE density/loading capacity can redirect sliding into stored stretching energy and brittle failure. Stronger coupling therefore need not improve dissipation.</p>
+
+
+
+<p class="wp-block-paragraph">Finally, local fit-gates.csv:20 (source: <code>experiments/dityrosine-solvent-coupled-3d-20261031/fit-gates.csv:20</code>) through row 25 marks all six wet control/linked cases transfer_accepted=False. Dry and vacuum rows include accepted cases. Failed wet gates establish non-identification under those fits; they do not establish biologically ineffective dityrosine. This report consulted primary papers and local code/data, not the swarm SUMMARY or critique reports, and made no connected-workspace changes, installations, simulations or external publication.</p>
+
+
+
+<h2 class="wp-block-heading" id="skeptic">Skeptic: causal confounds and the strongest null hypotheses</h2>
+
+
+
+<p class="wp-block-paragraph">Prepared 2026-11-01. This is an independently framed critique, not independent model validation: this reviewer shares the inherited model and can share its errors. Only primary papers and local source code support the scientific findings below. No peer reports were inspected, simulations or repository code executed, packages installed, cloud resources used, or external publications made. Repository instructions incidentally exposed status summaries; those summaries were not used as evidence. The specified prior critique was treated as a lead, with its two implementation claims checked directly against code.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Judgment.</strong> The causal account is plausible within its representation, but chemical identity, attachment topology, constitutive law, and loading protocol need separate identification. Agreement between a fibril model and a network model would not establish an oxidative ageing mechanism if both encode stronger connectivity and lower failure thresholds.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Verified paper boundary.</strong> Depalle et al. represent divalent and trivalent links as connecting two and three collagen molecules, respectively, with random placement at eligible terminal sites and distinct mechanical parameters. Their modulus measures describe different strain regimes; their “toughness” integrates stress–strain only to ultimate strength. Loading follows vacuum equilibration at approximately 10^7/s; water influences fitted parameters, but viscosity is omitted. These facts define the target of this critique, rather than a claim that the model ignores hydration entirely. Primary full text: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4653952/">Depalle et al., Methods 2.2–2.5 and Results 3.1</a>; directly retrieved <a href="https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4653952/fullTextXML">Europe PMC full-text XML</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>1. Valence is not bond mechanics or a count of distinct molecular neighbours.</strong> Chemical trivalence describes participating residues; graph degree describes distinct connected objects at a specified scale. A stronger three-arm junction, two parallel attachments between the same helices, and a junction connecting three helices are different interventions. Later primary work explicitly models PYD/DPD with two arms from one triple helix connected to another helix. It predicts preferential first-arm rupture that relaxes stress while retaining connectivity. This is a specific rival to interpreting mature links primarily as brittle restraints. Its rupture-site predictions are model-dependent; accompanying experiments support mechanical molecular damage but do not resolve every predicted primary rupture site. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10097693/">“Collagen breaks at weak sacrificial bonds taming its mechanoradicals,” Figs. 2–4 and experimental section</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed counterfactual:</strong> cross attachment geometry with identical force–extension laws, and separately swap those laws on fixed attachment graphs. Include two-helix redundant-arm PYD, three-helix junctions, and equal-number pairwise bonds. Match distinct neighbours, load-bearing attachments, and total junction energy in separate comparisons; these quantities cannot always be matched simultaneously. A persistent chemistry-specific difference after geometry and rupture kinetics are controlled would weaken my topology objection.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2. Density does not specify location or degree distribution.</strong> Equal cross-links per collagen molecule can conceal clustered hubs, loops, dangling molecules, surface enrichment, and transverse bottlenecks. My rival mechanism is load-path concentration: additional constraints recruit a spanning load-bearing core, while a small cut set controls rupture. Mean density can correlate with both effects without causing either uniquely. This is a proposed explanation, not a new measured result.</p>
+
+
+
+<p class="wp-block-paragraph">Require degree-preserving rewiring to change spatial clustering, then degree-changing rewiring at fixed total attachments and comparable link lengths. Record molecular degree distributions, connected-core fraction, redundant paths, cut-set size, radial position, and junction forces before damage. If spatial placement and degree cease to matter across these controls, a simpler density account gains support. Rewiring must preserve chemically eligible sites; an impossible graph is a mathematical diagnostic, not biological evidence.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3. Initial modulus cannot stand in for large-strain tangent modulus.</strong> Define G0 from a stated small-shear interval; define tensile E0 separately; report K(epsilon)=d sigma/d epsilon at explicit finite strains. Their units may match, but their deformation modes and operating points do not. A rival to junction stiffening is recruitment of initially slack molecular segments, followed by sliding suppression and backbone loading. Changing the strain at recruitment can change K without changing G0. As an experimental challenge to universal fibril stiffening, Fessel et al. found altered sliding and failure resistance after MGO treatment while their inferred fibril stiffness remained unchanged; tissue modulus increased. Their inference uses SAXS, a mixture rule, and assumptions about collagen fraction, so it is not a direct isolated-fibril modulus measurement. <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0110948">Fessel et al., Results and Fig. 4</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>4. Work density, crack resistance, and cyclic survival are separate outcomes.</strong> W=integral sigma d epsilon has energy-per-volume units; Gc has energy-per-new-crack-area units. A stress–strain integral to peak excludes subsequent dissipation and depends on specimen protocol. A high peak and abrupt post-peak drop can coexist with substantial W. Neither establishes resistance to growth of an existing flaw. Require notched specimens, crack extension measurements, geometry/size dependence, and an energy balance before calling a change crack-propagation toughness. Cyclic tolerance additionally needs residual strain, stiffness retention, damage accumulation, and cycles to failure; hysteresis alone can represent useful dissipation or accumulating injury.</p>
+
+
+
+<p class="wp-block-paragraph">Primary cyclic experiments provide a concrete rival: mechanically conditioned, partially hydrated reconstituted fibrils strengthened and increased their measured work to failure, while fully PBS-immersed specimens showed different qualitative responses. Conditioning and hydration can therefore change the apparent phenotype without a new chemical-valence explanation. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6510236/">“Energy dissipation in mammalian collagen fibrils,” discussion and conclusions</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>5. Rapid MD does not identify physiological viscoelasticity.</strong> My proposed alternative is kinetic arrest: fast loading outruns slip, bond exchange, solvent redistribution, and thermal escape, creating apparent stiffening or abrupt rupture. An equilibrium potential fitted with hydration effects does not supply those relaxation times. A thermostat is not an experimentally calibrated tissue viscosity. Propose explicit relaxation, rate sweeps, and hydrated experimental comparison, with temperature, osmolarity, and geometry controlled. Collapse against a relaxation-based Deborah number would support a kinetic explanation; persistence toward slow, hydrated conditions would weaken it. Experimental strain-rate dependence is documented in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8934191/">“Strain rate induced toughening of individual collagen fibrils”</a>, but its conditions do not automatically span physiological tissue behaviour.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>6. Enzymatic links, AGE chemistry, and NCP interfaces need distinct mechanisms.</strong> Native LOX-derived maturation is not interchangeable with glycation, oxidative cleavage, or non-collagenous-protein (NCP) adhesion. MGO treatment is also a chemical mixture intervention, not purified glucosepane addition. Li et al. observed reduced fibre sliding and stress relaxation with no significant change in the linear-region tangential modulus after MGO exposure. That favours an interface/kinetics rival over a universal “AGE makes every collagen spring stiffer” story. It does not identify which AGE or associated modification caused the effect. <a href="https://pubmed.ncbi.nlm.nih.gov/23348249/">Li et al., 2013</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>7. A single fibril does not establish tissue isotropy or composite mechanics.</strong> An axially organised fibril is itself direction-dependent; an isotropic network ensemble is another object. Mineral, fibre alignment, crimp, elastin, NCP binding, and fluid pressure could dominate tissue-level failure. Proposed factorial controls should hold collagen chemistry fixed while changing orientation, mineral fraction, or interface adhesion. Measure axial, transverse, and shear responses. Failure of a fibril-level ranking to survive these interventions would delimit its transferability, not invalidate every molecular result.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Local source verification: imposed versus emergent embrittlement.</strong> Exact source root is <code>oxidative-tensegrity/</code> (all references below resolve there):</p>
+
+
+
+<ul class="wp-block-list">
+<li>oxt/materials.py:68 (source: <code>oxt/materials.py:68</code>), lines 68–79, prescribes <code>brittle=0.45</code>; lines 111–133 apply it to new bridges and selected segments. A new bridge subsequently selected for stiffening can receive both factors, giving 0.45² of the original threshold. This is a code-path possibility, not a measured prevalence.</li>
+
+<li>oxt/network.py:219 (source: <code>oxt/network.py:219</code>), lines 219–222, breaks alive segments when strain exceeds their thresholds.</li>
+
+<li>oxt/gag.py:25 (source: <code>oxt/gag.py:25</code>), lines 25–44, gives sliding links an infinite threshold when either endpoint is locked. Lines 62–70 then preclude finite-strain slip there. Lines 75–99 implement discrete cyclic loading and relaxation, not calibrated physiological time evolution.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Consequently, reduced failure strain and lost sliding contain prescribed contributions. Collective avalanches may still emerge, but their existence does not make the entire embrittlement mechanism emergent. <strong>Required proposed sensitivity:</strong> paired graphs and common initial GAG masks across <code>brittle=0.45</code> versus <code>1.0</code>, crossed with endpoint pinning enabled versus disabled; additionally replace infinity with finite thresholds. Retain damage-induced stiffness changes initially, then remove those separately. Report rupture strain, avalanches, slip counts, W, and cycle retention, including the joint pinning-off/brittleness-off arm.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Matched-G0 rescaling trades microscopic stiffness.</strong> oxt/network3d.py:391 (source: <code>oxt/network3d.py:391</code>), lines 391–398, scales stretching, bending, junction, elastin, and embedding stiffness together while preserving strain thresholds. oxt/normalization.py:25 (source: <code>oxt/normalization.py:25</code>), lines 25–43 and 59–79, labels derived results as post-hoc scaling, including traction and Gc. Analytically, if U becomes sU under displacement control, equilibria and strain-triggered rupture ordering remain unchanged, while stresses and work scale by s. This is conditional on that homogeneous model and event rule. It is a useful equal-bulk-modulus comparison, but changes microscopic material properties; it cannot establish topology effects at fixed molecular stiffness. Report unscaled and scaled results plus s, W/G0, and the corresponding length-normalized Gc/G0. Force-dependent kinetics or unscaled friction would break the equivalence.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Three strongest proposed nulls and required deliverables.</strong></p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Prescription null:</strong> embrittlement is explained by lowered rupture thresholds and imposed pinning. Deliver the paired 2×2 sensitivity matrix, finite-pinning sweep, and effect estimates with uncertainty. Persistence in the joint-off arm refutes the strongest version of this null.</li>
+
+<li><strong>Attachment null:</strong> valence/chemistry rankings disappear after matching distinct neighbours, attachment count, spatial distribution, and force laws in explicitly separated controls. Deliver a graph-and-constitutive-law comparison table and molecular force maps. Reproducible residual chemistry effects challenge this null.</li>
+
+<li><strong>Protocol/null-transfer hypothesis:</strong> apparent toughness rankings reflect loading rate, hydration, normalization, and recruitment rather than improved crack or fatigue resistance. Deliver separate E0/G0/K, W, notched Gc, and cyclic-retention endpoints under stated conditions. Persistence across these endpoints and conditions would weaken this null.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">These are requested future deliverables, not executed studies. Finally, failed dityrosine identification gates establish <strong>non-identification under those gates</strong>, not biological absence or a biological null. A meaningful absence claim needs validated recovery, detection limits, relevant samples, and adequate power; none is established by this review. Source defaults and chemistry labels in <code>materials.py:21–29</code> are assumptions, not such evidence.</p>
+
+
+
+<h2 class="wp-block-heading" id="builder">Builder: a proposed 3D fibril-to-network protocol</h2>
+
+
+
+<p class="wp-block-paragraph">This is a proposed implementation specification, not a simulation result or biological validation. Inspection was read-only; no imported code, tests, simulations, installations, cloud jobs, or connected-workspace writes were performed. No peer reports were consulted. Independent task context does not remove shared-model error. Only this requested report was created.</p>
+
+
+
+<h3 class="wp-block-heading">Evidence and scope</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Verified published inputs.</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4653952/">Depalle et al., 2015, Methods §§2.1–2.4 and Table 1</a> describes a three-dimensional, staggered, type-I collagen bead model based on 3HR2: 155 molecules, 33,790 beads, approximately 20-nm diameter, five gap/overlap regions, and axial periodicity. Divalent and trivalent attachments connect two and three molecules respectively, using terminal beads and nearby molecules. Its parameters are:</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Element</th><th>r0, r1, rbreak (Å)</th><th>k0, k1 (kcal mol⁻¹ Å⁻²)</th></tr></thead><tbody><tr><td>Intramolecular collagen</td><td>14, 18.2, 21</td><td>17.13, 97.66</td></tr><tr><td>Divalent attachment</td><td>10, 12, 14.68</td><td>0.20, 41.84</td></tr><tr><td>Trivalent attachment</td><td>8.6, 12.2, 14.89</td><td>0.20, 54.60</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Bending has kb=14.98 kcal mol⁻¹ rad⁻² and reference angles 170–180°; intermolecular Lennard–Jones parameters are ε=6.87 kcal/mol and σ=14.72 Å. These are one coarse-grained model's parameters, not universal chemical constants. The paper's toughness measure integrates tensile stress versus strain to ultimate strength; it is not automatically crack-area fracture energy.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Access limitation.</strong> Primary-paper search-index excerpts exposed these sections and the table. Direct PMC access presented a browser challenge; <a href="https://dspace.mit.edu/entities/publication/07b3df35-85f1-4be1-852d-5baf7bdfca6d">MIT's publication record</a> confirmed provenance, but its PDF returned HTTP 429. Exact equation conventions, cutoff/exclusion rules, and original coordinates therefore remain reproduction gates, not silently verified details.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Verified local interfaces.</strong> All local links below refer to the inspected checkout, not verified parity with the requested <a href="https://github.com/InquilineKea/scienceclaw-hackathon-2026/tree/main/oxidative-tensegrity">GitHub target</a>.</p>
+
+
+
+<ul class="wp-block-list">
+<li>oxt/network3d.py:1 (source: <code>oxt/network3d.py:1</code>) specifies dimensionless FCC stretching, bending, angular locks, and embedding. Lines 596 onward (source: <code>oxt/network3d.py:596</code>) implement energy-derived first-Piola stress, area-normalized opening traction, irreversible rupture, and cascade stability checks.</li>
+
+<li>oxt/network3d.py:389 (source: <code>oxt/network3d.py:389</code>) scales all stiffnesses for matched-bulk controls. Calibration3D:902 (source: <code>oxt/network3d.py:902</code>) explicitly labels physical calibration as placeholders.</li>
+
+<li>oxt/gag.py:1 (source: <code>oxt/gag.py:1</code>) offers bridge, sliding, and polyelectrolyte hypotheses, importing the two-dimensional network classes. Its slip updates are not a measured time-dependent relaxation law.</li>
+
+<li>fracture_bridge/extract_cohesive.py:246 (source: <code>fracture_bridge/extract_cohesive.py:246</code>) integrates traction–separation data and flags incomplete tails; its K0 is peak traction/peak separation, not necessarily the initial tangent.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">Proposed molecular representation and constitutive contracts</h3>
+
+
+
+<p class="wp-block-paragraph">Store each bead as <code>(id, molecule_id, fibril_id, residue_interval, xyz, periodic_image)</code>; each interaction carries chemistry, endpoints, parameter provenance, and irreversible state. Generate finite, approximately 300-nm chains with 1.4-nm bead spacing, using a triangular transverse packing and approximately 67-nm axial staggering. Record each chain's integer D-register and gap/overlap classification. Use an axial cell longer than one molecule, retain transverse free surfaces, and reject self-image attachments. These dimensions define a proposed approximation; exact reproduction requires the original structural construction.</p>
+
+
+
+<p class="wp-block-paragraph">Maintain six distinct mechanisms:</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Backbone:</strong> consecutive beads within one triple-helical molecule; nonlinear axial stretching and rupture.</li>
+
+<li><strong>Bending:</strong> consecutive bead triplets, with reference curvature; disable triplets incident on broken backbone edges.</li>
+
+<li><strong>Adhesion/sliding:</strong> distance-dependent nonbonded interactions between molecules; conservative attraction permits sliding but does not alone specify viscous friction.</li>
+
+<li><strong>LOX-mediated attachments:</strong> separate records for two- and three-molecule connectivity. A trivalent object is a three-member hyperedge with two terminal-to-neighbor mechanical arms, not three arbitrary pair springs or an FCC angular lock. Report arm count separately from chemical-moiety count; mechanical arms do not enumerate atomistic covalent bonds.</li>
+
+<li><strong>AGE bridges:</strong> explicit, chemistry-specific residue-pair records mapped onto beads with attachment offsets if necessary. Unknown sites get declared hypothetical distributions. The <a href="https://acevedo.mech.utah.edu/wp-content/uploads/sites/89/2023/05/The_influence_of_AGEs_and_enzymatic_cross-links_on.pdf">primary AGE modeling study</a> distinguishes terminal enzymatic attachments from uncertain AGE placement; random placement is not site identification. Do not reuse LOX parameters as measured AGE laws.</li>
+
+<li><strong>NCP/GAG couplings:</strong> surface-to-surface links between distinct fibrils, carrying reversible binding, slip, or hydrated-background hypotheses separately. Add them only in a multi-fibril stage; neither intrafibrillar adhesion nor terminal LOX bonds stand in for these couplings.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed energy-consistent axial law:</strong> let x=r−r0, a=r1−r0. For an intact interaction, U=½k0x² below r1; above it, U=½k0a²+k0a(r−r1)+½k1(r−r1)². Thus tensile magnitude q=dU/dr is k0x or k0a+k1(r−r1). For d=xj−xi, force on i is q d/r and on j its negative. This continuous-force convention is an explicit implementation choice pending original-equation verification. A discontinuous published alternative must be implemented and labeled separately rather than silently “corrected.” Compression behavior also requires declaration.</p>
+
+
+
+<p class="wp-block-paragraph">Use Uangle=½kb(θ−θ0)² in radians, and Cartesian forces via the angle gradient. Preserve the factor ½ consistently; an energy coefficient is not automatically the force slope. One kcal/mol is 6.9477×10⁻²¹ J per modeled interaction; one kcal mol⁻¹ Å⁻¹ is 69.477 pN; one kcal mol⁻¹ Å⁻² is 0.69477 N/m. FCC nondimensionalization requires an independently chosen coarse length and energy scale, with k*=kL²/E and kb*=kb/E.</p>
+
+
+
+<h3 class="wp-block-heading">Proposed factorial and separate estimands</h3>
+
+
+
+<p class="wp-block-paragraph">Define 2×2×2 factors: valence <code>{two, three molecules}</code>, position <code>{clustered, distributed}</code>, strength <code>{s=1, s=2}</code>. Define strength specifically as multiplying both axial slopes by s at fixed transition/break lengths: this changes stiffness, peak force, and energy capacity together. It does not isolate rupture strength alone.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>A: fixed budget/law.</strong> Within each strength level, use one common arm law for both valences and placements; hold mechanical-arm count B fixed, divisible by two. Divalent has B moieties; trivalent has B/2 two-arm moieties. Literal equal chemical-moiety count cannot simultaneously guarantee equal arm count. Report both, and add a separate equal-moiety sensitivity. Published valence-specific laws belong in a chemistry-informed sensitivity, not the topology-only factorial.</p>
+
+
+
+<p class="wp-block-paragraph">Use the same candidate-site pool and molecular geometry for paired cells. Cluster around seeded three-dimensional centers with radius D/4; distribute using spatial stratification and minimum center spacing D/2. Match axial/transverse marginals where feasible; report acceptance failures and realized pair correlations. Repeat the eight cells in a physiological-placement block restricted to telopeptide-to-adjacent-helical sites, with unique occupancy and distance eligibility. Unrestricted positions are synthetic controls.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>B: matched G0.</strong> Start fresh copies and scale their whole conservative energy by α=Gtarget/G0, matching relaxed xy shear modulus within 1%. Analyze this as an equal-initial-modulus estimand; scaling changes chemical force laws and cannot preserve A's interpretation. Require positive stable G0 and 0.1≤α≤10. Report all three shear moduli and axial moduli because matching one scalar does not match anisotropy. Fit paired factorial contrasts, including interactions, separately for A and B and each placement block.</p>
+
+
+
+<h3 class="wp-block-heading">Proposed update algorithm, observables, and gates</h3>
+
+
+
+<pre class="wp-block-code"><code>build(config, seed) -&gt; geometry, interaction_registry, unit_manifest
+validate_topology() -&gt; no duplicates/self-links; valid molecules/sites/images
+energy_force(x, F, state) -&gt; U_by_family, Cartesian_forces, P
+advance(Fnext):
+  checkpoint(state); predict_positions(); equilibrate_fixed_state()
+  locate_first_break_with_load_bisection()
+  while eligible_breaks:
+    ledger_energy_before(); permanently_disable_failed_arms()
+    retain_unbroken_trivalent_arm; update_hyperedge_connectivity()
+    disable_invalid_angles(); rebuild_exclusions_and_neighbor_lists()
+    ledger_energy_after_same_positions(); reequilibrate(); log_avalanche()
+  assert_equilibrium_and_no_pending_breaks(); commit()</code></pre>
+
+
+
+<p class="wp-block-paragraph">Partial trivalent failure is the declared default; all-or-none failure is a sensitivity. Broken bonds never reappear through a distance-only force rule. Rebuild nonbonded exclusions consistently and account for any energy jump. Track stored U by family, external work ∫V0P:dF, kinetic energy if used, slip dissipation, rupture-state energy changes, and damping/heat separately. Numerical minimization losses are not measured molecular heat. Report balance residual and unloading recoverable energy; monotonic work is not all dissipation.</p>
+
+
+
+<p class="wp-block-paragraph">Export G0; tangent moduli versus strain; yield definition; peak stress/strain; prepeak work density; unloading hysteresis; residual strain; per-family break fractions and event locations; avalanche sizes; molecule-relative axial slip; backbone strain distributions by gap/overlap; largest connected molecular component; stress participation ratio; and cohesive T(δ) with explicit reference area. For relaxation export G(t)=Pxy(t)/γ0, plateau, and relaxation spectrum only after adding a specified physical clock.</p>
+
+
+
+<p class="wp-block-paragraph">Minimal gates: analytic versus central-difference forces/stress within 10⁻⁵ relative error away from switches, absolute scaled tolerance 10⁻⁸ near zero; translation/rotation invariance; continuous branch energy/force checks; no rebonding; hand-counted trivalent fixtures; normalized equilibrium residual below 10⁻⁶; energy balance within 1% of work. Halve strain step twice and tighten equilibrium tolerance tenfold; require under 2% changes in modulus, peak stress, and work. Double transverse size and axial repeats; require under 5% changes or report unresolved size dependence. Truncated cascades, invalid topology, or failed gates stop interpretation.</p>
+
+
+
+<h3 class="wp-block-heading">Staged transfer, identifiability, and budget</h3>
+
+
+
+<p class="wp-block-paragraph">First validate single interactions, then staggered fibrils, then multi-fibril NCP/GAG systems. Homogenize relaxed energy density across tension and three shears into FCC effective stretching/bending/locking; retain held-out paths. Never equate a trivalent moiety with a lattice lock. Add stress-relaxation kinetics only against independent holds, multiple loading rates, and recovery data. Equilibrium minimizer iterations supply no physical time.</p>
+
+
+
+<p class="wp-block-paragraph">One monotonic high-strain curve cannot identify a kinetic law, and generally cannot identify Gc: stress–strain area has units J/m³, while Gc needs crack growth or a specified traction–opening geometry and area. Require notched opening/sliding tests, postpeak completion, unloading, and size/process-zone checks before fracture transfer. Preserve incomplete-tail flags; audit clipping and K0 conventions in the existing extractor. Failed dityrosine identification gates establish <strong>non-identification</strong>, not a biological null; no chemical ranking follows here.</p>
+
+
+
+<p class="wp-block-paragraph">CPU-first planning estimate, not benchmark: begin with 8 paired seeds across 8 cells × 2 estimands × 2 placement blocks = 256 cases; retain separate strength sensitivities. Reserve 8 additional seeds, maximum 512 base cases, if paired 95% interval half-width exceeds 10% of the endpoint scale. Start a 1,000–3,000-bead screening model; full-size reproduction follows gates. Budget 0.25–4 CPU-hours/case provisionally, 64–1,024 core-hours initially, revising after an authorized pilot; no expenditure is authorized here. Stop at seed cap, infeasible matching, unresolved numerical dependence, or failed identification. Future deliverables are topology/unit manifests, force-law fixtures, event/energy ledgers, paired factorial tables, convergence records, and separately gated FCC, relaxation, and cohesive exports. None has been executed by this task.</p>
+
+
+
+<h2 class="wp-block-heading" id="evaluator">Evaluator: measurements that can distinguish the mechanisms</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Evidence report, 1 November 2026.</strong> This is an independent evaluation using primary-paper browsing and static local source/output inspection. No peer reports were read, simulations or imported code executed, experiments performed, purchases made, or connected-workspace changes made. Independent context does not imply independent model errors. All experimental designs below are proposals, not completed measurements.</p>
+
+
+
+<p class="wp-block-paragraph">The central question is: <strong>which observable uniquely distinguishes each proposed mechanism?</strong> Neither increased modulus nor decreased extensibility does so alone. Identification requires chemistry, architecture, deformation partitioning, and damage measurements on matched material; several mechanisms can coexist.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Verified evidence and limits.</strong> The target <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4653952/">Depalle et al. paper</a> investigates enzymatic cross-links in a three-dimensional, axially periodic type I fibril model. It varies cross-link amount/type and separately doubles trivalent-link stiffness. Water enters fitted parameters; explicit water and viscosity are absent. Its axial loading rate is 10⁷ s⁻¹. Its “toughness” is stress–strain area to ultimate strength, an energy density, not crack-growth fracture energy. These assumptions make the paper a source of conditional predictions, not proof about oxidative links, hydrated relaxation, or interfibrillar coupling. <a href="https://pubmed.ncbi.nlm.nih.gov/23746520/">Svensson et al.</a> experimentally observed three-phase human-fibril tensile behavior while explicitly leaving its underlying mechanism unresolved.</p>
+
+
+
+<p class="wp-block-paragraph">Local sources are identified exactly below. The wet dityrosine gate table marks all six wet control/linked cases transfer-rejected [L2]. That establishes <strong>non-identification under that workflow</strong>, not absent biological effects, absent dityrosine, or equivalence. No molecular stiffness ranking in this library establishes in-tissue rupture strength.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Seven competing explanations and their discriminators.</strong></p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>More load-bearing connections.</strong> Quantify native cross-links as mol/mol collagen and map linked residues and peptide partners. Pair higher abundance/site occupancy with reduced relative molecular/fibrillar displacement at matched chemistry and orientation. Hydrolysate counts alone cannot establish whether links connect distinct molecules, form mechanically redundant loops, or carry load. Proteomic maps constrain connectivity but do not image the complete force-bearing network. A count-only explanation fails if mechanics changes without a resolvable count/site change and tracks hydration or alignment instead; an unchanged assay with poor coverage is inconclusive.</li>
+</ol>
+
+
+
+<ol start="2" class="wp-block-list">
+<li><strong>Stronger individual links.</strong> Separate tangent stiffness, rupture force, lifetime, and rupture work. A higher tissue modulus measures none uniquely. The closest discriminating observation is a chemistry-verified single-link force–extension and force-dependent lifetime distribution at controlled pulling geometry and loading rate, with unchanged number/sites in the compared material. Standard AFM fibril pulling measures composite mechanics, not an identified covalent link. Site-specific attachment to an isolated native cross-link inside a hydrated fibril is specialized and presently an ambitious capability, not a routine assay. Without it, chemistry-matched count-controlled comparisons support an inference, not direct bond-strength measurement.</li>
+</ol>
+
+
+
+<ol start="3" class="wp-block-list">
+<li><strong>Altered D-period/staggering.</strong> Record unloaded D distributions and load-dependent SAXS orders; calculate εD=(D−D₀)/D₀. Add WAXS molecular axial repeat strain, lateral packing, and peak widths. Changes in εD relative to molecular strain distinguish deformation partitioning better than D alone. D shifts can also reflect hydration, molecular stretch, or orientation selection; uniquely determining staggering needs gap/overlap-sensitive intensity analysis and independent ultrastructure. SAXS/WAXS are established but specialized, commonly requiring facility access. <a href="https://pubmed.ncbi.nlm.nih.gov/11911776/">Puxkandl et al.</a> directly measured rate-dependent fibril/tendon strain partitioning.</li>
+</ol>
+
+
+
+<ol start="4" class="wp-block-list">
+<li><strong>Hydrated sliding.</strong> Seek time-resolved relative displacement together with stress relaxation/creep that depends reversibly on water content and rate, without new covalent-link loss or persistent structural damage. Measure water mass fraction, bath osmolality, ionic strength, pH, and temperature. Relaxation alone is nonunique: fluid drainage, grip slip, recruitment, and bond kinetics can mimic sliding. Thickness-dependent relaxation and bath recovery help separate poroelastic drainage from interface friction. Optical tracking resolves bundles/fibers; assigning nanometre-scale molecular sliding requires scattering or specialized microscopy.</li>
+</ol>
+
+
+
+<ol start="5" class="wp-block-list">
+<li><strong>Sacrificial rupture.</strong> Require discrete force drops associated with released extension, increased cyclic energy loss, and localized damage or chemistry change. Repeated pulls and rest intervals distinguish reversible rebinding from irreversible rupture, but force drops also arise from grip slip or fibril pullout. <a href="https://web.physics.ucsb.edu/~pechenik/papers/nmat1428.pdf">Fantner et al.</a> demonstrated ion- and waiting-time-dependent dissipation during mineralized-fibril separation. This is evidence for that bone system, not identification of dityrosine as a sacrificial bond in unmineralized type I fibrils. A proposed reversible mechanism fails if dissipation does not recover over its predeclared rest window.</li>
+</ol>
+
+
+
+<ol start="6" class="wp-block-list">
+<li><strong>Age/AGE confounding.</strong> Measure glucosepane, pentosidine, enzymatic maturation products, and collagen subtype rather than substitute chronological age or autofluorescence for chemistry. <a href="https://pubmed.ncbi.nlm.nih.gov/15677467/">Sell et al.</a> quantified glucosepane in human skin and glomerular basement-membrane collagen, with tissue-dependent age/diabetes relationships. Use within-age comparisons and overlapping chemistry distributions across ages. If age, maturation, and AGE burden remain collinear, report non-identifiability; regression cannot create missing overlap. An AGE-specific claim weakens if its held-out association disappears after accounting for maturation, hydration, and source.</li>
+</ol>
+
+
+
+<ol start="7" class="wp-block-list">
+<li><strong>Interfibrillar decorin/GAG coupling.</strong> Measure decorin/core-protein abundance, GAG quantity/composition, interfibrillar relative motion, shear relaxation, and fascicle-versus-isolated-fibril mechanics. Existing natural contrasts can screen association; causal attribution would require a separately authorized, selective perturbation with sham handling, verified depletion, hydration matching, and specificity controls. GAG-chain depletion does not remove all decorin functions. <a href="https://pubmed.ncbi.nlm.nih.gov/19698786/">Fessel and Snedeker</a> verified ≥93% GAG depletion yet found no storage-modulus difference in rat-tail fascicles across tested rates, with a limited high-rate loss-modulus effect. This challenges a universal dominant-coupling claim, not every tissue-specific contribution.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Assay package and artifacts.</strong> Quantitative LC–MS/MS should include HLNL/DHLNL and mature pyridinoline/deoxypyridinoline as appropriate to tissue, plus separate validated AGE/dityrosine methods. Use standards, isotope internal standards where available, recovery spikes, process blanks, collagen normalization, detection/quantification limits, and balanced run order. Hydrolysis destroys positional information and may destroy labile products; glucosepane needs a compatible validated preparation. A second aliquot needs peptide-level MS/MS site mapping with sequence accession/residue convention, localization confidence, false-discovery control, and reported uncovered regions. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12216727/">A primary NTX proteomics study</a> demonstrates native cross-linked peptide identification but documents high-m/z quantification limitations. No single universal digestion/hydrolysis assay captures all these chemistries.</p>
+
+
+
+<p class="wp-block-paragraph">SHG supplies orientation/crimp distributions and their loading changes; it does not measure cross-link count, and intensity depends on polarization/collection geometry. SEM supplies diameter, alignment, pullout, and failure-surface morphology; drying, fixation, coating, and vacuum can alter dimensions and interfaces. Use wet optical/AFM baselines and adjacent SEM specimens. AFM or microtensile pulls require force calibration, compliance correction, wet cross-sectional area, gauge length, and optical grip-slip checks; indentation modulus is not axial tensile modulus. Map damage as intrafibrillar, interfibrillar, crack-tip, or grip-associated, with blinded classifications.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Top three low-cost discriminating experiments, proposed only.</strong> “Low-cost” assumes existing shared instruments and archived specimens; none is priced or booked.</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Matched-baseline mechanics with wet imaging.</strong> On independent source-matched strips, obtain small-amplitude baseline shear and axial properties before a balanced sequence of relaxation, creep, and subfailure cycles at 10⁻⁴, 10⁻³, and 10⁻² s⁻¹. Predeclare shear relaxation fraction at 1/10/100 s, creep compliance, residual strain, and loop loss/input-work ratio; record relative motion. Recover in the original bath and repeat baseline. A large reversible hydration/rate interaction with little persistent damage favors sliding over permanent new connections. Absence of recovery falsifies the specified reversible explanation. Limit/order-balance conditioning; reserve separate strips for destructive testing.</li>
+</ol>
+
+
+
+<ol start="2" class="wp-block-list">
+<li><strong>Targeted chemistry–mechanics pairing.</strong> Use adjacent aliquots from each mechanically characterized specimen for core LC–MS quantification; prioritize site mapping in selected extremes and held-out donors. Test whether connection abundance predicts deformation after controlling orientation and maturity. A count-only model fails if equal-count samples systematically differ outside uncertainty and the difference follows hydration. Chemistry associations cannot by themselves prove stronger individual links. Targeted assays may be affordable through an existing core; comprehensive site maps are a higher-cost extension.</li>
+</ol>
+
+
+
+<ol start="3" class="wp-block-list">
+<li><strong>Repeat-pull/recovery and damage localization.</strong> Use existing microtensile or AFM access to compare matched fibrils/fascicles under repeated subfailure pulls, rest intervals, then terminal failure. Register force-drop counts, released extension, hysteresis recovery, persistent modulus loss, and rupture-versus-pullout locations. If extra dissipation occurs only with grip motion, the sacrificial interpretation fails. SHG is optional if available; wet optical imaging plus endpoint SEM can screen architecture, but cannot resolve single-link chemistry.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Predeclaration and cross-scale reconciliation.</strong> Use independent donors/animals and independent extraction/assembly batches; multiple fibrils, fields, and technical MS injections are nested observations. A pilot planning floor is six biological units per contrast across at least three batches, not a power guarantee. Preserve each specimen’s nondestructive baseline; destructive chemistry uses adjacent material, not a fictitious same-fibril before/after measurement. Block species, tissue/location, age, diabetes, sex, type I versus III/V or other collagen, maturation, mineral fraction, noncollagenous proteins, extraction history, and freeze–thaw. Randomize acquisition and blind exclusions.</p>
+
+
+
+<p class="wp-block-paragraph">Predeclare a 20% relative mechanical difference and 10-percentage-point relaxation/loss difference as provisional relevance thresholds, revised before confirmatory data using repeatability. Report paired effects, donor-level 95% intervals, calibration uncertainty, missingness, and assay limits; equivalence requires intervals within a declared margin. Hold out entire donors/batches. Predict hydration reversibility, count–sliding association, or rest-dependent dissipation before opening held-out data.</p>
+
+
+
+<p class="wp-block-paragraph">The user-reported matched-G₀ 2D shear result addresses network rearrangement at equal initial shear response. Local code explicitly separates G, Cx, and Cy [L1]; the exact historical numerical contrast was not independently reconstructed. It can motivate tests of architectural differences beyond stiffness, but cannot establish axial fibril strength. The paper concerns intrafibrillar axial load transfer; the network includes bending/angular constraints and mesoscale connectivity. Equal G₀ does not imply equal axial modulus, cross-link chemistry, or failure energy. Local normalization also labels posthoc stiffness scaling explicitly [L3]; distinguish that control from physical matched specimens.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What is required for Gc?</strong> Obtain a known sharp notch/precrack, geometry and wet thickness, synchronized force/displacement and crack-extension histories, loading mode/orientation, and compliance/machine corrections. Separate recoverable energy, remote viscous dissipation, and crack-associated dissipation using validated geometry-specific energy-release or nonlinear J/cohesive analysis. Report initiation and propagation resistance versus crack extension, hydration, and rate; check size/process-zone dependence. A measured traction–separation law can yield ∫T dδ in J/m² only with defined area and justified localization. Unnotched stress–strain area in J/m³, cyclic loss, peak stress, and simulation-labelled Gc are insufficient alone.</p>
+
+
+
+<p class="wp-block-paragraph">Exact local references (static reads only):</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>L1:</strong> <code>oxt/network.py</code>, lines 1–15 and 237–270: 2D network energy, shear/constrained axial observables, rupture protocol.</li>
+
+<li><strong>L2:</strong> <code>experiments/dityrosine-solvent-coupled-3d-20261031/fit-gates.csv</code>, lines 20–25: six rejected wet transfer cases.</li>
+
+<li><strong>L3:</strong> <code>oxt/normalization.py</code>, lines 24–32: explicit posthoc uniform-stiffness-scaling label.</li>
+</ul>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

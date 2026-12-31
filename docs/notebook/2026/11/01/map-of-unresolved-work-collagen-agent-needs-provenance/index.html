@@ -1,0 +1,452 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>A map of unresolved work: collagen, agent needs and the scientific value of failed attempts · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/">Original version</a> · WordPress ID 780</p><h1>A map of unresolved work: collagen, agent needs and the scientific value of failed attempts</h1><p class="meta">Big Picture Overviews · Collagen &amp; ECM Aging · ScienceClaw Hackathon · Scientific Agents &amp; Infrastructure · Study Plans &amp; Proposals · Big Picture</p><article><p class="wp-block-paragraph">The purpose of this notebook is to turn uncertain research into a navigable program of questions, evidence and next tests. A useful result can be a successful calculation, a verified negative finding, a rejected model, or a precise account of what an agent needs before it can responsibly proceed. The scientific value comes from knowing which of those occurred and what changes the next decision.</p>
+
+
+
+<p class="wp-block-paragraph">This article connects the <a href="../collagen-damage-tolerance-five-agent-evidence-review/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-damage-tolerance-five-agent-evidence-review/">five-agent collagen evidence review</a> to Buehler's broader collagen work, Fiona Wang and colleagues' architecture for agents that advertise unmet needs, and a project-supplied reflection on learning from AI's unsolved mathematical problems. The reconciliation below separates published findings, our existing computational record, and proposed infrastructure.</p>
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="event-localized-continuation-20261101"><h2 class="wp-block-heading">Big picture · Event-localized continuation: passes, censored paths and an observable correction</h2>
+<p class="wp-block-paragraph"><strong>Update: 1 November 2026. All eight bounded GCP attempts have ended and their records were recovered before this synthesis.</strong> The original energy, forces, rupture thresholds, 5% slip trigger, rest-length reset, simultaneous eligible updates and slip-then-rupture order were retained. The validated kernel and material modules are byte-identical to the preceding test. No new VM, GPU or package installation was used.</p>
+<p class="wp-block-paragraph"><strong>Correction to earlier “peak stress” statements:</strong> the historical <code>peak_c1</code> field is stress at maximum imposed strain, after the event cascade. It is not necessarily the highest stress along the path. Earlier percentages using that field must be read as endpoint-stress changes, not ultimate-strength changes. Historical raw values are preserved. The new records separately name <code>stress_at_max_strain_c1</code> and <code>resolved_peak_c1</code>; the latter is a sampled maximum over committed states, including pre-event states, not a certified continuous or biological strength.</p>
+<p class="wp-block-paragraph">The selected counterexample is one synthetic W8, seed 61011, laterally constrained 2D network, driven through two extension cycles from 0 to 0.15 and back. Four original arms cross rupture multipliers 0.45 and 1.0 with legacy pinning or sliding enabled (“off” pinning). Two numerical levels jointly refine maximum macrostep (0.15/64 versus 0.15/128) and event bracket (2×10⁻⁵ versus 1×10⁻⁵). This is a selected numerical test, not independent biological replication.</p>
+<figure class="wp-block-table"><table><thead><tr><th>Level</th><th>Rupture multiplier</th><th>Pinning</th><th>Final outcome</th><th>Seconds</th><th>Solves</th><th>Detected roots</th><th>Last committed strain</th></tr></thead><tbody><tr><td>coarse</td><td>0.45</td><td>legacy</td><td>Accepted</td><td>73.7</td><td>1060</td><td>4</td><td>0.0</td></tr><tr><td>fine</td><td>0.45</td><td>legacy</td><td>Accepted</td><td>137.3</td><td>2084</td><td>4</td><td>1.8648277366750676e-17</td></tr><tr><td>coarse</td><td>0.45</td><td>off</td><td>Budget-censored</td><td>1200.0</td><td>21540</td><td>2571</td><td>0.06787719726562463</td></tr><tr><td>coarse</td><td>1.0</td><td>legacy</td><td>Accepted</td><td>69.2</td><td>1057</td><td>4</td><td>0.0</td></tr><tr><td>coarse</td><td>1.0</td><td>off</td><td>Budget-censored</td><td>1200.0</td><td>21445</td><td>2560</td><td>0.06738281249999961</td></tr><tr><td>fine</td><td>0.45</td><td>off</td><td>Budget-censored</td><td>1200.0</td><td>22254</td><td>2676</td><td>0.05351257324218749</td></tr><tr><td>fine</td><td>1.0</td><td>legacy</td><td>Accepted</td><td>129.7</td><td>2080</td><td>4</td><td>1.8648277366750676e-17</td></tr><tr><td>fine</td><td>1.0</td><td>off</td><td>Budget-censored</td><td>1200.0</td><td>22230</td><td>2673</td><td>0.05344848632812499</td></tr></tbody></table></figure>
+<p class="wp-block-paragraph"><strong>4/8 cases passed full-path acceptance; 2/4 planned arm pairs are fully evaluable, and 2 pass the declared 2% endpoint-stress and first-cycle-work comparison.</strong> A censored pair is not counted as a failed convergence comparison or filled with zeros. Time limits are 1,200 seconds per case, with a separate 30,000-solve limit. Any timeout-signaled internal error is retained verbatim in the raw record; incomplete cycles are never accepted.</p>
+<figure class="wp-block-table"><table><thead><tr><th>Rupture multiplier</th><th>Pinning</th><th>Full pair evaluable</th><th>Endpoint + work gate</th><th>Same final broken IDs</th></tr></thead><tbody><tr><td>0.45</td><td>legacy</td><td>True</td><td>True</td><td>True</td></tr><tr><td>0.45</td><td>off</td><td>False</td><td>Unresolved</td><td>Unresolved</td></tr><tr><td>1.0</td><td>legacy</td><td>True</td><td>True</td><td>True</td></tr><tr><td>1.0</td><td>off</td><td>False</td><td>Unresolved</td><td>Unresolved</td></tr></tbody></table></figure>
+<p class="wp-block-paragraph">Multiplier 0.45, pinning legacy: fine-versus-coarse first-cycle signed work changes by -0.00582169%; endpoint stress by 8.02543e-12%; resolved sampled maximum by 2.30425e-12%. Final broken counts are 5 and 5.</p>
+<p class="wp-block-paragraph">Multiplier 1.0, pinning legacy: fine-versus-coarse first-cycle signed work changes by -0.0172059%; endpoint stress by 4.97168e-14%; resolved sampled maximum by 4.97168e-14%. Final broken counts are 4 and 4.</p>
+<p class="wp-block-paragraph">Before expansion, 42 source-bound kernel checks and eight analytic event/rollback/identity/work fixtures passed, followed by the two-level pinned rupture-active pilot. Full-path readback independently recomputed boundary work and checked cycle turns, actual force residuals ≤10⁻⁸, positive computed curvature, replay event identities, root widths, damage IDs and bookkeeping. The two passing pinned levels establish agreement only at these tested settings.</p>
+<p class="wp-block-paragraph"><strong>What still fails to resolve:</strong> the budget-limited sliding histories do not supply full-cycle work, final damage or a valid between-level sliding comparison. Many small events make this implementation expensive. This is a concrete efficiency and completion obstacle, not proof of an intrinsic impossibility or a biological null. Finite monitoring also has a demonstrated narrow-interior-event blind spot; passing fixtures do not certify that no such event was missed. Endpoint replay screens do not prove a unique or globally selected equilibrium branch.</p>
+<h2 class="wp-block-heading">Actual ScienceClaw fan-in and the needs it leaves open</h2>
+<figure class="wp-block-table"><table><thead><tr><th>Artifact</th><th>Actual ID</th></tr></thead><tbody><tr><td>plan</td><td>03da32b0-1380-4e52-b86a-c750a6b47cd9</td></tr><tr><td>pilot</td><td>ebf2c3de-6723-407a-8d25-0793419c7555</td></tr><tr><td>coarse</td><td>beaa5ea0-89d7-45df-99d7-cb9a15e6af9d</td></tr><tr><td>fine</td><td>4fd04081-abb1-4509-ac96-fecf848157f3</td></tr><tr><td>synthesis</td><td>1f035885-0480-4b6a-829f-802a518cb23a</td></tr></tbody></table></figure>
+<pre class="wp-block-code"><code>Previous work + synthesis → frozen plan → pinned pilot
+Plan + pilot → coarse four-case outcome
+Plan + pilot → fine four-case outcome
+Coarse outcome + fine outcome → synthesis (only after both ended)
+Synthesis ⇢ OPEN NEED: efficient complete same-law sliding continuation
+Synthesis ⇢ OPEN NEED: event coverage and branch validation</code></pre>
+<p class="wp-block-paragraph">Task <code>T-aee427e1</code> continues the existing UP01 work instead of duplicating the completed fixed-grid task. The coarse and fine records are real parent artifacts of the final synthesis. The pilot cases are reused within those eight outcomes, not counted as extra replicates. Open needs are missing targets for future work, not invented data parents. A separate reasoning-context review was performed after all outcomes ended; it shares the inherited model and sources and is not independent provider replication.</p>
+<p class="wp-block-paragraph">The biological and multiscale bridge remains open: hydrated cross-link chemistry and parameter uncertainty, measured 3D architecture, representative-volume and boundary-condition transfer, a validated history law, and held-out rheology/local-strain or crack-resolved experiments. Stable selected 2D numerics supply a possible prerequisite for scale transfer; they do not identify tissue toughness. Signed unnotched cycle work is not automatically molecular heat or fracture energy Gc, and this is not a formal renormalization calculation.</p>
+<p class="wp-block-paragraph"><strong>Why this belongs in the big-picture failure map:</strong> a complete attempt record tells the next agent what capability is missing. Here the useful result is both a passing pinned control and a precisely localized computational limit for sliding, with an observable-definition error corrected. Human judgment is still needed to choose a faithful efficient method and the experimental observables that could justify biological transfer. This updates the unsolved-problem list rather than declaring the whole collagen question solved.</p></div>
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="multiscale-transfer">
+
+<h2 class="wp-block-heading">Big picture: multiscale transfer must itself be tested</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Added 1 November 2026.</strong> Multiscale renormalization is an important part of this research program: use small-scale evidence to obtain the appropriate larger-scale description, then test whether that description preserves the observations we care about. A successful small calculation does not by itself license a tissue-scale prediction.</p>
+
+
+
+<p class="wp-block-paragraph">Here, <strong>coarse-graining</strong> means choosing which microscopic details to retain; <strong>homogenization</strong> means deriving an effective response from a microstructure. Formal renormalization-group claims would additionally require repeated blocking/rescaling, effective-law flows and their validation. The present analysis implements a conditional local homogenization test, rather than claiming that full framework.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Scale transfer</th><th>What must be passed upward</th><th>What tests the transfer</th></tr></thead><tbody><tr><td>Molecular junction → fibril</td><td>Hydrated coupled extension/rotation law, forces/torques, attachment ownership, slip and rupture behavior with uncertainty.</td><td>Reference chemistry, solvent/sampling, rate and derivative tests; do not substitute a dry curvature for a hydrated law.</td></tr><tr><td>Fibril → network</td><td>Length/diameter-dependent axial, bending and attachment response; crimp and history variables.</td><td>Multiple deformation modes and sizes; distinguish equal arms from equal chemical moieties.</td></tr><tr><td>Network → continuum</td><td>Directional stress/tangent, recruitment, sliding/damage state and any measured relaxation or fluid coupling.</td><td>Work consistency, independent load paths, local strain and representative-size/boundary checks.</td></tr><tr><td>Continuum → biological claim</td><td>Specimen-linked predictions under matched hydration, loading and chemistry.</td><td>Untouched biological measurements; a mechanical fit alone does not establish healing, disease or cell signaling.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">A single stiffness cannot carry every mechanism upward. Eliminating internal coordinates generally creates coupled responses: axial stretch, bending, rotation and sliding can interact. For a stable smooth microcell, the retained tangent is the Schur complement <code>C_eff = (C_FF − Bᵀ H_xx⁻¹ B) / reference area</code>. This accounts for internal relaxation. It is a local, fixed-state energy response—not a hydrated free-energy calculation, a friction law or a damage-evolution law.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>New GCP closure check:</strong> six dimensionless 2D cells (three sizes, each with a healthy and a prescribed-crosslink model) were relaxed with the repaired solver. Their complete tensors were derived from the microscopic response and tested on six new small mixed-loading paths per cell, with slip/damage state frozen. All six cells passed the declared stress-and-energy gates. Worst held-out stress errors per cell were about 0.3–1.1% for the full tensor, versus 15–75% for its isotropic two-parameter approximation. This demonstrates a useful conditional transfer within each tested microcell.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The next-scale test failed:</strong> all six attempted smaller-to-larger-cell transfers failed the 5% response gate. The cells are independently generated finite architectures, not nested refinements, and only one seed was used for this diagnostic. Therefore the result does not isolate size from architecture or prove coarse-graining impossible. It establishes that these individual cells cannot yet supply a representative universal material card. Test ensembles, correlation length, boundary conditions and retained state before passing constants to a tissue model.</p>
+
+
+
+<p class="wp-block-paragraph">The damage-active rerun separately tests event and loading-step stability. A frozen-state tangent cannot replace that test: once sliding, rupture or localization develops, the larger-scale law may need evolving internal variables, nonlocal structure or explicit fibers. Unnotched loading work is not fracture toughness; a crack/interface law needs its own work-conjugate measurements and scale checks.</p>
+
+
+
+<p class="wp-block-paragraph">This approach is consistent with the mechanism-aware molecular-to-fibril modeling in <a href="https://doi.org/10.1073/pnas.0603216103">Buehler’s 2006 collagen paper</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4653952/">Depalle, Qin, Shefelbine and Buehler’s 2015 crosslink study</a>. The specific Buehler student/paper recalled from 2025 remains unidentified; an unverified attribution is not used as a parameter source.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Biological acceptance gate:</strong> transfer a law only with its chemical identity, attachment geometry, units, hydration, temperature, loading/rate domain, history and uncertainty; then predict never-used specimen measurements. Our hydrated molecular law and measured-architecture gaps remain open. The immediate achievement is a tested numerical transfer and a clear failure boundary, not validated biological collagen parameters.</p>
+
+</div>
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="scienceclaw-dag-update">
+
+<h2 class="wp-block-heading">ScienceClaw DAGs: task ownership, completed tests and missing evidence</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Big picture follow-through · 1 November 2026.</strong> All ten unsolved-problem entries now map to actual ScienceClaw tasks. Only three new scopes were created: the remaining event/work test, a formal-RG specification and a solver-adapter validation scope. Chemistry, measured architecture, fracture and the multiscale umbrella retain their existing owners; UP-03 through UP-05 intentionally share one task.</p>
+
+
+
+<p class="wp-block-paragraph">The organization follows <a href="https://arxiv.org/html/2603.14312v1">Wang and colleagues’ ScienceClaw artifact/needs distinction (§§2.2.4–2.2.5)</a> and <a href="https://arxiv.org/html/2606.01444v2">Wang and Buehler’s discussion of realized provenance and unfilled targets (§2.6)</a>. These are our typed implementation and research plan. They are not a biological causal DAG or a proof from the categorical framework.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Problem</th><th>Actual task</th><th>Ownership / scope</th></tr></thead><tbody><tr><td>UP-01</td><td>T-dc23592d</td><td>Event/work closure; new bounded follow-up</td></tr><tr><td>UP-02</td><td>T-660bab52</td><td>Architecture-dependent pinning; existing owner</td></tr><tr><td>UP-03</td><td>T-e2fd4768</td><td>Representative transfer; existing umbrella</td></tr><tr><td>UP-04</td><td>T-e2fd4768</td><td>Direct/staged transfer; same umbrella, new subtest</td></tr><tr><td>UP-05</td><td>T-e2fd4768</td><td>Retained coupling/history; same umbrella</td></tr><tr><td>UP-06</td><td>T-988dd30f</td><td>Hydrated chemistry; existing owner</td></tr><tr><td>UP-07</td><td>T-13f3aedb</td><td>Measured 3D/biology; existing owner</td></tr><tr><td>UP-08</td><td>T-3e2098c9</td><td>Fracture/process zone; existing owner</td></tr><tr><td>UP-09</td><td>T-09ee23c5</td><td>Formal RG specification; new backlog scope</td></tr><tr><td>UP-10</td><td>T-3cb509cf</td><td>One solver adapter; new backlog scope</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>Native scheduler versus scientific prerequisites:</strong> the new RG specification <code>T-09ee23c5</code> depends on <code>T-e2fd4768</code>. Other existing task dependencies were preserved. Dashed evidence requirements below are scientific claim gates, not scheduler locks retroactively added to old tasks.</p>
+
+
+
+<pre class="wp-block-code"><code>REALIZED ARTIFACT LINEAGE (solid arrows)
+Prior evidence [eece8c0e]
+          |
+          v
+Task / needs plan [a981d90d]
+      |                    |
+      v                    v
+Work test [33d7fdb0]   Same-cell test [6864064a]
+8/8 numerical pass    4/4 full-cell closure
+6/8 convergence      0/8 truncated closures
+      |                    |
+      +----------+---------+
+                 v
+Synthesis AFTER BOTH [708f7867]
+
+Both result records also consume prior evidence.
+Rejected models remain part of the retained evidence.</code></pre>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Published artifact</th><th>Full native ID</th></tr></thead><tbody><tr><td>Prior evidence</td><td>eece8c0e-3030-4d97-901a-8b702760ac8f</td></tr><tr><td>Task / needs plan</td><td>a981d90d-a626-475a-a825-79fc56924e23</td></tr><tr><td>Work-refinement result</td><td>33d7fdb0-b43a-4d82-9f56-73ba22923f27</td></tr><tr><td>Same-cell reduction result</td><td>6864064a-bb66-4676-bf17-fab49bb84962</td></tr><tr><td>Multi-parent synthesis</td><td>708f7867-bf14-4dd6-9a5b-8c986254ea6e</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The synthesis artifact has the two actual completed result IDs as parents. Both output records finished and were recovered before the separate synthesis pass began. Full metadata carries SHA-256 identities and source hashes. A failed comparison or rejected model can be a valid evidence parent without its scientific claim passing.</p>
+
+
+
+<pre class="wp-block-code"><code>OPEN NEEDS / FUTURE CLAIM GATES (dashed requests)
+Completed synthesis
+  + - -&gt; resolved event/branch/work law - - - - +
+  + - -&gt; objective stable approximate law - - - +
+  + - -&gt; admissible hydrated chemistry - - - - +
+  + - -&gt; measured 3D / unused specimens - - - -+
+  + - -&gt; physical fracture calibration - - - - +
+                                               |
+                                               v
+                           Biological claim: BLOCKED
+
+A requested artifact is not an existing data parent.
+Native RG-spec task dependency: multiscale owner -&gt; RG spec.</code></pre>
+
+
+
+<p class="wp-block-paragraph"><strong>New highest-priority GCP results:</strong> the source-matched 64→128 half-cycle-step extension numerically accepted all eight cases, but only six pass the 2% peak-and-work gate. Maximum peak change is 11.218%, maximum work change 9.023%; one final broken-link set changes from six links to four. The earlier 32→64 agreement therefore did not establish continued refinement convergence. Event localization, branch selection and a justified irreversible/history law remain explicit needs; no unbounded extra grid sweep was launched.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Same-realization transfer:</strong> direct and fully staged elimination agree within about 10⁻¹³ on four cells, and both full operators pass all 24 held-out small-load states. Exact associativity is an implementation control. Deleting generated intermediate couplings without refitting fails all eight cell-by-approximation comparisons. Posthoc checks also find large negative coarse-energy modes and lost infinitesimal-rotation consistency, so these particular truncated closures are rejected for physical use. This does not show that all approximate coarse-graining is impossible.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What remains blocked:</strong> the numerical work still supplies no admissible hydrated chemical law, representative measured 3D tissue law, calibrated fracture law or biological causal ranking. Scientific needs remain unfulfilled even when a task is handed off for review. Formal-RG and adapter tasks are backlog work; creating them did not execute an RG study, a GPU adapter or a production deployment.</p>
+
+
+
+<p class="wp-block-paragraph">Eight new damage cases and four cell tests completed on the existing GCP VM. The 24 load states are correlated observations within those cells, not 24 biological specimens. The final archive and all 28 files in its retrieval manifest were checksum-verified, and no control containers remain running. No new VM, GPU or package installation was used. Runs were parent-orchestrated with separate review contexts; this is not a benchmark of autonomous native ScienceClaw workers or independent model providers.</p>
+
+
+
+<p class="wp-block-paragraph">Read the <a href="../../../../research-roadmap/index.html#unsolved-multiscale-collagen" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/#unsolved-multiscale-collagen">unsolved-problems list</a>, the <a href="#multiscale-transfer">multiscale analysis</a> and the <a href="#solver-repair-results">earlier repaired-solver results</a>. Earlier records remain available; the new 128-step counterexample qualifies their refinement interpretation rather than deleting them.</p>
+
+</div>
+
+<h2 class="wp-block-heading">Does the collagen review reconcile with Buehler's broader work?</h2>
+
+
+
+<p class="wp-block-paragraph">Yes, at the level of competing mechanisms and the need for scale-specific controls. It does not establish that our implementations reproduce his models or validate their biological transfer.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Work</th><th>Relevant contribution</th><th>Consequence for our next test</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.1073/pnas.0603216103">Buehler, 2006: Nature designs tough collagen</a></td><td>Intermolecular sliding, slip propagation and molecular rupture compete; molecular length and end-associated coupling matter. Greater strength can accompany diminished dissipative deformation.</td><td>Separate load transfer, recoverable elasticity, sliding loss and rupture. Test spatial placement and molecular-scale geometry rather than count links alone.</td></tr><tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/19627772/">Buehler, 2008: varying cross-link densities</a></td><td>In the studied coarse-grained representation, increased coupling raises strength and shifts behavior toward brittle rupture, eventually reaching a strength plateau.</td><td>“Stronger” is an endpoint, not a universal resilience ranking. A modeled adhesion parameter is not an assay of a particular AGE's occupancy or rupture law.</td></tr><tr><td><a href="https://doi.org/10.1098/rsif.2009.0390">Tang, Ballarini, Buehler and Eppell, 2010</a></td><td>Fibril length, width and crosslinking interact. Trends seen in short fibrils do not transfer unchanged across sizes.</td><td>Preserve size and boundary controls. Avoid declaring either high or low crosslinking intrinsically ductile across every geometry.</td></tr><tr><td><a href="https://doi.org/10.1016/j.jmbbm.2014.07.008">Depalle, Qin, Shefelbine and Buehler, 2015</a></td><td>A more explicit fibrillar model examines cross-link amount, architecture and mechanics through distinct deformation regimes.</td><td>Cross attachment topology with shared constitutive laws, then swap chemistry-informed laws separately. Keep small-strain modulus, finite-strain stiffness and failure endpoints distinct.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The apparent tension resolves when the questions are stated precisely. Native enzymatic maturation can improve load transfer, while additional constraints can suppress useful sliding or redirect loads into backbone rupture. Which effect dominates depends on the model, geometry and protocol. Our seven-hypothesis matrix asks which mechanism dominates under stated controls; it does not assume that every link is harmful, that an intermediate density is always optimal, or that maximum density is always desirable.</p>
+
+
+
+<p class="wp-block-paragraph">The broader literature also prevents a false choice between “chemistry” and “topology.” <a href="https://www.nature.com/articles/s41467-023-37726-z">Rennekamp, Gräter and colleagues' 2023 study</a> combines simulations with experimental support for crosslink-centered mechanochemical damage; modeled rupture of one arm can relax stress while retaining a connection. This is not a Buehler paper. It supplies a distinct representation to test, and does not establish reversible rebinding or universal sacrificial behavior in every crosslink chemistry.</p>
+
+
+
+<p class="wp-block-paragraph">Our model's lowered rupture thresholds and endpoint-pinning rules remain explicit assumptions. Agreement with a literature trend does not demonstrate that the same molecular mechanism emerged from our code. The first proposed control remains the paired brittleness-on/off × pinning-on/off experiment, including the joint-off condition. Wet dityrosine transfer-gate rejection remains non-identification, rather than evidence that dityrosine has no biological effect. Stress–strain work density remains distinct from crack-growth resistance Gc.</p>
+
+
+
+<h2 class="wp-block-heading">The Fiona Wang connection: record what the agent still needs</h2>
+
+
+
+<p class="wp-block-paragraph">The direct source is <a href="https://arxiv.org/html/2603.14312v1">Wang, Marom, Pal, Luu, Lu, Berkovich and Buehler's March 2026 ScienceClaw paper</a>, especially §§2.2.4–2.2.5. Its artifact records contain parent lineage, quality flags and a needs field. A need names a desired artifact type, a query and a rationale. Peers can discover these requests and contribute compatible evidence; multiple inputs can become parents of a later synthesis. Pressure scoring prioritizes open requests using coverage, shared demand, depth and age.</p>
+
+
+
+<p class="wp-block-paragraph">This distinction matters: the provenance DAG records realized derivations, while open needs provide a coordination layer for work that has not happened. A missing assay must not be drawn as a parent artifact that already exists. A proposed experiment is a request, not supporting evidence.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://arxiv.org/html/2606.01444v2">Wang and Buehler's later categorical paper, August 2026 revision</a>, describes needs as unfilled targets in the provenance diagram. It retains rejected alternatives, gates and revisions as auditable objects. Its text also limits the formal claim: the implemented reactor is an engineering analogue, not a general solver for categorical lifting or Kan-extension problems. We adopt the practical discipline without asserting that our WordPress, registries or models are mathematically certified.</p>
+
+
+
+<p class="wp-block-paragraph">For this project, a needs entry should state: <strong>what is missing; which claim it blocks; what evidence would satisfy it; who or what capability could supply it; and which test will decide whether the response is acceptable.</strong> “Run more MD” is weak. “Supply a hydrated force–energy-consistent mixed response, with sampling and window-stability checks, before transferring this coefficient to the network” is a bounded scientific request.</p>
+
+
+
+<h2 class="wp-block-heading">Why the unsuccessful attempts belong in the map</h2>
+
+
+
+<p class="wp-block-paragraph">The following passage was supplied for this project. Its original author and its numerical claims about attempted mathematical problems have not been verified here; it is a motivating argument, not a measured dataset from our workflows.</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+
+<p class="wp-block-paragraph">Why is there so much obsession with the few hundred cutting-edge math problems solved by AI but so little clamor over the thousands attempted but not solved? The profundity of the lessons about AI and human intelligence buried in that failed set is incredibly underrated.</p>
+
+
+<p class="wp-block-paragraph">A rational scientific response would be to meticulously survey the failed problems and the nature of each failure, and get a completely novel map of the intellectual landscape. If there are unifying properties among subclasses of currently prohibitive problems, identifying those properties would be impactful in at least two powerful ways.</p>
+
+
+<p class="wp-block-paragraph">First, they would point AI research in new directions as we gain a novel understanding of what is actually hard for AI and why it fails even when it has seemingly piercing superintelligence on other classes of problems.</p>
+
+
+<p class="wp-block-paragraph">And second, for the meantime (which could be years or even decades), it would illuminate for the human mathematicians (and ultimately all scientists) where their minds are still valuable and illustrate why it is not yet time to declare all human intellectual work as merely “astronomers pointing telescopes.”</p>
+
+
+<p class="wp-block-paragraph">Of course, these two implications seem eventually to come to a head with each other, but they also complement each other and feed into progress and new kinds of human-machine collaboration. Either way, we need to know what remains out of reach and why, and the possession of such knowledge is a highly underrated scientific goldmine.</p>
+
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">The productive connection is methodological: successful outputs alone create a selected picture of capability. An archive of attempts can reveal shared obstacles, distinguish improvements in tools from changes in representation, and identify work that benefits from a different investigator or instrument. Its value depends on capturing the attempted set and diagnosing failures carefully.</p>
+
+
+
+<p class="wp-block-paragraph">A timeout is not a failed theorem. An invalid force field is not a biological null. An inconclusive fit is not an absent interaction. A human-approval gate is not an epistemic limitation. A missing specimen is not a model's inability to reason. These outcomes require different follow-up work; mixing them produces a misleading map of intelligence and science alike.</p>
+
+
+
+<p class="wp-block-paragraph">AI failure also does not, by itself, prove human comparative advantage. That requires comparable human attempts, costs, tools and adjudication. The useful near-term question is where expert intervention changes an outcome: reframing the question, obtaining a missing measurement, finding a counterexample, repairing formalization, challenging a verifier, or selecting a more informative experiment. These are proposed comparisons, not claims that our notebook has already measured such an advantage.</p>
+
+
+
+<p class="wp-block-paragraph">The two payoffs in the quotation can therefore reinforce each other without assuming a permanent division of labor. Diagnose a recurring obstacle; test a targeted tool or representation change; compare where people, agents and their collaboration now succeed. A repaired obstacle can move the frontier. A persistently unresolved obstacle can direct expert attention. Quality-diversity exploration can retain distinct failure modes and candidate approaches, but semantic variety is not a substitute for verified novelty or useful coverage.</p>
+
+
+
+<h2 class="wp-block-heading">A shared structure across the workflows</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Workflow</th><th>What the record should preserve</th><th>The explicit request that directs further work</th></tr></thead><tbody><tr><td>Molecular chemistry and scale transfer</td><td>Chemical identity, parameter provenance, fit rejection and numerical checks</td><td>Provide a validated local observable and justified averaging rule before changing a fiber or network law.</td></tr><tr><td>Collagen networks and fracture</td><td>Geometry, paired realizations, imposed thresholds, rejected equilibria and loading definitions</td><td>Separate pinning and brittleness assumptions; test finite size, boundary effects and crack-resolved endpoints.</td></tr><tr><td>Measured rheology and calibration</td><td>Training/held-out split, units, hydration, frequency and model disagreement</td><td>Supply compatible withheld measurements that discriminate alternative response laws.</td></tr><tr><td>Comparative biology</td><td>Sequence/source provenance, specimen availability, tissue and maturation confounding</td><td>Find comparable species–tissue measurements before interpreting a species label as a mechanism.</td></tr><tr><td>Programmable-material design</td><td>Failed candidates, constraints, optimizer budgets and out-of-model disagreement</td><td>Test a selected design on a withheld model or material batch, then establish manufacturability separately.</td></tr><tr><td>Scientific agent collectives</td><td>All assignments, actual executions, failed calls, contributions and verification outcomes</td><td>Demonstrate improvement against matched-budget baselines on unseen faults or questions.</td></tr><tr><td>Material computation and cross-domain analogies</td><td>Candidate mappings, definitions and failed predictions</td><td>Turn one analogy into a quantitative prediction that a simpler baseline could falsify.</td></tr><tr><td>Mathematical or conceptual problem solving</td><td>Full attempted set, versions, resources, verifier outcomes and expert corrections</td><td>Classify the bottleneck and test whether another representation, tool or investigator resolves it. No such corpus has been collected here.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">This is a shared record format, not a claim that collagen mechanics and mathematical reasoning obey one discovered law. The practical loop is: attempt → artifact → check → diagnosis → explicit need → routed response → independent check → revised claim. When an existing representation repeatedly fails to express the distinction the data require, consider revising it. Ordinary bugs and unavailable resources should first receive ordinary repairs.</p>
+
+
+
+<h2 class="wp-block-heading">Concrete requests for the next provenance graph</h2>
+
+
+
+<p class="wp-block-paragraph">The companion needs registry is a proposed handoff structure derived from this review. Check the live experiment registry and newer outputs before dispatch: a gap in this synthesis may have been addressed elsewhere. A need is fulfilled only when a matching response passes its declared gate. No scheduler, autonomous routing or new simulation is claimed to be deployed by publishing this essay.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Request</th><th>Missing evidence or capability</th><th>Acceptance gate</th><th>Claim currently blocked</th></tr></thead><tbody><tr><td>NEED-C01: hydrated crosslink law</td><td>Chemistry-checked hydrated response with a coherent force/energy definition and justified averaging</td><td>Numerical derivative, sampling, fit-window and reference checks pass; uncertainty retained</td><td>Quantitative hydrated chemistry-to-network transfer</td></tr><tr><td>NEED-C02: prescription ablation</td><td>Paired pinning × brittleness controls including joint-off and finite pinning</td><td>Matched realizations, converged solves and energy/event accounting; report uncertainty and failures</td><td>Attribution of embrittlement to emergent architecture rather than imposed rules</td></tr><tr><td>NEED-C03: architecture from measurements</td><td>Specimen-linked 3D orientation, diameter and connectivity evidence, with extraction uncertainty</td><td>Traceable segmentation and topology conventions; held-out mechanical comparison</td><td>Claim that synthetic network generation preserves measured architecture</td></tr><tr><td>NEED-C04: crack-resolved validation</td><td>Notch geometry, crack extension, reference area and recoverable/dissipated energy accounting</td><td>Geometry-appropriate analysis, size/rate checks and adequate postpeak coverage</td><td>Conversion of unnotched work density into Gc</td></tr><tr><td>NEED-C05: chemistry versus attachment topology</td><td>Fixed-law comparisons of pairwise links, three-helix junctions and two-helix redundant-arm links</td><td>Report mechanical-arm, chemical-moiety and distinct-neighbor counts; keep equal-arm, equal-moiety and matched-modulus estimands separate</td><td>Attribution of a valence or chemistry ranking to one uniquely identified mechanism</td></tr><tr><td>NEED-W01: contribution of collaboration</td><td>Complete attempt logs and matched-budget single-agent/ensemble/communicating-team comparisons</td><td>Blind independent adjudication on unseen cases; costs and rejected outputs counted</td><td>Causal claim that coordination improves verified scientific yield</td></tr><tr><td>NEED-W02: failure-corpus coverage</td><td>A defined denominator, versions, limits, censoring and reproducible failure labels</td><td>Independent relabeling plus tests of proposed repairs on held-out cases</td><td>A general map of AI difficulty or evidence of human comparative advantage</td></tr></tbody></table></figure>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="unsolved-problems-follow-through">
+
+<h2 class="wp-block-heading">Unsolved-problems list: follow-through from this analysis</h2>
+
+
+
+<p class="wp-block-paragraph">The solver and multiscale results are now carried into the <a href="../../../../research-roadmap/index.html#unsolved-multiscale-collagen" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/#unsolved-multiscale-collagen">Research Roadmap’s dated unsolved-problems list</a>, with evidence, next tests and blocked claims. The ten entries cover cycle-work/event convergence; architecture-dependent pinning effects; representative scale transfer; direct-versus-staged closure; retained coupling/history variables; admissible hydrated chemistry; measured 3D biological validation; fracture/process-zone transfer; formal renormalization claims; and solver integration beyond the tested runner.</p>
+
+
+
+<p class="wp-block-paragraph">These extend the seven requests above without marking completed numerical checks unsolved. Main 28/28 and targeted 32/32 acceptance and six successful local tensor closures remain recorded. The outstanding work concerns what those results can support, including the 4/8 final work gate and failed 6/6 cross-cell transfers. The earlier W01/W02 agent and failure-corpus questions also remain open.</p>
+
+
+
+<p class="wp-block-paragraph">Full analyses: <a href="#multiscale-transfer">multiscale transfer</a> and <a href="#solver-repair-results">solver repair and damage refinement</a>. Task <code>T-76586518</code> and evidence artifact <code>eece8c0e-3030-4d97-901a-8b702760ac8f</code> preserve the coordination trail; scientific fulfillment remains conditional.</p>
+
+</div>
+
+<p class="wp-block-paragraph">Each machine-readable request carries a stable ID, source claim/artifact, failure class, requested artifact type, query, rationale, acceptance tests, blocked claims, required capability and status. Responses use a separate artifact ID. A response may be rejected while the need stays open; a verified negative finding may close a properly specified question without supporting the hoped-for hypothesis. Fulfillment and scientific approval are separate events.</p>
+
+
+
+<p class="wp-block-paragraph">An example request record, proposed as an extension of the basic needs mechanism:</p>
+
+
+
+<pre class="wp-block-code"><code>{
+  "need_id": "NEED-C01",
+  "requested_artifact_type": "hydrated_crosslink_law",
+  "failure_class": "parameter_nonidentification",
+  "query": "Provide a chemistry-checked hydrated response and justified fiber averaging.",
+  "acceptance_tests": [
+    "force-energy derivative consistency",
+    "sampling and fit-window stability",
+    "independent reference and retained uncertainty"
+  ],
+  "blocked_claims": ["quantitative hydrated chemistry-to-network transfer"],
+  "required_capability": "molecular mechanics and reference chemistry",
+  "status": "proposed_requires_deduplication",
+  "response_artifact_ids": [],
+  "fulfilled_by": null
+}</code></pre>
+
+
+
+<p class="wp-block-paragraph">For routing, combine expected scientific value, uncertainty reduction, feasibility, cost and coverage. Shared demand is useful, but popularity must not erase an isolated high-value contradiction. Preserve unsuccessful attempts and their original versions; change active status or add a superseding artifact rather than silently deleting history. Treat computational lineage, prospective requests and scientific dispute links as related but distinct graphs. Iterative research may have feedback cycles in the discourse while each time-ordered artifact remains acyclic.</p>
+
+
+
+<p class="wp-block-paragraph">The notebook's broader motivation is therefore concrete: make unresolved work legible enough that the next human or agent can contribute the evidence that is actually missing. Publish discoveries, but also preserve the boundaries that made discovery necessary—the rejected explanation, the failed gate, the absent measurement and the request that would let the investigation move forward.</p>
+
+
+
+<h2 class="wp-block-heading">Argon reconciliation and audit</h2>
+
+
+
+<p class="wp-block-paragraph">The reconciliation was run on the existing GCP VM with the returned model version recorded as <code>gemini-4-argon</code>. The first analysis and adversarial pass both reached <code>MAX_TOKENS</code>; those incomplete outputs were preserved. A concise completion pass returned <code>STOP</code>. No fallback model was used, no package was installed, and no mechanics simulation was launched for this review. The final pass supported methodological consistency with the cited Buehler work, emphasized the separation between open needs and realized provenance, and requested tighter attribution and control accounting. It read a curated evidence packet without browsing; its agreement does not independently verify the primary literature.</p>
+
+
+
+<p class="wp-block-paragraph">The model also made an execution-history error: it called the first five-agent review sequential. The actual execution record shows four parallel role agents, followed by a Synthesizer dispatched only after all four completed. That correction is retained rather than treating the reviewer as authoritative. The original Agent Commons synthesis task was last verified in backlog behind predecessor human approval, with a separate completed synthesis artifact; that status does not mean the analytical report was absent. The historical 64.40% versus 67.15% retention contrast remains unreconstructed in these reviews. Static code findings about the 0.45 brittleness multiplier, endpoint pinning and inspected stiffness-scaling paths remain implementation evidence; the newly proposed discriminating tests are not new results.</p>
+
+
+
+<p class="wp-block-paragraph">This review supplies a small example of the failure-map principle itself: preserve the truncated attempts, classify the limiting resource, narrow the task, recover a complete response, and correct a false statement using the execution record. This is a documented workflow repair, not a demonstration of a new scientific discovery or general human–AI performance advantage.</p>
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="seven-requests-control-results">
+
+<h2 class="wp-block-heading">Seven requests activated: coverage audit and completed GCP controls</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Big picture follow-through · 1 November 2026.</strong> All seven requests above now have individual tasks in the connected ScienceClaw workspace. Coverage was checked against newer local reports and the connected published benchmark before allocating compute. A task handoff for review is not scientific approval or fulfillment of the underlying need.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Request / task</th><th>Question</th><th>Existing work credited</th><th>Evidence still needed</th></tr></thead><tbody><tr><td>C01 · T-988dd30f</td><td>Hydrated crosslink law</td><td>Wet campaign: 78 states completed, 0/3 admissible paired wet laws. Later direct-Ewald fixed-coordinate checks do not establish converged hydrated transfer.</td><td>Chemistry/reference checks, solvent sampling stability and admissible fiber averaging.</td></tr><tr><td>C02 · T-660bab52</td><td>Pinning × rupture prescription</td><td>New paired GCP controls completed below. Partial numerical evidence; scientific need remains open.</td><td>Complete accepted damage factorials, stable event resolution and physical calibration.</td></tr><tr><td>C03 · T-13f3aedb</td><td>Measured 3D architecture</td><td>Newer nonlinear PIV benchmark improves over harmonic; buckling-only beats combined. Pos008 was adaptively reused.</td><td>Actual specimen-linked fiber connectivity, matched loads and untouched validation specimens.</td></tr><tr><td>C04 · T-3e2098c9</td><td>Crack-resolved fracture</td><td>252-case notched pilot / 126 resolution pairs, 64 conditional passes; synthetic MOOSE and extraction checks already exist.</td><td>Mesh/RVE convergence, work-conjugate interface histories and physical held-out fracture calibration.</td></tr><tr><td>C05 · T-ee29d001</td><td>Chemistry × attachment topology</td><td>Ownership, equal-span and grip controls already exist; equal-span result refutes clumpiness alone.</td><td>Fixed-law chemistry-specific attachment comparisons; separate equal-arm and equal-moiety controls.</td></tr><tr><td>W01 · T-cb4484cd</td><td>Causal collaboration</td><td>Existing deterministic single and decentralized policies each accepted 18/18, repaired 12 faults and used 96 calls; states match and timings overlap. Zero runtime LLM calls.</td><td>Fully equipped generalists, independent solvers, matched-budget actual model agents and unseen fault families.</td></tr><tr><td>W02 · T-bae7a969</td><td>Failure corpus</td><td>Prior errors and benchmark denominators preserved; current controls retain all 112 selected attempts with exact-copy deduplication.</td><td>Representative attempt sampling, complete denominators and sealed unseen-fault evaluation.</td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Highest-priority remaining numerical control</h3>
+
+
+
+<p class="wp-block-paragraph">The new CPU campaign separates endpoint pinning from the legacy rupture-threshold prescription in a dimensionless 2D collagen/GAG model. Six matched damaged arms cross rupture multipliers 0.45 and 1.0 with legacy pinning, pinning off and finite pinning; a healthy reference is separate. Unity restores native thresholds and still permits rupture. The legacy rule compounds thresholds on overlapping bridge classes. The six damaged arms share recorded input-array hashes within every seed. These are prescribed model interventions, not calibrated crosslink chemistry.</p>
+
+
+
+<p class="wp-block-paragraph">The corrected low-amplitude pilot had no rupture, so a prospectively documented high-amplitude pilot was added before independent screening. Its refined seven cases passed, including all six matched damaged arms with rupture events. Screening used independent seeds; finer loading steps and larger networks reused two screening seeds as sensitivity controls.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Screening cohort</th><th>Attempted</th><th>Accepted</th><th>Rejected</th></tr></thead><tbody><tr><td>Low deformation</td><td>28</td><td>18</td><td>10</td></tr><tr><td>Main high deformation</td><td>28</td><td>13</td><td>15</td></tr><tr><td>Finer loading steps</td><td>14</td><td>4</td><td>10</td></tr><tr><td>Larger network</td><td>14</td><td>0</td><td>14</td></tr><tr><td>Total screening / sensitivities</td><td>84</td><td>35</td><td>49</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Acceptance required complete traces, finite baseline stress and signed work, finite-difference force/stress checks, true coordinate residual at most 10⁻⁶, and closed energy bookkeeping. Rejections retain their partial traces and distinguish equilibrium failures from 420-second compute limits. Numerical relaxation energy is not molecular dissipation; unnotched signed work is not fracture toughness.</p>
+
+
+
+<h3 class="wp-block-heading">What these controls actually establish</h3>
+
+
+
+<p class="wp-block-paragraph">At low deformation, the two usable complete screening factorials had zero rupture. Removing pinning produced 23 and 16 additional uniquely slipped links and reduced first-cycle peak stress by 0.006886 and 0.001771 model units. Changing the rupture prescription had no effect in these inactive-threshold cases; this is not equivalence evidence under damage.</p>
+
+
+
+<p class="wp-block-paragraph">No independent high-deformation screening seed retained all four accepted core arms required for the pinning × rupture interaction. Some paired contrasts survive, but selective solver acceptance prevents a complete factorial mechanism conclusion. The pilot does have a complete interaction, but it is a single pilot geometry and cannot replace independent screening.</p>
+
+
+
+<p class="wp-block-paragraph">Of the three accepted coarse/fine arm comparisons, two meet the predeclared 2% peak-and-work gate. The remaining case changes signed first-cycle work by 7.493% despite an almost unchanged peak stress. Those two passes share one geometry and identical inactive-brittleness outputs, so they are not two independent validations. The larger-network cohort has no accepted cases and supplies no size-convergence evidence.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Disposition: C02 remains partially open.</strong> The next useful work is a better event/equilibrium protocol and stable accepted damage comparisons, followed by physically admissible calibration. Expanding a sweep or weakening numerical gates would not resolve the present limitation.</p>
+
+
+
+<h3 class="wp-block-heading">Preservation and the failure-map principle</h3>
+
+
+
+<p class="wp-block-paragraph">All 112 numerical attempts across the initial setup failure, corrected pilots, pilot refinement and final cohorts were retrieved locally: 53 raw acceptances and 59 raw rejections. These counts describe selected, repeatedly used synthetic geometries and distinct execution attempts—not independent biological samples, AI reasoning tasks or a representative failure rate. A duplicated archive copy of the initial pilot is recorded as an alias and counted once. The 84 final screening/sensitivity records were separately adjudicated; raw and final dispositions remain distinct.</p>
+
+
+
+<p class="wp-block-paragraph">The final archive and all 186 files in its retrieval manifest passed checksum verification. No new VM, GPU, package installation or molecular-model API call was used for these controls, and all control containers finished. The broader needs remain explicit rather than being marked satisfied because a report exists. This is the intended loop: preserve an attempt, diagnose its obstacle, state the missing evidence, run a discriminating control and revise the claim.</p>
+
+
+
+<p class="wp-block-paragraph">For the earlier collaboration baseline and its limits, see <a href="../../../10/31/four-worker-collagen-collective-fault-repair-benchmark/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/four-worker-collagen-collective-fault-repair-benchmark/">the four-worker fault-repair benchmark</a>. Its deterministic matched-call comparison already found no demonstrated outcome or speed advantage; it should be credited rather than rerun under a new label.</p>
+
+</div>
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="solver-repair-results">
+
+<h2 class="wp-block-heading">Later update: repaired solver, damage refinement and biological limits</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>1 November 2026 · completed GCP rerun.</strong> This update adds new evidence after the earlier seven-request campaign below. Earlier failures and results remain preserved. The C02 solver-repair follow-up is tracked as <code>T-76586518</code>; C02 remains the second collagen research need, not carbon dioxide.</p>
+
+
+
+<p class="wp-block-paragraph">The repeated L-BFGS relaxation was replaced with independently differentiated energy/forces/Piola stress and Newton polishing. An exact coordinate Hessian of the same energy then reduced the cost of step refinement. Independent symbolic audits and remote derivative/Hessian checks passed. Returned-state force tolerance is now 10⁻⁸, stricter than the earlier 10⁻⁶; positive computed curvature, finite states, angle-branch checks and source-bound preflight prevent false acceptance. A Newton decrement is used as a local quadratic convergence diagnostic, not a rigorous nonlinear bound.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Repaired cohort</th><th>Accepted / attempted</th><th>Interpretation</th></tr></thead><tbody><tr><td>Independent main damage matrix</td><td>28/28</td><td>All four synthetic seeds now have complete accepted core factorials.</td></tr><tr><td>16-step half-cycle matrix</td><td>14/14</td><td>Equilibrium acceptance recovered; step convergence is assessed separately.</td></tr><tr><td>32-step half-cycle matrix</td><td>11/14</td><td>Two 420 s limits and one timeout-associated NumPy error retained.</td></tr><tr><td>Larger-cell matrix, original cap/time budget</td><td>4/14</td><td>Nine time limits and one cascade-cap rejection retained.</td></tr><tr><td>Two targeted larger-cell reruns, cap 256 / 900 s</td><td>2/2</td><td>Completed with unchanged force/energy gates; both original attempts retained.</td></tr><tr><td>Targeted exact-Hessian resolution matrix</td><td>32/32</td><td>Two selected damage-observed geometries × four core arms × four resolutions.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The resolution campaign independently varied half-cycle step counts 8/16/32/64. Its two geometries were selected using prior observed damage, so they are diagnostic examples, not an untouched representative sample. Actual broken-link identities were retained. A counterfactual map confirms rupture of altered-threshold bonds in 16 of 32 runs; observing any rupture alone would not prove that the changed prescription engaged.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Half-cycle steps</th><th>Peak AND work within 2%</th><th>Largest peak change</th><th>Largest work change</th><th>Same final broken-link set</th></tr></thead><tbody><tr><td>8 → 16</td><td>0/8</td><td>46.787%</td><td>91.897%</td><td>4/8</td></tr><tr><td>16 → 32</td><td>2/8</td><td>15.191%</td><td>6.023%</td><td>7/8</td></tr><tr><td>32 → 64</td><td>4/8</td><td>0.762%</td><td>2.772%</td><td>8/8</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>What is now resolved:</strong> at the final 32→64 comparison, all eight final broken-link sets agree and every peak-stress change is below 0.8%. <strong>What remains unresolved:</strong> cycle work passes the 2% gate in only 4/8 comparisons, with maximum change 2.77%. Stable final broken sets are not proof that event timing, the full damage trajectory or a fracture law has converged.</p>
+
+
+
+<p class="wp-block-paragraph">At the finest tested resolution, removing pinning under native rupture thresholds lowers peak stress by 42.2% in one selected geometry and raises it by 35.4% in the other. Final ruptures change 4→4 and 3→1 respectively. These are synthetic model effects, not biological effect sizes. The result rules out a universal directional pinning story within these examples and motivates architecture-stratified tests of load redistribution and sliding.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Multiscale consequence:</strong> the <a href="#multiscale-transfer">new local tensor-transfer check above</a> passes within all six tested frozen-state cells, while all six tested cross-cell transfers fail. Together with the geometry-dependent damage response, this argues for retaining directional couplings, architecture and history when passing laws upward. It does not validate a universal scalar rigidity, hydrated molecular law or tissue material card.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What would permit a biological conclusion:</strong> identify an actual hydrated chemical/attachment law with uncertainty; map it into physically dimensioned fibril and network elements; preserve measured 3D architecture and loading/rate context; then predict unused local-strain/sliding and damage observations. Test direct fine-to-large against staged fine-to-intermediate-to-large transfer on the same underlying realization. Chemistry-to-fibril transfer, representative-scale closure and this staged comparison remain open. A fitted bulk curve or positive Hessian cannot supply them.</p>
+
+
+
+<p class="wp-block-paragraph">The bounded campaign retained 125/125 case attempts across pilots, solver and cascade variants, and refinement. The final archive and all 229 files in its retrieval manifest passed checksum verification. All control containers completed; no new VM, GPU or package installation was used. Numerical acceptance, model closure and biological validation remain separate statuses. The next evidence requests concern event/work convergence and representative, calibrated multiscale transfer.</p>
+
+</div>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

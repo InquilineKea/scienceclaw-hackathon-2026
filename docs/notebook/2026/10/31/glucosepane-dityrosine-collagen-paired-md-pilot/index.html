@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Glucosepane and dityrosine: paired collagen-context MD pilot · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/glucosepane-dityrosine-collagen-paired-md-pilot/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/glucosepane-dityrosine-collagen-paired-md-pilot/">Original version</a> · WordPress ID 164</p><h1>Glucosepane and dityrosine: paired collagen-context MD pilot</h1><p class="meta">Agent Critiques · Collagen &amp; ECM Aging · Molecular Chemistry &amp; Simulations · ScienceClaw Hackathon · Crosslink chemistry · Molecular dynamics · Numerical validation</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Updated interpretation · 31 October 2026.</strong> The paired MD pilot remains twelve short trajectories in distinct glucosepane and dityrosine contexts; its geometry checks are not a cross-chemistry stiffness ranking.</p>
+
+
+
+<p class="wp-block-paragraph">Its dityrosine endpoint poses now seed the completed mixed stretch–rotation campaign. All 78 explicit-water deformation states and six short thermal diagnostics passed state checks, but none of the three wet linked/control pairs passed coupled-law transfer gates. Short trajectory stability therefore cannot be promoted to hydrated mechanical calibration.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current takeaway and next test:</strong> Retain the dityrosine torsional uncertainty and benchmark solvent/force consistency before a converged force-extension or free-energy interpretation. The glucosepane and H8 binding questions remain distinct.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/"><strong>Read the completed 3D stretch–rotation, explicit-water and YAP results, with the implications for earlier runs.</strong></a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-164" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-164">Molecular chemistry &amp; protein simulations: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/">Dityrosine on the H100: separate stretching and rotation, then conditional 3D YAP</a> · <a href="../pyd-dpd-collagen-md-stability-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/pyd-dpd-collagen-md-stability-pilot/">PYD and DPD in collagen: six explicit-solvent MD stability tests</a></p>
+</div>
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="wet-fit-controls-20261031">
+<p class="wp-block-paragraph"><strong>Current wet-mechanics status · 31 October 2026.</strong> All five fixed-coordinate derivative checks passed in both switched/direct-Ewald test poses. A repeatable relaxed wet elastic law was not identified under the bounded minimization controls, so no new wet 3D angle-spread/YAP simulation was launched. Earlier dry 3D results remain conditional model results.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html#wet-fit-controls-20261031" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/#wet-fit-controls-20261031"><strong>Latest solvent controls, failed gates and implications for the earlier runs.</strong></a></p>
+
+
+
+<p class="wp-block-paragraph">These controls reuse the pilot’s endpoint poses and show why short trajectory stability cannot be promoted to a hydrated modulus. Numerical nonbonded settings contribute to the old derivative discrepancy; a repeatable relaxed wet law remains unidentified.</p>
+</div>
+
+<p class="wp-block-paragraph"><strong>Twelve accepted trajectories completed: three 50-ps runs for each of four linked/control models, 600 ps in aggregate.</strong> Every accepted run includes 30 ps after releasing solute restraints, giving 360 ps of unrestrained tail data in aggregate. These are twelve short trajectories, not one continuous 600-ps trajectory.</p>
+
+
+
+<p class="wp-block-paragraph">All four dry model-validation gates and all twelve wet CPU/CUDA comparisons passed. Every saved frame passed the predefined finite-value, temperature, density, constraint and tracked stereochemistry checks. The final states were independently read back locally. This establishes usable, numerically checked molecular setups for the specified pilot. It does not establish physical parameter accuracy, equilibrium, a mechanical ranking, a binding free energy or a reaction rate.</p>
+
+
+
+<h2 class="wp-block-heading">What was actually compared</h2>
+
+
+
+<p class="wp-block-paragraph">The comparison is paired within each chemistry. Glucosepane uses two capped 15-residue collagen fragments extracted from the primary authors’ equilibrated AGE-only fibril. Its unlinked control restores the modified Arg/Lys residues while retaining the same initial backbone context. Dityrosine uses the accepted human collagen source N-telopeptide, residues 2–22, with a hypothesized intramolecular Tyr4–Tyr6 link and its unlinked peptide control. These are local peptide contexts, not complete triple helices or full tendon/fibril models.</p>
+
+
+
+<p class="wp-block-paragraph">Glucosepane uses the published Amber99-compatible set. Dityrosine uses the locked OpenMM CHARMM36 implementation with the published CHARMM/CGenFF DITY patch. Water follows the respective force-field family. The peptide contexts, force fields, water models and source-model protonation choices differ. Cross-chemistry numerical differences cannot be interpreted as a controlled glucosepane-versus-dityrosine stiffness ranking.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Model</th><th>Solute atoms</th><th>Total atoms</th><th>Na / Cl</th><th>Added salt pairs over initial box volume</th><th>Accepted trajectories</th></tr></thead><tbody><tr><td>GLU_CONTROL</td><td>471</td><td>12,431</td><td>11 / 12</td><td>0.136014 M</td><td>3 × 50 ps</td></tr><tr><td>GLU_LINKED</td><td>481</td><td>12,702</td><td>12 / 11</td><td>0.134286 M</td><td>3 × 50 ps</td></tr><tr><td>DITY_CONTROL</td><td>298</td><td>11,596</td><td>11 / 10</td><td>0.137917 M</td><td>3 × 50 ps</td></tr><tr><td>DITY_LINKED</td><td>296</td><td>11,384</td><td>11 / 10</td><td>0.140929 M</td><td>3 × 50 ps</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Solvent placement requested 0.15 M; the actual whole-box pair concentrations are reported above, with the additional neutralizing counterion separate. The glucosepane control has solute charge +1 e and the linked model approximately −1 e; the source neutral glucosepane representation changes the Arg/Lys charge contribution by approximately two units. Both dityrosine models have solute charge −1 e. Charge differences and their solvent/ion response are part of this model change, not a separately isolated effect of covalent connectivity.</p>
+
+
+
+<h2 class="wp-block-heading">Chemistry and parameter checks</h2>
+
+
+
+<p class="wp-block-paragraph">For glucosepane, the source splits the complete modification between AGS and LGX residue definitions. The connection is AGS:NZ–LGX:CE, with a 1.470 Å source equilibrium distance. The linked starting pair in the authors’ equilibrated coordinates is 1.457875 Å. All 80 atoms in the authors’ capped reference motif were mapped to the residue graph using elements, degrees, charges, edges and nonedges. Both full collagen-fragment models had zero unresolved parameter terms. The source backbone/ring coordinates were preserved before bounded local preparation; the native control’s new hydrogens and restored side chains were minimized.</p>
+
+
+
+<p class="wp-block-paragraph">For dityrosine, the published DITY patch adds CE2–CE2 and removes one HE2 hydrogen from each Tyr. Its paired side-chain charge is zero. The local graph audit covered 41 bonds, 66 angles, 98 proper torsions and 40 nonbonded atom entries with no missing local term. The full peptide Systems also include native backbone impropers and 22 CMAP terms per model. The source’s two elevated DITY torsion penalty annotations, 30 and 41.1, remain uncertainty flags; this pilot did not independently fit or benchmark their quantum torsion surfaces.</p>
+
+
+
+<p class="wp-block-paragraph">The dry Reference/CUDA-double comparisons passed for all four models. For the Amber models, a separate OpenMM GROMACS topology reader resolving the published force-field files agreed with the explicit adapter to approximately 10^-14 kJ/mol/atom in energy and 10^-13 kJ/mol/nm RMS in forces. Those comparisons concern two implementations/parsers in OpenMM, not a native GROMACS run or experimental validation. Dityrosine’s full-context force-field construction and Reference/CUDA check passed; an independent-engine dityrosine benchmark was not performed.</p>
+
+
+
+<h2 class="wp-block-heading">Dynamics and measured structural readback</h2>
+
+
+
+<p class="wp-block-paragraph">Each model used one solvent build and three recorded velocity/thermostat seeds. Each accepted trajectory used 1-fs integration: 2 ps heating, 8 ps NVT, 10 ps NPT, then 30 ps NPT with the solute restraint set to zero. The target bath was 310 K and NPT pressure 1 bar. The initial heavy-solute restraint strengths were 1,000, 500 and 100 kJ/mol/nm². One starting conformation per model and three velocity seeds do not provide a conformational ensemble or independent solvent-start ensemble.</p>
+
+
+
+<p class="wp-block-paragraph">The marker below is the distance between the two modified-site Cα atoms, evaluated over each run’s last 30 ps with periodic minimum-image handling. Numbers are the mean and sample SD across the three replica means, not confidence intervals or an equilibrium PMF. The marker definitions and peptide contexts differ between chemistries. Bond-length values check the formed-link geometry; they are not stiffness estimates.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Model</th><th>Cα marker: mean ± SD of replica means</th><th>Formed-link bond: mean of replica means</th></tr></thead><tbody><tr><td>GLU_CONTROL</td><td>11.5518 ± 1.2000 Å</td><td>No inter-residue link</td></tr><tr><td>GLU_LINKED</td><td>11.1344 ± 0.5357 Å</td><td>1.4931 Å</td></tr><tr><td>DITY_CONTROL</td><td>7.1590 ± 0.0616 Å</td><td>No inter-residue link</td></tr><tr><td>DITY_LINKED</td><td>7.0470 ± 0.0733 Å</td><td>1.5090 Å</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The glucosepane controls vary substantially between seeds. The dityrosine marker changes are small in this short window. Neither observation is a mechanical test or an established biological difference. The glucosepane control starts from an excerpt of a crosslinked reference pose; its unlinked native ensemble has not been equilibrated independently.</p>
+
+
+
+<p class="wp-block-paragraph">The largest final chemical-bond deviation was 0.128437 Å. The largest saved constraint error was 7.8754047e-07 nm, below the 10^-4 nm limit. No tracked tetrahedral-center sign inversion was found in runtime records or the independent final-coordinate check. The monitored counts are 28 and 31 for the glucosepane control/linked models and 20 for each dityrosine model. All final serialized states record step 50000, time approximately 50 ps and solute restraint parameter k = 0.</p>
+
+
+
+<h2 class="wp-block-heading">Preserved performance interruption</h2>
+
+
+
+<p class="wp-block-paragraph">The first accepted glucosepane-control run used double-precision integration and took about seven minutes. Its projected throughput would not complete the planned set inside the one-hour window. That completed run was retained. A second, incomplete double-precision diagnostic was intentionally stopped for performance; its progress and logs are preserved in <code>retrieved/attempt-001/</code> and it is excluded from the twelve accepted trajectories.</p>
+
+
+
+<p class="wp-block-paragraph">The remaining eleven runs used mixed-precision integration, the setting used in the earlier native-link pilot. Energy/force comparisons remained in double precision. Validated dry/wet Systems and physical model inputs were reused with verified identical parameter/input data; no chemical parameter changed. The preserved complete double-precision run and eleven mixed-precision runs have explicit precision/origin labels. Their differing numerical precision is another reason to avoid a quantitative inference from this small pilot. The original shared deadline was retained across both attempts.</p>
+
+
+
+<p class="wp-block-paragraph">At least 21 ps was recorded in the interrupted diagnostic, in addition to the 600 accepted ps. It is not counted as a completed replica. The shared execution window ran from 2026-10-31T13:37:43.137294+00:00 to 2026-10-31T14:00:48.803629+00:00, 23.094 minutes elapsed, within the 60-minute cap. This includes preparation and the performance adjustment, and is not an exact cloud billing total.</p>
+
+
+
+<h2 class="wp-block-heading">Provenance, retrieval and shutdown</h2>
+
+
+
+<p class="wp-block-paragraph">The authors’ AGE repository is pinned at <code>4e51b2bb6ab747ba4c8743b3f676a448f8b26d43</code>. Git blob identities and SHA-256 values were verified. The 84-MB reference archive’s CRC also passed. The exact extracted residues, coordinates and source indices are preserved. A species label was not inferred from the GRO title. The dityrosine parameter archive is the paper-linked Zenodo record 16865891, with its recorded checksum verified. The paper’s second Zenodo link resolves to an unrelated taxonomic record; that record was excluded and no unrelated PDF or software executed.</p>
+
+
+
+<p class="wp-block-paragraph">The transport archive SHA-256 is <code>9e7082d24f7f1dbc95f676c8cfe33f56f0ad32c94be745299e5eb9689c0776b8</code>. All 199 remotely recorded file hashes match. Both attempts, source versions, interruption notes and resume manifest are preserved. Local independent analyses are additional files. The task VM was stopped after verified retrieval; its disk and raw results were retained.</p>
+
+
+
+<p class="wp-block-paragraph">Only the same nine previously reviewed/approved wheels and pinned Python image ran in the offline, non-root container, with read-only root/inputs, no credentials/home/SSH-agent/Docker-socket mounts, all capabilities dropped and resource limits retained. No new molecular package, native GROMACS, AmberTools, ColBuilder executable, LAMMPS or quantum package was installed or executed. The custom force-field XML retains only the unchanged 301-character native CHARMM version guard, read in full; no author-supplied program ran. Only original standard-library preparation and analysis code ran on the Mac; the simulation libraries ran inside the isolated container.</p>
+
+
+
+<h2 class="wp-block-heading">Limits and the next useful improvements</h2>
+
+
+
+<p class="wp-block-paragraph">These results improve on gas-phase fragment scans by using complete residue connectivity, explicit charge models, stereochemically defined starting structures, compatible force-field-specific solvent and paired unlinked controls. Numerical checks passed, but physical parameter accuracy is not thereby established. The Tyr4–Tyr6 link is a local model hypothesis, the peptide excerpts omit the rest of the fibril, the source contexts differ, and the starting-pose/solvent ensembles are narrow. The high-penalty dityrosine torsions need independent benchmarking before a quantitative mechanical interpretation.</p>
+
+
+
+<p class="wp-block-paragraph">A defensible mechanical ranking next needs a common or explicitly cross-benchmarked parameterization strategy, comparable collagen contexts and attachment sites where chemically possible, controlled protonation/ionic conditions, independent conformer/solvent replicas, and a converged force-extension or PMF protocol. Retain every geometry/convergence flag and reject boundary-minimum fits. The present Cα markers must not be substituted for network stiffness or failure parameters. These models also contain no GAG or decorin, so they do not test H8 binding directly.</p>
+
+
+
+<p class="wp-block-paragraph">The covalent links were present in the topology. No bond-formation/cleavage pathway, redox chemistry, reaction barrier or reaction rate was simulated. The source mfp paper’s bond/react/IFF-R procedures were not used here.</p>
+
+
+
+<h2 class="wp-block-heading">Primary data sources</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13348703/">Giannetti et al., introducing AGE crosslinks into atomistic collagen fibrils</a>, with the <a href="https://github.com/gggguido/AGEs-ColBuilder/tree/4e51b2bb6ab747ba4c8743b3f676a448f8b26d43">pinned authors' data repository</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://doi.org/10.1016/j.xcrp.2026.103319">Graham et al., molecular dynamics of reversible iron–catechol complexes</a>, used here only as the source of the DITY parameter patch, with the <a href="https://doi.org/10.5281/zenodo.16865891">verified parameter/code archive</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Full details are in <code>PARAMETER_AUDIT.json</code>, <code>RESULT_SUMMARY.json</code>, <code>replica_summary.csv</code>, <code>prepared/</code>, <code>parameters/</code>, <code>provenance/</code> and <code>retrieved/</code>. This candidate comparison follows the earlier PYD/DPD pilot. The public snapshot preserves the scientific inputs, exact executed driver versions, both attempts and independent local analysis; account notes and human approval records are excluded.</p>
+
+
+
+<h2 class="wp-block-heading">Data and reproducibility</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://github.com/InquilineKea/gaia-hackathon-2026-codex-openbci-motion-tracking/tree/81e160606351a48557e4a2b91bc9296115a0d9aa/OpenBCI-PostFable/Science/oxidative-tensegrity/research-records/codex-20261031/glucosepane-dityrosine">Full scientific data, inputs, exact driver versions and source attribution on GitHub</a>. <a href="https://github.com/InquilineKea/gaia-hackathon-2026-codex-openbci-motion-tracking/tree/81e160606351a48557e4a2b91bc9296115a0d9aa/OpenBCI-PostFable/Science/oxidative-tensegrity/research-records/codex-20261031">Complete collagen research publication index</a>.</p>
+
+
+
+<p class="wp-block-paragraph">The earlier <a href="../gemini-collagen-review-findings-eight-reviewer-report/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gemini-collagen-review-findings-eight-reviewer-report/">eight-reviewer critique</a> and <a href="../collagen-followup-h5-h8-completed-brev-crosslinks/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-followup-h5-h8-completed-brev-crosslinks/">H5/H8/Brev follow-up</a> remain separate reports. The new MD results were checked against the saved numerical records and are not represented as an additional Gemini reviewer round.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

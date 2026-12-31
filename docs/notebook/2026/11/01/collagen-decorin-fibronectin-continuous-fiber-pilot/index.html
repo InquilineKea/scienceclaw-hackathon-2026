@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Collagen–decorin–fibronectin: bending passes, mesh refinement blocks the comparison · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-decorin-fibronectin-continuous-fiber-pilot/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-decorin-fibronectin-continuous-fiber-pilot/">Original version</a> · WordPress ID 724</p><h1>Collagen–decorin–fibronectin: bending passes, mesh refinement blocks the comparison</h1><p class="meta">Uncategorized</p><article><p class="wp-block-paragraph"><strong>The continuous-fiber bending and buckling tests passed, but the network refinement gate failed. The planned 160-case decorin–fibronectin comparison was not launched.</strong> This is a record of a numerical no-go, including what worked, why the comparison stopped, and what remains unresolved biologically.</p>
+
+
+
+<p class="wp-block-paragraph">The earlier 3D central-force study attempted 1,088 cases, with 1,082 accepted and six numerical failures. It showed that assumed network organization and adapter laws can have separate, interacting effects. The follow-up asked whether a lower-connectivity model with continuous fibers, bending and geometrical buckling could support a more defensible protein comparison. Adding more physical ingredients did not automatically make the network predictions resolution independent.</p>
+
+
+
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h2 class="wp-block-heading">Explore the earlier 3D study and its failures</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-companion/collagen-protein-3d/">Open the 3D collagen–decorin–fibronectin research companion</a>. Four separate views compare adapter-free organization, binding versus locking on the same scaffold, two-arm versus four-arm adapter architectures, and paired organization-by-law differences. Rotate all 64 actual initial 3D scaffolds, inspect accepted saved tensile curves, and download the case summaries, paired analysis, model source and SHA-256 manifest.</p>
+
+
+
+<p class="wp-block-paragraph">The companion retains all 1,088 production outcomes: 1,082 accepted cases and six rejected cases, plus earlier commissioning failures. Missing pairs are identified rather than imputed. It also shows the later continuous-fiber refinement no-go reported here: the planned 160-case production comparison did not run.</p>
+
+
+
+<p class="wp-block-paragraph">These are precomputed reduced-model results, not a biological ranking of decorin and fibronectin. The earlier study uses central-force struts and hypothetical adapter valencies; its rotating geometry is not a molecular structure or a deformation movie. Moving a control launches no new cloud job.</p>
+</div>
+
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h2 class="wp-block-heading">Saved deformation and cumulative damage</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Why these networks do not look like collagen fibrils:</strong> the earlier model uses straight central-force struts in a synthetic graph. It does not resolve fibril continuity, crimp, bundling, D-banding, triple helices or molecular packing. These viewers preserve that saved geometry. Rendering the struts as tubes does not make the model morphologically realistic collagen; the later continuous-fiber pilot’s failed refinement remains an important limitation.</p>
+
+
+
+<p class="wp-block-paragraph">The following matched pair shows actual final tensile equilibria at <strong>20% engineering strain</strong>, using the same 1,024-node clustered/isotropic scaffold, graph seed 97, locked adapters, k=4 and D=0.1. The earlier initial-state viewers use 512 nodes and seed 23; they are separate examples, not the initial frames of this pair. These damaged cases were selected for illustration because both collagen and adapter damage occurred, rather than as representative protein averages.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Color key:</strong> translucent teal = surviving collagen; orange/violet = surviving decorin-like/fibronectin-like adapter arms; <strong>red dashed guides = deleted collagen edges</strong>; <strong>magenta dashed guides = deleted adapter arms</strong>. Zoom and rotate to inspect the guides. Radii are exaggerated for visibility.</p>
+
+
+<div class="embed-sketchfab">
+<div class="sketchfab-embed-wrapper">    <a href="https://sketchfab.com/models/25a009c063fe47128061f0641d4ebd8a/embed">Open original embedded visualization</a></div>
+</div>
+
+
+
+<p class="wp-block-paragraph">Decorin-like locked-adapter example: <strong>2 collagen segments and 2 adapter arms deleted</strong> by the saved 20% state. Case: n1024_s97_cluster1_align0_decorin_pair_locked_k4.0_D0.1. Locked decorin is a counterfactual mechanical control, not a native covalent-decorin claim.</p>
+
+
+<div class="embed-sketchfab">
+<div class="sketchfab-embed-wrapper">    <a href="https://sketchfab.com/models/512ec3ad14b04f1dac2b58823f9a8ac3/embed">Open original embedded visualization</a></div>
+</div>
+
+
+
+<p class="wp-block-paragraph">Fibronectin-like locked-assembly example: <strong>1 collagen segment and 1 adapter arm deleted</strong> by the saved 20% state. Case: n1024_s97_cluster1_align0_fibronectin_assembly_locked_k4.0_D0.1. This is a hypothetical four-arm architecture, not a measured protein stoichiometry or biological damage ranking.</p>
+
+
+
+<p class="wp-block-paragraph">Positions and intact/broken flags come directly from each saved tensile-final.npz, whose SHA-256 matches the verified raw archive. The dashed chords are non-load-bearing location guides between saved final endpoints, not physical fragments or actual rupture sites. Final cumulative topology was saved; intermediate tensile coordinates and edge-by-edge rupture order were not, so no rupture animation is inferred. Recoil belongs to a separate 15% preload/release path and is not presented as release from these damaged 20% states. No new simulation was run for these exports.</p>
+</div>
+
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h2 class="wp-block-heading">Rotate and inspect the saved 3D scaffold</h2>
+
+
+
+<p class="wp-block-paragraph">These two interactive models show the identical initial collagen scaffold from the earlier central-force study: 512 collagen nodes, 2,048 segments, clustered positions, isotropic connections and graph seed 23. Drag to rotate, scroll or pinch to zoom, and use the viewer’s full-screen control for closer inspection.</p>
+
+
+<div class="embed-sketchfab">
+<div class="sketchfab-embed-wrapper">    <a href="https://sketchfab.com/models/0bb5d1044ba64d49901416f588f590a3/embed">Open original embedded visualization</a></div>
+</div>
+
+
+
+<p class="wp-block-paragraph">Decorin-like mechanical proxy: 64 hypothetical two-arm adapters (128 arms). Collagen is translucent teal; adapter arms are orange. Initial, undeformed model geometry.</p>
+
+
+<div class="embed-sketchfab">
+<div class="sketchfab-embed-wrapper">    <a href="https://sketchfab.com/models/4804f3d152504c3293b8add52bac0990/embed">Open original embedded visualization</a></div>
+</div>
+
+
+
+<p class="wp-block-paragraph">Fibronectin-like mechanical proxy: 32 hypothetical four-arm assemblies (128 arms) on the same collagen scaffold. Collagen is translucent teal; adapter arms are violet. Initial, undeformed model geometry.</p>
+
+
+
+<p class="wp-block-paragraph">Tube radii and colors are display choices, not measured molecular dimensions. These are reduced mechanical architectures, not protein structures, microscopy or a biological ranking. AI-assisted code exported the saved numerical coordinates; no image generator supplied the geometry. Binding and locking share these initial sites and differ in their force laws. The continuous-fiber refinement no-go reported in this article remains unchanged; no new simulation runs inside these viewers.</p>
+</div>
+
+<h2 class="wp-block-heading">Mechanisms under test</h2>
+
+
+
+<p class="wp-block-paragraph">The collagen scaffold contained 200 junctions and 400 junction-to-junction spans, with mean junction degree four. Each span was divided into three segments in the coarse mesh and six in the fine mesh: 1,000 versus 2,200 collagen nodes, before adding any protein beads. Bending resisted changes along paired material directions; compression could produce geometric buckling. Total collagen material volume was matched across prescribed clustering and orientation conditions.</p>
+
+
+
+<p class="wp-block-paragraph">Five conditions were specified: collagen alone; a phenomenological decorin surface/GAG-spacing proxy; the same coating plus a separately identified noncovalent bridge hypothesis; compliant fibronectin-like chains; and those same chains with a hypothetical 25% locked-contact fraction. Protein conditions shared 64 collagen sites. The model does not establish native valency, binding energy, GAG hydration, fibronectin unfolding, dissociation kinetics or Factor-XIIIa reaction kinetics. The density-clustering endpoint is not a simulation of fibrillogenesis or resolved multi-fibril bundles.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-attachment-id="722" data-permalink="https://humanavianaisymbiosis.wordpress.com/google-model-schematic-2/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/google-model-schematic-2.png" data-orig-size="2752,1536" data-comments-opened="1" data-image-title="Collagen–protein mechanisms: reduced-model schematic" data-image-description="&lt;p&gt;Generated with gemini-nano-banana-2.1 through Google Cloud on 2026-11-01. Selected final illustration for the continuous-fiber pilot no-go report. Numerical results are supplied separately from verified simulation records.&lt;/p&gt;
+" data-image-caption="&lt;p&gt;AI-generated mechanism illustration using Google Nano Banana 2.1. Reduced-model hypotheses with uncalibrated parameters; not microscopy, a simulation snapshot, measured protein geometry or biological validation.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/google-model-schematic-2.png?w=1024" src="../../../../media/722-google-model-schematic-2.png" alt="Illustration of collagen bending and buckling, a decorin spacing proxy, a separately tested bridge hypothesis, and compliant fibronectin-like chains with a hypothetical locked fraction." class="wp-image-722" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/google-model-schematic-2.png"><figcaption class="wp-element-caption">Mechanisms under test in a reduced model. AI-generated illustration using Google Nano Banana 2.1; not microscopy, a simulation snapshot, measured protein geometry or biological validation. Parameters remain uncalibrated.</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">What passed, and what stopped the study</h2>
+
+
+
+<p class="wp-block-paragraph">The analytical forces and Hessians passed finite-difference checks, rigid-motion invariance and force-balance tests. A cantilever benchmark improved from 10.24% relative deflection error at 16 segments to 4.88% at 32 segments under the declared discrete clamping convention. The straight pinned beam was stable at 0.7 times the continuum Euler critical load and unstable at 1.3 times that load at both resolutions. A perturbed compressed beam found a buckled state with about 56% of the straight configuration’s energy. Separate active-steric and axial tests also passed. These are checks of the equations, not calibration to collagen tissue.</p>
+
+
+
+<p class="wp-block-paragraph">After an initial solver attempt exposed equilibrium failures, stronger numerical polishing and adaptive strain continuation were tested without changing the potential functions or acceptance tolerances. All 20 revised coarse pilot cases completed successfully. The pilot used one graph seed across four organization states and five conditions; its load steps and conditions are not independent biological replicates.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Stage</th><th>Planned</th><th>Started</th><th>Completed</th><th>Accepted per case</th><th>Outcome</th></tr></thead><tbody><tr><td>Revised coarse pilot</td><td>20</td><td>20</td><td>20</td><td>20</td><td>All coarse cases passed; fine gate still required</td></tr><tr><td>Fine repeat</td><td>20</td><td>8</td><td>4</td><td>2</td><td>Two timeouts; four interrupted; twelve not started</td></tr><tr><td>Production</td><td>160</td><td>0</td><td>0</td><td>0</td><td>Not launched</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The predefined refinement limits were 5% for stress at 20% strain and fitted low-strain modulus, and 0.01 absolute difference in recovery fraction. The two completed fine runs passed their individual force/energy checks but both failed the paired refinement criterion. “Accepted per case” therefore does not mean that the campaign passed commissioning.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Completed coarse/fine pair</th><th>Stress20 difference</th><th>Fitted-modulus difference</th><th>Recovery-fraction difference</th><th>Gate</th></tr></thead><tbody><tr><td>Clustered, isotropic decorin surface proxy</td><td>1.40%</td><td>9.71%</td><td>0.000338</td><td>Fail</td></tr><tr><td>Uniform, isotropic decorin bridge hypothesis</td><td>5.23%</td><td>10.46%</td><td>0.001357</td><td>Fail</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The modulus fit had an additional complication: the finer loading path added a 1.25% strain sample, changing the points entering the 0–2% fit. A separate diagnostic recomputed both fits using only their shared 1% and 2% milestones. Differences remained 7.41% and 9.33%, so the mismatch was not solely a sampling-weight artifact. This diagnostic did not redefine or relax the original gate. Mesh, loading-step and recovery-timestep changes were combined in this pilot, and their separate contributions have not yet been isolated.</p>
+
+
+
+<p class="wp-block-paragraph">The fine uniform/isotropic control and surface-coating runs each reached the 900-second per-case limit. Remaining repeats were stopped once the full commissioning gate could no longer pass. Those timeouts are numerical/runtime failures, not physical material failure. The task stopped at 3:22 am Eastern on November 1, well before the 12:30 pm compute cutoff. No production cases ran.</p>
+
+
+
+<h2 class="wp-block-heading">What this means for decorin versus fibronectin</h2>
+
+
+
+<p class="wp-block-paragraph">This pilot supplies no validated new ranking of the proteins. It demonstrates that the proposed continuous-fiber replacement can reproduce elementary bending and buckling while its network response still depends too much on numerical resolution for the intended comparison. In particular, a small or absent surface-coating effect would only describe the active contacts and spacing law in this model; it would not establish a biological decorin null effect.</p>
+
+
+
+<p class="wp-block-paragraph">The biological motivation remains strong. Decorin present during collagen fibrillogenesis changed aggregation and mechanics in a reconstituted-gel experiment, whereas adding it after fibrillogenesis did not stiffen those gels (<a href="https://pubmed.ncbi.nlm.nih.gov/23608680/">Reese and colleagues, 2013</a>). Fibronectin polymerization supported collagen-I matrix deposition and retention in a cell system (<a href="https://pubmed.ncbi.nlm.nih.gov/12388756/">Sottile and Hocking, 2002</a>). Factor XIIIa can crosslink collagen and fibronectin under defined in-vitro conditions (<a href="https://pubmed.ncbi.nlm.nih.gov/38260/">Mosher and Schad, 1979</a>). These observations motivate separate binding, assembly and covalent-link hypotheses; they do not supply the parameters used here.</p>
+
+
+
+<p class="wp-block-paragraph">The next numerical step is to separate fiber-mesh, load-step and recovery-timestep refinement, use identical strain samples for the modulus, and examine equilibrium-branch sensitivity near buckling. Baseline fiber resolution should increase only after runtime and convergence benchmarks support it. A stronger biological model also needs measured geometry, protein occupancy and mechanical/kinetic constraints for a defined collagen-I system. Bending and network architecture are experimentally relevant ingredients, but including them is not itself validation (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4534289/">Licup and colleagues, 2015</a>).</p>
+
+
+
+<h2 class="wp-block-heading">Saved records, verification and limits</h2>
+
+
+
+<p class="wp-block-paragraph">All available source, protocol versions, partial repeats and failures were retained, including the first solver attempt. The raw archive contains 312 files and 20,258,259 uncompressed bytes. Its SHA-256 is <code>4b363c09c65091a59fe362ca9723f72d75395f58154918be0bd0e79e813a393f</code>. The archive and every file were verified after download, and frozen source hashes matched. The independent audit found no recorded force, finite-value, graph/site-hash or recovery-energy violations in accepted completed cases. Effective recovery-force residuals were checked internally but were not stored in the recovery CSV, limiting independent raw verification of that field.</p>
+
+
+
+<p class="wp-block-paragraph">The exact task container was removed after verification; the shared cloud VM and original data were retained. Google Cloud’s <code>gemini-nano-banana-2.1</code> generated the labeled illustration; prompt, model metadata and sanitized provenance were saved. Numeric tables above come from the verified records. No parameters were biologically fitted, no collagen rupture comparison was performed, and recovery time remains in reduced units.</p>
+
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

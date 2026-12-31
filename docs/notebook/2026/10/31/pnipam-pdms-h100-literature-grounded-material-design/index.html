@@ -1,0 +1,135 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>From toy model to measured hydrogel mechanics: an H100 design experiment · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/pnipam-pdms-h100-literature-grounded-material-design/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/pnipam-pdms-h100-literature-grounded-material-design/">Original version</a> · WordPress ID 120</p><h1>From toy model to measured hydrogel mechanics: an H100 design experiment</h1><p class="meta">Calibration &amp; Programmable Materials · Experimental calibration · Hydrogel design</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Research context · 31 October 2026.</strong> <strong>Evidence:</strong> Measured-data-informed design pilot. Sparse literature specimens and assumed variation limit predicted design success.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Next discriminating test:</strong> Acquire new specimen batches and processing-condition data, with a held-out validation plan.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-120" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-120">Measured calibration &amp; programmable materials: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../nonlinear-pnipam-pdms-h100-codesign-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/nonlinear-pnipam-pdms-h100-codesign-results/">Nonlinear PNIPAM/PDMS co-design on H100: 54% simulated success, with a model-disagreement check</a> · <a href="../collagen-matrix-calibration-h100-rheology-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-matrix-calibration-h100-rheology-results/">Collagen matrix calibration on an H100: measured rheology, uncertainty, and model disagreement</a></p>
+</div>
+
+<p class="wp-block-paragraph">The previous H100 experiment used a dimensionless bistable-ring model. This follow-up replaces its constitutive model with a calibrated laminate model of a material that has actually been fabricated and measured: a nanoclay-reinforced PNIPAM hydrogel bonded to a PDMS elastomer hinge. The new computation searches for a reliable 60° folding change under the experimentally studied temperature cycle. It is a computational experiment on a real material system; no new specimens were manufactured in this work.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Result:</strong> across 1,681 candidate geometries, the selected design reduced modeled held-out root-mean-square error by 19.2% relative to the reference geometry, and by 13.3% relative to optimizing for nominal properties alone. Its predicted probability under our scenario assumptions of falling within 55–65° was 22.4%. That latter number is the key qualification: geometry optimization does not remove the large uncertainty associated with the reported stiffness variation.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../../../../media/118-pnipam-h100-experiment-results.xlsx" data-original-href="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pnipam-h100-experiment-results.xlsx">Download the complete results workbook</a>: reference measurements, all 1,681 design summaries, all search and held-out scenario inputs, 65,536 held-out predictions, temperature diagnostics, original numerical source, and audit hashes. The original <a href="../programmable-materials-h100-codesign-pipeline-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/programmable-materials-h100-codesign-pipeline-results/">toy-model experiment</a> remains available as the earlier stage of the project.</p>
+
+
+
+<h2 class="wp-block-heading">Why this is a programmable material</h2>
+
+
+
+<p class="wp-block-paragraph">Zhao, Kazemi, Kim and Bae studied printed NC-PNIPAM/PDMS hinges. Cooling from 45°C to 22°C changes hydrogel swelling; bonding it to a passive elastomer converts the mismatch into folding. Their measured cold hydrogel modulus was 22 ± 11 kPa, versus 2000 ± 188 kPa for PDMS. Their supplementary figures report five specimens’ thicknesses and angle changes. These measurements, rather than invented stiffness parameters, anchor this implementation. <a href="https://doi.org/10.1039/D2SM01104B">Primary paper</a>; <a href="https://par.nsf.gov/servlets/purl/10413512">public manuscript</a>; <a href="https://pubs.rsc.org/sm/article-supplement/788633/pdf/d2sm01104b1_suppl/">supplementary measurements</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Mechanically, the bonded layers cannot each take their preferred length independently. The section balances axial force and bending moment, settling into a curved configuration. Layer thickness changes both the mismatch moment and resistance to bending, so changing geometry can program the response without changing the chemical formulation. The present design space deliberately keeps chemistry fixed: varying a nominal “material” knob without measured constitutive data would recreate the weakness of the toy benchmark.</p>
+
+
+
+<p class="wp-block-paragraph">This is a concrete implementation of the coupled-design idea discussed in <a href="https://www.nature.com/articles/s44455-026-00039-4">Co-design of programmable material systems</a>. Here the chemistry and stimulus cycle are evidence-based constraints, and the two layer dimensions are design variables. It is only one simulation-and-selection stage of an autonomous discovery loop. It does not implement the knowledge-graph, fabrication, or experimental feedback stages described by the <a href="https://genai.mit.edu/agentic-ai-for-interpretative-and-predictive-bio-inspired-materials-discovery-using-autonomous-experimentation-and-self-learning/">MIT agentic biomaterials project</a>.</p>
+
+
+
+<h2 class="wp-block-heading">The model and the evidence check</h2>
+
+
+
+<p class="wp-block-paragraph">The new model solves linear elastic laminate section equilibrium. Let h and p be hydrogel and PDMS thickness, Eh and Ep their Young moduli, and s the hydrogel’s free swelling strain. The section stiffness terms A, B and D give the following curvature:</p>
+
+
+
+<pre class="wp-block-code"><code>A = Ep*p + Eh*h
+B = (Eh*h² − Ep*p²)/2
+D = (Eh*h³ + Ep*p³)/3
+N* = Eh*h*s;  M* = Eh*h²*s/2
+kappa = (A*M* − B*N*)/(A*D − B²)
+angle change [radians] = effective length * kappa</code></pre>
+
+
+
+<p class="wp-block-paragraph">One effective length, 2.4337 mm, is fitted to specimen 2. It absorbs unmodeled hinge geometry, initial curvature and finite-strain effects; it is <strong>not a measured hinge width</strong>. No other specimen is used to fit the model. The four remaining specimens yield a mean absolute error of 1.83° and an RMSE of 2.39°. They are from the same study and manufacturing process, so this is a withheld-specimen check rather than independent external validation.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Specimen</th><th>Hydrogel / PDMS (mm)</th><th>Measured change</th><th>Model change</th><th>Role</th></tr></thead><tbody><tr><td>1</td><td>0.923 / 0.492</td><td>52.5°</td><td>51.61°</td><td>holdout</td></tr><tr><td>2</td><td>0.779 / 0.473</td><td>48.1°</td><td>48.10°</td><td>calibration</td></tr><tr><td>3</td><td>0.828 / 0.470</td><td>51.8°</td><td>51.36°</td><td>holdout</td></tr><tr><td>4</td><td>0.586 / 0.369</td><td>64.0°</td><td>59.60°</td><td>holdout</td></tr><tr><td>5</td><td>0.640 / 0.394</td><td>58.6°</td><td>57.01°</td><td>holdout</td></tr></tbody></table></figure>
+
+
+
+<figure class="wp-block-image size-full"><img data-attachment-id="119" data-permalink="https://humanavianaisymbiosis.wordpress.com/pnipam-literature-check/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pnipam-literature-check.png" data-orig-size="2328,540" data-comments-opened="1" data-image-title="PNIPAM PDMS measured and predicted folding changes" data-image-description="" data-image-caption="" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pnipam-literature-check.png?w=1024" src="../../../../media/119-pnipam-literature-check.png" alt="Comparison of published measured angle changes and calibrated model predictions for five PNIPAM/PDMS specimens. Specimen 2 is the calibration point." class="wp-image-119" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pnipam-literature-check.png"><figcaption class="wp-element-caption">Original plot of the transcribed measurements and new model outputs. Specimen 2 is fitted; the other four are withheld.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">The published study used a three-dimensional neo-Hookean finite-element model. Our smaller laminate calculation does not reproduce that solver. In particular, the fitted swelling curve implies approximately 82% free axial swelling across the cycle, so a small-strain constitutive law is a substantial approximation. The local agreement above supports a narrow empirical use of this surrogate; it does not establish a general finite-strain theory or justify extrapolation to very different hinges.</p>
+
+
+
+<h2 class="wp-block-heading">The H100 experiment</h2>
+
+
+
+<p class="wp-block-paragraph">Before the run, the protocol fixed a 60° total angle-change target and a 41 × 41 grid of desired as-built thicknesses: 0.586–0.923 mm hydrogel and 0.369–0.492 mm PDMS. The stimulus stayed at the measured 45°C-to-22°C equilibrium cycle. Each design was evaluated under 4,096 shared scenarios. Selection minimized RMSE from 60°; a second selection minimized total thickness among designs within 10% of the best RMSE. Comparisons included specimen 2 and the grid geometry closest to 60° under nominal material properties.</p>
+
+
+
+<p class="wp-block-paragraph">For each scenario, we resampled one of the five measured thickness pairs and normalized each layer by its sample mean. This preserves the observed correlation between layer errors, while assuming systematic print bias has been corrected. Independent positive lognormal distributions matched the reported modulus means and standard deviations. The distribution shape, independence assumption, five-point empirical weights, and transfer of relative printing variation to other geometries are modeling choices. They are not extra experimental observations.</p>
+
+
+
+<p class="wp-block-paragraph">All four selections were then evaluated on 16,384 fresh scenarios, with no further search. The GPU computed 6,950,912 angle predictions in total. Twenty selected numerical comparisons between the CPU and GPU implementations agreed to 4.26e-14 degrees. Zero-mismatch, uniform-modulus-scaling, geometric-scaling and independent closed-form checks also passed. These checks test the implementation; the literature comparison tests a limited aspect of physical agreement.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Selection</th><th>Hydrogel / PDMS (mm)</th><th>Mean angle</th><th>RMSE from 60°</th><th>Within 55–65°</th></tr></thead><tbody><tr><td>baseline</td><td>0.7790 / 0.4730</td><td>46.34°</td><td>20.79°</td><td>14.6%</td></tr><tr><td>nominal fit</td><td>0.6534 / 0.3875</td><td>57.74°</td><td>19.37°</td><td>19.4%</td></tr><tr><td>minimum RMSE</td><td>0.9230 / 0.4489</td><td>57.75°</td><td>16.79°</td><td>22.4%</td></tr><tr><td>material saving</td><td>0.7377 / 0.4120</td><td>57.02°</td><td>18.48°</td><td>19.8%</td></tr></tbody></table></figure>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Selection</th><th>2.5th–97.5th percentile</th><th>Geometry-only RMSE</th><th>Modulus-only RMSE</th></tr></thead><tbody><tr><td>baseline</td><td>20.8–81.6°</td><td>12.45°</td><td>20.36°</td></tr><tr><td>nominal fit</td><td>26.2–101.0°</td><td>4.64°</td><td>18.62°</td></tr><tr><td>minimum RMSE</td><td>28.9–93.7°</td><td>5.25°</td><td>15.74°</td></tr><tr><td>material saving</td><td>26.6–97.7°</td><td>4.77°</td><td>17.67°</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The RMSE-selected hydrogel thickness reaches the upper boundary of the tested range, so this is the best design in the specified grid, not an unconstrained optimum. The material-saving design passed the 10% RMSE allowance on search scenarios; on fresh scenarios its RMSE is approximately 10.05% above the selected minimum, illustrating small sampling variation.</p>
+
+
+
+<p class="wp-block-paragraph">The percentile ranges describe spread across the assumed scenarios. They are not confidence intervals for measured devices and exclude model discrepancy. The geometry-only and modulus-only columns hold the other uncertainty source at its nominal value; they are sensitivity diagnostics, not an additive variance decomposition. The “material saving” criterion uses h + p at fixed width and length, so it is a cross-sectional material proxy, not measured mass, price or environmental benefit.</p>
+
+
+
+<h2 class="wp-block-heading">What the result changes scientifically</h2>
+
+
+
+<p class="wp-block-paragraph">The useful output is a candidate geometry together with a reason to distrust overly precise claims about it. A nominal target can be reached by tuning thickness, while reliability depends on whether the assumed material distributions resemble the real production process. Five thickness pairs and a handful of tensile specimens do not establish those distributions. Optimizing thousands of virtual designs cannot compensate for missing measurements.</p>
+
+
+
+<p class="wp-block-paragraph">The workbook also includes a temperature diagnostic. It uses the published swelling fit and a linear interpolation between measured endpoint hydrogel moduli, then compares engineering-strain and logarithmic-strain interpolation. Both are forced to agree at the calibration endpoint. Intermediate-temperature differences expose model-form uncertainty; neither curve has been checked against intermediate-temperature folding measurements, and neither was used to select a design.</p>
+
+
+
+<p class="wp-block-paragraph">The next physical experiment would fabricate the reference and selected geometries from the same batch, measure actual layer dimensions and immersed mechanical properties under temperature control, and record equilibrium angle changes with replicates. Measuring intermediate temperatures would distinguish the alternative temperature responses. Dynamic response time, hysteresis, fatigue, delamination, loads and biological compatibility require their own experiments. None is established by this run.</p>
+
+
+
+<h2 class="wp-block-heading">Reproducibility, execution and cost</h2>
+
+
+
+<p class="wp-block-paragraph">The job ran on an NVIDIA H100 80GB in Brev with the previously reviewed CUDA/Python stack and no added packages. The earlier instance stalled on restart and was stopped; a fresh instance of the same type completed the experiment. Both are now verified STOPPED. The isolated service completed successfully in 19.901 seconds including compilation; this is not a hardware speed benchmark. At the verified listed rate of US$5.40/hour, combined compute including startup and transfer is estimated below US$3, within the US$25 cap. The provider invoice was not retrieved. The replacement’s retained 50 GB disk is approximately US$6/month while retained, separate from compute; the earlier retained disk also remains.</p>
+
+
+
+<p class="wp-block-paragraph">The linked workbook separates published measurements from model-generated scenarios and predictions. It includes the full original Python/CUDA source and enough inputs to regenerate the search matrix, as well as every held-out angle. A local archive additionally retains the binary search matrix. No source-paper photographs or article text are redistributed; the plot above was generated from the cited numerical measurements and our predictions. No new third-party packages were installed for this experiment.</p>
+
+
+
+<p class="wp-block-paragraph">The result is a literature-grounded computational design study with explicit physical and statistical limits. It is neither a new material synthesis nor a demonstration of an autonomous experimental discovery laboratory.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

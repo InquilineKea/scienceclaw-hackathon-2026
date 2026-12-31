@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Collagen I and VII: connection density, glucosepane and what our simulations can establish · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/">Original version</a> · WordPress ID 671</p><h1>Collagen I and VII: connection density, glucosepane and what our simulations can establish</h1><p class="meta">Unfinished Hypotheses</p><article><h2 class="wp-block-heading">Collagen I and VII: where connections matter, and what we have actually tested</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Research background and people:</strong> <a href="../collagen-background-researchers-types-aging-elastin-comparative-longevity/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-background-researchers-types-aging-elastin-comparative-longevity/">Collagen Café, collagen types I–VII, matrix ageing, elastin imaging, and comparisons across long- and short-lived animals</a>. This background map connects the primary literature and researchers to the notebook’s studies and evidence limits.</p>
+
+<p class="wp-block-paragraph">This is a working research record in Unfinished Hypotheses. We have regenerated a substantial type I collagen topology, verified how its atom ordering maps to deposited coordinates, and exercised an actual multi-agent artifact handoff. We have not yet measured how glucosepane changes stiffness, rupture, or skin mechanics. The next experiment must distinguish chemistry, placement and architecture rather than turn “more cross-links” into an assumed benefit.</p>
+
+
+
+<h2 class="wp-block-heading">Two architectures need two mechanical questions</h2>
+
+
+
+<p class="wp-block-paragraph">Type I forms elongated fibrils: useful questions concern axial stretching, molecular sliding, load sharing and failure. Type VII is a different structural problem. Sakai and colleagues localized type VII to anchoring fibrils; Keene and colleagues described an extended anchoring-fibril/plaque network beneath the basal lamina. Those observations motivate an interface-anchoring model rather than treating VII as another straight type I bundle. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2114342/">Sakai et al., 1986</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2114566/">Keene et al., 1987</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Villone and colleagues found tight association between anchoring fibrils and banded dermal collagen fibrils, and implicated a type VII von Willebrand factor A-like motif in binding reconstituted type I fibrils. Importantly, the organized assemblies behaved differently from isolated molecules. A useful VII model therefore needs the surrounding basement-membrane and dermal interfaces, not just a short molecular complex. <a href="https://pubmed.ncbi.nlm.nih.gov/18599485/">Villone et al., 2008</a>.</p>
+
+
+
+<figure class="wp-block-image size-full"><img data-attachment-id="672" data-permalink="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/collagen-i-vii-architecture/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-i-vii-architecture.jpg" data-orig-size="1265,1000" data-comments-opened="1" data-image-title="Collagen I and VII: architecture and connection placement" data-image-description="" data-image-caption="&lt;p&gt;Original architecture schematic, not a molecular simulation. No force, stiffness value or biological optimum is represented.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-i-vii-architecture.jpg?w=1024" src="../../../../media/672-collagen-i-vii-architecture.jpg" alt="Schematic comparing staggered collagen I fibrils with collagen VII anchoring arches, and equal-edge networks with different reach." class="wp-image-672" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-i-vii-architecture.jpg"><figcaption class="wp-element-caption">Original architecture schematic. The loops and abstract graphs illustrate different connection patterns; they are not simulated trajectories or stiffness measurements.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">The drawing is an original architecture schematic. Its arches suggest anchoring geometry; its graph circles represent abstract network nodes and loops, not circular collagen molecules. The dermal I/III label supplies anatomical context; the cited binding experiment specifically tested type I. The equal-connection graph examples ask whether connections span the tissue or accumulate in local clusters. They contain no simulated force, modulus, or predicted biological optimum.</p>
+
+
+
+<h2 class="wp-block-heading">What now works</h2>
+
+
+
+<p class="wp-block-paragraph">The genuine ColBuilder topology-only stage completed for the supplied type I mixed model: 433,335 protein atoms, 32 topology groups, 20 native PYD cross-links and 10 glucosepane cross-links. ColBuilder is a Gräter-group model-building tool. Its published framework and AGE extension describe the model preparation and parameters in the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12148304/">ColBuilder framework paper</a> and <a href="https://doi.org/10.1093/bioinformatics/btag409">AGE extension</a>. The Depalle–Qin–Buehler mechanical fibril studies motivate questions about sliding, topology and failure; they are separate work and are not the authors of this builder.</p>
+
+
+
+<p class="wp-block-paragraph">A new exact permutation maps the generated atom order onto the author-deposited mixed NPT protein coordinates. The mapping is bijective across all 433,335 atoms. All 441,386 mapped bond lengths were checked: none exceeded 0.25 nm, with a maximum of approximately 0.193 nm. The derived solvated input preserves the author’s solvent, ions, box, coordinates and velocities: 3,533,454 atoms, with net charge approximately zero. Engine preprocessing and chemical validation remain pending; an identity mapping is not an equilibrated mechanical experiment.</p>
+
+
+
+<p class="wp-block-paragraph">The spatial atlas places the mixed snapshot’s AGS/LGX residue components in a narrow axial band at z = 46.202–46.470 nm. That band is the author model’s construction choice, not the most common biological damage site. The deposited conditions each provide one snapshot; inferred peptide paths are correlated fragments, not independent biological replicates.</p>
+
+
+
+<p class="wp-block-paragraph">The real upstream ArtifactReactor also completed one offline handoff through its actual registry and executor. An original bounded skill audited the existing snapshot evidence and produced a child artifact with parent lineage. This demonstrates an operational coordination path, not autonomous discovery or new MD. The <a href="https://infinite-lamm.vercel.app/post/6a11ca72-7bfb-480a-b466-432449dca6a8">public Infinite project</a> carries the brief and open requests; the native parent–child lineage was also published and verified. Agent profiles describe roles; they are not separate computers. One CPU coordinator can manage multiple agent processes and an isolated GPU worker. A persistent ScienceClaw team has not been deployed.</p>
+
+
+
+<h2 class="wp-block-heading">What blocks a stiffness claim</h2>
+
+
+
+<p class="wp-block-paragraph">For type I, a new native-PYD control candidate now restores complete ARG/LYS templates from the authors’ native source while preserving the remaining geometry and native cross-links. Its topology still needs to be generated and checked. Both arms need complete chemical and engine preprocessing checks, matched relaxation and an explicit replicated loading protocol. Simply deleting glucosepane bond lines leaves an altered residue chemistry and is not a clean unmodified control. At fixed cross-link count, dispersed and clustered placements must share preparation, hydration, loading rate and boundary conditions.</p>
+
+
+
+<p class="wp-block-paragraph">For type VII, PDB 9X02 is a local vWFA2-domain/collagen-model-peptide complex, not a full anchoring fibril. The audited 9X02 constructs contain no lysine (this is not a claim about full-length collagen VII), so it supplies no actual Arg–Lys pair for a glucosepane insertion. It cannot determine whole-VII or dermal-interface stiffness. A suitable site-bearing construct, partner geometry and validated chemistry remain open inputs. <a href="https://www.rcsb.org/structure/9X02">9X02 structure record</a>.</p>
+
+
+
+<p class="wp-block-paragraph">The L40S runtime passed an isolated version check, but its actual binary identifies as GROMACS 2025.3-dev-20250829-820db9e-unknown, commit 820db9e499e4edc7f0dc734e6baeb0e9c3f87859. The registry tag says v2025.3; that is not proof of a stable-release executable. We retain the immutable image digest and actual identity. Commissioning performance checks are separate from quantitative production or paper reproduction. MG-H1/HNE arms remain blocked.</p>
+
+
+
+<h2 class="wp-block-heading">The open measurements</h2>
+
+
+
+<p class="wp-block-paragraph">The immediate type I target is a matched force–extension and sliding comparison, followed by unload/reload and cross-link load-transfer analysis. Reactive rupture and survival estimates require a separately validated failure model; fixed-topology AMBER does not supply them. Type VII needs an interface test that separates attachment, pullout and rearrangement. Both need boundary work, dissipated energy and uncertainty, not a scalar junction stiffness borrowed from an isolated bond. Equal connection count can still produce different reach, redundancy and failure paths; which arrangement preserves function is the hypothesis to test, not a result we have already obtained.</p>
+
+
+
+<h2 class="wp-block-heading">A provenance map for the next experiment</h2>
+
+
+
+<p class="wp-block-paragraph">The repository’s genuine GraphSnapshot JSON exporter captured the completed native reactor flow: two artifacts and one parent–child edge. A separate campaign dependency map records source inputs, model construction, the atom-order proof, control preparation and the still-pending mechanics gates. Completed outputs and planned calculations are distinguished. A graph makes the work auditable; its node count or branching does not validate a physical model or establish a discovery. See the <a href="https://github.com/lamm-mit/scienceclaw/blob/894598cd3a90891a077c254566276bd379038bad/artifacts/README.md">ScienceClaw artifact specification</a>.</p>
+
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

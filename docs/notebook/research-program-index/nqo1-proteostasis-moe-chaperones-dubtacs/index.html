@@ -1,0 +1,287 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>NQO1 Proteostasis: MOE, BPPSA Analogs, Allosteric Chaperones and DUBTACs · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/research-program-index/nqo1-proteostasis-moe-chaperones-dubtacs/"><link rel="stylesheet" href="../../notebook.css"></head><body><header><a href="../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Page · 2026-11-26 · <a href="https://humanavianaisymbiosis.wordpress.com/research-program-index/nqo1-proteostasis-moe-chaperones-dubtacs/">Original version</a> · WordPress ID 1031</p><h1>NQO1 Proteostasis: MOE, BPPSA Analogs, Allosteric Chaperones and DUBTACs</h1><p class="meta">Parent page: <a href="../index.html">open</a></p><p class="meta"></p><article><h2 class="wp-block-heading">Research record: November 26, 2026</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Status:</strong> computational hypothesis generation, not a validated therapy. The central question is whether P187S NQO1 can be protected from premature degradation while preserving quinone reduction and its NADH-dependent roles in protein homeostasis. The work illustrates human–AI collaboration in structural biology: automated molecular construction and screening, followed by human-directed skepticism, reproducibility checks and experimental planning. It does not establish a connection to avian biology or collagen mechanics.</p>
+
+
+
+<h2 class="wp-block-heading">1. Existing computational work and provenance</h2>
+
+
+
+<p class="wp-block-paragraph">The project contains 177 files in 13 subfolders: 38 BPPSA analog files, 22 native MOE files, 18 comparison samples, 16 interaction diagrams, 13 prepared structures/notes, 12 proteasome and substrate files, 11 raw structures, 10 QuickPrep MOE files, 9 LowModeMD databases, 8 MD starter files, 7 rendering files, 5 residue-scan databases, and 8 root files/reports. The reported calculations used MOE 2026.10 via moebatch and SVL, Amber:EHT with R-Field implicit solvation. The archive was inventoried and the main reports, SAR script, MD export script and protocols reviewed; calculations were not independently rerun. Binary databases and all atomic coordinates have not been independently audited.</p>
+
+
+
+<p class="wp-block-paragraph">Key sources: WT holo 5EA2, room-temperature 8C9J, WT BPPSA complex 6FY4, WT dicoumarol 2F1O, P187S Cibacron Blue 4CF6, P187S dicoumarol with absent C-terminal coordinates 4CET, NADH 9ID0, duroquinone 1DXO; CHIP-related structures 2C2L, 4KBQ, 6EFK; substrate-engaged proteasomes 6MSG and 6MSJ. P187S–BPPSA is derived by mutation of the WT template, not an experimental complex. Apo structures created by removing ligands/cofactors are also derived.</p>
+
+
+
+<p class="wp-block-paragraph">Prepared structures use protein chains A/B, FAD F/G, ligands L/M and retained waters W. Open 00_MASTER_All_Ligands_Comparison.moe for visual comparison, or individual Prepped_MOE files for prepared starting geometries. The archive also includes interaction maps, six 3D PNG figures, SVL and Python scripts.</p>
+
+
+
+<h2 class="wp-block-heading">2. The stabilization–inhibition paradox</h2>
+
+
+
+<p class="wp-block-paragraph">NQO1 is a FAD-dependent homodimer that catalyzes quinone reduction. P187S destabilizes the FAD-binding region and C-terminal domain (CTD), making the protein more susceptible to turnover. The ideal chaperone would protect the native-like ensemble without blocking NADH or quinone access or compromising other NQO1 interactions.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Ligand or substrate</th><th>Reported GBVI/WSA score (kcal/mol)</th><th>FAD score change (kcal/mol)</th></tr></thead><tbody><tr><td>Cibacron Blue</td><td>−9.86</td><td>−1.44</td></tr><tr><td>Dicoumarol WT / P187S</td><td>−7.92 / −7.98</td><td>−1.28 / −1.43</td></tr><tr><td>NADH</td><td>−7.82</td><td>not calculated</td></tr><tr><td>BPPSA WT / P187S</td><td>−6.69 / −6.72</td><td>−1.89 / −1.92</td></tr><tr><td>AN8</td><td>−7.57</td><td>−2.06</td></tr><tr><td>Duroquinone</td><td>−3.42</td><td>not calculated</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">These are scoring-function outputs, not calibrated binding free energies, affinities, rates or proof of substrate displacement. The FAD score change is a comparison with/without ligand in the modeled complex, not a measured cofactor binding thermodynamic cycle. The original WT FAD-only score is −16.96; cross-template comparisons are confounded. A better score cannot establish biological superiority.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Model</th><th>Site 1 N5-region ASA (Å²)</th><th>Site 2 N5-region ASA (Å²)</th><th>Flavin ring ASA (site 1 / site 2)</th></tr></thead><tbody><tr><td>WT FAD only</td><td>13.1</td><td>14.5</td><td>21.0 / 27.1</td></tr><tr><td>WT + single BPPSA</td><td>3.0</td><td>14.3</td><td>6.2 / 23.6</td></tr><tr><td>P187S + single BPPSA</td><td>3.0</td><td>14.0</td><td>5.9 / 23.3</td></tr><tr><td>WT + two dicoumarols</td><td>2.4</td><td>3.1</td><td>5.6 / 6.1</td></tr><tr><td>P187S + two Cibacron Blues</td><td>3.0</td><td>3.3</td><td>9.3 / 7.0</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The opposite site is geometrically accessible in single-site BPPSA models (97–99% of the WT ASA), but single-site dicoumarol and Cibacron Blue also show opposite-site access (17.6 and 16.4 Å²). Removing a ligand is not evidence of preferential single-site occupancy, catalytic activity, negative cooperativity or substrate access in solution. The SAR script’s N5-region mask includes several neighboring atoms, not just N5.</p>
+
+
+
+<p class="wp-block-paragraph">Experimental benchmark: the <a href="https://doi.org/10.1002/1873-3468.13636">BPPSA paper</a> reports in-vitro rescue of P187S, including an approximately 80% activity increase at 400 nM under the study’s assay conditions and SAXS compaction (radius of gyration 3.04 to 2.69 nm; maximum dimension 11 to 9 nm). BPPSA also inhibits at higher concentrations; the discussion noted reported IC50 values of 8.6 ± 1.1 µM WT and 26.2 ± 1.2 µM P187S. These are assay-dependent, not dosing guidance. Parent BPPSA is the positive benchmark, not a proven cellular or clinical treatment.</p>
+
+
+
+<h2 class="wp-block-heading">3. Eight hypothetical BPPSA analogs and AN8 identity</h2>
+
+
+
+<p class="wp-block-paragraph">BPPSA is the aryl–sulfamide–pyrrolidine scaffold in <a href="https://www.rcsb.org/structure/6FY4">PDB 6FY4</a>. AN8 (Analog_08_2CF3_3Phenyl_PPSA_DualLead) replaces the ortho Br with CF3 and introduces a phenyl substituent at pyrrolidine C3. It is a locally constructed in-silico candidate, not an established drug or demonstrated synthesis. The added ring substitution introduces stereochemical considerations. Confirm molecular identity, connectivity, stereochemistry and protonation directly from the files.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Candidate</th><th>Change from parent</th><th>Ligand score</th><th>FAD score change</th><th>Phe233/237 minimum distance (Å)</th><th>Qualitative synthesis complexity</th></tr></thead><tbody><tr><td>Parent BPPSA</td><td>2-Br</td><td>−6.72</td><td>−1.91</td><td>7.85</td><td>benchmark</td></tr><tr><td>AN1</td><td>2-Cl</td><td>−6.58</td><td>−1.87</td><td>7.91</td><td>low</td></tr><tr><td>AN2</td><td>2-CF3</td><td>−7.02</td><td>−2.00</td><td>7.92</td><td>low</td></tr><tr><td>AN3</td><td>4-F</td><td>−6.74</td><td>−1.88</td><td>7.84</td><td>low</td></tr><tr><td>AN4</td><td>5-F</td><td>−6.80</td><td>−1.90</td><td>7.84</td><td>low</td></tr><tr><td>AN5</td><td>3-methyl pyrrolidine</td><td>−6.86</td><td>−1.91</td><td>6.53</td><td>low–moderate</td></tr><tr><td>AN6</td><td>3-phenyl pyrrolidine</td><td>−7.32</td><td>−1.90</td><td>3.67</td><td>moderate</td></tr><tr><td>AN7</td><td>3-(4-fluorophenyl) pyrrolidine</td><td>−7.35</td><td>−1.93</td><td>3.39</td><td>moderate</td></tr><tr><td>AN8</td><td>2-CF3 + 3-phenyl pyrrolidine</td><td>−7.57</td><td>−2.06</td><td>3.82</td><td>moderate</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">All scores in kcal/mol; all analogs reported opposite-site N5-region ASA of 14.0 Å². AN8 combines a proposed FAD grip and CTD contact. AN7 has the shortest reported contact; AN6 retains more parent chemistry; AN2 could be cheaper and simpler. AN8’s FAD score improvement over parent is only 0.15 kcal/mol, within plausible scoring uncertainty. The extra phenyl was explicitly built toward Phe233, so proximity is partly a design input rather than independent discovery. The minimum heavy-atom distance does not establish aromatic stacking or increased lifetime.</p>
+
+
+
+<p class="wp-block-paragraph">SVL audit: load the same Prepped_16 mutant parent; edit atom identities or add substituents; assign charges; minimize with free ligand, local receptor tethers within 8 Å, fixed distant atoms and inert atoms outside 13 Å; export MOE/PDB and ligand interaction maps. The unmodified parent is not subjected to the same local refinement. Opposite-site invariance may reflect restraints. One selected stereochemical orientation was explored; all compounds inherit an assumed anionic N1. Independent pose sampling, valence and bond-order checks, pKa/charge-state evaluation, stereoisomer enumeration, comparable minimization and redocking are needed.</p>
+
+
+
+<h2 class="wp-block-heading">4. Mutation, allostery and degradation</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>State</th><th>Reported P187S dStability (kcal/mol)</th></tr></thead><tbody><tr><td>Apo</td><td>+1.894</td></tr><tr><td>Holo</td><td>+2.113</td></tr><tr><td>BPPSA-bound</td><td>+2.351</td></tr><tr><td>Dicoumarol-bound</td><td>+2.421</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Reported dAffinity is zero throughout; this does not prove unchanged FAD affinity. Several files use P186 numbering and others P187, requiring canonical sequence alignment. The mutation penalty remains in ligand-bound models; absolute stability rescue cannot be deduced from these values.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>LowModeMD condition</th><th>Conformers</th><th>Mean loop RMSD (Å)</th><th>Max loop RMSD (Å)</th><th>Energy span (kcal/mol)</th></tr></thead><tbody><tr><td>WT apo</td><td>15</td><td>0.164</td><td>0.242</td><td>11.25</td></tr><tr><td>WT holo</td><td>16</td><td>0.158</td><td>0.305</td><td>11.41</td></tr><tr><td>WT BPPSA</td><td>9</td><td>0.268</td><td>0.310</td><td>11.41</td></tr><tr><td>WT dicoumarol</td><td>6</td><td>0.172</td><td>0.226</td><td>10.88</td></tr><tr><td>P187S Cibacron Blue</td><td>10</td><td>0.493</td><td>0.690</td><td>10.77</td></tr><tr><td>BPPSA opposite holo</td><td>9</td><td>0.363</td><td>0.417</td><td>7.60</td></tr><tr><td>BPPSA opposite apo</td><td>17</td><td>0.298</td><td>0.438</td><td>11.74</td></tr><tr><td>WT Pro187 hinge</td><td>13</td><td>0.132</td><td>0.176</td><td>11.80</td></tr><tr><td>P187S Ser187 hinge</td><td>13</td><td>0.199</td><td>0.356</td><td>11.56</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">LowModeMD is a conformational search, not physical-time dynamics; counts are not thermodynamic entropy or rates. Absolute changes are small. Key regions: residues 57–66 (FAD loop), 127–134 (catalytic dynamics), 225–274 (CTD). Check Pro/Ser187 contacts to Gln269/Ile270 and CTD/core contacts.</p>
+
+
+
+<p class="wp-block-paragraph">Hydrophobic core SASA (125–224): WT holo 95.8 Å²; WT dicoumarol both sites 70.7; P187S Cibacron Blue both sites 104.9; P187S BPPSA 147; P187S missing CTD 309.1. The 3.23-fold contrast between WT holo and missing CTD shows exposure in static models, not a measured unfolding transition. BPPSA remains above WT for this metric. Track the proposed lysines K240, K241, K248, K250, K251, K262, K271, K274, but verify canonical identities and ubiquitination evidence; accessibility alone is not a ubiquitination prediction. Very large CTD energy-like values in the raw report are not interpretable folding free energies.</p>
+
+
+
+<h3 class="wp-block-heading">Three proteasome relationships</h3>
+
+
+
+<ol class="wp-block-list">
+<li>NQO1 can itself be degraded through ubiquitin-dependent quality control involving Hsp70/CHIP (STUB1), and in some contexts ubiquitin-independent routes.</li>
+
+
+<li>NQO1 has reported associations with 20S proteasomes; cofactor and conformational state can alter those interactions.</li>
+
+
+<li>NADH-dependent NQO1 interactions can protect substrates such as p53, p73 and ODC from ubiquitin-independent turnover. Dicoumarol provides a cautionary example: stabilizing NQO1 can coexist with loss of downstream protective interactions.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">The 6MSG/6MSJ models are generic substrate-engaged proteasome references, NOT NQO1-bound proteasome complexes. The reported ATPase pore width is 5.0–6.3 Å (Cα distance 10–11.3 Å), versus approximately 69 × 62 × 68 Å for folded NQO1. Threaded segments of 24 and 36 residues in these structures are geometry examples, not universal initiation thresholds. Missing CTD coordinates do not prove a 50-residue freely accessible initiation tail. No direct proteasome activity, NQO1 degradation rate, ubiquitination or downstream substrate rescue was measured for AN8 or BPPSA in this computational project.</p>
+
+
+
+<h3 class="wp-block-heading">Evolutionary suppressors as positive controls</h3>
+
+
+
+<p class="wp-block-paragraph"><a href="https://doi.org/10.1093/hmg/ddx238">H80R and E247Q research</a> supports long-range cooperative rescue of P187S. H80R improves FAD-loop stability; E247Q stabilizes the CTD and communicates to the remote FAD pocket (roughly 25 Å away). H80R alone is insufficient to completely correct CTD-dependent degradation. E247Q is a useful mechanistic target, not necessarily the physical binding site for a ligand. The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6328894/">NQO1 dynamics review</a> explains these distinct regions. Include experimentally grounded suppressor controls (H80R structure <a href="https://www.rcsb.org/structure/5FUQ">5FUQ</a>; verify construct and residue mapping). Ask whether AN6–AN8 or alternative ligands reproduce suppressor-like ensemble changes without changing sequence.</p>
+
+
+
+<h2 class="wp-block-heading">5. Design alternatives: beyond a tighter binder</h2>
+
+
+
+<ul class="wp-block-list">
+<li>Allosteric CTD/core staple: a compact molecule stabilizing an interface outside the catalytic pocket. Preferred mechanistic direction if a ligandable pocket exists.</li>
+
+
+<li>BPPSA-derived dual stabilizer: AN2, AN6, AN7, AN8 are useful comparators; consider weakening catalytic-site binding while preserving CTD contacts.</li>
+
+
+<li>Dimer-interface glue: explore stabilization of intermonomer communication and FAD retention, without impairing necessary flexibility.</li>
+
+
+<li>Adjacent-site FAD enhancer: seek H80R-like conformational effects without occluding the catalytic chemistry.</li>
+
+
+<li>Bivalent conformational chaperone: two fragments connected to span nearby sites on one protein/dimer, using the smallest linker consistent with the geometry. Verify both sites are independently ligandable and that binding does not over-rigidify the enzyme.</li>
+
+
+<li>DUBTAC: target binder + linker + deubiquitinase recruiter, intended to reduce ubiquitin-dependent degradation. A chaperone-DUBTAC could couple conformational rescue to stabilization, but might accumulate dysfunctional protein or interfere with catalysis. It cannot directly prevent ubiquitin-independent degradation.</li>
+
+
+<li>PROTAC: recruits an E3 ligase to destroy a target, generally opposite to this objective. Degrading CHIP indiscriminately risks disrupting broad quality control; not a priority.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The <a href="https://doi.org/10.1038/s41589-022-00971-2">original DUBTAC study</a> demonstrated rescue of ΔF508-CFTR using OTUB1 recruitment, with functional chloride conductance improvement. Other DUBTAC studies include <a href="https://pubmed.ncbi.nlm.nih.gov/38597345/">USP7/AMPK</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12077936/">USP1</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/39150898/">cGAS/OTUB1</a>. None establishes NQO1-specific DUBTAC rescue. Productive ternary complex geometry, ubiquitin-chain compatibility, DUB activity, selectivity, permeability and target function are essential. Avoid treating binary docking as proof of induced proximity.</p>
+
+
+
+<p class="wp-block-paragraph">Linker options: direct aromatic connections are compact but constrained; alkyl is simple but hydrophobic; PEG is flexible/polar but can penalize permeability and entropy; triazoles enable modular assembly but add polarity; amides and piperazines offer accessible chemistry and tunable geometry/ionization. Compare rigid and flexible linkers with conformational sampling and actual route feasibility.</p>
+
+
+
+<h2 class="wp-block-heading">6. Synthetic accessibility and cost are first-class objectives</h2>
+
+
+
+<p class="wp-block-paragraph">AN8 was not selected for synthesis feasibility. The conceptual retrosynthetic disconnection is the unsymmetrical sulfamide between an aryl amine (2-CF3 aniline) and 3-phenylpyrrolidine. Modular sulfamide formation, including SuFEx precedents, motivates investigating one-pot assembly, but no validated AN8 route, stereochemical purification, prices, yields, supplier quotes or one-pot demonstration exists. AN2 may be a more economical early comparator. Verify building blocks, stereochemical availability, reaction compatibility, isolation, hazards, purification, scale, lead time and total cost with qualified chemists. One pot is not necessarily cheaper: yield and purification can dominate. Shared intermediates and reaction families may reduce cost across a library.</p>
+
+
+
+<p class="wp-block-paragraph">Use MOE reaction-based libraries, reagent databases, RECAP, scaffold replacement, fragment/linker search and synthetic feasibility descriptors such as rsynth where available; independently assess with RDKit, AiZynthFinder or ASKCOS. Prefer commercially available building blocks and validated reaction templates before enumerating compounds. Score library-level synthesis cost and route diversity, not only individual molecular complexity.</p>
+
+
+
+<p class="wp-block-paragraph">Suggested synthesis-aware screening weights (illustrative, not fitted): CTD stabilization 20%, preserved catalytic function 20%, FAD retention 15%, synthetic accessibility/cost 20%, permeability 10%, preserved proteostasis functions 10%, affinity 5%. Earlier discussion also considered weights 30/20/20/15/5/10 for CTD/FAD/NADH accessibility/protein interactions/affinity/drug-like properties. Use hard rejection gates for invalid chemistry, catalytic interference or infeasible routes rather than compensating with a high docking score. Prefer Pareto fronts and uncertainty over a single arbitrary number.</p>
+
+
+
+<h2 class="wp-block-heading">7. MOE programmable discovery pipeline</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.chemcomp.com/moe/help/latest/">Official MOE training</a> describes pharmacophore, docking, scaffold replacement, R-group screening, fragment linking and growing, PLIF, molecular descriptors and QSAR workflows. Use Site Finder, fragment mapping and conformational ensembles to search for distal pockets; use pharmacophore constraints, scaffold replacement, reaction enumeration and independent rescoring to explore candidates; automate reproducibly with SVL/moebatch. QSAR needs sufficient experimental labels; avoid training on synthetic docking labels as if they were measured activity. Verify exact licensed tools and version-specific callable APIs.</p>
+
+
+
+<p class="wp-block-paragraph">Proposed scale, not completed: 4–6 protein states; 20–100 conformations; 1,000–5,000 fragments; 500–2,000 derivatives; top 100 structural candidates; top 20 for independent docking; top 5 plus controls for MD; top 3–5 for experimental collaboration. These counts are adjustable budgets, not promises. Start with small validations before scaling.</p>
+
+
+
+<h2 class="wp-block-heading">8. Explicit-solvent MD plan and compute</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Existing system</th><th>Composition</th></tr></thead><tbody><tr><td>Sys1</td><td>WT holo FAD dimer</td></tr><tr><td>Sys2</td><td>WT apo (FAD removed)</td></tr><tr><td>Sys3</td><td>Full-length P187S holo, made by removing BPPSA from Sys4 and locally relaxing</td></tr><tr><td>Sys4</td><td>P187S + one BPPSA, both FAD</td></tr><tr><td>Sys5</td><td>P187S + AN8, both FAD</td></tr><tr><td>Sys6</td><td>WT + two dicoumarols, both FAD</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Add matched P187S apo, dicoumarol and Cibacron Blue controls, AN6/AN7, two-BPPSA occupancy, H80R/E247Q single and combined suppressors, and WT/P187S heterodimer if relevant. Build independent starting ensembles: Sys3 retains starting-state bias from BPPSA, and missing CTD structures need careful reconstruction. Avoid interpreting different templates as a single mutation effect.</p>
+
+
+
+<p class="wp-block-paragraph">Existing PDB exports are starting coordinates, not runnable simulation topologies. Suggested protein force field ff19SB + OPC (alternative ff14SB/TIP3P); compatible validated oxidized FAD parameters and GAFF2/AM1-BCC or RESP for ligands. Audit FAD net −2 and sulfamide −1 assumptions; test plausible protonation/tautomer states, dicoumarol state, parameter coverage and charge consistency. Do not assume MOE protonation is definitive. Use OpenMM, GROMACS or AMBER; explicit water, ~12 Å padding, 150 mM NaCl plus neutralization, 310 K, 1 bar. The proposed blueprint includes restrained minimization (5,000 steps), 200 ps heating, ~1 ns NPT restraint release, 2 fs constrained production timestep; choose equilibration based on diagnostics, not fixed time alone. HMR/4 fs only after validation.</p>
+
+
+
+<p class="wp-block-paragraph">Pilot: four states (WT, P187S, P187S+BPPSA, P187S+AN8) × three independent 20 ns replicas = 240 ns aggregate. Longer planned simulations: six systems × three × 250–500 ns = 4.5–9 µs. GPU hours = aggregate ns × 24 / measured ns per day. At illustrative 150 ns/day, pilot ~38.4 GPU-hours, 4.5 µs ~720 GPU-hours; $1/hour would be ~$38 or $720, excluding overhead. These are hypothetical, not benchmarks or quotes. Benchmark actual solvated systems before buying hardware.</p>
+
+
+
+<h2 class="wp-block-heading">9. Quantitative endpoints and validation</h2>
+
+
+
+<ul class="wp-block-list">
+<li>CTD/core COM distance, native-contact fraction, DSSP and per-residue RMSF; Pro/Ser187–Gln269/Ile270 contacts; Phe233/237 contact geometry and occupancy.</li>
+
+
+<li>Hydrophobic core SASA, lysine accessibility (verify identities), Rg and SAXS profiles; compare with published BPPSA compaction and exchange data where available.</li>
+
+
+<li>FAD retention/contact occupancy and pocket hydration; ligand pose RMSD/orientation; active-site access and pocket volume; NADH docking to independent trajectory frames.</li>
+
+
+<li>Intermonomer DCCM, network pathways and gate residue dynamics; compare against suppressor-mutant ensembles.</li>
+
+
+<li>For rare unfolding, umbrella sampling or metadynamics after CV validation; relative binding free energies for matched analogs after parameter validation; enhanced sampling/τ-RAMD for relative dissociation; don’t infer physical residence time from docking or LowModeMD. Classical MD does not model hydride transfer; QM/MM is a later option.</li>
+
+
+<li>Direct assays are necessary: FAD binding, thermal/structural stabilization, enzymatic kinetics across ligand/substrate concentrations, cellular protein abundance and half-life, ubiquitination, proteasome activity, p53/p73/ODC interaction/function and relevant cellular phenotypes. NQO1 can support some cancer-cell survival, so more protein is not universally desirable.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">10. Phase II execution specification</h2>
+
+
+
+<p class="wp-block-paragraph">Create separate Phase_II_Validation directory; preserve originals. Audit canonical sequence, assembly, coordinate provenance, missing residues, ligand valence, stereochemistry and charges. Make suppressor controls. Redock parent against its crystal pose, compare multiple poses, stereoisomers and charge states for AN2/AN6/AN7/AN8; assess single and dual occupancy and distal pockets. Enumerate feasible reaction-based candidates and check routes/cost. Build four initial explicit-solvent systems, minimize and equilibrate, run three 20 ns replicas, report GPU throughput, warning logs and uncertainty. Analyze CTD contacts, SASA, FAD, ligand orientation, Rg, RMSF and correlations with experimentally grounded controls. Save scripts, parameters, configurations, trajectories, logs, plots, versioning and machine-readable tables. Expand only after QC passes.</p>
+
+
+
+<h3 class="wp-block-heading">Priorities and decision log</h3>
+
+
+
+<ol class="wp-block-list">
+<li>Validate source structures and parent BPPSA; check numbering, force field and the distinction between docking and thermodynamics.</li>
+
+
+<li>Pursue synthesis-aware small analogs (especially AN2 and AN6–AN8) and compact bivalent CTD stabilizers in parallel.</li>
+
+
+<li>Seek an E247Q-like allosteric ligand that avoids the NADH pocket; compare with H80R/E247Q controls.</li>
+
+
+<li>Consider NQO1 DUBTAC and dual-action chaperone-DUBTAC only as exploratory branches after defining target-binding and functional requirements.</li>
+
+
+<li>Avoid broad inhibition of proteasomes or CHIP as the default strategy.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">The strongest experimental basis is BPPSA and suppressor-mutant research. The strongest untested design idea is a noncompetitive CTD/core chaperone, potentially combined with selective induced-proximity stabilization. AN8 is a computational lead, not necessarily the best or cheapest candidate. No new calculations, synthesis, clinical validation or direct proteasome assays were performed in this discussion.</p>
+
+
+
+<h2 class="wp-block-heading">Selected public references</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7027498/">BPPSA in-vitro chaperone study</a> and <a href="https://www.rcsb.org/structure/6FY4">6FY4 crystal structure</a>.</li>
+
+
+<li><a href="https://doi.org/10.1093/hmg/ddx238">Evolutionary suppressors and long-range communication</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6328894/">NQO1 dynamics review</a>.</li>
+
+
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3058985/">STUB1/CHIP and NQO1</a>.</li>
+
+
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/35210618/">DUBTAC targeted stabilization</a>.</li>
+
+
+<li><a href="https://www.chemcomp.com/en/Support.htm">MOE training and methods</a>.</li>
+</ul>
+</article></main><footer><a href="../../index.html">Notebook index</a> · <a href="../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

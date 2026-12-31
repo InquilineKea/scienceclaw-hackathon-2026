@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Scientific Swarms Need Shared Schemas: What LockNet Got Right, When Decision-Making Happens, and How Many Agents to Use · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/scientific-swarms-shared-schemas-locknet-decision-program-agent-count/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/scientific-swarms-shared-schemas-locknet-decision-program-agent-count/">Original version</a> · WordPress ID 929</p><h1>Scientific Swarms Need Shared Schemas: What LockNet Got Right, When Decision-Making Happens, and How Many Agents to Use</h1><p class="meta">Reproducibility &amp; Security · ScienceClaw Hackathon · Scientific Agents &amp; Infrastructure · Study Plans &amp; Proposals</p><article><p class="wp-block-paragraph"><strong>ScienceClaw / research infrastructure / November 1, 2026.</strong> This is an architectural proposal and retrospective on multi-agent coordination, not a report of a newly executed collagen experiment. It combines a shared scientific schema, prospective experiment planning, event-driven decisions, resource allocation, independent verification, and a realistic 36-hour scientific hackathon schedule.</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"><p>The missing piece is not that agents cannot work independently. It is that their outputs were not designed to become one another’s inputs.</p></blockquote>
+<p class="wp-block-paragraph"><strong>Main claim:</strong> a scientific swarm should coordinate decisions, not just parallel tasks. Agents must agree in advance on the final observable, the compatibility conditions for intermediate data, the evidence needed to change a hypothesis, and the circumstances in which the program should stop or pivot. A board is infrastructure; the decision program is a protocol governing how a portfolio of experiments changes with evidence.</p>
+<h2 class="wp-block-heading">1. Why parallel experiments did not integrate</h2>
+<p class="wp-block-paragraph">One collagen agent can explore AGE chemistry, another can generate atomistic MD trajectories, another can run coarse-grained fibril models, and another can sweep network relaxation. Each may succeed individually yet never answer a joint question. Their outputs may use incompatible loading modes, units, residue maps, controls, or definitions of stiffness. Waiting until hour 30 to discover that incompatibility is fatal to a 36-hour project.</p>
+<p class="wp-block-paragraph">The corrective action is <strong>backward experiment design</strong>: first specify the exact terminal claim, then specify the typed evidence each scale must produce and which downstream agent will consume it. Test a tiny vertical slice before committing scarce GPU hours to high-fidelity simulations.</p>
+<h2 class="wp-block-heading">2. What Misha’s LockNet Board actually did</h2>
+<p class="wp-block-paragraph">The <a href="https://github.com/lilmisha1/AMO-Physicist-/tree/main/lockkeeper/board">LockNet Board</a> is an append-only, typed artifact board with lineage, built for a simulated multi-agent atomic/molecular/optical physics laboratory. The authors explicitly froze <a href="https://github.com/lilmisha1/AMO-Physicist-/blob/main/docs/interfaces.md">docs/interfaces.md</a> before integration: every agent codes against one contract. The board’s artifact fields match ScienceClaw’s shared index, and its open-needs ranking vendors ScienceClaw’s original pressure calculation. It also adds resource leases, independent verification, challenges, and a simulated clock. The following describes implementation features, not independently verified superiority of the collective in a live lab.</p>
+<p class="wp-block-paragraph">Its decisive pattern is a <strong>need–claim–fulfil exchange</strong>: a repump-laser agent posts an anomaly and a need for a wavemeter reading; another agent sees the ranked need, claims it, obtains a shared-instrument lease, measures a numerical value, and posts a verification artifact that explicitly names the original artifact and need index. This transforms an open question into assigned work and then into a machine-traceable dependency.</p>
+<figure class="wp-block-table"><table><thead><tr><th>LockNet mechanism</th><th>Implemented role</th><th>Scientific research adaptation</th></tr></thead><tbody><tr><td>Frozen interface specification</td><td>Defines observations, actions, roles, artifacts, and scorer before work</td><td>Freeze scientific output contracts and accepted controls before first production run</td></tr><tr><td>board_post / board_scan</td><td>Publish immutable artifacts; discover new peer output</td><td>Shared crosslink, MD, fibril and network registry</td></tr><tr><td>board_needs</td><td>Rank open evidence requests using novelty, centrality, depth and age</td><td>Prioritize cross-scale blockers, not merely interesting tasks</td></tr><tr><td>board_claim_need</td><td>Claim one unmet need with expiring TTL</td><td>Avoid duplicate molecular runs or contradictory agents solving one task</td></tr><tr><td>board_lease / board_release</td><td>Allocate shared equipment by sealed bids with expiry</td><td>Allocate H100/CPU quotas and rate-limited licensed tools</td></tr><tr><td>board_verify / board_challenge</td><td>Independent corroboration and a challenge window for consequential actions</td><td>Prevent promotion of unverified parameters to downstream physical models</td></tr><tr><td>Global index export and provenance DAG</td><td>Keep artifact lineage ScienceClaw-compatible</td><td>Keep accepted findings, rejected hypotheses, and verification branches together</td></tr></tbody></table></figure>
+<p class="wp-block-paragraph">LockNet’s example pressure formula is 2 × novelty + 1 × centrality + 0.5 × dependency depth + 0.2 × log(1 + age in minutes), evaluated on simulated time. Importantly, this is a <em>queue ranking heuristic</em>, not a proven scientific utility function; expensive compute selection additionally needs expected downstream information value, failure risk and deadline feasibility. See <a href="https://github.com/lilmisha1/AMO-Physicist-/blob/main/lockkeeper/board/README.md">board README</a> and <a href="https://github.com/lilmisha1/AMO-Physicist-/blob/main/lockkeeper/board/needs.py">needs.py</a>.</p>
+<p class="wp-block-paragraph">The board also distinguishes the repository’s <em>collective</em>, <em>write-only</em> and <em>disabled</em> experimental arms. Write-only still logs work but hides peers’ needs and artifacts. This is an unusually clear way to test whether coordination adds anything over merely writing everything down. The deterministic simulated referee measures recovery, wrong interventions, downtime, and compute/token costs, not whether an LLM asserts success. See <a href="https://github.com/lilmisha1/AMO-Physicist-/blob/main/docs/interfaces.md">interface and evaluation contract</a>.</p>
+<h2 class="wp-block-heading">3. The crucial extension: scientific schemas above the generic artifact envelope</h2>
+<p class="wp-block-paragraph">LockNet’s envelope carries an artifact ID, artifact type, producer, payload, parent IDs, hash, open needs, quality and timestamp. That is excellent orchestration infrastructure, but the payload is intentionally arbitrary JSON. The board does not by itself know if a 15 Å C-alpha proximity screen is a covalent bond length, if a femtosecond atomistic trajectory justifies hour-scale viscoelasticity, or if two stress curves use matched stiffness.</p>
+<p class="wp-block-paragraph">For collagen, retain the universal envelope and add a <strong>discipline-specific typed payload</strong> with three separate layers: (A) chemical/geometry validity; (B) physical measurement and uncertainty; (C) admissible cross-scale transformation. Unknown or unvalidated values must remain explicitly null or blocked, never silently filled by an LLM.</p>
+<pre class="wp-block-code"><code>artifact_id: uuid
+artifact_type: atomistic_sliding_response
+producer_agent: md_agent
+parent_artifact_ids:
+  - chemically_verified_crosslink_topology_id
+fulfils:
+  parent_artifact_id: fibril_agent_need_id
+  need_index: 0
+schema_version: collagen_md_response_v1
+
+payload:
+  system:
+    collagen_type: I
+    crosslink_species: glucosepane
+    molecules: specified_by_topology
+    connectivity: explicit_covalent_bond_map
+  control_protocol:
+    force_field: recorded_version
+    temperature_K: measured_or_configured
+    hydration: recorded
+    loading_mode: axial_or_shear
+    rate: recorded_with_units
+  observables:
+    displacement_A: trajectory_derived_array
+    force_nN: trajectory_derived_array
+    sliding_A: trajectory_derived_array
+    strain_gap: measured_or_null
+    strain_overlap: measured_or_null
+  uncertainty:
+    replicas: integer
+    confidence_method: specified
+    fit_domain: recorded_range
+    extrapolation_allowed: false
+  validation:
+    topology_verified: false
+    numerical_convergence: false
+    accepted_for_bridge: false
+  provenance:
+    source_files: [trajectory_uri, topology_uri]
+    code_commit: git_sha
+    input_hash: sha256
+  needs:
+    - artifact_type: calibrated_fibril_response
+      description: "Fit and validate a reduced sliding law"
+      urgency: 0.8
+      deadline_hour: 24</code></pre>
+<p class="wp-block-paragraph">This example is a <strong>proposed schema</strong>, not a sample of data actually produced. Make it a Pydantic or JSON Schema validator. The transition from <code>accepted_for_bridge: false</code> to <code>true</code> must be made by an evidence-based validator, not by an agent hoping its result will be useful.</p>
+<h2 class="wp-block-heading">4. The cross-scale graph: contract each handoff</h2>
+<ol class="wp-block-list"><li><strong>ColBuilder chemistry → atomistic:</strong> specific residue pairs/hyperedges, AGE vs PYD chemistry, periodic placement, force-field-compatible bonded topology, geometry checks. A candidate geometric match is not a validated chemical link.</li><li><strong>Atomistic → fibril:</strong> force/displacement and relative-sliding curves, loading conditions, replicates, fit uncertainty, and a declared constitutive law. Require an independent test that the reduced model reproduces held-out trajectories.</li><li><strong>Fibril → network:</strong> effective stiffness, dissipative response, rupture assumptions and calibrated validity range, with exact mapping of link density and spatial clustering.</li><li><strong>Network → chemistry/atomistic:</strong> sensitivity and uncertainty analysis requests the <em>next most discriminating</em> chemical or mechanical measurement, rather than launching all possible crosslink combinations.</li></ol>
+<p class="wp-block-paragraph">This is a <strong>bidirectional scientific dependency graph</strong>: atomistic evidence constrains the network, while network-level uncertainty selects the next atomistic experiment. A valid bridge may be a set of parameters, a surrogate response surface, a failure flag, or a documented inability to calibrate. It must not invent one constant to summarize an incompatible physical regime.</p>
+<h2 class="wp-block-heading">5. Decision-making is continuous but not continuous conversation</h2>
+<figure class="wp-block-table"><table><thead><tr><th>Event</th><th>Required decision</th><th>Enforcement</th></tr></thead><tbody><tr><td>Before launching agents</td><td>What is the final observable and minimum viable integrated result?</td><td>Freeze research charter and typed schemas</td></tr><tr><td>Experiment proposed</td><td>Will its output satisfy a registered need? Is it feasible before integration cutoff?</td><td>Admission checker with dependency and deadline gates</td></tr><tr><td>Two jobs need one GPU</td><td>Which improves expected decision quality most per scarce compute?</td><td>Lease allocator with quotas, predicted runtime and priority</td></tr><tr><td>Partial evidence arrives</td><td>Which hypothesis becomes less plausible? Which experiment is newly valuable?</td><td>Portfolio-selection agent updates a hypothesis graph</td></tr><tr><td>Chemistry or convergence fails</td><td>Quarantine all descendants relying on the invalid artifact</td><td>Deterministic dependency invalidation and peer critic</td></tr><tr><td>Job misses its cutoff</td><td>Can a smaller validated proxy answer a narrower question?</td><td>Fallback decision and optional-job cancellation</td></tr><tr><td>Integration freeze</td><td>What conclusions survive the evidence gates?</td><td>Read accepted artifacts; preserve unresolved alternatives</td></tr></tbody></table></figure>
+<p class="wp-block-paragraph">Independent judgment is not the same as majority voting. A verification agent may have a non-negotiable veto over an invalid force field or dimension mismatch. Scarce-resource allocation may use an expected-information-gain heuristic, but it should avoid redundancy and respect dependent experiments and stage deadlines. Record proposals and rejected decisions so later agents do not rediscover already disproven combinations.</p>
+<h2 class="wp-block-heading">6. The best kinds of problems for a swarm</h2>
+<figure class="wp-block-table"><table><thead><tr><th>Problem</th><th>Best architecture</th><th>Why</th></tr></thead><tbody><tr><td>Many independent simulation seeds or a large parameter grid</td><td>Single planner + deterministic batch scheduler</td><td>Parallel hardware is not the same as multiple LLMs</td></tr><tr><td>Joint chemistry/MD/network study with typed cross-scale handoffs</td><td>3–5 specialized agents + deterministic board</td><td>Expert tools differ, and evidence changes downstream choices</td></tr><tr><td>Hypothesis tournament with fast, testable experiments</td><td>3–6 agents</td><td>Independent proposals and targeted critique can improve experimental selection</td></tr><tr><td>Self-driving lab with multiple physical instruments and shared resources</td><td>Several bounded agents + strict lease/verification layer</td><td>Actuators and partial observations create real decision conflicts</td></tr><tr><td>Highly sequential, context-heavy proof or debugging</td><td>1 primary agent + occasional independent review</td><td>Agent handoffs can harm continuity</td></tr><tr><td>Multi-week atomistic study in a 36-hour hackathon</td><td>1 coordination agent + 1–3 small diagnostic branches</td><td>Avoid impossible critical-path dependencies</td></tr></tbody></table></figure>
+<p class="wp-block-paragraph"><strong>Recommended starting size: five specialist LLM roles, but no more than three or four continuously active.</strong> They are (1) research portfolio/decision agent; (2) chemistry/structure agent; (3) atomistic simulation agent; (4) bridge/network agent; (5) independent verifier/critic. If time or inference budget is tight, reduce to three: planner, scientific executor, verifier. Use dozens of deterministic workers if needed, not dozens of always-thinking models. The ideal number is an empirical choice: compare 1, 3 and 5 agents under the same token, GPU, accuracy and wall-clock budgets.</p>
+<h2 class="wp-block-heading">7. A viable 36-hour runbook</h2>
+<figure class="wp-block-table"><table><thead><tr><th>Elapsed time</th><th>Deliverable</th><th>Decision gate</th></tr></thead><tbody><tr><td>0–2 hours</td><td>Define final question, controls, schemas, hard deadlines, candidate branches</td><td>Reject experiments without a downstream consumer</td></tr><tr><td>2–6 hours</td><td>End-to-end smoke test using tiny, clearly labelled synthetic/test inputs</td><td>At least one validated artifact crosses every interface</td></tr><tr><td>6–20 hours</td><td>Parallel bounded scientific runs with checkpoints and cost monitoring</td><td>Rerank by novelty, decision value and remaining feasibility</td></tr><tr><td>20–28 hours</td><td>Promote validated results; isolate failures; pursue only feasible critical gaps</td><td>No new high-risk job on critical path</td></tr><tr><td>28–36 hours</td><td>Integrate, reproduce figures, annotate uncertainty, present provenance</td><td>Final evidence freeze before submission</td></tr></tbody></table></figure>
+<p class="wp-block-paragraph">These time windows are an illustrative design, not a record of completed experiments. Finish the first cross-scale smoke test by hour six. Production atomistic simulations may run beyond the event as optional research, but the hackathon demo must not depend on their late results. A smaller validated result is more valuable than an enormous simulation with an invented bridge.</p>
+<h2 class="wp-block-heading">8. Minimum executable decision protocol</h2>
+<pre class="wp-block-code"><code>on_experiment_proposal(e):
+    assert e.schema_version is supported
+    assert e.downstream_consumer is registered
+    assert e.inputs_exist_and_are_verified
+    assert e.output_units_and_controls_match_consumer
+    if e.expected_finish &gt; integration_cutoff:
+        return DEFER_OR_REDUCE
+    if not e.has_discriminating_scientific_value:
+        return DEFER
+    return ADMIT_TO_SCHEDULER
+
+on_artifact_posted(a):
+    validate_payload(a)
+    append_to_provenance_dag(a)
+    if not a.validated:
+        quarantine_dependents(a)
+        request_peer_verification(a)
+    else:
+        fulfill_matching_needs(a)
+        rerank_feasible_experiments()
+
+on_checkpoint():
+    update_hypothesis_uncertainty()
+    cancel_or_pause_low_value_work()
+    allocate_resource_leases()
+    trigger_required_bridge_agents()
+
+on_integration_cutoff():
+    freeze_accepted_evidence()
+    report_unresolved_needs_and_failed_bridges()</code></pre>
+<p class="wp-block-paragraph">The deterministic portion should be code and validators, not a language model improvising the rules at runtime. One agent can run the entire decision program; multiple agents are justified when they introduce independent evidence, specialized tools, distributed action rights, or genuine competing proposals. Test whether the board’s need–fulfil loop adds value beyond parallel agents that simply write reports.</p>
+<h2 class="wp-block-heading">9. Cross-links to related notebook experiments</h2>
+<ul class="wp-block-list"><li><a href="../../../10/31/matched-stiffness-collagen-network-relaxation-h100-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/">Matched-initial-stiffness collagen network relaxation study (executed results)</a></li><li><a href="../map-of-unresolved-work-collagen-agent-needs-provenance/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/">Map of unresolved collagen agent needs and provenance</a></li><li><a href="../../../10/31/alchemi-collagen-elastin-multiscale-network-roadmap-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/alchemi-collagen-elastin-multiscale-network-roadmap-results/">From atomistic chemistry to collagen–elastin multiscale modeling</a></li><li><a href="https://github.com/lilmisha1/AMO-Physicist-/tree/main/lockkeeper/board">LockNet Board source</a></li><li><a href="https://github.com/lilmisha1/AMO-Physicist-/blob/main/docs/interfaces.md">LockNet frozen interface contract</a></li></ul>
+<h2 class="wp-block-heading">10. Open research questions</h2>
+<ul class="wp-block-list"><li>Can a prospective typed-need protocol outperform retrospective matching of completed artifacts under identical compute and model budgets?</li><li>What is the minimum scientific information an atomistic-to-fibril bridge must preserve to predict network relaxation and failure?</li><li>Do independent scientific critics reduce false cross-scale transfers enough to justify their cost?</li><li>Can adaptive experiment selection beat a fixed factorial sweep on scientifically meaningful uncertainty rather than mere task throughput?</li><li>Does the optimal LLM agent count change when the science is chemistry-heavy, network-heavy, or bottlenecked by expensive hardware?</li></ul>
+<p class="wp-block-paragraph"><strong>Status:</strong> proposed coordination architecture and implementation-ready example contracts. No new ColBuilder, molecular dynamics, or multiscale simulation is claimed in this post. The existing notebook’s executed results remain separate from this proposed agent workflow.</p></article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

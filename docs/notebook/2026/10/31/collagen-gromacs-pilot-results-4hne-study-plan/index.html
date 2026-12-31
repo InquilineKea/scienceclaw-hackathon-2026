@@ -1,0 +1,264 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Collagen GROMACS pilot: verified results and a 4-HNE study plan · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/">Original version</a> · WordPress ID 31</p><h1>Collagen GROMACS pilot: verified results and a 4-HNE study plan</h1><p class="meta">Carbonyl Damage · Collagen &amp; ECM Aging · Molecular Chemistry &amp; Simulations · Simulation Results · Crosslink chemistry · Molecular dynamics · Numerical validation</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Research context · updated 1 November 2026.</strong> <strong>Evidence:</strong> The modeled 4-HNE cyclic product is assigned as ring 2S,4S,5R with an S lysine alpha carbon. Its unchanged GAFF2/AM1-BCC candidate fails the predefined QM charge screen; longer independent MD remains blocked.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Next discriminating test:</strong> Justify protonation/isomer states and validate a new charge model on independent QM holdouts, with relaxed torsion and ring-pucker coverage, before extending MD.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-31" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-31">Molecular chemistry &amp; protein simulations: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../ppg9-baseline-three-complete-1ns-replicas-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/">Three complete 1 ns collagen-like baseline replicas: motion, chain contacts and spatial readouts</a> · <a href="../gromacs-collagen-4hne-reproducibility-supplement/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/">GROMACS collagen pilot and proposed 4-HNE study: reproducibility supplement</a></p>
+</div>
+
+<p class="wp-block-paragraph"><strong>Latest status, 1 November 2026: the modeled 4-HNE cyclic hemiacetal is assigned as 2S,4S,5R, but the unchanged candidate parameters fail the predefined QM charge screen. No longer independent replicas of these adduct/control models were run in this QM study.</strong> The previous numerical-conversion pass and short GCP pilot remain valid within their original scope. The new dated QM update below is the current chemical-validation decision; the older execution history is retained.</p>
+
+
+
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="4hne-qm-screen-20261101">
+
+<h2 class="wp-block-heading">1 November 2026 — assigned 4-HNE isomer and QM screen</h2>
+
+
+<p class="wp-block-paragraph"><strong>Assigned stereochemistry; mandatory QM charge gate failed; longer MD blocked.</strong> The coordinate/bond graph is a cyclic hemiacetal with ring <strong>2S,4S,5R</strong> and an S lysine alpha carbon. This resolves the modeled isomer, while independent chemical validation of the unchanged GAFF2/AM1-BCC candidate has not passed.</p>
+
+
+<p class="wp-block-paragraph">The models are unchanged: neutral, 60-atom ACE–Lys(4-HNE cyclic hemiacetal)–NME versus neutral, 33-atom ACE–LYN–NME; whole-molecule GAFF2/AM1-BCC includes caps/backbone, using bundled GAFF 2.2.20 from the locked AmberTools 24.8 distribution. Here 4-HNE means 4-hydroxy-2-nonenal; “9-HNE” is not treated as a synonym. This is a single-lysine adduct, with no intermolecular collagen crosslink or bond-formation reaction. Its dominant extracellular protonation state has not been established. The frozen charges retain the earlier uniform correction of a raw −0.001 e sum to neutrality, applied before the previous pilot; no charge was fit to the new QM data. The original <code>u02.frcmod</code> remains unrecovered.</p>
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Atom</th><th>Chemical identity</th><th>Ring position</th><th>CIP</th></tr></thead><tbody><tr><td>C1</td><td>Hemiacetal / former aldehyde carbon</td><td>2</td><td>S</td></tr><tr><td>C3</td><td>Beta carbon attached to lysine N1</td><td>4</td><td>S</td></tr><tr><td>C10</td><td>Former HNE hydroxyl-bearing carbon</td><td>5</td><td>R</td></tr><tr><td>C8</td><td>Lysine alpha carbon</td><td>—</td><td>S</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">The conventional primary screen completed 28/28 planned points. Accepted final Hamiltonians use gas-phase conventional RHF/6-31G* with spherical 5D polarization functions, unchanged geometries and classical parameters, energy convergence 10<sup>−10</sup> Eh and orbital-gradient convergence 10<sup>−7</sup>. Charges are compared on atom-centred Fibonacci shell grids with overlapping atom-shell points removed, using identical coordinates for QM and MM. native_min is the prior classical native-AMBER minimized geometry, not a QM-optimized structure; frames 100/200 are 10/20 ps into the earlier short sample and are correlated diagnostic poses, not independent replicas.</p>
+
+
+<p class="wp-block-paragraph">Every charge case must satisfy all three limits: absolute ESP RMSE ≤0.002 au, relative ESP RMSE ≤0.20 and dipole-vector relative error ≤0.20 (1 D denominator floor). The QM potential implementation is independently checked against one-electron 1/r integrals at eight points per grid. These are predefined screening criteria, not universal thresholds for all HNE parameterizations.</p>
+
+
+<p class="wp-block-paragraph">All six absolute-ESP cases fail; five of six relative-ESP cases and two of six dipole cases fail. Native topology atom counts and net-charge arithmetic are consistent with the intended neutral models within serialized charge-field precision. Correct net charge does not establish electrostatic agreement with QM. The neutral control also fails, so these results alone do not identify an HNE-specific defect.</p>
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Model / geometry</th><th>ESP RMSE (au)</th><th>Relative ESP RMSE</th><th>Relative dipole error</th><th>Gate</th></tr></thead><tbody><tr><td>adduct-native_min</td><td>0.00344763</td><td>0.184524</td><td>0.162058</td><td>FAIL</td></tr><tr><td>control-native_min</td><td>0.00390478</td><td>0.230626</td><td>0.198989</td><td>FAIL</td></tr><tr><td>adduct-sample_frame100</td><td>0.00543561</td><td>0.283875</td><td>0.248571</td><td>FAIL</td></tr><tr><td>control-sample_frame100</td><td>0.00387905</td><td>0.228909</td><td>0.039851</td><td>FAIL</td></tr><tr><td>adduct-sample_frame200</td><td>0.00469089</td><td>0.250651</td><td>0.189095</td><td>FAIL</td></tr><tr><td>control-sample_frame200</td><td>0.00487025</td><td>0.207033</td><td>0.206087</td><td>FAIL</td></tr></tbody></table></figure>
+
+
+<figure class="wp-block-image size-full"><img data-attachment-id="930" data-permalink="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/4hne-qm-screen-20261101/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/4hne-qm-screen-20261101.png" data-orig-size="1920,1280" data-comments-opened="1" data-image-title="4-HNE candidate: completed QM rejection screen" data-image-description="" data-image-caption="&lt;p&gt;Completed fixed-geometry QM screen. Candidate charge criteria fail; the first attachment profile has insufficient low-energy coverage and the second fails the prescribed error limits. No longer adduct/control MD replicas were run in this QM study.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/4hne-qm-screen-20261101.png?w=1024" src="../../../../media/930-4hne-qm-screen-20261101.png" alt="Measured charge discrepancies and two rigid QM versus GAFF2 attachment profiles; see the accompanying numeric tables." class="wp-image-930" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/4hne-qm-screen-20261101.png"><figcaption class="wp-element-caption">Measured fixed-geometry screen, conventional RHF/6-31G*, spherical 5D. Attachment profiles use symmetric-log energy axes, with a linear region from 0 to 10 kcal/mol; full linear-range figures are retained in the project archive. No parameters were refit; the failed charge gate prevents longer MD.</figcaption></figure>
+
+
+<p class="wp-block-paragraph"><a href="../../../../media/930-4hne-qm-screen-20261101.png" data-original-href="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/4hne-qm-screen-20261101.png">Open the full-resolution measured figure</a>. The numerical tables give the exact screening values.</p>
+
+
+<h3 class="wp-block-heading">Attachment-torsion diagnostics</h3>
+
+
+<p class="wp-block-paragraph">Two attachment bonds were scanned rigidly in 30° increments, preserving every bond length and carbon configuration. Native AMBER NSTEP-0 and QM potentials use identical seven-decimal Å coordinates. Each profile is shifted to its own minimum. The ≤10 kcal/mol QM window needs at least six points, all 12 planned points complete, RMSE ≤1 kcal/mol and maximum error ≤3 kcal/mol. Sparse low-energy coverage is inconclusive. A post-hoc contact audit found severe nonbonded overlaps at rotor-1 offsets 120°, 180° and 240°, including a 0.485 Å H–H contact. These points were retained; this descriptive audit changes no acceptance rule. These fixed-geometry comparisons include nonbonded/strain contributions and cannot identify a torsion constant as the unique cause of disagreement.</p>
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Attachment dihedral</th><th>Points</th><th>Low-energy points</th><th>RMSE (kcal/mol)</th><th>Maximum error (kcal/mol)</th><th>Interpretation</th></tr></thead><tbody><tr><td>C4–N1–C3–C2</td><td>12/12</td><td>4</td><td>1.322519</td><td>2.056444</td><td>INCONCLUSIVE: insufficient coverage</td></tr><tr><td>C5–C4–N1–C3</td><td>12/12</td><td>9</td><td>1.837856</td><td>5.005362</td><td>FAIL fixed-geometry</td></tr></tbody></table></figure>
+
+
+<h3 class="wp-block-heading">Basis sensitivity and execution review</h3>
+
+
+<p class="wp-block-paragraph">Separate Cartesian 6D native-pose checks use the same geometry and force field. Their protocol was recorded after the first spherical charge failure and before the additional data; they do not replace primary profiles or supply a conformer-wide 6D validation. <a href="https://pyscf.org/pyscf_api_docs/pyscf.gto.html">PySCF’s default angular representation</a> and <a href="https://doi.org/10.2477/jccjie.2020-0010">documented basis-convention differences</a> make the distinction material.</p>
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Native model</th><th>5D / 6D basis count</th><th>6D energy lowering (kcal/mol)</th><th>6D ESP RMSE (au)</th><th>6D relative ESP</th><th>6D relative dipole</th><th>6D charge gate</th></tr></thead><tbody><tr><td>adduct</td><td>420 / 445</td><td>3.734913</td><td>0.00344705</td><td>0.184366</td><td>0.161895</td><td>FAIL</td></tr><tr><td>control</td><td>234 / 248</td><td>2.081449</td><td>0.00389655</td><td>0.229937</td><td>0.197303</td><td>FAIL</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">The initial density-fitting reference approximation failed its 0.1 kcal/mol numerical gate (observed 0.355282 kcal/mol). Accepted final values therefore use conventional RHF. After a native-density guess caused poor convergence at a moved control geometry, a same-geometry DF density was used only as an iterative starting guess; independent conventional SCF and native-reference invariance checks remain mandatory. DF guess energies are never accepted references. The original control-property invariance check failed at a 5.4×10<sup>−8</sup> relative-dipole-metric difference despite a 2.3×10<sup>−12</sup> Eh energy difference. That failure is retained. Separate paired control probes tighten SCF to 10<sup>−12</sup> Eh energy and 10<sup>−10</sup> orbital gradient, with the same 10<sup>−8</sup> comparison guard; they do not silently replace primary values. A plateaued strict incremental-Fock probe is retained separately; the final paired probes use full Fock rebuilds, tighter integral screening and the conventional second-order solver at the same strict targets, with tightened inner-solver subspace settings documented in the numerical audit. Failed attempts and the 20-to-60-minute per-point resource-bound correction are retained; scientific tolerances were not widened.</p>
+
+
+<p class="wp-block-paragraph">Execution stayed in GCP Cloud Shell CPU containers: reviewed digest-pinned software, 2 CPUs/4 GiB, sequential workloads, no network, non-root, dropped capabilities, no-new-privileges, read-only software/inputs and task-only outputs. Cloud credentials, browser profiles, personal files, SSH agent and Docker socket were not mounted. No paid VM or GPU was provisioned. Host-side recovery uses descriptor-anchored reads that reject links and special files; seven synthetic boundary cases passed, and the task metadata audit found none. Official artifact hashes and wheel RECORD entries were verified; binary builds were not independently reproduced. HDF5 advisory/backport uncertainty and the restricted input scope are documented in the supplement.</p>
+
+
+<p class="wp-block-paragraph">After an interruption, the original temporary Cloud Shell workspace was unavailable. Fourteen primary results were restored unchanged from a locally verified checkpoint into a dedicated persistent task directory, and fourteen missing points were recomputed with the same pinned software, molecular worker, inputs and criteria. A separate fresh native-geometry calculation passed the unchanged 10<sup>−8</sup> Eh energy and 10<sup>−8</sup> charge-metric overlap guards against the saved reference before recomputation. Recovery provenance and the overlap comparison are retained below. Transient observations beyond the recovered checkpoint are not treated as durable results.</p>
+
+
+<h3 class="wp-block-heading">Decision</h3>
+
+
+<p class="wp-block-paragraph"><strong>No longer independent replicas of these adduct/control models were run in this QM study.</strong> Mandatory charge criteria failed. More sampling would not validate the electrostatics. Before a new candidate can advance: select and justify protonation/isomer states, fit constrained multi-conformer charges with independent holdouts, check relaxed attachment scans and ring/cap-amide coverage, and assess method/basis sensitivity. Recheck the combined classical potential after any charge or torsion change. This screen does not establish solution populations, collagen mechanics, mechanotransduction or physiological effects; formal wavefunction-stability and higher-level correlated-QM assessments are also not claimed.</p>
+
+
+<p class="wp-block-paragraph">Method and provenance sources: <a href="https://doi.org/10.1016/j.dib.2018.11.102">original adduct dataset and stated (2S,4S,5R) isomer</a>; <a href="https://doi.org/10.1002/jcc.10128">AM1-BCC and its HF/6-31G* target</a>; <a href="https://pyscf.org/user/install.html">official PySCF distribution documentation</a>. This is a new benchmark of candidate parameters, not a reproduction of the missing original parameter file.</p>
+
+
+<p class="wp-block-paragraph"><a href="../gromacs-collagen-4hne-reproducibility-supplement/index.html#4hne-qm-reproducibility-20261101" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/#4hne-qm-reproducibility-20261101">Complete numerical tables, methods, inputs and executable source supplement</a>. Earlier precision-repair and short-pilot results below are retained as dated history; they do not override the current chemical-validation gate.</p>
+
+</div>
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="gaff2-gcp-validation-20261031">
+
+<h2 class="wp-block-heading">1 November 2026 — precision repair and completed candidate-model pilot</h2>
+
+
+<p class="wp-block-paragraph">The two chemical models remain the same new GAFF2/AM1-BCC candidates: 60-atom ACE–Lys(4-HNE)–NME in a cyclic-hemiacetal form versus 33-atom neutral ACE–LYN–NME. Both whole capped molecules use GAFF 2.2.20, including the backbone and caps. The original <code>u02.frcmod</code> remains missing. No charge or force constant was changed during this repair, and no validation tolerance was widened.</p>
+
+
+<p class="wp-block-paragraph">Component analysis located the residual error primarily in electrostatics. An independent float64 direct Ewald sum agrees with native Sander to about 0.0001 kJ/mol. A matched <a href="https://sources.debian.org/src/gromacs/2025.2-1/debian/rules/">Debian GROMACS 2025.2 mixed/double precision pair</a> isolates a precision-dependent effect: at the same 256³/order-8 grid, mixed-precision potential errors are 1.277992 and 0.930489 kJ/mol, while double-precision errors are 0.0003314 and 0.0004362 kJ/mol. The earlier 2026.3 mixed-precision results are a separate measurement. This diagnosis concerns the tested setup; the exact internal accumulation path was not traced, and no universal defect in mixed-precision GROMACS is claimed.</p>
+
+
+<p class="wp-block-paragraph">The practical repair uses the reviewed non-MPI double-precision binary, preserving the <a href="https://gitlab.com/gromacs/gromacs/-/work_items/5689">AMBER/GROMACS electrostatic conversion convention</a>. Debian package hashes match a signed archive index authenticated with <code>gpgv</code>. Static manifests, control files, build rules and required shared libraries were inspected. Package data was extracted into a task-local prefix; no installation script or ldconfig trigger ran. Binaries were not independently rebuilt or exhaustively audited. All molecular execution remained offline and non-root, without credentials or personal mounts; no paid VM or GPU was allocated.</p>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Final periodic check: three configurations/state</th><th>4-HNE candidate</th><th>Neutral lysine control</th></tr></thead><tbody><tr><td>Maximum potential error (kJ/mol)</td><td>0.068748</td><td>0.032092</td></tr><tr><td>Minimum total-energy acceptance limit across frames (kJ/mol)</td><td>0.451409</td><td>0.393764</td></tr><tr><td>Maximum force-component RMS error (kJ/mol/nm)</td><td>0.001212</td><td>0.000944</td></tr><tr><td>Total energy, grouped components and force gates</td><td>PASS</td><td>PASS</td></tr><tr><td>Shared heavy-atom mapping and alpha handedness</td><td>PASS</td><td>PASS</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">The periodic total-energy criterion remains ≤max(0.05 kJ/mol, 10<sup>−5</sup>×|native potential|), and force-component RMS difference ≤0.05 kJ/mol/nm. Each grouped energy component also passes ≤max(0.01 kJ/mol, 10<sup>−5</sup>×|native component|). Final validation uses the sampling 64³/order-6 PME grid, 9 Å cutoffs and three configurations per state, including two deterministic all-atom perturbations. Vacuum checks were repeated with double precision. Every preprocessing call retains <code>-maxwarn 0</code>.</p>
+
+
+<h2 class="wp-block-heading">The initial short run exposed a solvent-preparation problem</h2>
+
+
+<p class="wp-block-paragraph">The first 40 ps/state comprised 10 ps NVT, 10 ps NPT and 20 ps sampling. That sample still had mean solvent densities of approximately 713 and 716 kg/m³, rising across the segment, with strongly negative mean pressures. It is retained as a conditioning diagnostic. The study added 100 ps NPT with a 1 ps pressure time constant. The control passed the preset gate. The adduct failed narrowly at 1.0889% density-window drift, above the unchanged 1% limit, and received one fixed extra 50 ps block before the same gate was applied again. Only passing states supplied a fresh 20 ps NPT sample with a 5 ps time constant. The states therefore have 190/140 ps of preparation and 210/160 ps total dynamics (adduct/control). Temperature coupling and molecular parameters were preserved. The first extensions used one CPU per state concurrently; the extra adduct block used two CPUs after control completion, within two CPUs and 4 GiB total. The first timed-out extensions were recovered from retained checkpoints without changing physical settings.</p>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Solvent-readiness check after added NPT</th><th>4-HNE candidate</th><th>Neutral lysine control</th></tr></thead><tbody><tr><td>Penultimate 10 ps density mean (kg/m³)</td><td>969.55</td><td>978.29</td></tr><tr><td>Final 10 ps density mean (kg/m³)</td><td>971.16</td><td>970.38</td></tr><tr><td>Adjacent-window relative change</td><td>0.00165</td><td>0.00815</td></tr><tr><td>Last-20-ps mean temperature (K)</td><td>301.24</td><td>300.04</td></tr><tr><td>Preset readiness gate</td><td>PASS</td><td>PASS</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">The preset readiness gate required a final-window density between 900 and 1100 kg/m³, less than 1% change between adjacent final 10 ps density-window means, and last-20-ps mean temperature between 290 and 310 K. Passing this limited solvent-conditioning check does not establish conformational equilibration.</p>
+
+
+<h2 class="wp-block-heading">What the fresh 20 ps samples show</h2>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Descriptive observable: mean ± frame SD</th><th>4-HNE candidate</th><th>Neutral lysine control</th></tr></thead><tbody><tr><td>Shared 14-heavy-atom Rg (nm)</td><td>0.3079 ± 0.0067</td><td>0.3208 ± 0.0041</td></tr><tr><td>Shared-atom RMSD to own first sampled frame (nm)</td><td>0.0510 ± 0.0157</td><td>0.0438 ± 0.0228</td></tr><tr><td>CA–side-chain-N distance (nm)</td><td>0.6011 ± 0.0484</td><td>0.6340 ± 0.0173</td></tr><tr><td>Water O within 0.35 nm of side-chain N</td><td>1.64 ± 0.66</td><td>3.28 ± 1.06</td></tr><tr><td>Temperature (K)</td><td>297.42 ± 4.22</td><td>297.23 ± 4.64</td></tr><tr><td>Density (kg/m³)</td><td>973.36 ± 6.54</td><td>974.16 ± 10.00</td></tr><tr><td>Pressure (bar)</td><td>33.69 ± 325.75</td><td>-17.45 ± 385.63</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">Each state contributes one trajectory and 201 saved frames in the fresh sample. Frame standard deviations describe serially correlated observations; they are not confidence intervals or independent replicates. Rg and RMSD use the same 14 mapped heavy atoms in both states, excluding extra HNE atoms. The water count measures proximity, not hydrogen bonding. Raw torsion, geometry and time-series data are provided in the supplement. Starting conformers, different box/solvent counts and short sampling prevent a causal or equilibrium interpretation of the numerical differences. Total potential energies of the different compositions are not compared as free energies.</p>
+
+
+<figure class="wp-block-image size-full"><img data-attachment-id="737" data-permalink="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/gcp-4hne-precision-pilot-20261101/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-4hne-precision-pilot-20261101.png" data-orig-size="1920,1360" data-comments-opened="1" data-image-title="GCP 4-HNE candidate pilot: precision repair and measured trajectories" data-image-description="" data-image-caption="&lt;p&gt;Measured diagnostics. Fresh samples are 20 ps each after unequal preparation; one seed per state. These are descriptive results, without an equilibrium or biological-effect inference.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-4hne-precision-pilot-20261101.png?w=1024" src="../../../../media/737-gcp-4hne-precision-pilot-20261101.png" alt="Measured precision diagnostic, solvent density conditioning, shared-atom motion and local water counts for the short GCP candidate-model pilot" class="wp-image-737" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-4hne-precision-pilot-20261101.png"><figcaption class="wp-element-caption">Measured diagnostics from the single-seed pilot. The green interval marks the fresh sample; no uncertainty band or equilibrium effect estimate is implied.</figcaption></figure>
+
+
+<h2 class="wp-block-heading">Chemical and biological interpretation remains limited</h2>
+
+
+<p class="wp-block-paragraph">The lysine alpha geometry matches the L-neutral-lysine reference, and checked tetrahedral carbon orientations—including the adduct centres—are preserved in the fresh sample. Absolute HNE R/S assignment and experimental isomer identity remain unresolved. Generic/analogy GAFF terms and AM1-BCC charges still need independent QM or experimental assessment. The neutral control matches formal charge but does not represent the dominant protonated lysine population at physiological pH. A numerically consistent trajectory is not chemical validation.</p>
+
+
+<p class="wp-block-paragraph">This is one specified lysine monoadduct, not an intermolecular collagen crosslink or a collagen fibril. Fixed topology does not simulate reaction formation, cleavage or chemical interconversion. Glycation/glucosamine chemistry, tissue mechanics, fibrosis, FEV1 and mechanotransduction were not modeled. The <a href="../gromacs-collagen-4hne-reproducibility-supplement/index.html#gaff2-periodic-fix-20261101" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/#gaff2-periodic-fix-20261101">new reproducibility addendum</a> contains exact runtime pins, methods, validation code, stage inputs, shared mapping and all fresh-sample observable rows. The earlier failed checks and conditioning data remain part of the record.</p>
+
+</div>
+
+<p class="wp-block-paragraph">This update records work performed on 30 October 2026 in New York (31 October UTC). It follows the earlier <a href="../collagen-crosslink-topology-nqo1-p187s-rescue-computational-pilot/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-crosslink-topology-nqo1-p187s-rescue-computational-pilot/">collagen-like spring-network and NQO1 pilot</a>. The atomistic calculation here is a separate model and supplies no new NQO1 result.</p>
+
+
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+
+<h2 class="wp-block-heading">Parameter-recovery update — 31 October 2026</h2>
+
+
+<p class="wp-block-paragraph"><strong>Execution review: no-go for the adduct run.</strong> Alternate archives recovered original molecular data, but the force-constant file is still missing. No new molecular software, converter or cloud job was executed during this audit.</p>
+
+
+<p class="wp-block-paragraph">The <a href="https://web.archive.org/web/20230204082933id_/http://amber.manchester.ac.uk/pro/u02.prepin">archived U02 lysine template</a> contains a cyclic hemiacetal adduct capped with acetyl and methylamide groups. Its five-member ring follows <code>O1–C1–C2–C3–C10–O1</code>; the lysine side-chain nitrogen connects to <code>C3</code>, <code>C4</code> and one hydrogen. This establishes a much more specific candidate than a generic “HNE-modified residue,” while leaving absolute stereochemical verification outstanding.</p>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Static check</th><th>Result for recovered U02</th></tr></thead><tbody><tr><td>Atoms, connectivity and charge</td><td>60 unique atoms; 60 graph edges; one connected component and one ring; −0.000003 e</td></tr><tr><td>GAFF2.1 mass and Lennard-Jones types</td><td>All used types found</td></tr><tr><td>Bond matches in base GAFF2.1</td><td>51 of 60; 9 unmatched instances</td></tr><tr><td>Angle matches in base GAFF2.1</td><td>88 of 113; 25 unmatched instances</td></tr><tr><td>Proper torsion-path matches in base GAFF2.1</td><td>132 of 161; 29 unmatched paths</td></tr><tr><td>Native AMBER / GROMACS / energy-force comparison</td><td>Not built / not run / not run</td></tr><tr><td>Adduct-versus-control simulation</td><td>Not run</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">These are first-party static data checks. Bond, angle and torsion-path counts describe literal exact/wildcard matches in the inspected base table; they do not emulate LEaP, prove a final topology, or imply that missing terms may be guessed. The original <code>u02.frcmod</code> or an explicitly validated new parameterization is required. Improper matching, exclusions, 1–4 scaling and cross-engine energies/forces remain unchecked.</p>
+
+
+<p class="wp-block-paragraph">The GAFF/GAFF2 ambiguity is resolved at the family level for the recovered template. Its <code>n7/ns</code> types require the GAFF2 family in the inspected distributions. The <a href="https://github.com/openmm/openmmforcefields/blob/08498a57e0d631e50e552de948799ba067b0a301/openmmforcefields/ffxml/amber/gaff/dat/gaff-2.1.dat">pinned GAFF2.1 reference</a> agrees byte-for-byte between OpenMM’s force-field distribution and ambermini. This does not prove the exact historical minor version or original override set. Simply loading ff14SB would not retype the already GAFF-typed backbone and caps.</p>
+
+
+<p class="wp-block-paragraph">The <a href="https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6288414/supplementaryFiles">Europe PMC charge-table supplement</a> is a different representation: its Lys table has 51 atom rows, repeats the name <code>H1</code>, and sums to −0.004001 e. The recovered 60-atom U02 instead has unique names and a charge sum within rounding tolerance. The supplement’s charges should not be copied into U02 or silently renormalized. An alternate BioStudies DOCX contained unrelated review-flowchart content and was excluded.</p>
+
+
+<p class="wp-block-paragraph">The remaining execution risks are incomplete scientific inputs, an unresolved control/absolute stereoisomer, and an unreviewed preparation/conversion software chain. The next accepted run must use exact reviewed software in a disposable, bounded environment, and must pass native AMBER-to-GROMACS checks before any sampling. The <a href="../gromacs-collagen-4hne-reproducibility-supplement/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/">reproducibility supplement</a> now records the recovered-source hashes and the reproducible static audit.</p>
+
+</div>
+
+<h2 class="wp-block-heading">What actually ran</h2>
+
+
+<p class="wp-block-paragraph">The starting structure was <a href="https://www.rcsb.org/structure/1K6F">PDB 1K6F, a crystallographic collagen triple-helix model</a>. Chains A, B and C were shortened to residues 1–27, yielding three (Pro–Pro–Gly)9 strands. This avoids inventing the missing terminal residue in the deposited structure. The selected heavy-atom coordinates were retained; GROMACS added hydrogens and charged terminal groups.</p>
+
+
+<p class="wp-block-paragraph">The final system contained <strong>13,710 atoms: 954 peptide atoms and 4,252 TIP3P water molecules</strong>. It used stock AMBER99SB-ILDN from the pinned GROMACS image. Each 27-residue strand was a separate, net-neutral molecule with oppositely charged termini. The peptide contains only proline and glycine: no hydroxyproline, lysine, histidine, cysteine, glycation product or covalent interchain crosslink.</p>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Stage</th><th>Completed calculation</th><th>Purpose</th></tr></thead><tbody><tr><td>Four-argon check</td><td>1 ps; 1,000 steps</td><td>Verify the compute path independently of biology</td></tr><tr><td>Peptide minimization</td><td>240 steps; maximum force 974.068 kJ/mol/nm</td><td>Meet the pilot threshold of 1,000 kJ/mol/nm</td></tr><tr><td>Restrained NVT</td><td>10 ps; 10,000 steps</td><td>Initial temperature relaxation</td></tr><tr><td>Restrained NPT</td><td>20 ps; 20,000 steps</td><td>Initial pressure/density relaxation</td></tr><tr><td>Unrestrained NPT sample</td><td>20 ps; 20,000 steps</td><td>Short numerical sample, not converged production</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">GROMACS 2025.3 ran in mixed precision on an NVIDIA L40S. Engine logs confirm GPU execution of short-range nonbonded work; PME, bonded calculations and updates ran on CPUs. The child computation took 59.82 seconds, with additional cloud provisioning time. Every preprocessing call used <code>-maxwarn 0</code>. Completion markers, finite energy values, trajectory frame counts and topology consistency were checked; no LINCS warning or fatal error was found. All 122 entries in the returned file-hash manifest matched after download. Temporary compute and storage were removed after outputs were recovered.</p>
+
+
+<h2 class="wp-block-heading">What the final 20 ps showed</h2>
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Observable</th><th>Mean</th><th>Frame-to-frame standard deviation</th></tr></thead><tbody><tr><td>Temperature</td><td>299.198 K</td><td>2.389 K</td></tr><tr><td>Pressure</td><td>42.666 bar</td><td>205.685 bar</td></tr><tr><td>Density</td><td>1009.199 kg/m³</td><td>1.875 kg/m³</td></tr><tr><td>Potential energy</td><td>−168,042.829 kJ/mol</td><td>314.771 kJ/mol</td></tr></tbody></table></figure>
+
+
+<p class="wp-block-paragraph">These statistics describe 201 saved energy frames. The standard deviations are <strong>not confidence intervals</strong>, because nearby frames are correlated. The pressure mean remains far from the 1 bar target, and density changes from 1009.967 to 1004.756 kg/m³ across the sample. Equilibration and sampling convergence have not been demonstrated. The 21 saved coordinate frames cover only the final 20 ps. An uncorrected backbone RMSD trace is not used to claim structural stability.</p>
+
+
+<p class="wp-block-paragraph">The useful result is that a standard-residue topology passed numerical checks and completed a real cloud/GPU run. This does not independently validate the force field for collagen stiffness, fibril failure, fibrosis, mechanotransduction, aging or FEV1.</p>
+
+
+<h2 class="wp-block-heading">Clarifying 4-HNE, “9-HNE,” and crosslinks</h2>
+
+
+<p class="wp-block-paragraph"><a href="https://www.ebi.ac.uk/chebi/CHEBI%3A32585">4-HNE is 4-hydroxy-2-nonenal</a>: it has nine carbons, an aldehyde at carbon 1, a carbon 2–3 double bond, and a hydroxyl at carbon 4. The nine-carbon chain does not make its name “9-HNE.” A hydroxyl at carbon 9 would specify a different molecule and would require its own structure and parameters.</p>
+
+
+<p class="wp-block-paragraph">The proposed chemistry is one lysine-side-chain Michael adduct of 4-HNE. Open-chain and cyclic hemiacetal products, protonation states and stereoisomers need explicit treatment; experimental studies show why a generic “HNE-modified residue” label is insufficient. See the primary studies on <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3328623/">adduct stability and stereochemical complexity</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2646868/">lysyl and histidyl adduct diversity</a>.</p>
+
+
+<p class="wp-block-paragraph">A single monoadduct is not an intermolecular collagen crosslink. Fixed-topology molecular dynamics would simulate an already defined covalent product; it would not simulate its formation, cleavage, reaction rate or interconversion into another chemical form. Glycation and glucosamine-derived products are separate chemical questions and have not been modeled in this pilot.</p>
+
+
+<h2 class="wp-block-heading">The proposed small comparison</h2>
+
+
+<p class="wp-block-paragraph">The proposed first comparison uses <strong>ACE–Lys–NME versus ACE–Lys(4-HNE)–NME</strong>. The recovered U02 template is consistent with a capped lysine Michael adduct in a cyclic hemiacetal form, with a neutral secondary side-chain amine. Its absolute stereochemistry still needs an independent check. This is a local chemical model, not a collagen triple helix. All of its atoms, including backbone and caps, carry GAFF-family types, so the control’s parameterization must be matched explicitly.</p>
+
+
+<p class="wp-block-paragraph">The unmodified control must have an explicit protonation state. The recovered adduct is neutral to charge-rounding precision; normal protonated lysine would introduce a charge difference as well as the modification. A separately parameterized neutral-lysine control would help separate these effects, without establishing a physiological pKa. Deleting the HNE atoms alone is not a valid control construction. Solvent and counterion counts must be recorded, and total potential energies of different compositions must not be interpreted as reaction or binding free energies.</p>
+
+
+<p class="wp-block-paragraph">The proposed numerical schedule is minimization, 100 ps NVT, 200 ps NPT and 1 ns sampling at 300 K and 1 bar, initially for one pair. After validation and review, three independent velocity seeds per state would provide an initial check of reproducibility. Those durations are starting allocations, not a claim that one nanosecond is sufficient for convergence. Analysis would compare shared atoms, torsion distributions, local geometry and hydration; extra adduct atoms would not be included in an unmodified-state RMSD selection.</p>
+
+
+<h2 class="wp-block-heading">Why the adduct run is still on hold</h2>
+
+
+<p class="wp-block-paragraph">The <a href="https://doi.org/10.1016/j.dib.2018.11.102">published parameter dataset</a> and <a href="https://www.researchgate.net/publication/334635337_How_To_create_4HNE_Modified_AA_Comments">author-uploaded instructions</a> use inconsistent GAFF/GAFF2 wording. The recovered U02 file resolves the family for this candidate: its <code>n7</code> and <code>ns</code> types are present in GAFF2.1 and absent from GAFF1.81. The exact historical minor version, original overrides and loading order remain unproven. The contributor example also passes a force-constant file to a residue-prep loader; that example should not be run verbatim.</p>
+
+
+<p class="wp-block-paragraph">Alternate-source recovery obtained <code>u00.prepin</code>, <code>u01.lib</code> and <code>u02.prepin</code> from February 2023 Internet Archive captures. However, the matching <code>u02.frcmod</code> was not recovered. A static check against GAFF2.1 finds uncovered bonded patterns, so a complete topology cannot yet be certified. The charge-table supplement describes different atom lists and is not a substitute for the recovered capped template. The <a href="https://doi.org/10.1016/j.jmgm.2018.11.001">associated BSA/thioredoxin simulations</a> do not establish transferability to collagen.</p>
+
+
+<p class="wp-block-paragraph">Before running, the native AMBER and converted GROMACS models must agree on atom mapping, charge, bonded terms, exclusions and scaled 1–4 interactions. Energy and force comparisons on identical configurations must check the conversion. These are distinct from seeing whether a trajectory finishes. The <a href="https://manual.gromacs.org/2025.3/reference-manual/topologies/topology-file-formats.html">GROMACS topology documentation</a> is the implementation reference.</p>
+
+
+<h2 class="wp-block-heading">Execution review and reproducibility</h2>
+
+
+<p class="wp-block-paragraph">The new study would add preparation/conversion software beyond the completed pilot. Those exact artifacts and dependencies still require inspection and version/digest pinning. A future workload should run in a disposable environment without personal credentials or home-directory mounts, with restricted networking and explicit resource and time limits. A successful previous run does not prove a new dependency chain is safe. No new adduct job or package installation was performed during this preparation.</p>
+
+
+<p class="wp-block-paragraph">The <a href="../gromacs-collagen-4hne-reproducibility-supplement/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/">public reproducibility supplement</a> contains the actual pilot runners, coordinate-preparation code, source/derived-coordinate hashes, exact pilot MDP settings, all 201 final-sample energy rows, and the proposed HNE settings and validation plan. It distinguishes executed inputs from unexecuted study templates. Binary trajectories, checkpoints and the original runtime archive are retained in the research workspace; they are not hosted in this web supplement. No simulated HNE result is included because none exists.</p>
+
+
+<p class="wp-block-paragraph">The next scientific milestone is a verified chemical and numerical model of one specified 4-HNE adduct. Only after that would it be defensible to introduce the same chemistry into a sequence-specific collagen model and test how it changes local structure under defined conditions.</p>
+
+</article><h2>Original public comments</h2><section id="comment-339"><b>Alex K. Chen (InquilineKea)</b> · 2026-11-01T21:29:12<div><p><strong>Next candidate validation plan — 1 November 2026</strong><br>
+This is a prospective validation plan for a new candidate after the completed QM rejection screen. It reports no new parameter fitting or longer MD. Preserve the current candidate, failed checks and raw outputs as an immutable baseline.<br>
+The completed screen contains 28/28 primary points. All six absolute-ESP charge cases failed. The first rigid attachment profile had insufficient low-energy coverage; the second failed the prescribed error limits. Longer adduct/control replicas therefore remain blocked.</p>
+<p><strong>Fix the chemical target.</strong> Retain the explicit cyclic-product assignment 2S,4S,5R / lysine alpha S and the precursor-to-model atom map. Decide whether the intended target is this neutral secondary amine, a protonated adduct, an open-chain product, or another specified isomer. Justify the extracellular protonation/isomer model independently; a formal charge selected for computational convenience does not establish its population. If more than one state matters, parameterize and validate them separately with explicit provenance. Fixed-connectivity MD cannot establish interconversion chemistry.<br>
+<strong>Fix the force-field embedding.</strong> The present whole capped molecules use GAFF2, including caps/backbone. An eventual modified collagen residue embedded in a protein force field is a different parameterization problem: define residue boundaries, backbone/cap treatment, compatible charge constraints and connection atoms before fitting. Do not silently splice these whole-molecule AM1-BCC charges into a protein force field.<br>
+<strong>Define QM references before refitting.</strong> Record exact basis representation, SCF/stability and geometry convergence, solvent/reference convention, conformer selection and higher-level method checks. Keep the current conventional spherical results, separate Cartesian diagnostics and failed DF attempt; do not mix total energies across methods, representations, atom counts or protonation states.<br>
+<strong>Split by conformation, not by grid point.</strong> Choose training conformers that cover both attachment bonds, ring puckers, side-chain orientations and cap-amide states. Reserve whole, separately selected conformers as untouched holdouts. ESP points within one geometry are not independent conformer validation. The old short-MD frames are correlated setup diagnostics, not independent equilibrium replicas.<br>
+<strong>Fit a constrained multi-conformer electrostatic model with declared weights and charge constraints.</strong> Any RESP-style regularization, equivalent-atom constraints, formal-charge sum and embedding constraints must be explicit. Archive fitting inputs, objective terms and residuals. Reuse the current ESP/dipole criteria for comparable holdout checks or prespecify and justify a different protocol before seeing new holdout results; do not change the present failed decision retroactively.<br>
+<strong>Validate relaxed attachment surfaces.</strong> At fixed dihedral targets, optimize the remaining allowed coordinates with explicit convergence checks, monitor ring configuration/pucker and follow distinct branches rather than allowing a hidden isomer switch. Compare the classical model on the exact QM geometries, and separately compare classically relaxed surfaces. Fit only justified torsion terms after accounting for nonbonded and electrostatic contributions. Hold out conformers/scan branches and recheck them after every charge or torsion change. Sparse low-energy coverage in a rigid scan cannot be promoted to a relaxed-torsion pass.<br>
+<strong>Recheck the molecular topology and simulation setup.</strong> Any parameter change invalidates the unchanged-parameter assumption of the earlier AMBER/GROMACS conversion check. Repeat exact-coordinate energy/force comparisons with the original tolerances, atom mapping, exclusions, 1–4 scaling and periodic conventions. Check stereochemical preservation, minimized forces, solvent/equilibration diagnostics and stability before production.<br>
+<strong>Only after the combined chemical/numerical gate passes, consider the planned independent-velocity seeds 104729, 130363 and 155921 per state, with separately equilibrated starts and prespecified observables.</strong> A 1 ns pilot per seed is a sampling extension, not a convergence guarantee or a collagen-mechanics experiment. Do not interpret a difference in absolute potential energy between the unequal adduct/control molecules as an adduction free energy.</p>
+<p><a href="../gromacs-collagen-4hne-reproducibility-supplement/index.html#4hne-qm-reproducibility-20261101" rel="ugc" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/#4hne-qm-reproducibility-20261101">Completed QM results, exact methods, numerical audits and reproducibility record</a>.</p>
+</div></section></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

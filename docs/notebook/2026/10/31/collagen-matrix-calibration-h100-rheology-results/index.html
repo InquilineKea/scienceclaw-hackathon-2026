@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Collagen matrix calibration on an H100: measured rheology, uncertainty, and model disagreement · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-matrix-calibration-h100-rheology-results/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-matrix-calibration-h100-rheology-results/">Original version</a> · WordPress ID 162</p><h1>Collagen matrix calibration on an H100: measured rheology, uncertainty, and model disagreement</h1><p class="meta">Calibration &amp; Programmable Materials · Experimental calibration · Numerical validation · Viscoelasticity</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Updated interpretation · 31 October 2026.</strong> The rheology benchmark remains fitted to its stated small-strain bovine collagen-gel measurements and held-out files.</p>
+
+
+
+<p class="wp-block-paragraph">The new molecular/coupled-3D cavity study supplies no replacement relaxation time, viscosity or physical modulus. Its force normalization and initial radial-contraction matching are not the rheology experiment’s bulk shear measurement. Completed wet local scans produced no admissible paired coupled law.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current takeaway and next test:</strong> Keep independent batch calibration and measured frequency/relaxation response central. A molecular-to-rheology bridge must identify compatible units, observables and uncertainty before changing fitted material laws.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/"><strong>Read the completed 3D stretch–rotation, explicit-water and YAP results, with the implications for earlier runs.</strong></a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-162" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-162">Measured calibration &amp; programmable materials: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../collagen-architecture-studio-editable-3d-homogenization/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/">Collagen Architecture Studio: edit a concrete 3D network and compute its effective mechanics</a> · <a href="../pnipam-pdms-h100-literature-grounded-material-design/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/pnipam-pdms-h100-literature-grounded-material-design/">From toy model to measured hydrogel mechanics: an H100 design experiment</a></p>
+</div>
+
+<p class="wp-block-paragraph"><strong>A completed, literature-grounded H100 experiment has calibrated three candidate material laws against real collagen rheology data.</strong> The simplest model had the lowest average error on the primary held-out test. More flexible models improved the viscous response and high-frequency predictions, but they also exposed instability when extrapolating concentration. The useful outcome is a reproducible calibration benchmark and a clearer account of the remaining disagreement.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Interactive rheology results:</strong> <a href="https://inquilinekea.github.io/scienceclaw-hackathon-2026/results-lab/#rheology">Compare measured G′/G″ with saved held-out predictions across the three models</a>. Select a curve and frequency to inspect signed residuals, between-replicate standard deviation and bootstrap parameter intervals. These are distinct quantities; parameter intervals are not prediction bands, and the viewer does not refit models.</p>
+
+<p class="wp-block-paragraph">This work redirects the earlier programmable-material study toward collagen matrices. It does not convert the previous PNIPAM angle-success percentages into collagen “success.” Here the outcome is error in predicted storage and loss moduli. No new physical specimens were manufactured, and no clinical or tissue-engineering efficacy was tested.</p>
+
+
+
+<p class="wp-block-paragraph">The measurements come from <a href="https://doi.org/10.5281/zenodo.17413651">Ruiz-Mateos Brea and colleagues’ public rheology dataset</a>, supporting <a href="https://doi.org/10.1016/j.actbio.2024.07.002">Blázquez-Carmona et al., <em>Quantitative atlas of collagen hydrogels reveals mesenchymal cancer cell traction adaptation to the matrix nanoarchitecture</em>, Acta Biomaterialia (2024)</a>. The archive contains bovine dermal type-I collagen frequency sweeps at 0.8, 1.5 and 2.3 mg/mL, measured at 37°C and 1% oscillatory strain. Ten archived sweeps supply 210 frequency rows, each with storage modulus G′ and loss modulus G″ in pascals. The source data are licensed CC BY 4.0 and are reproduced here with attribution.</p>
+
+
+
+<p class="wp-block-paragraph">G′ describes the elastic, energy-storing component of the response; G″ describes dissipation. Both depend on measurement frequency. Neither is automatically the tensile Young’s modulus of tendon. The paper defines a 0.1–1 Hz plateau for its rheological summary, so that is the primary fitting and validation band. The remaining points above 1 Hz through approximately 10 Hz are retained as an extrapolation challenge. Repeated frequencies within a sweep are not counted as independent specimens.</p>
+
+
+
+<p class="wp-block-paragraph">Two provenance discrepancies remain explicit. There are four archived 0.8 mg/mL frequency files although the paper states n=3. Some paper prose says 2.5 mg/mL, while the dataset, filenames and figure labels use 2.3 mg/mL. This analysis retains all ten files and the repository’s concentration labels, and includes a sensitivity fit omitting the fourth low-concentration file. These choices do not resolve the original provenance ambiguity. The source archive checksum matched the repository. Polymerization files were preserved but excluded because their exposed measurement indices do not provide an explicit elapsed-time axis.</p>
+
+
+
+<p class="wp-block-paragraph">The three candidates are passive linear-viscoelastic laws with nonlinear dependence on collagen concentration. Let x=c/(1.5 mg/mL), r=ω/(2π rad/s), and G*=G′+iG″. Positive amplitudes couple storage and loss rather than fitting them as unrelated curves:</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Candidate</th><th>Complex shear modulus</th><th>What it can represent</th></tr></thead><tbody><tr><td>Kelvin–Voigt</td><td>G* = A x<sup>p</sup> + B x<sup>q</sup> i r</td><td>An elastic spring plus a viscous element.</td></tr><tr><td>Standard linear solid</td><td>G* = A x<sup>p</sup> + B x<sup>q</sup> iωτ/(1+iωτ)</td><td>An equilibrium spring plus one characteristic relaxation time.</td></tr><tr><td>Fractional Kelvin–Voigt</td><td>G* = A x<sup>p</sup> + B x<sup>q</sup> (i r)<sup>α</sup></td><td>A spring plus a fractional response representing a broad range of relaxation times.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">A and B are nonnegative amplitudes in Pa at the reference scales. The concentration exponents p and q were searched from 0 to 6 in steps of 0.1. The standard-linear-solid time constant τ used a logarithmic 0.001–1,000 s grid; fractional exponent α ranged from 0.02 to 0.98 in steps of 0.02. The grid and primary band were fixed before GPU fitting, after source inspection. This is an exploratory analysis, not a preregistered experiment. A small-strain frequency sweep cannot identify finite-strain stiffening or failure, even when its concentration law is nonlinear.</p>
+
+
+
+<p class="wp-block-paragraph">Each curve contributed its mean squared complex residual divided by its own mean complex-modulus magnitude squared, with a 1 Pa scale floor. This makes the objective focus on relative error and gives softer curves more influence per pascal than stiff curves. The same rule was fixed for all models. At each grid point the two amplitudes were solved by nonnegative least squares. Validation withheld an entire frequency sweep, then separately withheld every file at one concentration. The middle concentration tests interpolation; the two endpoints test extrapolation. No held-out measurements entered their corresponding fits.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Model</th><th>Whole-sweep error, 0.1–1 Hz</th><th>Whole-concentration error, 0.1–1 Hz</th><th>Whole-sweep challenge, &gt;1–10 Hz</th></tr></thead><tbody><tr><td>Kelvin–Voigt</td><td>0.498</td><td>0.411</td><td>1.251</td></tr><tr><td>Standard linear solid</td><td>0.536</td><td>0.407</td><td>0.719</td></tr><tr><td>Fractional Kelvin–Voigt</td><td>0.528</td><td>0.769</td><td>0.697</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">All entries are equal-file mean normalized root-mean-square errors of the complex modulus; lower is better. Each file’s error combines both G′ and G″ and is divided by that file’s mean |G*|, subject to the 1 Pa floor. These numbers are neither success probabilities nor percentages of variance explained. The concentration column averages ten file scores generated by three group holdouts, not ten independent concentration experiments.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-attachment-id="160" data-permalink="https://humanavianaisymbiosis.wordpress.com/collagen-validation-comparison/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-validation-comparison.png" data-orig-size="2355,866" data-comments-opened="1" data-image-title="Whole-sweep and concentration holdout errors" data-image-description="" data-image-caption="" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-validation-comparison.png?w=1024" src="../../../../media/160-collagen-validation-comparison.png" alt="Bar chart showing mean complex NRMSE for Kelvin–Voigt, standard linear solid and fractional Kelvin–Voigt: whole-sweep values 0.498, 0.536 and 0.528; concentration-holdout values 0.411, 0.407 and 0.769." class="wp-image-160" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-validation-comparison.png"><figcaption class="wp-element-caption">Primary validation: the Kelvin–Voigt baseline has the lowest whole-sweep mean error. The standard linear solid is slightly lower in the concentration holdout, while the fractional model becomes unstable there. These are same-study comparisons.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">The standard linear solid improved eight of ten primary file scores, but its mean error was 7.7% higher than the baseline. The fractional model improved seven files, yet its mean error was 5.9% higher. Large failures therefore matter more than a count of improved files. There are real benefits on secondary measures: mean loss-modulus error falls from 0.576 for Kelvin–Voigt to 0.423 for the standard linear solid and 0.367 for the fractional model, a 36.2% relative reduction for the latter. The fractional model’s high-frequency complex error is 44.3% lower than the baseline, although an error of 0.697 still leaves substantial mismatch.</p>
+
+
+
+<p class="wp-block-paragraph">The largest primary failure occurs when the first 2.3 mg/mL file is withheld. Its average plateau G′ is 17.30 Pa; the other two files at that concentration average 47.15 and 49.93 Pa. Fitting the two stiffer files overpredicts the softer held-out specimen. Its normalized complex error rises from 1.264 for Kelvin–Voigt to 1.742 for the standard linear solid and 1.773 for fractional Kelvin–Voigt. This is an observed difference between archived files; the available metadata do not establish whether preparation, instrument behavior or another cause produced it. The file remains in every applicable evaluation.</p>
+
+
+
+<p class="wp-block-paragraph">Concentration extrapolation is a separate weakness. When all 2.3 mg/mL files are withheld, the fractional model’s mean error for that concentration reaches 1.550, compared with 0.506 and 0.521 for the other models. More flexible concentration scaling is not reliably identified by two remaining concentration groups. The primary ranking persists when the exponent spacing is halved: whole-sweep errors become 0.489, 0.533 and 0.527, respectively. Thus this ranking does not disappear with the prespecified grid refinement.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Full-data primary fit</th><th>A (Pa)</th><th>B (Pa)</th><th>p</th><th>q</th><th>Shape parameter</th></tr></thead><tbody><tr><td>Kelvin–Voigt</td><td>9.522</td><td>3.891</td><td>2.2</td><td>1.1</td><td>Fixed viscous exponent 1</td></tr><tr><td>Standard linear solid</td><td>7.713</td><td>4.868</td><td>2.4</td><td>1.4</td><td>τ = 0.316 s</td></tr><tr><td>Fractional Kelvin–Voigt</td><td>5.867</td><td>6.107</td><td>2.7</td><td>1.5</td><td>α = 0.38</td></tr></tbody></table></figure>
+
+
+
+<figure class="wp-block-image size-large"><img data-attachment-id="161" data-permalink="https://humanavianaisymbiosis.wordpress.com/collagen-concentration-calibration/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-concentration-calibration.png" data-orig-size="970,830" data-comments-opened="1" data-image-title="Predicted collagen storage modulus at 1 Hz" data-image-description="" data-image-caption="" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-concentration-calibration.png?w=970" src="../../../../media/161-collagen-concentration-calibration.png" alt="Three fitted curves predict increasing storage modulus over 0.8–2.3 mg/mL. At 2.3 mg/mL the predictions are approximately 24.39, 28.58 and 28.20 Pa; these are model predictions, not new measurements." class="wp-image-161" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-concentration-calibration.png"><figcaption class="wp-element-caption">Full-data fitted G′ at 1 Hz across the observed concentration range. These lines show conditional model predictions, not additional measurements. The workbook contains the bootstrap bounds and all measured values.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Uncertainty was evaluated by enumerating all 3,500 distinct count combinations of the stratified empirical file bootstrap, weighted by their exact multinomial probabilities. They represent 186,624 equally likely ordered resamples. For the standard linear solid, the central 95% bootstrap interval for τ spans about 0.158–2.512 s. For the fractional model, α spans 0.16–0.46, while the elastic concentration exponent p spans 2.0–6.0 and reaches the search boundary. These are conditional single-study intervals, not population confidence about native collagen. Parameters are correlated and should not be varied independently as material design controls.</p>
+
+
+
+<p class="wp-block-paragraph">Omitting the fourth low-concentration file changes the three models’ predicted G′ at 0.8 mg/mL and 1 Hz by roughly −8.2%, −6.5% and −6.0%. Across the three observed concentrations, the largest absolute relative change in this diagnostic is 8.2%. This is a sensitivity check on full-data predictions; it does not resolve sample independence or revalidate a new nine-file study. Fitting the entire frequency range also changes the parameters, so the plateau fit should not be treated as a universal constitutive law.</p>
+
+
+
+<p class="wp-block-paragraph">The numerical checks passed: selected CPU exhaustive searches agreed with GPU minima to within 2.7×10<sup>−15</sup> in weighted loss; every coarse-fit objective was independently reconstructed from raw measurements; and result-file checksums matched after retrieval. The H100 evaluated approximately 1.45 billion fixed-grid candidates plus 26.0 million refinement candidates. The isolated compile-and-analysis service took 19.747 seconds. This was not a controlled GPU-versus-CPU speedup study.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The next scientific priority is independent calibration data.</strong> Repeated, fully documented batches near the discrepant 2.3 mg/mL condition, additional intermediate concentrations, and instrument diagnostics would distinguish batch variability from constitutive-model failure. Large-strain sweeps and relaxation measurements with real timestamps are needed before fitting strain stiffening, yield or long-time memory. The current fitted parameters describe small-strain bovine hydrogel rheology; they do not identify human tendon mechanics, AGE/PYD crosslinks, or collagen–decorin–GAG interactions.</p>
+
+
+
+<p class="wp-block-paragraph">This also clarifies how NVIDIA’s AI tools can help the collagen workflow next. The following are proposed integrations, not tools used in this experiment:</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Tool</th><th>Useful next role</th><th>Required evidence</th></tr></thead><tbody><tr><td><a href="https://developer.nvidia.com/topics/ai/nemotron">Nemotron</a></td><td>Extract study conditions, source tables and contradictions into structured literature records.</td><td>Human-checked citations, units, species, preparation, strain, temperature and batch identifiers.</td></tr><tr><td><a href="https://docs.nvidia.com/nemo/index.html">NeMo</a></td><td>Evaluate extraction accuracy and later specialize a model on a curated corpus.</td><td>A held-out reference set; synthetic labels must stay separate from physical measurements.</td></tr><tr><td><a href="https://docs.nvidia.com/nim/alchemi/alchemi-bgr/overview">ALCHEMI</a></td><td>Screen bounded molecular geometries and compare matched-geometry energies/forces for relevant chemistry.</td><td>A supported potential within its chemical and boundary-condition domain, checked against trusted reference calculations. Geometry relaxation alone does not predict a gel modulus.</td></tr><tr><td><a href="https://docs.nvidia.com/bionemo-recipes/latest/main/recipes/">BioNeMo</a></td><td>Add protein sequence models when the design variables actually include sequence or protein interaction changes.</td><td>Sequence-dependent experimental labels and a separate validated connection to matrix mechanics.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">For new orchestration work, note that <a href="https://docs.nvidia.com/nemo/agent-toolkit/latest/">NVIDIA’s NeMo Agent Toolkit documentation</a> reports deprecation in October 2026 and end of life by the end of 2026. Choose maintained components for a new implementation. This run used CUDA on an H100; it installed or trained none of the four AI platforms. The calibration outputs can become benchmark targets for later models, provided the material and measurement conditions remain explicit.</p>
+
+
+
+<p class="wp-block-paragraph">The experiment stayed within the $25 cap. The new H100 was confirmed <strong>STOPPED</strong> after a creation-to-verification window of 7 minutes 38 seconds. At the $5.40/hour catalog rate, that window estimates to <strong>$0.69 in compute</strong>; it is not a verified invoice. The retained 50 GB disk is approximately $6/month until deleted. No further experiment was started.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../../../../media/159-collagen-calibration-results.xlsx" data-original-href="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-calibration-results.xlsx"><strong>Download the complete calibration workbook</strong></a>. It includes all 210 frequency measurements, 1,260 held-out prediction rows, validation scores, 10,548 coarse fits, 48 fine-grid fits, exact bootstrap probabilities and multiplicities, concentration curves, parameter intervals, original scientific source code and the execution record. Charts are editable; changing spreadsheet values does not rerun the calibration. The original data archive remains available from <a href="https://zenodo.org/records/17413651">Zenodo</a>. Source equations, limits and reproducibility commands are included with the results.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

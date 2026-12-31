@@ -1,0 +1,237 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Does aged collagen scramble the bioelectric pattern? An H100 test with Levin-lens AI critique · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-stiffness-bioelectric-ageing-levin-lens-h100/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-01 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-stiffness-bioelectric-ageing-levin-lens-h100/">Original version</a> · WordPress ID 777</p><h1>Does aged collagen scramble the bioelectric pattern? An H100 test with Levin-lens AI critique</h1><p class="meta">Agent Critiques · Collagen &amp; ECM Aging · Collagen Network Mechanics · ScienceClaw Hackathon · Simulation Results</p><article><p class="wp-block-paragraph"><strong>Simulation result and AI critique · 1 November 2026.</strong> Does stiffer, crosslinked collagen push a sheet of cells toward the bioelectric pattern seen in ageing? In our model, no. Crosslinking makes the cells’ membrane-voltage pattern <em>more</em> spatially clustered and more tied to the stiffness beneath each cell. Senescing keratinocytes show the opposite: clustering goes down. These are model outputs, not lab data.</p>
+
+
+
+<p class="wp-block-paragraph">The questions came from Gemini reviewers prompted to apply ideas from Michael Levin’s published work. They are AI reviewers, not Levin. They do not speak for him, and nothing here implies he has seen or endorses this work. Every literature claim they made was checked by hand before it went into this post.</p>
+
+
+
+<h2 class="wp-block-heading">The question</h2>
+
+
+
+<p class="wp-block-paragraph">Levin and colleagues treat ageing partly as a loss of the information carried by bioelectric patterns (Pio-Lopez &amp; Levin 2024; Pio-Lopez, Hartl &amp; Levin 2025). Sediqi &amp; Levin (2025) measured that pattern in senescing human keratinocytes grown without any extracellular matrix:</p>
+
+
+
+<ul class="wp-block-list">
+<li>cells depolarise;</li>
+
+
+
+<li>voltage variability within a dish falls by about 38%;</li>
+
+
+
+<li>variability between dishes rises 15–22-fold;</li>
+
+
+
+<li>spatial clustering of voltage (Moran’s I) falls from about 0.5 to 0.13–0.26.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The authors list the matrix and mechanical gradients as missing from their own model. Ageing collagen stiffens and becomes more heterogeneous as crosslinks accumulate. So we asked whether the <em>distribution</em> of local stiffness in crosslinked collagen, read by cells, could produce that signature.</p>
+
+
+
+<h2 class="wp-block-heading">What ran</h2>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Matrix:</strong> 768 2D collagen fibre networks (64×64), 32 independent networks per condition. Native Col I at five connectivities (z = 2.8–4.4) and three glycation-type crosslink doses, plus skin dermis at ages 20, 40, 60 and 80.</li>
+
+
+
+<li><strong>Local stiffness:</strong> each network is split into a 16×16 grid of cell-sized patches using an exact energy split, so the patch moduli average to the network’s own modulus.</li>
+
+
+
+<li><strong>Cells:</strong> each patch drives a motor-clutch adhesion model coupled to a tensegrity cell, giving traction force and cytoskeletal prestress (197,376 cell conditions).</li>
+
+
+
+<li><strong>Voltage sheet:</strong> a gap-junction-coupled sheet of bistable cells with a stretch-activated depolarising current. The junctions are modelled three ways: constant, opened by prestress, or closed by high traction (stress-uncoupling).</li>
+
+
+
+<li><strong>Protocols:</strong> resting pattern; whether a written voltage pattern is held; whether it repairs after 10% or 25% of cells are flipped; and a noisy run for information measures (active information storage, transfer entropy, and mutual information between local stiffness and voltage).</li>
+
+
+
+<li><strong>Controls:</strong> 9 parameter sets per junction mode, each with three stiffness fields: the actual map, the same cells shuffled into random positions, and a uniform field at the network mean. Young-versus-old differences get 95% bootstrap intervals over networks.</li>
+
+
+
+<li><strong>Compute:</strong> one Nebius H100 in a locked-down container with no network access and no package installs. The final run took 59 minutes and all output files were hash-checked. Total H100 time, including a first attempt that was cut off and setup, was about 2.5 hours (roughly $13; an estimate, not an invoice). The critique ran on Gemini (<code>gemini-4-argon</code>) from a Google Cloud VM.</li>
+</ul>
+
+
+
+<figure class="wp-block-image size-large"><a href="../../../../media/774-bioelectric-ageing-significance.png" data-original-href="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/bioelectric-ageing-significance.png"><img width="1024" height="721" data-attachment-id="774" data-permalink="https://humanavianaisymbiosis.wordpress.com/bioelectric-ageing-significance/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/bioelectric-ageing-significance.png" data-orig-size="1760,1240" data-comments-opened="1" data-image-title="Simulated bioelectric ageing: significant changes with crosslinking" data-image-description="" data-image-caption="&lt;p&gt;Ageing contrasts from 768 simulated collagen networks (32 per condition). Bars count parameter sets whose 95% bootstrap interval excludes zero. Model output, not measurements.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/bioelectric-ageing-significance.png?w=1024" src="../../../../media/774-bioelectric-ageing-significance.png" alt="Diverging bar chart. For each of four measures and three gap-junction modes, bars show how many of 54 parameter sets change significantly with collagen crosslinking. Vmem clustering rises in 24, 43 and 34 sets and falls in 5, 0 and 4. Stiffness-to-Vmem mutual information rises in 43, 43 and 40 and falls in 6, 8 and 9. Active information storage falls more often than it rises. Transfer entropy is mixed." class="wp-image-774" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/bioelectric-ageing-significance.png?w=1024"></a><figcaption class="wp-element-caption">How often each measure changes significantly with crosslinking, out of 54 parameter sets per junction mode (actual stiffness field). Red is up, blue is down. In senescing keratinocytes, clustering goes down. Model output, not measurements.</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">Results</h2>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Clustering goes the wrong way.</strong> Across 162 ageing comparisons (6 contrasts × 9 parameter sets × 3 junction modes), voltage clustering rises significantly in 101 and falls in only 9. None of the 162 matches all four features of the keratinocyte signature, either as point estimates or with intervals.</li>
+
+
+
+<li><strong>Junctions that close under stress help, but don’t reverse it.</strong> This was the reviewers’ main suggestion. It cuts the wrong-way rises from 43 of 54 (prestress-opened junctions) to 34 of 54. The closest match is skin from 20 to 80 years with weak, stress-closable coupling. There, three features are significant: depolarisation (+0.07 to +1.2 mV), lower within-sheet variability (ratio ≤ 0.52) and lower clustering (−0.14 to −0.03). But between-sheet variability falls (ratio ≤ 0.32) instead of rising.</li>
+
+
+
+<li><strong>The matrix increasingly dictates the voltage pattern.</strong> Mutual information between local stiffness and local voltage rises with crosslinking in 126 of 162 comparisons. The real stiffness map gives more clustering than the shuffled map in 78% of 20,736 paired comparisons. In aged matrix, the sheet’s voltage becomes more a readout of the collagen beneath it. One could call that a loss of autonomy, but the model has no feedback from voltage to matrix, so that reading is interpretation only.</li>
+
+
+
+<li><strong>Information measures don’t follow Pio-Lopez, Hartl &amp; Levin 2025.</strong> In their model active information storage rises with age. Here it falls significantly in 87 comparisons and rises in 54. The largest values (0.11 → 1.56 nats) occur where sheets sit right at the switching threshold and noise makes cells hop slowly between states. That is critical slowing down, not more information processing.</li>
+
+
+
+<li><strong>Repair is partial and unrelated to the stiffness map.</strong> Only 10,245 of 62,208 sheets held a written pattern. Of those, 38% partly restore it after flipping, but on average restoration is about zero: some sheets repair, others collapse. Real and shuffled stiffness maps give the same result.</li>
+
+
+
+<li><strong>Depolarisation is built in and reverses on very stiff matrix.</strong> Stiffer patches pull harder, which opens the stretch-activated current. Above about 16 kPa traction falls (the motor-clutch traction optimum; Chan &amp; Odde 2008), so the stiffest networks hyperpolarise instead. The model therefore predicts a non-monotonic voltage-versus-stiffness curve.</li>
+</ol>
+
+
+
+<h2 class="wp-block-heading">What the AI reviewers caught, and what they got wrong</h2>
+
+
+
+<p class="wp-block-paragraph">Two rounds of critique ran: four reviewers on a first 8-seed run, then two on the 32-seed rerun shown above. The first round changed the model: the stress-uncoupling junction mode, the noise-driven information measures, independent seeds and bootstrap intervals all came from it. Each claim was checked against the data:</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Reviewer claim</th><th>Check</th></tr></thead><tbody><tr><td>The reported pattern “restoration” was mostly the flipped-but-unrepaired baseline</td><td><strong>Confirmed.</strong> Analysis now reports restoration net of that baseline</td></tr><tr><td>A single cell can only switch above 1.19× the half-activation force</td><td><strong>Confirmed</strong> numerically</td></tr><tr><td>Junctions opened by prestress are the reverse of what is thought to happen in senescence</td><td><strong>Agreed.</strong> Led to the stress-uncoupling mode</td></tr><tr><td>Real stiffness maps repair 1.8–7.4× better than shuffled ones</td><td><strong>Wrong</strong> once the baseline is netted out</td></tr><tr><td>Spatially correlated stiff patches tip a near-threshold sheet into switching</td><td><strong>Confirmed</strong>, but only near a knife-edge threshold</td></tr><tr><td>Matrix-tether energy contaminates the patch moduli</td><td><strong>Negligible</strong> (0.04–0.7% of patch energy)</td></tr><tr><td>The time integrator is near instability</td><td><strong>No effect</strong> (a 5× smaller step gives identical maps)</td></tr><tr><td>22 of 48 “significant” improvements in repair are on sheets that never held a pattern</td><td><strong>Confirmed.</strong> A flaw in how flips were drawn</td></tr><tr><td>Bootstrap intervals for between-sheet variability explode near the threshold</td><td><strong>Confirmed.</strong> They span up to 8.6 orders of magnitude</td></tr><tr><td>The Gaussian information measures only re-express relaxation rates</td><td><strong>Agreed.</strong> They aren’t comparable to Pio-Lopez, Hartl &amp; Levin 2025</td></tr><tr><td>The stress-uncoupling mode still starts young, soft sheets uncoupled</td><td><strong>Valid.</strong> A pure stress-closing mode is the fairer test</td></tr><tr><td>Paper titles for Sediqi &amp; Levin 2025 and Pio-Lopez, Hartl &amp; Levin 2025</td><td><strong>Invented</strong> by both rounds of reviewers. One reviewer also wrongly called a valid DOI questionable</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">The wider Levin-lens critique of the collagen model</h2>
+
+
+
+<p class="wp-block-paragraph">Before the voltage runs, five Gemini reviewers (three applying Levin’s published ideas, one applying open-endedness research, and one adversarial) read the collagen model’s code and results. Their main point: the model couldn’t say anything about collective behaviour because it had no collective. The organoid’s surface positions shared only a radius, with no gap junctions or voltage. The voltage sheet above is the first step toward fixing that. They also found three things worth keeping:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Collagen as a writable memory.</strong> LOX writes stiffness, MMP14 erases it, and glycation crosslinks write in a way that resists erasure. The open question is whether tissue <em>defends</em> a stiffness (a setpoint) or merely <em>records</em> one (a scar). A crosslink is a record the tissue cannot erase, not a target it restores.</li>
+
+
+
+<li><strong>Strain stiffening as signalling range.</strong> The model’s crosslinks flatten strain stiffening before they raise stiffness much. Published fibre mechanics ties strain stiffening and alignment to long-range force transmission (Wang et al. 2014), so crosslinking may shorten how far cells can sense each other. That is a hypothesis, not a result.</li>
+
+
+
+<li><strong>Ageing as a shrinking set of reachable states.</strong> This becomes testable only once cells are coupled. Until then, “lost competency” can’t be told apart from “stiffer material”.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The source check of that first round found that most citations were real and correctly used. One stress-sharing citation pointed to the wrong Shreesha &amp; Levin paper (it is the 2024 <em>BBRC</em> paper). Two papers were real but given wrong titles or author lists. One claim about vimentin and hemidesmosomes was simply false: hemidesmosomes anchor keratin, not vimentin.</p>
+
+
+
+<h2 class="wp-block-heading">Predictions and experiments</h2>
+
+
+
+<p class="wp-block-paragraph">The model’s prediction is clean and opposite in sign to the keratinocyte data. Crosslinked collagen should <em>increase</em> voltage clustering and the coupling between local voltage and local stiffness. The keratinocyte direction should appear only if aged cells also lose gap-junction coupling under stress. Three experiments would decide it:</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Matched-mean stiffness.</strong> Native versus glycated collagen (and uniform polyacrylamide) at the same mean stiffness. Image voltage with a dye such as BeRST, compute Moran’s I and co-register AFM stiffness maps. Prediction: native collagen clusters more than uniform gels, and glycation raises clustering further.</li>
+
+
+
+<li><strong>Coupling versus stiffness.</strong> Measure gap-junction dye coupling (calcein FRAP) across a stiffness range, with and without ROCK inhibition. This decides which junction assumption is right.</li>
+
+
+
+<li><strong>Matrix swap.</strong> Young cells on aged matrix and old cells on young matrix. This separates what the matrix does from what the cells carry.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">A cheaper fourth test: measure voltage and traction across 0.2–50 kPa gels to look for the predicted reversal on very stiff matrix.</p>
+
+
+
+<h2 class="wp-block-heading">Caveats</h2>
+
+
+
+<ul class="wp-block-list">
+<li>The fibre networks are 2D stand-ins for 3D tissue. Patch moduli are energy-based, not a true local-strain measurement.</li>
+
+
+
+<li>The voltage model’s conductances, thresholds and junction rules are assumptions, not fits. The depolarisation with stiffness follows directly from the assumed stretch-activated current.</li>
+
+
+
+<li>There is no feedback from voltage to the cytoskeleton or matrix, so the model cannot show a defended setpoint.</li>
+
+
+
+<li>All reviewers used the same model, so their agreement is not independent replication. They had no tools and saw only the packet they were given.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposed next, not done:</strong> a pure stress-closing junction mode with its threshold swept; flips drawn evenly across pattern domains, with restoration scored only on sheets that held the pattern; nonlinear, multi-lag information measures; feedback from voltage to prestress; and traction reinforcement on stiff matrix.</p>
+
+
+
+<h2 class="wp-block-heading">Sources</h2>
+
+
+
+<ul class="wp-block-list">
+<li>Sediqi H &amp; Levin M (2025). Bioelectric characterization of senescing human keratinocytes. <em>iScience</em> 28:113275. <a href="https://doi.org/10.1016/j.isci.2025.113275">doi:10.1016/j.isci.2025.113275</a></li>
+
+
+
+<li>Pio-Lopez L, Hartl B &amp; Levin M (2025). <em>Advanced Science</em>. <a href="https://doi.org/10.1002/advs.202509872">doi:10.1002/advs.202509872</a></li>
+
+
+
+<li>Pio-Lopez L &amp; Levin M (2024). <em>Ageing Research Reviews</em> 97:102310.</li>
+
+
+
+<li>Levin M (2022). Technological Approach to Mind Everywhere: an experimentally-grounded framework for understanding diverse bodies and minds. <em>Frontiers in Systems Neuroscience</em>. <a href="https://doi.org/10.3389/fnsys.2022.768201">doi:10.3389/fnsys.2022.768201</a></li>
+
+
+
+<li>Durant F et al. (2017). Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients. <em>Biophysical Journal</em>. <a href="https://doi.org/10.1016/j.bpj.2017.04.011">doi:10.1016/j.bpj.2017.04.011</a></li>
+
+
+
+<li>Shreesha L &amp; Levin M (2024). <em>BBRC</em>. <a href="https://doi.org/10.1016/j.bbrc.2024.150396">doi:10.1016/j.bbrc.2024.150396</a></li>
+
+
+
+<li>Wang H et al. (2014). Long-range force transmission in fibrous matrices enabled by tension-driven alignment of fibers. <em>Biophysical Journal</em>. <a href="https://doi.org/10.1016/j.bpj.2014.09.044">doi:10.1016/j.bpj.2014.09.044</a></li>
+
+
+
+<li>Chan CE &amp; Odde DJ (2008). Traction dynamics of filopodia on compliant substrates. <em>Science</em> 322:1687.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Related: <a href="../../../10/31/organoid-gene-expression-collagen-network-156-gel-simulation/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/organoid-gene-expression-collagen-network-156-gel-simulation/">Organoids read collagen stiffness, not crosslink identity</a> · <a href="../../../10/31/collagen-setpoint-scar-negative-model-check/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-setpoint-scar-negative-model-check/">Negative model check: collagen stiffness “memory”</a>.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

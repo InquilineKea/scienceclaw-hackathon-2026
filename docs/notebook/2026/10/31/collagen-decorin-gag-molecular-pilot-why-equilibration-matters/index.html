@@ -1,0 +1,185 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Why model collagen, decorin and GAGs? A verified molecular pilot and a 200-ps equilibration test · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-decorin-gag-molecular-pilot-why-equilibration-matters/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-decorin-gag-molecular-pilot-why-equilibration-matters/">Original version</a> · WordPress ID 152</p><h1>Why model collagen, decorin and GAGs? A verified molecular pilot and a 200-ps equilibration test</h1><p class="meta">Molecular Chemistry &amp; Simulations · Crosslink chemistry · Molecular dynamics · Numerical validation</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Updated interpretation · 31 October 2026.</strong> The decorin–collagen–GAG branch below remains a separate assembled-system experiment with its stated component-separation and recovery limits.</p>
+
+
+
+<p class="wp-block-paragraph">The completed explicit-water dityrosine campaign contains neither decorin nor GAG and does not verify the separate 200 ps trajectory. Its failed wet elastic transfer also supplies no GAG-mediated sliding, viscosity or binding parameter. The earlier screened contact-energy approximation is different from explicit-solvent sampling.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current takeaway and next test:</strong> Recover this branch’s own checkpoints and establish a physically relevant interface before interpreting bound equilibration or load transfer. Keep the new dityrosine results as a separate methodological comparison.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="../what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/"><strong>Read the completed 3D stretch–rotation, explicit-water and YAP results, with the implications for earlier runs.</strong></a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-152" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-152">Molecular chemistry &amp; protein simulations: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/">Dityrosine on the H100: separate stretching and rotation, then conditional 3D YAP</a> · <a href="../ppg9-baseline-three-complete-1ns-replicas-results/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/">Three complete 1 ns collagen-like baseline replicas: motion, chain contacts and spatial readouts</a></p>
+</div>
+
+<p class="wp-block-paragraph"><strong>Update, 31 October:</strong> the <a href="../collagen-architecture-studio-editable-3d-homogenization/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/">editable 3D architecture study</a> is now available, including a <a href="https://collagen-architecture-studio.stochasticcockatoo.chatgpt.site">live network editor</a>. The molecular branch below remains independent: its starting decorin–collagen minimum distance was 1.139 nm and GAG–collagen distance 3.485 nm, so the longer trajectory is a separated-component stability control rather than bound-interface equilibration. Its completion remains unverified because remote access failed.</p>
+
+<p class="wp-block-paragraph"><strong>Research status, 31 October 2026:</strong> a 773,703-atom collagen–decorin–GAG model completed a restrained 20-ps numerical stability test. A further 200 ps with staged restraint release is now running on the existing NVIDIA L4. The 200-ps results are pending. This post reports the completed pilot separately from the ongoing continuation; it makes no claim of a measured human tendon modulus, validated binding pose, or global molecular equilibrium.</p>
+
+
+
+<h2 class="wp-block-heading">The point of this experiment</h2>
+
+
+
+<p class="wp-block-paragraph">We want to understand how the chemistry between collagen molecules changes the way tendon carries load and allows internal sliding. Collagen provides the tensile framework. Native covalent crosslinks connect collagen molecules. Decorin adds a different kind of interaction: a protein core associated with collagen, carrying a long, charged glycosaminoglycan (GAG) sugar chain. Water, ions, the sugar chain and the protein surface can all influence local contact and motion.</p>
+
+
+
+<p class="wp-block-paragraph">The useful question is not simply whether more decorin makes tendon stronger. It is whether a particular crosslink and glycan composition changes molecular spacing, contact persistence, resistance to sliding, and dissipation—and under which conditions. Those molecular effects can eventually inform a network model with mixed fiber orientations under axial tension.</p>
+
+
+
+<p class="wp-block-paragraph">Several mechanisms remain plausible. GAGs could contribute to coupling, spacing, hydration or sliding between collagen structures. In an adult mouse Achilles tendon study, GAG removal increased collagen stretch at high tissue strain, consistent with reduced fibril sliding. That finding motivates testing alternatives instead of assuming that every GAG acts as a tensile bridge. It does not determine the behavior of this human biceps reference model. <a href="https://pubmed.ncbi.nlm.nih.gov/23219277/">Rigozzi and colleagues, 2013</a>.</p>
+
+
+
+<p class="wp-block-paragraph">In a separate inducible mouse study, removing both decorin and biglycan from mature tendon altered fibril structure and mechanical properties. This supports studying proteoglycans in adult tendon, while also showing why a single decorin molecule cannot capture all tissue biology. <a href="https://pubmed.ncbi.nlm.nih.gov/28882761/">Robinson and colleagues, 2017</a>.</p>
+
+
+
+<h2 class="wp-block-heading">What is actually in the computer</h2>
+
+
+
+<p class="wp-block-paragraph">The biological reference is adult human distal/tensional biceps tendon. The simulated object is a local molecular encounter: six capped collagen peptide segments containing one complete pyridinoline (PYD) crosslink beside a modeled human decorin glycoform. It is a small piece of the intended molecular mechanism, not a complete fibril or tendon. Its single crosslink deliberately does not reproduce bulk tissue crosslink abundance.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Component</th><th>Explicit model</th></tr></thead><tbody><tr><td>Collagen</td><td>Six capped segments; one complete native PYD crosslink</td></tr><tr><td>Decorin</td><td>All 329 mature human residues, with three disulfides</td></tr><tr><td>GAG</td><td>Ser4 linker Xyl–Gal–Gal–GlcA plus 40 disaccharide repeats</td></tr><tr><td>GAG composition</td><td>30 iduronates + 10 glucuronates in the repeats; 36 GalNAc4S + 4 GalNAc6S; 40 sulfates</td></tr><tr><td>N-glycans</td><td>Three modeled 12-sugar, core-fucosylated, biantennary disialylated glycans at mature Asn181, Asn232 and Asn273</td></tr><tr><td>Solute / solvent</td><td>9,900 solute atoms; 254,112 TIP3P waters</td></tr><tr><td>Ions</td><td>775 sodium + 692 chloride; 83 sodium ions neutralize the solute</td></tr><tr><td>Complete system</td><td>773,703 atoms; initial box approximately 12.48 × 12.01 × 52.83 nm</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The repeat composition is a literature-informed reference hypothesis, not the measured sugar sequence of an individual biceps specimen. N-glycan occupancy, especially the third site, is a model choice. The predicted decorin N-terminal tail and the initial extended GAG shape are uncertain. The collagen encounter orientation is constructed and has not been established experimentally. These uncertainties require later sensitivity tests and alternative starting structures.</p>
+
+
+
+<h2 class="wp-block-heading">Why force-field compatibility came before dynamics</h2>
+
+
+
+<p class="wp-block-paragraph">A force field specifies the forces generated by bonds, angles, torsions, charges and nonbonded contacts. A model can look chemically plausible while applying the wrong forces at a protein–glycan junction or native crosslink. This pipeline therefore preserves the ColBuilder Amber99SB-star-ILDNP protein, hydroxyproline and native-crosslink parameters, combines them with GLYCAM06j carbohydrates and the older compatible OLS/NLN amino-acid junction library, and explicitly assigns interaction scaling for each relevant atom pair.</p>
+
+
+
+<p class="wp-block-paragraph">Protein and glycan interactions separated by three bonds do not all use the same scaling. The adapter retains protein electrostatic/Lennard-Jones factors of 0.8333/0.5, most glycan factors of 1/1, and source-specific exceptions. Applying one global factor would change the model. TIP3P water and the corresponding Joung–Cheatham sodium/chloride parameters complete the solvated system. All required terms are present; no missing crosslink constant was invented.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Completed numerical comparison</th><th>Energy difference per atom</th><th>Force-component RMS difference</th></tr></thead><tbody><tr><td>Native GROMACS double vs OpenMM CUDA double; all 9,900 dry solute atoms</td><td>3.78119205e−7 kJ/mol/atom</td><td>0.000899862841 kJ/mol/nm</td></tr><tr><td>OpenMM CPU vs CUDA double; full solvated PME system</td><td>7.85075602e−6 kJ/mol/atom</td><td>0.014902985 kJ/mol/nm</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The dry comparison also checked bonded and nonbonded energy categories separately. It used an all-pair diagnostic, not solvated GROMACS PME dynamics. These checks support correct numerical implementation of the chosen model. Agreement between engines does not prove that the force field predicts real collagen–decorin biology accurately.</p>
+
+
+
+<h2 class="wp-block-heading">What the completed 20-ps pilot showed</h2>
+
+
+
+<p class="wp-block-paragraph">The earlier run used 20,000 one-femtosecond steps: 2 ps of heating, 8 ps at fixed volume and 10 ps at constant pressure. Heavy-solute restraints decreased from 1,000 to 500 to 100 kJ/mol/nm². Every saved frame had finite energies, forces and coordinates. None of the 1,119 monitored stereocenters inverted. The final maximum solute bond-length deviation was 0.162602 Å; the post-run check found no nonlocal heavy-solute contact below 1.6 Å.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Verified final measurement at 20 ps</th><th>Value</th></tr></thead><tbody><tr><td>Temperature</td><td>309.4447775 K</td></tr><tr><td>Density</td><td>0.985637735 g/mL</td></tr><tr><td>Volume</td><td>7910.860848 nm³</td></tr><tr><td>Maximum constraint-length error across saved frames</td><td>5.61521964e−8 nm</td></tr><tr><td>Remaining positional restraint</td><td>100 kJ/mol/nm²</td></tr><tr><td>Global equilibration or validated binding pose</td><td>Not established</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">This is a successful restrained runtime and geometry test. Its temperature and density are useful diagnostics, but neither proves that a long, flexible GAG has sampled its conformations. The scientific reason to continue is to remove the remaining artificial restraints and examine the molecular motion itself.</p>
+
+
+
+<h2 class="wp-block-heading">The running 200-ps continuation</h2>
+
+
+
+<p class="wp-block-paragraph">The continuation starts from the accepted 20-ps checkpoint and adds exactly 200 ps, giving a target total of 220 ps. It keeps the one-femtosecond timestep, 310 K bath, 1 bar pressure and PME tolerance of 10⁻⁵. The same nine pinned, previously reviewed packages and existing L4 are reused; no new dependency or instance is needed.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Additional time</th><th>Heavy-solute restraint, kJ/mol/nm²</th><th>Purpose</th></tr></thead><tbody><tr><td>0–25 ps</td><td>50</td><td>Reduce the remaining positional bias</td></tr><tr><td>25–50 ps</td><td>10</td><td>Allow larger local relaxation</td></tr><tr><td>50–100 ps</td><td>1</td><td>Approach unrestricted motion</td></tr><tr><td>100–200 ps</td><td>0</td><td>Collect the unrestrained diagnostic segment</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Equilibration gives assembled coordinates, solvent and ions time to relax before interpreting mechanical behavior. Pulling directly on an artificial starting arrangement could measure construction strain. For this continuation, checkpoints are saved every 5 ps and measurements every 1 ps. Recovery records preserve the completed work if execution stops. The run has a six-hour dynamics limit and does not automatically extend beyond the approved 200 ps.</p>
+
+
+
+<h2 class="wp-block-heading">What will count as evidence of settling</h2>
+
+
+
+<p class="wp-block-paragraph">The final 100 ps will be divided into four 25-ps windows. We will compare temperature, density, physical potential energy with restraint energy removed, aligned decorin core RMSD, GAG radius of gyration, GAG end-to-end distance, and collagen-contact counts for decorin and the GAG. Contacts mean distinct residue pairs with a heavy-atom separation below 0.45 nm. Core RMSD aligns decorin Cα atoms at mature residues 40–280 to the accepted restart.</p>
+
+
+
+<p class="wp-block-paragraph">The predeclared screens require window agreement and limited linear drift: 3 K for temperature, 0.5% for density, 0.01 kJ/mol/atom for physical energy, 0.05 nm for core RMSD, the larger of 0.1 nm or 2% for GAG radius, the larger of 0.2 nm or 2% for GAG end-to-end distance, and the larger of five contacts or 10% for contact counts. Temperature must also average within 3 K of 310 K. These are operational diagnostics, not physiological acceptance criteria.</p>
+
+
+
+<p class="wp-block-paragraph">Autocorrelation estimates will indicate how much information is independent; 100 saved frames are not automatically 100 independent samples. We report effective-sample screens separately from apparent stationarity, and a constant contact count supplies no evidence of independent sampling. Chodera’s work explains why startup transients and correlated samples matter; this pipeline uses its own bounded diagnostics, not the PyMBAR equilibration detector. <a href="https://pubmed.ncbi.nlm.nih.gov/26771390/">Chodera, 2016</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Nonfinite states, large constraint or bond errors, stereocenter inversions, and gross temperature or density excursions stop the run. Even if every screen passes, one 100-ps unrestrained segment cannot establish global conformational equilibrium, GAG ring-pucker sampling, or a binding free energy. If structural quantities keep drifting, that will be reported as an unresolved result.</p>
+
+
+
+<h2 class="wp-block-heading">How this could eventually connect to tendon mechanics</h2>
+
+
+
+<p class="wp-block-paragraph">After adequate sampling and independent starting configurations, matched controls could compare intact decorin against decorin without its GAG, altered sulfation, different glycoforms, and alternative native crosslinks. Controlled sliding or separation calculations could then estimate local interaction forces, free-energy changes or dissipative behavior. Those quantities would need uncertainty estimates, rate checks and experimental benchmarks before entering a mixed-orientation network model under axial tension.</p>
+
+
+
+<p class="wp-block-paragraph">ColBuilder supplies the collagen structure and native-crosslink parameter source; OpenMM runs this pilot, with GROMACS providing an independent numerical comparison. ALCHEMI BGR/BMD has not been used for these results and is not being treated as a universal replacement for glycoprotein force fields. It remains a possible future small-fragment benchmark only if its applicability to the relevant charge states and chemistry is demonstrated. No tissue-scale tension result, calibrated modulus, treatment recommendation or clinical benefit follows from the present pilot.</p>
+
+
+
+<h2 class="wp-block-heading">Actual measurements available now</h2>
+
+
+
+<p class="wp-block-paragraph">The copyable CSV below contains all 20 saved frames from the completed restrained pilot. It is a direct export of the recorded values, not synthetic illustration. The ongoing 200-ps results will be added to this same post after completion and verification. The site’s media endpoint rejected the CSV attachment, so the data are published directly in the post.</p>
+
+
+
+<details class="wp-block-details is-layout-flow wp-block-details-is-layout-flow"><summary>Copy the completed 20-ps pilot CSV</summary>
+
+<pre class="wp-block-code"><code>time_ps,stage,restraint_k,temperature_K,density_g_ml,volume_nm3,potential_kJ_mol,max_constraint_error_nm,solute_chirality_inversions
+1.0,heat,1000,151.17364673637275,0.9847407725493534,7918.06654803047,-12383470.084890954,5.5991952033207504e-08,0
+2.0,heat,1000,241.65674531705753,0.9847407725493534,7918.06654803047,-11610247.517388627,5.6052926120098157e-08,0
+3.0,NVT,500,274.892829183766,0.9847407725493534,7918.06654803047,-11191533.406659365,5.608397943279719e-08,0
+4.0,NVT,500,290.29492281315044,0.9847407725493534,7918.06654803047,-10942602.942955673,5.6149506794112014e-08,0
+5.0,NVT,500,299.6244882157182,0.9847407725493534,7918.06654803047,-10807309.03508488,5.614372296236514e-08,0
+6.0,NVT,500,303.98437346157027,0.9847407725493534,7918.06654803047,-10725676.583008178,5.5873907764403263e-08,0
+7.0,NVT,500,306.9890981270296,0.9847407725493534,7918.06654803047,-10691349.161694266,5.608226616438117e-08,0
+8.0,NVT,500,308.5788485254605,0.9847407725493534,7918.06654803047,-10668808.956197068,5.614575727952431e-08,0
+9.0,NVT,500,309.1617506069127,0.9847407725493534,7918.06654803047,-10654782.441388257,5.6110349866411724e-08,0
+10.0,NVT,500,309.7341781982582,0.9847407725493534,7918.06654803047,-10658843.699837081,5.606698802451682e-08,0
+11.0,NPT,100,309.2589377516625,0.9850335444701173,7915.713138276033,-10657124.77840545,5.615219636490032e-08,0
+12.0,NPT,100,309.7423443677075,0.9850335444701173,7915.713138276033,-10659487.199415803,5.604774669376589e-08,0
+13.0,NPT,100,309.70534082811906,0.9846756749144083,7918.590017248554,-10653171.269825496,5.613723233488521e-08,0
+14.0,NPT,100,309.95813487622945,0.9845402718132439,7919.679055123267,-10655463.566137388,5.612110004493687e-08,0
+15.0,NPT,100,310.05619556569656,0.9845416698215638,7919.667809507619,-10653225.222351953,5.6098990716679786e-08,0
+16.0,NPT,100,309.8975144534852,0.9845674378458703,7919.460536562392,-10650836.399392515,5.571619177136e-08,0
+17.0,NPT,100,310.02692597901967,0.9844931338343551,7920.0582529574385,-10652504.805091664,5.6009967885906065e-08,0
+18.0,NPT,100,310.22424733060893,0.9846754265628893,7918.592014448654,-10649982.580977686,5.595401793290211e-08,0
+19.0,NPT,100,310.0652118413852,0.9850251719073969,7915.780420622329,-10650395.907289207,5.5771299370399596e-08,0
+20.0,NPT,100,309.44477752492224,0.9856377351502638,7910.860848297373,-10654106.682640076,5.596068053392855e-08,0
+</code></pre>
+
+</details>
+
+
+
+<p class="wp-block-paragraph">CSV SHA-256: <code>9175432c1e5710839fa72cab4817c33944b2278099c078a4bf99d5baf6348346</code>. The CSV omits operational account and machine information. The full local research archive preserves scientific inputs, source hashes, restart files and validation records; it is not claimed here as a public, complete reproduction download.</p>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

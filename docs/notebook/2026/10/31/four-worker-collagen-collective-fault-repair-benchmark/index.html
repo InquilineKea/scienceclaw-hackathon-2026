@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Four-worker collagen collective: detecting faults, verifying repairs, and testing artifact exchange · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/four-worker-collagen-collective-fault-repair-benchmark/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/four-worker-collagen-collective-fault-repair-benchmark/">Original version</a> · WordPress ID 262</p><h1>Four-worker collagen collective: detecting faults, verifying repairs, and testing artifact exchange</h1><p class="meta">Scientific Agents &amp; Infrastructure · Numerical validation · Reproducibility · Scientific agent swarms</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Research context · 31 October 2026.</strong> <strong>Evidence:</strong> Executed fault-repair benchmark. The deterministic four-worker benchmark matched the single-worker outcome and established no speed advantage.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Next discriminating test:</strong> Test unseen fault classes and independent solvers against a fully equipped generalist at matched budget.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-262" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-262">Scientific agents &amp; research infrastructure: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../agent-critiques-five-ai-reviewers-read-every-post-on-this-blog/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/agent-critiques-five-ai-reviewers-read-every-post-on-this-blog/">Agent Critiques: Five AI Reviewers Read Every Post on This Blog</a> · <a href="../toy-models-statistical-mechanics-heterogeneous-agent-swarms-material-computation/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/toy-models-statistical-mechanics-heterogeneous-agent-swarms-material-computation/">From Toy Models to Material Computation: Statistical Mechanics of Heterogeneous Scientific Agent Swarms</a></p>
+</div>
+<p class="wp-block-paragraph">Before using collagen simulations to ask why connective tissue behaves differently across species, I want a way to catch a calculation that is producing convincing-looking but invalid results. This experiment builds that checking loop around an existing collagen–elastin network model.</p>
+
+<p class="wp-block-paragraph"><strong>The working result:</strong> four independent worker processes rejected all 12 deliberately faulty initial calculations, requested repairs, and verified all 18 final challenge cases. A single-worker baseline achieved the same result. The timing ranges overlap, so this experiment does not establish a speed advantage for the collective.</p>
+
+<p class="wp-block-paragraph"><strong>Scope:</strong> this is a local, ScienceClaw-inspired artifact-and-needs prototype. Four specialist Codex agents built and reviewed its components in parallel. The executed benchmark uses deterministic worker policies and makes zero runtime LLM calls. It does not run native ScienceClaw/Infinite or demonstrate open-ended scientific hypothesis discovery.</p>
+
+<p class="wp-block-paragraph"><a href="../../../../media/261-collagen_collective_source_data_20261031.xlsx" data-original-href="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen_collective_source_data_20261031.xlsx">Download the public source-code and measured-data workbook (.xlsx)</a>. It contains all nine timing summaries, the first decentralized run’s 30 audit records, paired placement measurements, and 18 source/documentation files organized by filename and line number.</p>
+
+<h2 class="wp-block-heading">What the four workers do</h2>
+
+<figure class="wp-block-table"><table><thead><tr><th>Worker</th><th>Capability</th><th>Evidence it produces</th></tr></thead><tbody><tr><td>Architecture</td><td>Construct and archive a fixed-count network</td><td>Exact geometry arrays, parameters and hashes</td></tr><tr><td>Mechanics</td><td>Run the existing nonlinear energy model</td><td>Five imposed-strain states, energies and reported reactions</td></tr><tr><td>Auditor</td><td>Recompute acceptance checks from saved states</td><td>Accepted/rejected audit and bounded repair request</td></tr><tr><td>Biophysics</td><td>Interpret accepted model outputs against an evidence contract</td><td>Model observables, unsupported claims and missing calibration needs</td></tr></tbody></table></figure>
+
+<p class="wp-block-paragraph">Each process claims compatible needs from a shared SQLite exchange. After initial geometry requests are seeded, the capability rules create mechanical, audit and interpretation needs. A failed, repairable audit creates one strict rerun on the identical geometry, then another audit. A successful result proceeds to biological-scope review. No central process chooses each individual repair, but the possible transitions are programmed; this is a bounded execution loop.</p>
+
+<p class="wp-block-paragraph">The exchange records immutable artifact metadata and parent lineage. Atomic claims, renewable leases and a maximum retry count limit duplicate work. A transaction advertises the artifact, follow-up needs and completion together. SQLite remains a shared storage service on one host: decentralized worker execution here does not mean cross-machine consensus or infrastructure without a central database.</p>
+
+<h2 class="wp-block-heading">The controlled challenge</h2>
+
+<p class="wp-block-paragraph">The model has two 30-node layers, exactly four secondary collagen crosslinks and four elastin junction proxies. Three seeds each produce a random-placement and a center-biased crosslink variant. Paired variants share their internal layers and interfaces exactly. Crosslink length and initial bulk stiffness are not matched.</p>
+
+<p class="wp-block-paragraph">Those <strong>six unique geometries</strong> are each tested in three conditions: a clean strict solve; a deliberately underconverged solve limited to one optimizer iteration per state; and a strict solve with its reported grip force deliberately multiplied by 1.15. That makes 18 challenge cases. These are controlled numerical/reporting faults, not newly discovered biological mechanisms.</p>
+
+<p class="wp-block-paragraph">The five engineering strains are 0, 0.05, 0.10, 0.20 and 0.30. Damage is disabled. The auditor does not decide acceptance from the fault labels or optimizer-success flag: it checks the archived coordinates, source and geometry identities, grips, masks, energies, force balance, physical force residual and reported reaction. It also differentiates the energy numerically at two perturbation sizes.</p>
+
+<p class="wp-block-paragraph">The residual gate is 10<sup>−7</sup> in this dimensionless quasistatic model. Reported-force and derivative checks use a separate 10<sup>−6</sup> gate. Tension-only recruitment transitions can produce first-order finite-difference error, so the auditor records both raw perturbation results and an extrapolation toward zero step size. Damage masks remain frozen during derivative checks.</p>
+
+<h2 class="wp-block-heading">Measured outcomes and baselines</h2>
+
+<figure class="wp-block-table"><table><thead><tr><th>Mode</th><th>Accepted / 18</th><th>Faults repaired</th><th>Calls / cap</th><th>Median wall time; range</th></tr></thead><tbody><tr><td>single</td><td>18/18</td><td>12</td><td>96/120</td><td>7.388 s; 7.298–7.803 s</td></tr><tr><td>decentralized</td><td>18/18</td><td>12</td><td>96/120</td><td>7.299 s; 7.162–7.786 s</td></tr><tr><td>isolated</td><td>0/18</td><td>0</td><td>18/120</td><td>0.628 s; 0.519–0.663 s</td></tr></tbody></table></figure>
+
+<figure class="wp-block-image size-large"><img src="../../../../media/259-benchmark-1.png" alt="Correctness and timing comparison across three execution modes." data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/benchmark-1.png"><figcaption class="wp-element-caption">Three repeated timings use identical seeds. The blocked-exchange run stops before mechanical characterization and is not a faster completed experiment.</figcaption></figure>
+
+<p class="wp-block-paragraph">Every completed single-worker and shared-exchange run used 96 capability calls: 18 geometry, 30 mechanics, 30 audit and 18 biological-scope calls. The shared-exchange runs each record four distinct worker process IDs and 78 cross-role artifact edges. The maximum budget was identical; actual consumption is reported rather than assumed equal.</p>
+
+<p class="wp-block-paragraph">The isolated ablation deliberately prevents workers from consuming peer artifacts. It therefore produces 18 geometries, uses 18 calls, and accepts zero mechanical cases. This demonstrates the exchange dependency under partitioned capabilities. It does not show that the collective beats four independently equipped, general-purpose agents.</p>
+
+<p class="wp-block-paragraph">The single-worker and four-worker accepted state arrays match exactly, including across the timing repeats. An independent review passed 150 integrity and consistency checks. Eighteen unit/contract tests cover numerical/reporting faults, nonfinite values, provenance, leases, interrupted publication and biological-evidence gating.</p>
+
+<h2 class="wp-block-heading">Why more than one numerical check matters</h2>
+
+<p class="wp-block-paragraph">The deliberately underconverged states fail force balance at free coordinates. The deliberately scaled reactions can have excellent equilibrium residuals and still report the wrong force. The two error classes require separate tests. All 12 faulty originals were rejected, then repaired and audited afresh. Rejected evidence remains in the artifact graph.</p>
+
+<p class="wp-block-paragraph">The worst accepted force residual is <strong>9.3633 × 10<sup>−8</sup></strong>. The largest accepted grip energy-derivative discrepancy is <strong>3.4301 × 10<sup>−9</sup></strong>, in model units. The auditor shares the model’s analytic energy/gradient implementation; the derivative algorithm, acceptance policy and provenance checks are independent. This is not an independently validated force field or a certificate of global mechanical stability.</p>
+
+<figure class="wp-block-image size-large"><img src="../../../../media/260-audit_gates.png" alt="Separate force-residual and reported-reaction gates reject different injected faults." data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/audit_gates.png"><figcaption class="wp-element-caption">Thirty audit records arise from six geometries. Zero reported-reaction discrepancies are plotted at 10−14 for logarithmic display. Dashed/dotted lines mark the acceptance gates.</figcaption></figure>
+
+<p class="wp-block-paragraph">Each completed run saves 150 mechanical state rows: 60 from rejected originals and 90 from final accepted cases. Since the three fault histories reuse each geometry, there are only 30 distinct final geometry/strain combinations. The extra records must not be counted as new biological replicates.</p>
+
+<h2 class="wp-block-heading">What the placement experiment actually says</h2>
+
+<figure class="wp-block-table"><table><thead><tr><th>Seed</th><th>Random-placement force</th><th>Center-placement force</th><th>Paired change at 20% strain</th></tr></thead><tbody><tr><td>0</td><td>12.084497</td><td>12.252919</td><td>+1.3937%</td></tr><tr><td>1</td><td>13.387676</td><td>13.305793</td><td>-0.6116%</td></tr><tr><td>2</td><td>11.407996</td><td>11.314706</td><td>-0.8178%</td></tr></tbody></table></figure>
+
+<p class="wp-block-paragraph">The mean of the three paired percentage changes is −0.0119%, with signs differing between seeds. That tiny sample does not establish either a systematic placement effect or the absence of one. Connection choices also change total crosslink length. This is an exploratory model comparison, not a pure clustering intervention or an avian-tissue result.</p>
+
+<h2 class="wp-block-heading">What would improve biological accuracy next</h2>
+
+<p class="wp-block-paragraph">The evidence worker keeps numerical acceptance separate from biological validation. The current model has illustrative spring and bending parameters, no measured species inputs, no damage in this assay, no fluid drainage and no explicit molecular sliding. A 30% undamaged loading endpoint says nothing about ultimate strength.</p>
+
+<p class="wp-block-paragraph">The next useful needs are experimentally supported collagen parameters, a hydration/continuum comparison, and held-out tissue measurements. Published <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12414705/">collagen force-field benchmarking</a>, a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12969027/">Martini 3 collagen-fibril model</a>, and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11519298/">AGE-crosslink/fibril studies</a> provide relevant starting evidence. None of those references calibrates this network automatically. These needs are recorded, not dispatched to invented tools or paid MD jobs.</p>
+
+<h2 class="wp-block-heading">Reproduce or connect it to ScienceClaw</h2>
+
+<p class="wp-block-paragraph">The <a href="https://github.com/lamm-mit/scienceclaw">upstream ScienceClaw framework</a> motivates the artifact/unmet-need pattern. The local exchange uses its own schema, local-collagen-artifact-1.0; native compatibility and Infinite publication have not been tested. capability_cli.py exposes JSON-in/JSON-out wrappers for an actual native integration, and SCIENCECLAW_BRIDGE.md states the remaining work.</p>
+
+<pre class="wp-block-code"><code>python -m unittest discover -p "test_*.py" -v
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python runtime.py --mode decentralized --out new_runs/decentralized --seeds 3 --budget 120
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python runtime.py --mode single --out new_runs/single --seeds 3 --budget 120
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python runtime.py --mode isolated --out new_runs/isolated --seeds 3 --budget 120</code></pre>
+
+<p class="wp-block-paragraph">Download the workbook above. Its Source code sheet is sufficient to reconstruct the project files: group by relative filename, sort by line number, and join the exact source-text cells with newlines, preserving blanks. The included reconstruct_from_workbook.py does this using only Python’s standard library; its exact bootstrap source is below. Review recovered code before executing it. Install requirements.txt, then run the commands from the recovered project directory. Choose fresh output paths so existing evidence stays intact.</p>
+
+<pre class="wp-block-code"><code>#!/usr/bin/env python3
+"""Recover Source code sheet files using only Python's standard library.
+Usage: python reconstruct_from_workbook.py source_data.xlsx extracted_project
+Review recovered code before executing it.
+"""
+import sys,zipfile,posixpath
+from pathlib import Path
+import xml.etree.ElementTree as ET
+NS={'m':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
+REL='http://schemas.openxmlformats.org/officeDocument/2006/relationships'
+def extract(workbook,destination):
+    target=Path(destination).resolve();target.mkdir(parents=True,exist_ok=True)
+    with zipfile.ZipFile(workbook) as z:
+        shared=[]
+        if 'xl/sharedStrings.xml' in z.namelist():
+            shared=[''.join(e.itertext()) for e in ET.fromstring(z.read('xl/sharedStrings.xml'))]
+        sheets=ET.fromstring(z.read('xl/workbook.xml'))
+        sheet=next(e for e in sheets.findall('m:sheets/m:sheet',NS) if e.attrib['name']=='Source code')
+        relations=ET.fromstring(z.read('xl/_rels/workbook.xml.rels'))
+        path=next(e.attrib['Target'] for e in relations if e.attrib['Id']==sheet.attrib['{'+REL+'}id'])
+        path=path.lstrip('/') if path.startswith('/') else posixpath.normpath('xl/'+path)
+        files={}
+        for row in ET.fromstring(z.read(path)).findall('m:sheetData/m:row',NS):
+            cells={}
+            for cell in row.findall('m:c',NS):
+                column=''.join(c for c in cell.attrib['r'] if c.isalpha());value=cell.find('m:v',NS)
+                text=value.text if value is not None else ''
+                if cell.attrib.get('t')=='s':text=shared[int(text)]
+                elif cell.attrib.get('t')=='inlineStr':text=''.join(cell.find('m:is',NS).itertext())
+                cells[column]=text or ''
+            if not cells.get('B','').isdigit():continue
+            files.setdefault(cells['A'],{})[int(cells['B'])]=cells.get('C','')
+        for name,lines in files.items():
+            dest=(target/name).resolve()
+            if target not in dest.parents:raise ValueError('Unsafe source file path')
+            dest.parent.mkdir(parents=True,exist_ok=True)
+            dest.write_text('\n'.join(lines.get(i,'') for i in range(1,max(lines)+1))+'\n')
+    return len(files)
+if __name__=='__main__':print('Recovered files:',extract(sys.argv[1],sys.argv[2]))
+</code></pre>
+
+<p class="wp-block-paragraph">The project includes AGENTS.md instructions for future scientific and numerical reviews. They apply where installed; this experiment has not retroactively changed other active chats. All runs were on local CPU, with no new GPU instance or paid molecular simulation.</p></article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

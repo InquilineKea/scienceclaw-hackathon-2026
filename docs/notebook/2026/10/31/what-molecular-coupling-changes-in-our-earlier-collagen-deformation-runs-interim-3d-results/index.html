@@ -1,0 +1,259 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Coupled 3D collagen mechanics with explicit water: what survives, and what changes in the earlier runs? · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-10-31 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/">Original version</a> · WordPress ID 407</p><h1>Coupled 3D collagen mechanics with explicit water: what survives, and what changes in the earlier runs?</h1><p class="meta">Collagen &amp; ECM Aging · Molecular Chemistry &amp; Simulations · ScienceClaw Hackathon · Simulation Results · Crosslink chemistry · Mechanotransduction · Numerical validation</p><article><div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="research-context-20261031">
+<p class="wp-block-paragraph"><strong>Research context · 31 October 2026.</strong> <strong>Evidence:</strong> Completed molecular and 3D-network calculations; hydrated-law transfer failed. All 78 wet deformation states and six short thermal diagnostics passed their state checks, but no wet linked/control pair passed the coupled-law gates. YAP remains an assumed surrogate.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Next discriminating test:</strong> Resolve wet force/energy and fit-window consistency with solvent convergence and sampling controls; test a small same-seed periodic 3D subset with axial, angular and coupling ablations.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://humanavianaisymbiosis.wordpress.com/about/">Start Here</a> · <a href="../../../../research-index/index.html#post-407" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-index/#post-407">Molecular chemistry &amp; protein simulations: status &amp; related evidence</a> · <a href="../../../../research-roadmap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/research-roadmap/">Research roadmap</a> · <a href="../dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/">Earlier separate stretching/rotation campaign</a></p>
+</div>
+
+
+
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" id="wet-fit-controls-20261031">
+
+<p class="wp-block-paragraph"><strong>Current wet-mechanics status · 31 October 2026.</strong> All five fixed-coordinate derivative checks passed in both switched/direct-Ewald test poses. A repeatable relaxed wet elastic law was not identified under the bounded minimization controls, so no new wet 3D angle-spread/YAP simulation was launched. Earlier dry 3D results remain conditional model results.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="index.html#wet-fit-controls-20261031" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/#wet-fit-controls-20261031"><strong>Latest solvent controls, failed gates and implications for the earlier runs.</strong></a></p>
+
+
+
+<h2 class="wp-block-heading">Wet-fit controls: what failed, what improved, and why no new wet YAP result is claimed</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>The same-coordinate force/energy check can be repaired, but a stable relaxed wet mechanical law is still unidentified.</strong> This follow-up resumed the existing H100, tested numerical nonbonded settings and stricter reference minimization, and retained the failures. No wet coefficients passed the complete paired transfer gate, so no new 3D angle-spread/YAP run was launched. The earlier dry 3D results below retain their original scope.</p>
+
+
+
+<p class="wp-block-paragraph">The original wet campaign completed 78 deformation states, but every wet mixed profile failed the constitutive checks. Its nominal zero-coordinate re-minimizations changed energy by 0.17–4.93 kJ/mol. That is evidence of residual solvent relaxation under unchanged grips, not a chemical free energy. The new controls separate derivative consistency at fixed coordinates from identifying curvature after solvent relaxation.</p>
+
+
+
+<h2 class="wp-block-heading">1. Matched nonbonded controls identify a numerical contribution</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Lennard–Jones setting</th><th>PME tolerance</th><th>Global tangent checks passed</th><th>All five checks passed</th><th>Median grip-rotation error at 1e-4 rad</th></tr></thead><tbody><tr><td>Original hard cutoff</td><td>1e-5</td><td>0/6</td><td>0/6</td><td>22.375594</td></tr><tr><td>Original hard cutoff</td><td>1e-7</td><td>1/6</td><td>0/6</td><td>23.483811</td></tr><tr><td>0.9–1.0 nm switch</td><td>1e-5</td><td>0/6</td><td>0/6</td><td>2.074717</td></tr><tr><td>0.9–1.0 nm switch</td><td>1e-7</td><td>1/6</td><td>0/6</td><td>0.121855</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">The factorial used the same six saved coordinates for each condition, not six equilibrated biological samples. The rotation error is in kJ/mol per radian and is a fixed-step diagnostic, not stiffness. Smoothing the LJ cutoff substantially reduces the discrepancy; tighter PME settings alone do not solve every check. A passing direction requires absolute derivative error below 0.01 at two adjacent perturbation steps, using the original numerical criterion.</p>
+
+
+
+<p class="wp-block-paragraph">The tests include a global rigid-water tangent perturbation, free peptide core, one-water translation, grip stretch and grip rotation. The grip test moves only the constrained grip and compares energy differences with the conjugate force/torque; it does not confuse movement of free atoms in an initial guess with an imposed-coordinate derivative.</p>
+
+
+
+<h2 class="wp-block-heading">2. High-accuracy direct Ewald repairs the fixed-coordinate check</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Pose</th><th>Electrostatics</th><th>Passed derivative directions</th></tr></thead><tbody><tr><td>DITY_CONTROL / replica 0</td><td>Direct Ewald 1e-10 + switched LJ</td><td>5/5</td></tr><tr><td>DITY_LINKED / replica 0</td><td>Direct Ewald 1e-10 + switched LJ</td><td>5/5</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Both tested poses passed all five unchanged checks under switched LJ and direct Ewald at tolerance 1e-10. This is a conservative numerical control on two fixed poses, not a hydrated modulus or an equilibrium solvent ensemble. It supports a numerical nonbonded contribution to the old finite-difference failure, without showing that this was the only cause of the failed fits.</p>
+
+
+
+<p class="wp-block-paragraph">Automatically chosen very fine PME grids produced implausible energies at unchanged coordinates and were rejected before physical interpretation. In the guarded one-pose check, 1e-8 and 1e-9 tolerances produced energies around 10²⁹ kJ/mol; 1e-7 PME and direct Ewald gave comparable finite energies. The failed grid configurations are retained. Their exact backend/software cause is unresolved; they are not evidence of a molecular instability or permission to weaken numerical checks.</p>
+
+
+
+<h2 class="wp-block-heading">3. Consistent forces do not guarantee a repeatable relaxed law</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Profile</th><th>Switched PME/FIRE final max force</th><th>Strict reference accepted</th></tr></thead><tbody><tr><td>DITY_CONTROL / 0</td><td>194.704955</td><td>False</td></tr><tr><td>DITY_CONTROL / 1</td><td>2.257324</td><td>False</td></tr><tr><td>DITY_CONTROL / 2</td><td>12.159163</td><td>False</td></tr><tr><td>DITY_LINKED / 0</td><td>1.096670</td><td>False</td></tr><tr><td>DITY_LINKED / 1</td><td>1835.786521</td><td>False</td></tr><tr><td>DITY_LINKED / 2</td><td>4.244506</td><td>False</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">All six switched-PME reference attempts completed their 120-second bounds but failed the new strict 0.05 kJ/mol/nm target. Some retained the earlier looser physical-state acceptance, which is not enough to identify small curvature. A separate projected L-BFGS/Armijo test on control replica 0 reached 0.129 before line-search termination; it also failed the strict target. These are optimizer/accuracy limits of the tested procedure, not conclusions that dityrosine or hydration has no mechanical effect.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Direct-Ewald/L-BFGS profile</th><th>Final max force</th><th>Strict reference accepted</th></tr></thead><tbody><tr><td>DITY_CONTROL / 0</td><td>49.792673</td><td>False</td></tr><tr><td>DITY_CONTROL / 1</td><td>78.199051</td><td>False</td></tr><tr><td>DITY_CONTROL / 2</td><td>28.689577</td><td>False</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">All three unlinked direct-Ewald profiles failed the reference/law gate. The deterministic futility rule then stopped the follow-up container: no linked/control pair could pass under that run. 3 profiles completed; the remaining linked arm was not completed. No admissible paired grid result is claimed. Completed/partial coordinates and logs are retained.</p>
+
+
+
+<p class="wp-block-paragraph">The planned response used two nested windows (±0.2%/±1° and ±0.1%/±0.5°), independent zero repeats and stricter stationarity, retaining positive-definiteness, reciprocity, energy/force agreement and 25% window checks. The reference/law gates prevented an admissible paired result. The experiment therefore does not identify a corrected hydrated Hessian, whether positive or negative.</p>
+
+
+
+<h2 class="wp-block-heading">4. Consequence for 3D angle spread and the earlier runs</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>No new wet 3D/YAP result was generated.</strong> The downstream code and nonplanar meshes remain available, but transferring failed coefficients would manufacture a result. The previous dry result—three of four admissible coupled AIMNet scenarios retaining a positive benchmark mean-YAP contrast, with the same sign count in the diagonal-only arm—remains conditional on its original laws and response settings.</p>
+
+
+
+<p class="wp-block-paragraph">Keep the earlier bulk shear, topology, fracture and relaxation outputs as their stated models. The new controls provide no corrected bulk modulus, stiffening onset, rupture energy, viscosity or transcript measurement. They strengthen the need for explicit numerical convergence and a justified molecular-to-fiber transfer before chemistry-specific interpretation.</p>
+
+
+
+<p class="wp-block-paragraph">The next discriminating step is to establish one repeatable constrained wet reference with an optimizer/coordinate treatment that passes energy-descent and projected-force checks, then test branch continuity and the nested response grid. A finite-temperature hydrated law would additionally need properly sampled restrained-coordinate mean forces and convergence assessment; repeatedly minimizing unrelated solvent microstates is not a substitute for that sampling.</p>
+
+
+
+<p class="wp-block-paragraph">Provenance: wet-fit-controls-20261031; exact prior topologies/poses and reviewed OpenMM8.6.1/CUDA runtime; pinned minimal Python image; original factorial, projected-gradient and Armijo code; H100 execution; explicit protocol amendments, failed grids, bounded optimizer attempts and futility record. Archive SHA-256 and per-file checks preserve executed source and outputs. Numerical repair is not independent validation of dityrosine chemistry, collagen fibril mechanics or organoid biology.</p>
+
+
+
+<p class="wp-block-paragraph">Method context: <a href="https://docs.openmm.org/latest/api-c%2B%2B/generated/CustomNonbondedForce.html">OpenMM documents hard cutoff and switching behavior</a>. The matched controls here test their impact on this specific calculation; the documentation alone does not establish its physical accuracy.</p>
+</div>
+
+<p class="wp-block-paragraph"><strong>The earlier collagen-network curves remain results of their stated models. This H100 follow-up narrows their chemical interpretation: geometry, separate axial and angular stiffness, stretch–rotation coupling, and solvent treatment need to be identified separately.</strong> A single crosslink rigidity multiplier cannot stand in for all of them.</p>
+
+
+
+<p class="wp-block-paragraph">This completed-evidence rewrite replaces the interim interpretation. After the task H100s were resumed, their saved files showed that the wet scan, final fitting and short thermal diagnostic had finished before shutdown. Completion resolves the missing-output question; it does not turn the failed wet constitutive fits into valid material parameters. Both final evidence archives were retrieved and checked against their remote SHA-256 hashes.</p>
+
+
+
+<p class="wp-block-paragraph">This extends the preceding <a href="../dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/">separate stretch/rotation campaign</a> and the <a href="../h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/">controlled 3D cavity study</a>. It includes completed molecular calculations and actual spatial 3D network equilibria, while keeping gene readouts conditional on the assumed signaling model.</p>
+
+
+
+<h2 class="wp-block-heading">What ran on the H100s</h2>
+
+
+
+<p class="wp-block-paragraph">The ALCHEMI/full-AIMNet2 mixed-coordinate control accepted 108/108 deformation states and 12/12 references. The published-parameter CHARMM/CGenFF dry comparison accepted 78 deformation states. The final explicit-water refinement recorded 78 wet deformation records, with 78 accepted and 6/6 references accepted. Initial failed wet minimizations and the interrupted hybrid attempt are retained separately.</p>
+
+
+
+<p class="wp-block-paragraph">The molecule is the same capped human N-telopeptide, residues 2–22, with an intramolecular Tyr4–Tyr6 dityrosine bond or unlinked tyrosines. Three endpoint poses per chemistry came from prior 50 ps trajectory replicas. AIMNet members 0 and 3 are related models, not independent method families. These poses are not a converged equilibrium ensemble or a collagen-type comparison.</p>
+
+
+
+<p class="wp-block-paragraph">The classical comparison reuses the documented CHARMM/CGenFF topology and parameters, including the prior uncertainty in the dityrosine torsional description. Force-field completeness checks do not independently validate that chemistry. Neither classical nor machine-learned local curves are treated as experimental collagen material constants.</p>
+
+
+
+<p class="wp-block-paragraph">The primary molecular grid crossed −1%, 0 and +1% stretch with −5°, 0 and +5° rotation about the prespecified bending normal. The classical scans additionally probed ±5° around two orthogonal axes. Water calculations retained about 11,400–11,600 atoms, explicit CHARMM modified TIP3P water, ions and periodic electrostatics. Missing solute bond terms were restored from the matching exact dry system before releasing solute constraints; rigid-water constraints remained. No screened-dielectric correction was presented as explicit solvent.</p>
+
+
+
+<p class="wp-block-paragraph">The water stage measures constrained local potential-energy response, not a solvent potential of mean force. A separate short 310 K diagnostic completed 60 ps across 6 reference poses, with 6 passing its stated checks. Each diagnostic has 2 ps equilibration and 8 ps sampling. It reports force fluctuations; it does not identify a thermal coupled stiffness or matrix relaxation time.</p>
+
+
+
+<h2 class="wp-block-heading">The fitted cross term is a separate mechanical quantity</h2>
+
+
+
+<p class="wp-block-paragraph">Both reaction-force planes and quadratic energy surfaces were fitted, retaining prestress. Transfer gates require positive diagonal curvature, a positive-definite symmetric 2×2 matrix, |ρ| below 0.95, bounded cross-derivative asymmetry, fit-window stability and energy/force-Hessian agreement. Failed profiles remain evidence of an unidentified scalar coupled law; they are not labeled failed chemistry or repaired by clipping eigenvalues.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Source</th><th>Admissible linked/control pairs</th><th>Starting-pose replicas</th></tr></thead><tbody><tr><td>AIMNet vacuum</td><td>4/6</td><td>0–2, separately for members 0 and 3</td></tr><tr><td>CHARMM/CGenFF dry</td><td>1/3</td><td>0–2</td></tr><tr><td>CHARMM/CGenFF explicit water</td><td>0/3</td><td>0–2</td></tr></tbody></table></figure>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Source / environment</th><th>Member</th><th>Replica</th><th>Axial-rigidity ratio</th><th>Angular ratio</th><th>ρ unlinked → linked</th></tr></thead><tbody><tr><td>classical / dry</td><td>—</td><td>1</td><td>1.0864</td><td>0.8235</td><td>-0.3342 → +0.1909</td></tr><tr><td>aimnet / vacuum_aimnet</td><td>0</td><td>0</td><td>0.6690</td><td>0.7534</td><td>-0.2692 → +0.1700</td></tr><tr><td>aimnet / vacuum_aimnet</td><td>0</td><td>1</td><td>1.0905</td><td>0.7007</td><td>-0.2595 → +0.4872</td></tr><tr><td>aimnet / vacuum_aimnet</td><td>0</td><td>2</td><td>3.3901</td><td>0.9222</td><td>-0.0504 → +0.2101</td></tr><tr><td>aimnet / vacuum_aimnet</td><td>3</td><td>1</td><td>1.3724</td><td>1.1303</td><td>-0.1819 → +0.3832</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Here ρ is the mixed curvature normalized by the two diagonal curvatures. The accepted vacuum pairs change the sign of ρ under the declared closing-angle convention. This is a local, pose-dependent result. Ratios use one endpoint pose and a smaller deformation window than the preceding four-frame-median campaign; a changed result between campaigns cannot be assigned to coupling alone. The new diagonal-only ablation controls that comparison within this campaign.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>No wet linked/control pair passed the coupled-law transfer gates. Hydrated angle-spread/YAP survival is therefore not identified by this campaign.</strong> No wet coefficient was silently substituted into the network. That outcome is uncertainty, rather than evidence that hydration has no effect.</p>
+
+
+
+<p class="wp-block-paragraph">All 6 wet individual mixed-response profiles failed at least one transfer check. Their normalized energy-versus-force Hessian discrepancy ranged from 4.89 to 77.90, versus the unchanged acceptance limit 0.25. All also failed the diagonal fit-window stability limit 0.25. A minimized state passing its force/geometry gate is therefore different from a set of states identifying a consistent local elastic law. Different solvent minima, imposed-coordinate effects and numerical nonbonded sensitivity have not been isolated as causes.</p>
+
+
+
+<p class="wp-block-paragraph">The global constrained wet force/energy finite-difference check did not pass its unchanged epsilon-convergence criterion. Localized core and single-water translation checks converged; decomposition placed the largest global discrepancies in nonbonded terms, with bonded terms agreeing near 10⁻⁸. The saved wet systems have 1 nm nonbonded cutoffs with switching disabled. Cutoff/grid/finite-difference sensitivity is a plausible contributor; no switched-cutoff experiment isolated a cause. This limits quantitative wet-curvature interpretation and is not counted as a passed validation.</p>
+
+
+
+<h2 class="wp-block-heading">The network calculation is spatially three-dimensional</h2>
+
+
+
+<p class="wp-block-paragraph">The completed network conditions comprise 1008 main-contraction solver states, of which 865 passed equilibrium, plus 1008 small-contraction probes, of which 886 passed. Counts include repeated conditions on the same 24 matched 3D specimens and controls, not independent organoids. The specimens span four seeds, parent connectivities 3.2/3.8, donor/narrow/broad geometries, bending coefficient 0.001 and direct attachment. Their realized finite connectivity is lower than the parent graph, and strong clamped boundaries remain.</p>
+
+
+
+<p class="wp-block-paragraph">Coordinates, displacements and reaction vectors have x, y and z components. All 24 reference meshes are nonplanar. The energy includes an explicit stretch–junction-bend cross term, with independent axial/angular gains and paired assumed 10%/50% exposure of model elements. The new energy recovers the original at zero coupling, passed a nonunit coupled-gradient check at 1.38×10⁻⁹, and changed energy by only 1.87×10⁻¹⁶ under a rigid 3D rotation. Molecular rotation probes around three axes do not imply that the network identifies fiber torsion or a full molecular tensor.</p>
+
+
+
+<figure class="wp-block-image size-full"><img data-attachment-id="330" data-permalink="https://humanavianaisymbiosis.wordpress.com/coupled-3d-collagen-fields-20261031/" data-orig-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/coupled-3d-collagen-fields-20261031.jpg" data-orig-size="1265,1063" data-comments-opened="1" data-image-title="Coupled 3D collagen-inspired fields — one AIMNet-derived scenario" data-image-description="" data-image-caption="&lt;p&gt;One illustrative AIMNet-derived coupled-law scenario: seed 29, parent connectivity 3.8, 50% assumed exposure, mean-force matching. Gray networks are reference geometry; points and vectors show deformed interface reactions. This is a single seed pair, not an ensemble conclusion or measured organoid activity. Explicit-water molecular results are reported separately.&lt;/p&gt;
+" data-large-file="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/coupled-3d-collagen-fields-20261031.jpg?w=1024" src="../../../../media/330-coupled-3d-collagen-fields-20261031.jpg" alt="Nonplanar three-dimensional collagen-inspired networks with reaction vectors and conditional YAP scores, comparing narrow and broad junction-angle spread for one accepted seed." class="wp-image-330" data-original-src="https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/coupled-3d-collagen-fields-20261031.jpg"><figcaption class="wp-element-caption">One illustrative accepted seed pair using an AIMNet-derived coupled law, with source and controls printed in the figure. This image is a single-case diagnostic; the table below uses seed-paired scenario means. Explicit water was simulated in the separate molecular stage, not as particles inside this coarse network.</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">Does the angle-spread effect survive?</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Source campaign</th><th>Transferred arm</th><th>Negative force-CV means</th><th>Positive mean-YAP means</th><th>Mean-YAP contrast range</th><th>Accepted seed pairs per scenario</th></tr></thead><tbody><tr><td>aimnet</td><td>diagonal only</td><td>3/4</td><td>3/4</td><td>-0.0003188 to +0.0002166</td><td>4,4,3,4</td></tr><tr><td>aimnet</td><td>full coupled</td><td>3/4</td><td>3/4</td><td>-0.0003053 to +0.0002334</td><td>4,4,3,3</td></tr><tr><td>aimnet</td><td>coupling only</td><td>4/4</td><td>4/4</td><td>+0.0001436 to +0.0002129</td><td>4,4,4,3</td></tr><tr><td>classical-dry</td><td>diagonal only</td><td>1/1</td><td>1/1</td><td>+0.0001272 to +0.0001272</td><td>4</td></tr><tr><td>classical-dry</td><td>full coupled</td><td>1/1</td><td>1/1</td><td>+0.0001464 to +0.0001464</td><td>4</td></tr><tr><td>classical-dry</td><td>coupling only</td><td>1/1</td><td>1/1</td><td>+0.0001562 to +0.0001562</td><td>4</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Benchmark: parent connectivity 3.8, 50% assumed exposure, matched mean force, α=0.5, F50=1. Every contrast is broad minus narrow. Scenario counts and ranges are descriptive, correlated model settings; they are not confidence intervals or biological sample sizes. Same-specimen comparisons exclude failed equilibria and failed normalization/stiffness probes. Common accepted seeds are used when directly contrasting coupled and diagonal arms.</p>
+
+
+
+<p class="wp-block-paragraph">In the completed AIMNet subset, three of four full-coupled scenarios retain a positive mean-YAP contrast; the diagonal-only comparison also has three of four positive. Coupling therefore changes field responses without uniquely explaining the negative sign in one new scenario. Coupling-only changes retain negative force-CV and positive mean-YAP scenario means for all four at this benchmark. The wider force-response grid remains part of the evidence, rather than a source of independent replications.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Source / member / pose</th><th>Common seeds</th><th>Diagonal-only B−N YAP</th><th>Coupled B−N YAP</th><th>Coupling change</th></tr></thead><tbody><tr><td>aimnet / 0 / 0</td><td>29,30,31,32</td><td>+0.00021663</td><td>+0.00023339</td><td>+0.00001676</td></tr><tr><td>aimnet / 0 / 1</td><td>29,30,31,32</td><td>+0.00013154</td><td>+0.00015611</td><td>+0.00002457</td></tr><tr><td>aimnet / 0 / 2</td><td>30,31,32</td><td>-0.00031878</td><td>-0.00030527</td><td>+0.00001351</td></tr><tr><td>aimnet / 3 / 1</td><td>30,31,32</td><td>+0.00008718</td><td>+0.00008656</td><td>-0.00000062</td></tr><tr><td>classical-dry / None / 1</td><td>29,30,31,32</td><td>+0.00012725</td><td>+0.00014636</td><td>+0.00001912</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">This direct ablation uses the intersection of accepted seeds in the two arms. The one admissible classical-dry pair also retains a positive mean-YAP contrast, rising from +0.00012725 with diagonal changes to +0.00014636 with coupling at the benchmark. One classical pair is limited cross-model evidence, not a converged molecular ensemble or independent biological replication.</p>
+
+
+
+<h2 class="wp-block-heading">What changes in the interpretation of the other runs</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Earlier result</th><th>What remains supported</th><th>What needs qualification or a targeted rerun</th></tr></thead><tbody><tr><td>Periodic 3D shear and stiffening onset</td><td>Saved K(γ), stress and nonaffinity describe their stated diagonal law and accepted states.</td><td>Recompute the same seeds near low strain, old operational onset and larger strain before revising numerical curves. This cavity test did not rerun the full periodic grid or establish critical scaling.</td></tr><tr><td>Topology/connectivity comparisons</td><td>At fixed positive weights, the present coupling law preserves the diagonal model’s exact zero-energy deformation set.</td><td>Chemistry that adds bridges, changes rest geometry or removes constraints is a different intervention. Fixed-law topology rankings need not imply chemical robustness.</td></tr><tr><td>Dose and chemical phase maps</td><td>They compare the implemented interventions.</td><td>One legacy k_rel affects bridge stiffness, stretching, bending and locking; assumed brittleness separately reduces rupture strain. Separate those mechanisms before making a chemical attribution.</td></tr><tr><td>Angle-spread/YAP comparisons</td><td>Matched 3D geometries are reusable common specimens.</td><td>The direction is conditional on pose, constitutive law, accepted seeds and response parameters. A 3D field is not a resolved nucleus or measured transcript response.</td></tr><tr><td>Fracture/toughness and relaxation</td><td>Their actual implemented breaking/sliding/time laws remain their model definitions.</td><td>Local curvature and short solvent dynamics do not determine rupture thresholds, fracture energy, fibril sliding or long-time viscosity.</td></tr><tr><td>Collagen I/VII/IV and GAG comparisons</td><td>Architecture-inspired attachment and explicitly assumed constants remain scenarios.</td><td>One telopeptide does not calibrate collagen-type properties. The earlier GAG screen uses rigid contact energies plus screened electrostatics, a different approximation from this explicit-water stage.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">A precise result underlies the topology row. With fixed graph/rest geometry, positive weights, and |ρ|≤r&lt;1, the incidence-normalized cross term obeys (1−r)E_diagonal ≤ E_coupled ≤ (1+r)E_diagonal. Thus the exact zero-energy sets coincide. The implementation also passed 480 random-deformation energy-bound checks. This theorem does not establish unchanged finite moduli, operational doubling onsets, bond failure, or a universal critical transition. It does not apply to adding links, changing rest geometry or a singular local constitutive law.</p>
+
+
+
+<p class="wp-block-paragraph">The molecular fits report prestress, but the transfer does not identify new fiber rest lengths, preferred angles or prestrain. The arm called full_coupled includes all three tested coefficient changes; it is not a complete collagen material model. Matching initial radial-contraction stiffness also does not match a bulk shear modulus or the full mechanical tangent tensor.</p>
+
+
+
+<p class="wp-block-paragraph">A lower force CV alone cannot fix the YAP direction. For the assumed Hill response, the force-response curvature changes sign at αF/F50=1/√3. Redistributing force at a fixed mean can therefore change mean YAP in either direction, depending on the full distribution and threshold. CCN1, CCN2 and ANKRD1 are further assumed dimensionless activity responses, not RNA or fold changes.</p>
+
+
+
+<h2 class="wp-block-heading">Takeaway and next discriminating experiment</h2>
+
+
+
+<p class="wp-block-paragraph">Preserve the earlier numerical runs, qualify chemical-specific stiffness/embrittlement claims, and avoid overwriting the legacy scalar loader with one new constant. The efficient next deformation test is a small same-seed periodic 3D subset with separate axial/angular/cross terms, diagonal ablations, matched fiber amount and initial stiffness, positive and negative shear, and nonaffinity/coverage reported together. Expand the full grid if that controlled comparison changes the curves. Wet predictive use additionally needs nonbonded convergence checks and proper constrained solvent sampling.</p>
+
+
+
+<p class="wp-block-paragraph">The scientific validation boundary is explicit. <a href="https://www.nature.com/articles/nphys3628">Sharma et al.</a> motivates the distinct strain-controlled criticality question; the current finite-bending cavity model is not its scaling reproduction. <a href="https://www.nature.com/articles/nature10137">Dupont et al.</a> motivates ECM/cell-geometry mechanotransduction and YAP nuclear response, rather than calibrating this scalar-force surrogate. <a href="https://docs.openmm.org/latest/userguide/theory/02_standard_forces.html">OpenMM’s force definitions</a> document the classical terms; parameter completeness and numerical checks do not establish accuracy on hydrated collagen.</p>
+
+
+
+<p class="wp-block-paragraph">Provenance: experiment dityrosine-solvent-coupled-3d-20261031; pinned ALCHEMI commit 84fe8e8fb8fab54863eea8f138722c7ab434966a; full AIMNet2 members 0/3; exact prior CHARMM/CGenFF systems and hash-locked OpenMM 8.6.1 runtime. Frozen protocol, numerical amendments, failed attempts, physical forces/coordinates, local fits, paired seed analyses, short thermal diagnostics and archive hashes are retained in the dated experiment package. The study remains unvalidated against independent quantum calculations, hydrated fibrils and organoid measurements.</p>
+
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>

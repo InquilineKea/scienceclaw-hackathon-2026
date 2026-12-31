@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>From Methionine to Hydroxyproline: Toward a Self-Improving Molecular Physics Infrastructure · Living Collagen Matter Notebook</title><link rel="canonical" href="https://humanavianaisymbiosis.wordpress.com/2026/11/28/from-methionine-to-hydroxyproline-toward-a-self-improving-molecular-physics-infrastructure/"><link rel="stylesheet" href="../../../../notebook.css"></head><body><header><a href="../../../../index.html">Living Collagen Matter Notebook</a> <span> / ScienceClaw archive</span></header><main><p class="meta">Post · 2026-11-28 · <a href="https://humanavianaisymbiosis.wordpress.com/2026/11/28/from-methionine-to-hydroxyproline-toward-a-self-improving-molecular-physics-infrastructure/">Original version</a> · WordPress ID 1034</p><h1>From Methionine to Hydroxyproline: Toward a Self-Improving Molecular Physics Infrastructure</h1><p class="meta">Uncategorized</p><article><p class="wp-block-paragraph">A November 27, 2026 social-media report by Ash Jogalekar (@curiouswavefn) describes a remarkable AI-assisted computational chemistry project: approximately 150,000 Protein Data Bank (PDB) structures, 852,659 methionine conformations, and 14,040 quantum pose calculations across 600 protein-derived environments in about a week. Reported GPU cloud expenditure was approximately $54, with 17.4 million recorded autonomous-phase tokens; the token cost was unavailable. These are self-reported figures, not an independently audited benchmark. The central question is not simply how much AI accelerates chemistry, but how new chemical knowledge can propagate into the simulation software used by everyone else.</p>
+
+
+
+<h2 class="wp-block-heading">Why methionine?</h2>
+
+
+
+<p class="wp-block-paragraph">Methionine (Met, M) has the flexible side chain –CH₂–CH₂–S–CH₃. Its thioether sulfur is highly polarizable, making its chemistry richer than a generic hydrophobic residue. Sulfur–π interactions with aromatic residues, orientation-dependent chalcogen bonding, dispersion, polarization by surrounding molecules, and rotamer preferences are all potential sources of force-field error. A conventional atom-centered partial charge and isotropic Lennard-Jones site approximate a complex directional electronic environment. Off-atom charge sites, multipoles, and polarizable models can sometimes represent that environment more faithfully. Not every sulfur contact is a chalcogen bond; geometry and quantum energy decomposition matter.</p>
+
+
+
+<h2 class="wp-block-heading">What the reported workflow might mean</h2>
+
+
+
+<p class="wp-block-paragraph">Jogalekar’s earlier post identifies methionine preferences in PDB structures as the subject. A plausible workflow is: mine 150,000 PDB structures → characterize 852,659 methionine conformations → select 600 local environments → evaluate 14,040 quantum poses → identify interaction motifs and compare their energetics with existing models. This is an inference, not a reconstruction of his actual unpublished protocol. PDB observations reflect structural and sampling biases, and observed frequencies are not directly equivalent to equilibrium free energies.</p>
+
+
+
+<h2 class="wp-block-heading">The quantum chemistry toolbox</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Method</th><th>Purpose</th></tr></thead><tbody><tr><td>CCSD(T)</td><td>High-level reference electronic energies for suitable systems; not exact or universally reliable.</td></tr><tr><td>ωB97M-V</td><td>Dispersion-aware density functional calculations.</td></tr><tr><td>PBE0-D4</td><td>Independent hybrid DFT estimates with dispersion correction.</td></tr><tr><td>SAPT</td><td>Separates interaction energies into electrostatic, exchange, induction and dispersion components.</td></tr><tr><td>Triple-zeta bases</td><td>More flexible electronic wavefunction representation.</td></tr><tr><td>Selected quadruple-zeta checks</td><td>Assess basis-set convergence.</td></tr><tr><td>Solvent models</td><td>Probe environmental sensitivity; implicit solvent does not replace all explicit-water effects.</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">Does that parameterize a force field?</h2>
+
+
+
+<p class="wp-block-paragraph">Not automatically. Quantum reference energies are potential training targets. To improve AMBER, CHARMM or OPLS, one must define the target interactions, choose a functional form, fit parameters, and validate on independent structures and experimental observables. There is precedent: OPLS sulfur charge-anisotropy research used off-atom sites and revised torsional parameters, and CHARMM Drude polarizable models can represent sulfur lone pairs and anisotropy. A local improvement could still degrade global folding, solvation or binding. Parameter fitting is an optimization across competing physical observables, not just a correction to a single residue.</p>
+
+
+
+<h2 class="wp-block-heading">Hydroxyproline: a particularly important extension</h2>
+
+
+
+<p class="wp-block-paragraph">Hydroxyproline (Hyp, often HYP in structure files) is indispensable to this discussion. In collagen, 4R-hydroxyproline biases pyrrolidine-ring puckering and backbone conformational preferences, helping stabilize the triple helix in the appropriate sequence position. Stereoelectronic effects, hydration, and sequence context all matter. Dedicated hydroxyproline parameters have existed for decades, and more recent collagen benchmarks report mismatches between standard force fields and experimental ring-puckering trends. The research question is therefore not merely whether Hyp is supported, but whether its ensemble of conformations and coupling to neighboring chains are correctly reproduced. A useful project would compare proline and hydroxyproline quantum ring-puckering surfaces, backbone torsions, explicit-water contacts, and interchain interactions, then test against NMR and collagen structure/dynamics data. Molecular-level improvements should be validated separately before extrapolating to fibril mechanics or living collagen materials.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Update, 24 December 2026:</strong> the <a href="https://claude.ai/artifact/HgLJSG5yzmcqwL24ESXCHD">Hydroxyproline pose picker</a> shows the ring-puckering and backbone poses from <a href="../../22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/index.html" data-original-href="https://humanavianaisymbiosis.wordpress.com/2026/11/22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/">our hydroxyproline benchmark</a> in 3D, with DFT and force-field energies side by side.</p>
+
+
+
+<h2 class="wp-block-heading">The extended amino-acid alphabet</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Residue</th><th>Physics worth studying</th></tr></thead><tbody><tr><td>Methionine</td><td>Sulfur anisotropy, polarization, dispersion, sulfur–π contacts</td></tr><tr><td>Hydroxyproline</td><td>Ring puckering, stereoelectronic effects, collagen stability</td></tr><tr><td>Hydroxylysine</td><td>Hydration and collagen crosslink chemistry</td></tr><tr><td>Cysteine</td><td>Thiolate formation, metal coordination, redox chemistry</td></tr><tr><td>Histidine</td><td>Protonation, tautomers and metal coordination</td></tr><tr><td>Tryptophan / tyrosine</td><td>Aromatic interactions, hydrogen bonding, polarization; tyrosine redox chemistry</td></tr><tr><td>Arginine</td><td>Cation–π contacts and salt bridges</td></tr><tr><td>Aspartate / glutamate</td><td>Protonation, ion coordination and hydration</td></tr><tr><td>Proline</td><td>Cis/trans isomerization and conformational constraints</td></tr><tr><td>Methionine sulfoxide</td><td>Oxidation-dependent conformations</td></tr><tr><td>Phosphoserine / phosphothreonine / phosphotyrosine</td><td>Electrostatics, signaling, ion coordination and recognition</td></tr><tr><td>Acetyllysine / methyllysine</td><td>Charge changes or epigenetic recognition</td></tr><tr><td>Selenocysteine</td><td>Selenium redox chemistry</td></tr><tr><td>Citrulline</td><td>Loss of positive charge and altered binding</td></tr><tr><td>γ-Carboxyglutamate</td><td>Calcium coordination</td></tr><tr><td>Glycosylated residues</td><td>Protein–carbohydrate interactions</td></tr><tr><td>Retinal-bound lysine</td><td>Covalent chemistry and photochemistry</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">What gets updated in the simulation ecosystem?</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Layer</th><th>Transferable update</th></tr></thead><tbody><tr><td>Classical force fields</td><td>Partial charges, torsion terms, van der Waals parameters, residue templates</td></tr><tr><td>Polarizable force fields</td><td>Polarizabilities, multipoles, off-center electrostatics</td></tr><tr><td>Neural network potentials (NNPs)</td><td>Training examples, learned weights, model checkpoints</td></tr><tr><td>Reactive potentials</td><td>Energy surfaces spanning bond formation/breaking and relevant charge/spin states</td></tr><tr><td>Protein structure prediction</td><td>Chemical representations, training data or structural priors; not automatically inherited from MD</td></tr><tr><td>Docking</td><td>Scoring terms and chemical perception</td></tr><tr><td>Residue databases</td><td>Chemical definitions and stereochemistry of modified residues</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">The propagation pathway</h2>
+
+
+
+<p class="wp-block-paragraph">There is no single universal code of molecular physics. Instead, the reusable update travels across a layered ecosystem: new quantum calculations and experimental measurements → versioned, quality-controlled reference datasets (QCArchive, SPICE, OMol25 or successors where appropriate) → refitted classical force fields (AMBER, CHARMM, OPLS, OpenFF), learned potentials (UMA, MACE, eSEN), or hybrid methods (Espaloma, ML/MM, Δ-learning) → compatible software engines (OpenMM, GROMACS, AMBER, ASE, LAMMPS) → downstream platforms and applications (Rowan, CHARMM-GUI, drug discovery, protein engineering, materials and reaction modeling). These are illustrative routes, not automatic compatibility promises: each engine or service must adopt the correct model version, topology representation, implementation and units. Existing trajectories are not retroactively improved.</p>
+
+
+
+<h2 class="wp-block-heading">Rowan: two distinct routes for improvement</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Workflow</th><th>Underlying approach and update</th></tr></thead><tbody><tr><td>Protein MD</td><td>Documented defaults: AMBER ff14SB for proteins, TIP3P water. Revised protein parameters or a supported alternative force field would require explicit adoption.</td></tr><tr><td>Protein–ligand MD</td><td>OpenFF Sage (documented default 2.3.0) for small molecules; changes to ligand and cross-interaction treatment require compatible validation.</td></tr><tr><td>Reaction modeling</td><td>Rowan documents OMol25-trained eSEN, UMA and OrbMol as qualitative options, with higher-level quantum methods for refinement. A reactive model needs appropriate reaction-path, transition-state, charge and spin coverage.</td></tr><tr><td>Geometry optimization</td><td>Updated neural potential or quantum method may improve energies and forces in its validated domain.</td></tr><tr><td>Transition-state searches</td><td>Better reactive energy surfaces may improve candidates; frequency and intrinsic reaction coordinate checks remain essential.</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Updating AMBER methionine parameters does not automatically change Rowan’s reaction model. Conversely, retraining an NNP could improve several workflows using that model, but only after deployment and appropriate validation. Fixed-topology classical MD generally cannot describe bond breaking, charge transfer or electronic excitation without additional models. A ground-state neural potential is not automatically a photochemical or excited-state simulator.</p>
+
+
+
+<h2 class="wp-block-heading">Three routes toward broadly reusable molecular physics</h2>
+
+
+
+<p class="wp-block-paragraph">UMA (Universal Models for Atoms) learns atomistic potential energy surfaces across molecular and materials domains; MACE and eSEN are additional learned approaches. Espaloma learns graph-based assignments of classical molecular mechanics parameters and can be trained on quantum and experimental targets. QCArchive provides reusable quantum-chemistry data infrastructure rather than a force field itself. SPICE and OMol25 are examples of reference datasets. These complement rather than replace one another: better data, better transferable parameters, and better learned energy surfaces each solve different bottlenecks. A CCSD(T)-level NNP, as suggested in a reply to Jogalekar, would need independent validation of accuracy and domain coverage before scaling to 100,000 proteins.</p>
+
+
+
+<h2 class="wp-block-heading">Other research directions</h2>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Project</th><th>Potential discovery</th></tr></thead><tbody><tr><td>Cholesterol–GPCR contact atlas</td><td>Residue-specific cholesterol recognition and membrane-dependent energetics</td></tr><tr><td>Histidine protonation in GPCRs</td><td>pH-dependent conformational switching</td></tr><tr><td>Dopamine–receptor interactions</td><td>Electronic contributions to ligand recognition</td></tr><tr><td>Methionine oxidation</td><td>Oxidation-dependent signaling changes</td></tr><tr><td>Lipid–protein benchmarks</td><td>Systematic deficiencies in membrane MD</td></tr><tr><td>Allosteric residue networks</td><td>Local interaction errors that may alter long-range signal transmission</td></tr><tr><td>Collagen / hydroxyproline benchmarks</td><td>Coupling between ring pucker, backbone conformation, hydration and triple-helix stability</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">A self-improving molecular physics infrastructure</h2>
+
+
+
+<p class="wp-block-paragraph">The proposed loop: mine experimentally observed structures → detect model disagreement and force-field errors → select informative geometries → perform high-level quantum calculations → curate reference data with provenance → refit or retrain candidate models → validate against independent experiments and simulations → release versioned improvements → repeat. This is a proposal, not an existing autonomous universal updater. Useful safeguards include checking fragment boundary artifacts, basis convergence, counterpoise or equivalent treatment of basis-set superposition error when applicable, charge/spin states, solvation and thermal effects, data leakage, nonredundant structure splits, uncertainty and transferability. Preserve both successful and failed benchmarks. Measure whether improvements survive from local fragments to full proteins, hydrated membranes, triple helices and higher-scale materials.</p>
+
+
+
+<h2 class="wp-block-heading">The larger opportunity</h2>
+
+
+
+<p class="wp-block-paragraph">Systematic force-field error cartography could be more consequential than merely accelerating molecular dynamics. Instead of running millions of trajectories with unchanged approximations, AI-assisted workflows could help identify and improve those approximations. The opposite perspective is equally important: scaling an inaccurate model scales its errors, and accurate fragment energies alone do not guarantee better macromolecular predictions. The ideal outcome is a continuously improving, collectively maintained, reproducible molecular physics infrastructure, where each discovery is a candidate improvement, not an unquestioned universal truth.</p>
+
+
+
+<h2 class="wp-block-heading">Sources and further reading</h2>
+
+
+
+<p class="wp-block-paragraph">The November 27 figures are from the social-media post quoted in the discussion; the earlier post below independently establishes the project’s topic. The rest of this article is an explanatory synthesis and research proposal, not original computational results.</p>
+
+
+
+<ul class="wp-block-list"><li><a href="https://twiscan.com/en/x/curiouswavefn/2124607318914728107">Jogalekar: methionine preferences in the PDB (earlier post)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5816952/">Improved Description of Sulfur Charge Anisotropy in OPLS Force Fields</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/16170799/">Hydroxyproline molecular mechanics parameters and collagen-like peptides</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12414705/">Evaluation and refinement of all-atom force fields for collagen structure and dynamics</a></li>
+<li><a href="https://www.nature.com/articles/srep12556">Hydroxyproline ring pucker and collagen triple-helix frustration</a></li>
+<li><a href="https://docs.rowansci.com/science/workflows/protein-md">Rowan protein MD documentation</a></li>
+<li><a href="https://docs.rowansci.com/applications/how-to-model-a-reaction">Rowan reaction modeling guide</a></li>
+<li><a href="https://docs.rowansci.com/concepts/methods">Rowan methods documentation</a></li>
+<li><a href="https://github.com/facebookresearch/fairchem/blob/main/docs/core/introduction.md">FAIR Chemistry / UMA</a></li>
+<li><a href="https://docs.espaloma.org/en/latest/">Espaloma documentation</a></li>
+<li><a href="https://qcarchive.molssi.org/">QCArchive</a></li></ul>
+</article></main><footer><a href="../../../../index.html">Notebook index</a> · <a href="../../../../../index.html">Fracture Atlas</a> · <a href="https://humanavianaisymbiosis.wordpress.com">Original WordPress</a></footer></body></html>
