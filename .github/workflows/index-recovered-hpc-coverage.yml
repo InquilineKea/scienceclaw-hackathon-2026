@@ -1,0 +1,35 @@
+name: Build archive member coverage index
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'recovered-data/archive-coverage-20261231/index.py'
+permissions:
+  contents: write
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download public verified scientific archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir "$RUNNER_TEMP/scientific-archives"
+          gh release download 'scienceclaw-recovered-run-data-20261231' --repo "$GITHUB_REPOSITORY" --pattern '*.zip' --dir "$RUNNER_TEMP/scientific-archives"
+      - name: Verify asset coverage and calculate exact member fingerprints
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 recovered-data/archive-coverage-20261231/index.py "$RUNNER_TEMP/scientific-archives" "$RUNNER_TEMP/archive-member-sha256-20261231.json.gz"
+          python3 - <<'PY'
+          import gzip,json,os,subprocess,pathlib
+          tag='scienceclaw-recovered-run-data-20261231'; repo=os.environ['GITHUB_REPOSITORY']
+          index=json.loads(gzip.decompress((pathlib.Path(os.environ['RUNNER_TEMP'])/'archive-member-sha256-20261231.json.gz').read_bytes()))
+          assets=json.loads(subprocess.check_output(['gh','release','view',tag,'--repo',repo,'--json','assets']))['assets']
+          by={x['name']:x for x in assets if x['name'].endswith('.zip')}
+          assert set(by)=={x['asset'] for x in index['assets']}
+          for x in index['assets']: assert by[x['asset']]['size']==x['bytes'] and by[x['asset']]['digest']=='sha256:'+x['sha256']
+          PY
+          gh release upload 'scienceclaw-recovered-run-data-20261231' "$RUNNER_TEMP/archive-member-sha256-20261231.json.gz" --repo "$GITHUB_REPOSITORY"
