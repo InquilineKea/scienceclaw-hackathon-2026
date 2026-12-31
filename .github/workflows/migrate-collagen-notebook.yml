@@ -1,0 +1,33 @@
+name: Migrate public collagen WordPress notebook
+on:
+  push:
+    branches: [main]
+    paths: ['wordpress-migration/request.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collagen-notebook-migration
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 1
+      - name: Build and validate exact public archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          if test -f docs/notebook/MANIFEST.json; then
+            echo 'Archive already exists; no overwrite.'
+            exit 0
+          fi
+          python -m pip install lxml==5.4.0
+          python wordpress-migration/migrate.py --out docs/notebook
+          python wordpress-migration/integrate.py
+          git add docs/notebook docs/index.html collagen-network-atlas/index.html README.md publish-pages.py
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Preserve all publicly published Living Collagen Matter Notebook content'
+          git push origin HEAD:main

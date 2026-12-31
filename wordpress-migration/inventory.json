@@ -1,0 +1,2468 @@
+{
+  "source": "https://humanavianaisymbiosis.wordpress.com",
+  "blog_id": 258303055,
+  "posts": [
+    {
+      "id": 1063,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/12/25/intercepting-reactive-dopamine-metabolites-without-nqo1-a-quantum-chemistry-interim-report/"
+    },
+    {
+      "id": 1046,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/12/13/when-force-fields-freeze-a-ring-what-200-nanoseconds-of-water-reveal-about-hydroxyproline-and-collagen-simulation/"
+    },
+    {
+      "id": 1045,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/12/12/beyond-dft-superintelligence-analog-computing-molecular-aging/"
+    },
+    {
+      "id": 1044,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/12/12/comparative-dark-adductome-exceptional-longevity/"
+    },
+    {
+      "id": 1043,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/12/04/pangram-spectral-uniqueness-human-ai-complementarity/"
+    },
+    {
+      "id": 1038,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/30/dendritic-spine-tortuosity-maladaptive-neuroplasticity/"
+    },
+    {
+      "id": 1037,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/28/rare-events-enzymes-anabolism-ergodicity/"
+    },
+    {
+      "id": 1035,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/28/quora-after-adam-dangelo-the-library-of-alexandria-ai-and-the-venture-capital-exit-problem/"
+    },
+    {
+      "id": 1034,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/28/from-methionine-to-hydroxyproline-toward-a-self-improving-molecular-physics-infrastructure/"
+    },
+    {
+      "id": 1033,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/26/neural-complexity-demand-response-curves-eeg-intelligence-replication/"
+    },
+    {
+      "id": 1030,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/23/institutions-life-force-simulacra-scientific-freedom-ai-race/"
+    },
+    {
+      "id": 1028,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/22/hydroxyproline-force-field-benchmark-amber-charmm-collagen/"
+    },
+    {
+      "id": 1018,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/12/superintelligence-light-cone-20-years-dark-energy-aliens-cosmic-survival/"
+    },
+    {
+      "id": 1017,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/12/charmm-gui-gromacs-amber-martini-lipid-membranes-cholesterol-gpcr-signaling/"
+    },
+    {
+      "id": 1015,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/07/ai-coding-agents-malware-emergent-legacy-code-attack-vectors/"
+    },
+    {
+      "id": 1014,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/02/graft-athena-self-improving-scientific-agent-swarms/"
+    },
+    {
+      "id": 1013,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/02/multiagent-combinatorial-explosion-constraint-graphs-decision-councils/"
+    },
+    {
+      "id": 929,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/scientific-swarms-shared-schemas-locknet-decision-program-agent-count/"
+    },
+    {
+      "id": 922,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-crosslink-location-hierarchy-720-node-toy-demo/"
+    },
+    {
+      "id": 910,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-simulation-lessons-agent-failures-better-runs/"
+    },
+    {
+      "id": 909,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/hackathon-models-honest-audit-question-map/"
+    },
+    {
+      "id": 894,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-cafe-researcher-atlas-glycation-crosslinking-ecm-aging/"
+    },
+    {
+      "id": 893,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/multiscale-collagen-scienceclaw-hackathon-presentation/"
+    },
+    {
+      "id": 801,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-background-researchers-types-aging-elastin-comparative-longevity/"
+    },
+    {
+      "id": 796,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/human-ai-symbiosis-conference-people-nima-kyoto-bci-synconetics/"
+    },
+    {
+      "id": 793,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-model-comparison-simultaneous-fitting-versus-a-no-stiffening-geometric-baseline/"
+    },
+    {
+      "id": 792,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-fully-fold-isolated-concentration-tests-still-fail-at-the-endpoints/"
+    },
+    {
+      "id": 791,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-nonlinear-shape-shared-fit-and-concentration-transfer-failures/"
+    },
+    {
+      "id": 790,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-fitting-stiffness-and-concentration-scaling-still-fails-at-higher-strains/"
+    },
+    {
+      "id": 788,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/batch-c-collagen-stiffness-correction-scale-alone-does-not-explain-transfer-failure/"
+    },
+    {
+      "id": 786,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/categoryscienceclaw-fiber-example-provenance-graph-replay/"
+    },
+    {
+      "id": 780,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/map-of-unresolved-work-collagen-agent-needs-provenance/"
+    },
+    {
+      "id": 777,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-stiffness-bioelectric-ageing-levin-lens-h100/"
+    },
+    {
+      "id": 778,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/gcp-fiber-rigidity-sweep-scienceclaw-onset-comparison/"
+    },
+    {
+      "id": 775,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-damage-tolerance-five-agent-evidence-review/"
+    },
+    {
+      "id": 751,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/type-i-collagen-calibration-held-out-gcp-argon-review/"
+    },
+    {
+      "id": 729,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/generic-fiber-mechanics-nonlinear-stress-bending-sliding-gcp-reviewed/"
+    },
+    {
+      "id": 724,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-decorin-fibronectin-continuous-fiber-pilot/"
+    },
+    {
+      "id": 723,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/controlled-2d-3d-networks-matched-stiffness-fenicsx-table/"
+    },
+    {
+      "id": 689,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/explore-the-collagen-evidence-atlas-linked-3d-fields-error-maps-and-the-research-trail/"
+    },
+    {
+      "id": 677,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/cross-link-ownership-and-clumpiness-controlled-mechanics-and-actual-collagen-density-maps/"
+    },
+    {
+      "id": 671,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-i-vii-glucosepane-connectivity-working-record/"
+    },
+    {
+      "id": 670,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/11/01/collagen-motion-degree-controlled-clustering-bending-reviewed/"
+    },
+    {
+      "id": 663,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/nonlinear-collagen-benchmark-buckling-lowers-prediction-error-sliding-does-not-help/"
+    },
+    {
+      "id": 659,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gcp-matched-budget-clustering-hubs-uniform-degree-reviewed/"
+    },
+    {
+      "id": 656,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gcp-percolation-linear-spring-rigidity-reviewed-results/"
+    },
+    {
+      "id": 644,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/alchemi-collagen-elastin-multiscale-network-roadmap-results/"
+    },
+    {
+      "id": 643,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/organoid-gene-expression-collagen-network-156-gel-simulation/"
+    },
+    {
+      "id": 636,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/measured-3d-collagen-held-out-rheology-local-strain-benchmark/"
+    },
+    {
+      "id": 615,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/martini-collagen-1-ns-relative-protocol-continuation-and-verified-full-scientific-export/"
+    },
+    {
+      "id": 598,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gcp-e2-curvature-resolution-argon-reviewed-controls/"
+    },
+    {
+      "id": 593,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/organoid-finite-attachment-springs-shell-patch-followup/"
+    },
+    {
+      "id": 589,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/martini-collagen-relative-pulling-passes-a-15-ps-test-pressure-equivalence-blocks-reproduction/"
+    },
+    {
+      "id": 574,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/organoid-damage-shell-patch-bending-compression-attachment-followup/"
+    },
+    {
+      "id": 570,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/martini-collagen-control-attempt-inputs-recovered-pulling-blocker/"
+    },
+    {
+      "id": 554,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/fabricating-collagen-networks-hypothesis-testing-matched-stiffness/"
+    },
+    {
+      "id": 553,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-renormalizing-collagen-crosslink-damage/"
+    },
+    {
+      "id": 538,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-organoid-scaffold-topology-search-2d/"
+    },
+    {
+      "id": 543,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-colbreaker-collagen-damage-location/"
+    },
+    {
+      "id": 542,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-martini3-collagen-clustering/"
+    },
+    {
+      "id": 541,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/open-question-atomistic-glucosepane-colbuilder/"
+    },
+    {
+      "id": 540,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/unfinished-collagen-glucosepane-density-clustering/"
+    },
+    {
+      "id": 494,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/nebius-lammps-rotational-bonded-particle-bundle-pilot/"
+    },
+    {
+      "id": 465,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/bounded-google-cloud-collagen-rigidity-workflow/"
+    },
+    {
+      "id": 457,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-rigidity-audit-324-cases-independent-load-paths-buckling/"
+    },
+    {
+      "id": 418,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/fcc3d-normalization-full-solver-validation-architecture-atlas/"
+    },
+    {
+      "id": 407,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/what-molecular-coupling-changes-in-our-earlier-collagen-deformation-runs-interim-3d-results/"
+    },
+    {
+      "id": 285,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-architecture-studio-editable-3d-homogenization/"
+    },
+    {
+      "id": 284,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/artificial-life-computational-matter-spectra-resolvents-swarm-notebook/"
+    },
+    {
+      "id": 283,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/toy-models-statistical-mechanics-heterogeneous-agent-swarms-material-computation/"
+    },
+    {
+      "id": 275,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/selective-resonance-sparsity-harmonics-koopman-pseudospectra/"
+    },
+    {
+      "id": 272,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/material-computation-selective-plasticity-multiscale-invariants/"
+    },
+    {
+      "id": 273,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-cuda-parity-normalization-3d-architecture-atlas/"
+    },
+    {
+      "id": 271,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/dityrosine-on-the-h100-separate-stretching-and-rotation-then-conditional-3d-yap/"
+    },
+    {
+      "id": 262,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/four-worker-collagen-collective-fault-repair-benchmark/"
+    },
+    {
+      "id": 258,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-graph-audit-largest-size-time-step-rate-controls/"
+    },
+    {
+      "id": 247,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-transition-atlas-h100-results-sliding-contact-feedback/"
+    },
+    {
+      "id": 235,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/controlled-collagen-connectivity-clustering-hub-bias-cpu-sweeps/"
+    },
+    {
+      "id": 224,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/nqo1-p187s-bppsa-dicoumarol-eight-short-md-runs/"
+    },
+    {
+      "id": 217,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-aging-topology-crosslink-placement/"
+    },
+    {
+      "id": 215,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/h100-follow-up-3d-collagen-inspired-mechanics-controlled-junction-angles-and-conditional-yap-activity/"
+    },
+    {
+      "id": 206,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/ppg9-baseline-three-complete-1ns-replicas-results/"
+    },
+    {
+      "id": 205,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-only-gripping-interface-load-transfer-lammps-pilot/"
+    },
+    {
+      "id": 204,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/lammps-collagen-elastin-interface-pilot-source-data/"
+    },
+    {
+      "id": 198,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/"
+    },
+    {
+      "id": 192,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/controlled-h100-results-junction-geometry-reshapes-force-fields-and-conditional-yap-gene-activity/"
+    },
+    {
+      "id": 183,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/hypothesis-collagen-junction-angle-spread-patterns-mechanosignaling-across-organoids/"
+    },
+    {
+      "id": 178,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/all-research-visualizations-interactive-explorers-animations-figures/"
+    },
+    {
+      "id": 179,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-aging-topology-500-preliminary-simulations/"
+    },
+    {
+      "id": 173,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gemini-argon-collagen-md-critique-network-phase-regimes/"
+    },
+    {
+      "id": 165,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-resilience-aging-big-picture-overview/"
+    },
+    {
+      "id": 164,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/glucosepane-dityrosine-collagen-paired-md-pilot/"
+    },
+    {
+      "id": 163,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/pyd-dpd-collagen-md-stability-pilot/"
+    },
+    {
+      "id": 162,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-matrix-calibration-h100-rheology-results/"
+    },
+    {
+      "id": 152,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-decorin-gag-molecular-pilot-why-equilibration-matters/"
+    },
+    {
+      "id": 141,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/fracture-atlas-collagen-network-toughness-pressure-acceleration/"
+    },
+    {
+      "id": 146,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/fracture-atlas-full-data-source-methods/"
+    },
+    {
+      "id": 145,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/nonlinear-pnipam-pdms-h100-codesign-results/"
+    },
+    {
+      "id": 140,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-followup-h5-h8-completed-brev-crosslinks/"
+    },
+    {
+      "id": 128,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-elastin-coupling-parallel-load-sharing-cpu-results/"
+    },
+    {
+      "id": 127,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-elastin-two-network-cpu-complete-data-source/"
+    },
+    {
+      "id": 222,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-setpoint-scar-negative-model-check/"
+    },
+    {
+      "id": 121,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gemini-collagen-review-findings-eight-reviewer-report/"
+    },
+    {
+      "id": 120,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/pnipam-pdms-h100-literature-grounded-material-design/"
+    },
+    {
+      "id": 110,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/programmable-materials-h100-codesign-pipeline-results/"
+    },
+    {
+      "id": 101,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/oxidative-tensegrity-collagen-crosslinks-mechanics-aging/"
+    },
+    {
+      "id": 96,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-collagen-brev-alchemi-results/"
+    },
+    {
+      "id": 97,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-alchemi-collagen-data-code-logs/"
+    },
+    {
+      "id": 93,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/agent-critiques-five-ai-reviewers-read-every-post-on-this-blog/"
+    },
+    {
+      "id": 71,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-protein-protein-interactions-sites-partners/"
+    },
+    {
+      "id": 60,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/where-is-the-damage-tissue-collagen-cellular-carbonyl-models/"
+    },
+    {
+      "id": 55,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-static-security-review-md-gates/"
+    },
+    {
+      "id": 54,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/carbonyl-damage-atlas-reproducibility-agent-contracts/"
+    },
+    {
+      "id": 50,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/cell-free-collagen-topology-atlas-branching-hierarchy-connectivity/"
+    },
+    {
+      "id": 42,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-extreme-longevity-species-dossiers/"
+    },
+    {
+      "id": 41,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-orthogonal-design-active-learning-agents/"
+    },
+    {
+      "id": 40,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/scienceclaw-lab-pipeline-comparative-tissue-crosslinks/"
+    },
+    {
+      "id": 31,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-gromacs-pilot-results-4hne-study-plan/"
+    },
+    {
+      "id": 30,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/gromacs-collagen-4hne-reproducibility-supplement/"
+    },
+    {
+      "id": 29,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/executed-cpu-collagen-nqo1-dynamics-gpu-md-pending/"
+    },
+    {
+      "id": 21,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-aging-crosslink-topology-nqo1-p187s-research-log/"
+    },
+    {
+      "id": 18,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/collagen-crosslink-topology-nqo1-p187s-rescue-computational-pilot/"
+    },
+    {
+      "id": 7,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/29/computational-matter-zoo-modal-biodiversity/"
+    },
+    {
+      "id": 5,
+      "link": "https://humanavianaisymbiosis.wordpress.com/2026/10/29/cyber-immune-exocortex-human-avian-ai-symbiosis-2/"
+    }
+  ],
+  "pages": [
+    {
+      "id": 1039,
+      "link": "https://humanavianaisymbiosis.wordpress.com/for-ai-agents/"
+    },
+    {
+      "id": 1031,
+      "link": "https://humanavianaisymbiosis.wordpress.com/research-program-index/nqo1-proteostasis-moe-chaperones-dubtacs/"
+    },
+    {
+      "id": 696,
+      "link": "https://humanavianaisymbiosis.wordpress.com/collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/martini-lincs-diagnosis-20261031/"
+    },
+    {
+      "id": 588,
+      "link": "https://humanavianaisymbiosis.wordpress.com/research-program-index/"
+    },
+    {
+      "id": 289,
+      "link": "https://humanavianaisymbiosis.wordpress.com/research-log/"
+    },
+    {
+      "id": 288,
+      "link": "https://humanavianaisymbiosis.wordpress.com/research-roadmap/"
+    },
+    {
+      "id": 287,
+      "link": "https://humanavianaisymbiosis.wordpress.com/research-index/"
+    },
+    {
+      "id": 69,
+      "link": "https://humanavianaisymbiosis.wordpress.com/collagen-atomistic-lammps-calibration-pilot/"
+    },
+    {
+      "id": 53,
+      "link": "https://humanavianaisymbiosis.wordpress.com/collagen-hydroxylation-tensegrity-prestress-pilot/"
+    },
+    {
+      "id": 43,
+      "link": "https://humanavianaisymbiosis.wordpress.com/scienceclaw-comparative-collagen-aging-research-hub/"
+    },
+    {
+      "id": 24,
+      "link": "https://humanavianaisymbiosis.wordpress.com/snt5382-molecular-dynamics-pilot-crosslink-inhibitors/"
+    },
+    {
+      "id": 12,
+      "link": "https://humanavianaisymbiosis.wordpress.com/collagen-jamming-aging-crosslinks-mechanotransduction-scienceclaw/"
+    },
+    {
+      "id": 1,
+      "link": "https://humanavianaisymbiosis.wordpress.com/"
+    }
+  ],
+  "media": [
+    {
+      "id": 1055,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-forcefield-benchmark-appendix-corrected.pdf",
+      "name": "1055-hyp-forcefield-benchmark-appendix-corrected.pdf",
+      "bytes": 263481,
+      "sha256": "37b2c0dde503bdd90afa3c2b08a1a8915a8e45dc008ba4a88f609028179a71f9",
+      "mime_type": "application/pdf",
+      "title": "Hyp Forcefield Benchmark Appendix&nbsp;Corrected",
+      "parent": 1028
+    },
+    {
+      "id": 1054,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-ff-fig4-pucker-free-energy-surfaces-corrected.png",
+      "name": "1054-hyp-ff-fig4-pucker-free-energy-surfaces-corrected.png",
+      "bytes": 284978,
+      "sha256": "07d7657a976d8e94ffbf54d011be5b33eeac527772610919930cf59b619d4eb8",
+      "mime_type": "image/png",
+      "title": "Hyp Ff Fig4 Pucker Free Energy Surfaces&nbsp;Corrected",
+      "parent": 1028
+    },
+    {
+      "id": 1053,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-ff-fig3-pucker-populations-corrected.png",
+      "name": "1053-hyp-ff-fig3-pucker-populations-corrected.png",
+      "bytes": 106736,
+      "sha256": "bcaa15f1cf26741f087aad74e9364823a08c25585f1837002af8f7f882b7bb0e",
+      "mime_type": "image/png",
+      "title": "Hyp Ff Fig3 Pucker Populations&nbsp;Corrected",
+      "parent": 1028
+    },
+    {
+      "id": 1049,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/12/fig_all_scans_comparison.png",
+      "name": "1049-fig_all_scans_comparison.png",
+      "bytes": 367833,
+      "sha256": "911c53080e43c889a2dfe82f74046a82df5fa102d070cf1b06edc1900989414f",
+      "mime_type": "image/png",
+      "title": "fig_all_scans_comparison.png",
+      "parent": 1046
+    },
+    {
+      "id": 1048,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/12/fig_pucker_md.png",
+      "name": "1048-fig_pucker_md.png",
+      "bytes": 152410,
+      "sha256": "22bed98cec1169bbae3b37af6901b55fb6d781d0a393c408e491b5b0171d8877",
+      "mime_type": "image/png",
+      "title": "fig_pucker_md.png",
+      "parent": 1046
+    },
+    {
+      "id": 1027,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-forcefield-benchmark-appendix.pdf",
+      "name": "1027-hyp-forcefield-benchmark-appendix.pdf",
+      "bytes": 259661,
+      "sha256": "f1e1eacdf53df41888e1ccf1b71098331db586b65fea599a461bb93e0406fa14",
+      "mime_type": "application/pdf",
+      "title": "Hydroxyproline force-field benchmark: data and code appendix&nbsp;(PDF)",
+      "parent": null
+    },
+    {
+      "id": 1026,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-ff-fig7-helix-residue-interactions.png",
+      "name": "1026-hyp-ff-fig7-helix-residue-interactions.png",
+      "bytes": 155219,
+      "sha256": "045639907ca26cb74d4d7ce34efb3f1ece1786f47c35296dc4c6a5f5c10da77e",
+      "mime_type": "image/png",
+      "title": "Hyp benchmark Fig 7: triple-helix residue interaction&nbsp;maps",
+      "parent": null
+    },
+    {
+      "id": 1025,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-ff-fig6-forcefield-divergence.png",
+      "name": "1025-hyp-ff-fig6-forcefield-divergence.png",
+      "bytes": 240568,
+      "sha256": "43114ec1ffd0f46585aa22e6a92b4f4ed48c38f4c5b584beffaac25d5a906288",
+      "mime_type": "image/png",
+      "title": "Hyp benchmark Fig 6: where force fields&nbsp;diverge",
+      "parent": null
+    },
+    {
+      "id": 1024,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-ff-fig5-convergence.png",
+      "name": "1024-hyp-ff-fig5-convergence.png",
+      "bytes": 76985,
+      "sha256": "5dc9639a3e97a8084130ef7d2c339243b6633691f678a020485cb90eefd857e8",
+      "mime_type": "image/png",
+      "title": "Hyp benchmark Fig 5: convergence of Hyp endo&nbsp;population",
+      "parent": null
+    },
+    {
+      "id": 1023,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-ff-fig4-pucker-free-energy-surfaces.png",
+      "name": "1023-hyp-ff-fig4-pucker-free-energy-surfaces.png",
+      "bytes": 275979,
+      "sha256": "ba3001509b811d74d438cd54b8d1cfe598c06f9997a17bc572ddedf6ad949432",
+      "mime_type": "image/png",
+      "title": "Hyp benchmark Fig 4: ring-pucker free-energy&nbsp;surfaces",
+      "parent": null
+    },
+    {
+      "id": 1022,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-ff-fig3-pucker-populations.png",
+      "name": "1022-hyp-ff-fig3-pucker-populations.png",
+      "bytes": 85175,
+      "sha256": "da45700015754476b36816135baf641edc9affb8a8b8587b99cb7c4c53ac5154",
+      "mime_type": "image/png",
+      "title": "Hyp benchmark Fig 3: C-gamma-endo populations vs&nbsp;NMR",
+      "parent": null
+    },
+    {
+      "id": 1021,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-ff-fig2-psi-scan.png",
+      "name": "1021-hyp-ff-fig2-psi-scan.png",
+      "bytes": 101854,
+      "sha256": "d7c8f11764cd1486a4e7abdc5a8f209da1aceb0bca5448b27b0ec5612f0a0390",
+      "mime_type": "image/png",
+      "title": "Hyp benchmark Fig 2: backbone psi&nbsp;scan",
+      "parent": null
+    },
+    {
+      "id": 1020,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/hyp-ff-fig1-dft-vs-mm-pucker.png",
+      "name": "1020-hyp-ff-fig1-dft-vs-mm-pucker.png",
+      "bytes": 186311,
+      "sha256": "dffcc535c9674267d41559f53791b78732498635fbf100bd999de0fdd50e4916",
+      "mime_type": "image/png",
+      "title": "Hyp benchmark Fig 1: ring-pucker scan, DFT vs five force&nbsp;fields",
+      "parent": null
+    },
+    {
+      "id": 1011,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/actual-collagen-clustered-vs-dispersed.png",
+      "name": "1011-actual-collagen-clustered-vs-dispersed.png",
+      "bytes": 881893,
+      "sha256": "d981a843a212cbddc9b16c60f1c10690ee6681ec80c386a3cf69d90e9ba15829",
+      "mime_type": "image/png",
+      "title": "Actual collagen geometry: clustered versus dispersed five-glucosepane placement",
+      "parent": 677
+    },
+    {
+      "id": 930,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/4hne-qm-screen-20261101.png",
+      "name": "930-4hne-qm-screen-20261101.png",
+      "bytes": 240548,
+      "sha256": "682c71526fab5993967d06e074cf9e692d413627c99e69e74c4e554289d47529",
+      "mime_type": "image/png",
+      "title": "4-HNE candidate: completed QM rejection&nbsp;screen",
+      "parent": 31
+    },
+    {
+      "id": 921,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-crosslink-locations-toy-model.png",
+      "name": "921-collagen-crosslink-locations-toy-model.png",
+      "bytes": 223962,
+      "sha256": "eef34ed12d03ecfa2c4d982e25841fe12f3124b1b48ff79cc0df4488006a2947",
+      "mime_type": "image/png",
+      "title": "Five levels of collagen cross-link&nbsp;placement",
+      "parent": null
+    },
+    {
+      "id": 920,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-glucosepane-vs-pyridinoline-schematic.png",
+      "name": "920-collagen-glucosepane-vs-pyridinoline-schematic.png",
+      "bytes": 83366,
+      "sha256": "2becb110a819fd7dfb6a48ee3232610dc366375e3f372bb9a617068f034a2efd",
+      "mime_type": "image/png",
+      "title": "Glucosepane versus PYD cross-link&nbsp;chemistry",
+      "parent": null
+    },
+    {
+      "id": 919,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-toy-3d-helix-network-illustration.png",
+      "name": "919-collagen-toy-3d-helix-network-illustration.png",
+      "bytes": 291576,
+      "sha256": "146db8ab5c6a1013d767b005d677a3d3e1bcf8d0ff18bc8c77b9abe915708df6",
+      "mime_type": "image/png",
+      "title": "Stylized triple-helix network&nbsp;embedding",
+      "parent": null
+    },
+    {
+      "id": 918,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-toy-force-extension-rupture.png",
+      "name": "918-collagen-toy-force-extension-rupture.png",
+      "bytes": 186766,
+      "sha256": "22de9b90d163e4676c17f42b9aa83590547a555b04d426c8a1360c4b735f482d",
+      "mime_type": "image/png",
+      "title": "Illustrative cross-link rupture and force-extension&nbsp;curves",
+      "parent": null
+    },
+    {
+      "id": 917,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-toy-load-recruitment-heatmap.png",
+      "name": "917-collagen-toy-load-recruitment-heatmap.png",
+      "bytes": 138369,
+      "sha256": "5de91c481972979c7da4afb24d031f3653328e892b2a86137c2130a43a03c828",
+      "mime_type": "image/png",
+      "title": "Load recruitment across a collagen-inspired network",
+      "parent": null
+    },
+    {
+      "id": 916,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-toy-intermicrofibril-slip-stiffness.png",
+      "name": "916-collagen-toy-intermicrofibril-slip-stiffness.png",
+      "bytes": 88407,
+      "sha256": "847a544244a8da2cbdda328373e7201378dbed7d26f8fd4908e70387994973d4",
+      "mime_type": "image/png",
+      "title": "Intermicrofibrillar slip resistance across cross-link&nbsp;types",
+      "parent": null
+    },
+    {
+      "id": 915,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-toy-chain-pull-stiffness-24seeds.png",
+      "name": "915-collagen-toy-chain-pull-stiffness-24seeds.png",
+      "bytes": 101402,
+      "sha256": "a02f0b82992fc7afcd0b4e0c7337a88f4a1be283181ca6720f8a0ec17c457548",
+      "mime_type": "image/png",
+      "title": "Effect of cross-link location on axial pulling&nbsp;stiffness",
+      "parent": null
+    },
+    {
+      "id": 914,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-hierarchy-chain-helix-fibril.png",
+      "name": "914-collagen-hierarchy-chain-helix-fibril.png",
+      "bytes": 159249,
+      "sha256": "d28e1c5bbd886436f1d6e0c4d25ee74b9f4584abe4b2a898753f4b0af9bf2264",
+      "mime_type": "image/png",
+      "title": "Collagen hierarchy from alpha chains to&nbsp;fibril",
+      "parent": null
+    },
+    {
+      "id": 913,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-hierarchical-toy-demo-overview.png",
+      "name": "913-collagen-hierarchical-toy-demo-overview.png",
+      "bytes": 312777,
+      "sha256": "92b124fc8173ea4077263beb2eb256a404c824eaa9208f4a995f89976b2fb88f",
+      "mime_type": "image/png",
+      "title": "Collagen hierarchical cross-link toy model&nbsp;overview",
+      "parent": null
+    },
+    {
+      "id": 892,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/multiscale-collagen-scienceclaw-20261101-v1.pdf",
+      "name": "892-multiscale-collagen-scienceclaw-20261101-v1.pdf",
+      "bytes": 2382157,
+      "sha256": "042468359895fc9efe04bcaee31fb4e508253d1d98b5c972e565560c3440b790",
+      "mime_type": "application/pdf",
+      "title": "Multiscale collagen architecture — hackathon&nbsp;presentation",
+      "parent": null
+    },
+    {
+      "id": 784,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/categoryscienceclaw-fiber-audit-graph.png",
+      "name": "784-categoryscienceclaw-fiber-audit-graph.png",
+      "bytes": 181362,
+      "sha256": "681f74b05f82d03eca52f608eb24a586c24255397cc44b8e9347b856707809b3",
+      "mime_type": "image/png",
+      "title": "CategoryScienceClaw fiber-network audit graph: deterministic&nbsp;replay",
+      "parent": null
+    },
+    {
+      "id": 774,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/bioelectric-ageing-significance.png",
+      "name": "774-bioelectric-ageing-significance.png",
+      "bytes": 120317,
+      "sha256": "52bb8a987cb6938bb7dd5e591b8a85eeba1d675bf8023edf266ffcf7b6e3d7b1",
+      "mime_type": "image/png",
+      "title": "Simulated bioelectric ageing: significant changes with&nbsp;crosslinking",
+      "parent": null
+    },
+    {
+      "id": 750,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-calibration-20261101-validation.png",
+      "name": "750-collagen-calibration-20261101-validation.png",
+      "bytes": 80904,
+      "sha256": "10099ddb7ca49ce36e18220af64aa50b224a636bfeedbf900484a4c92e7467c2",
+      "mime_type": "image/png",
+      "title": "Collagen pore calibration and batch transfer&nbsp;failure",
+      "parent": null
+    },
+    {
+      "id": 749,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-calibration-20261101-curves.png",
+      "name": "749-collagen-calibration-20261101-curves.png",
+      "bytes": 343189,
+      "sha256": "ffb3b87d037978696c8709a877291da95b1bc98439f389ef801a76f118f91c53",
+      "mime_type": "image/png",
+      "title": "Type I collagen calibration and held-out&nbsp;predictions",
+      "parent": null
+    },
+    {
+      "id": 737,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-4hne-precision-pilot-20261101.png",
+      "name": "737-gcp-4hne-precision-pilot-20261101.png",
+      "bytes": 334082,
+      "sha256": "095f4a639ff125bafd46372f61bc46d2cccfa1e8cdfc7d761b34947be20976bb",
+      "mime_type": "image/png",
+      "title": "GCP 4-HNE candidate pilot: precision repair and measured&nbsp;trajectories",
+      "parent": 31
+    },
+    {
+      "id": 728,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/generic-nonlinear-fiber-stress_strain_sliding-20261101.png",
+      "name": "728-generic-nonlinear-fiber-stress_strain_sliding-20261101.png",
+      "bytes": 141143,
+      "sha256": "fbe1fbf530793e0fec4380769081055e136f42d9b2233d40a89390e2fc27122b",
+      "mime_type": "image/png",
+      "title": "Generic fiber model: nonlinear load response and unresolved small friction&nbsp;loss",
+      "parent": null
+    },
+    {
+      "id": 727,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/generic-nonlinear-fiber-fiber_stress_fields-20261101.png",
+      "name": "727-generic-nonlinear-fiber-fiber_stress_fields-20261101.png",
+      "bytes": 381855,
+      "sha256": "fa3c8e9cf9eef6069da9c0ca85846a06724a990b68c5c196d4ed78811237b197",
+      "mime_type": "image/png",
+      "title": "Generic curved-fiber model: axial stress fields at 20%&nbsp;extension",
+      "parent": null
+    },
+    {
+      "id": 722,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/google-model-schematic-2.png",
+      "name": "722-google-model-schematic-2.png",
+      "bytes": 4324504,
+      "sha256": "7bedd909fb361e62395b367c8a4edeb4caae84c1ba7c38be6cc0ce853df95af1",
+      "mime_type": "image/png",
+      "title": "Collagen–protein mechanisms: reduced-model&nbsp;schematic",
+      "parent": null
+    },
+    {
+      "id": 721,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/event-shear-distributed.gif",
+      "name": "721-event-shear-distributed.gif",
+      "bytes": 3727681,
+      "sha256": "3e2eb24ea00c4b69744a9938f10b474ba7bcaabd7c3a733db83efafb78fc977b",
+      "mime_type": "image/gif",
+      "title": "event shear distributed",
+      "parent": null
+    },
+    {
+      "id": 720,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/event-shear-clustered.gif",
+      "name": "720-event-shear-clustered.gif",
+      "bytes": 3727681,
+      "sha256": "d8b25a70381102f568899b35b45592a66f3844b56e86808d3b44e4f26b096ff0",
+      "mime_type": "image/gif",
+      "title": "event shear clustered",
+      "parent": null
+    },
+    {
+      "id": 719,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/event-shear-intact.gif",
+      "name": "719-event-shear-intact.gif",
+      "bytes": 3727681,
+      "sha256": "10e6bdfa19f8a50b6236070de2751645b5b46cf6e99a04eb05f7db40625d9984",
+      "mime_type": "image/gif",
+      "title": "event shear intact",
+      "parent": null
+    },
+    {
+      "id": 718,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/event-tension-distributed.gif",
+      "name": "718-event-tension-distributed.gif",
+      "bytes": 3727681,
+      "sha256": "070f7b2f6721392d4977a0713c05ac34c541a5e981452b2190f1ad738baf14ee",
+      "mime_type": "image/gif",
+      "title": "event tension distributed",
+      "parent": null
+    },
+    {
+      "id": 717,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/event-tension-clustered.gif",
+      "name": "717-event-tension-clustered.gif",
+      "bytes": 3727681,
+      "sha256": "bd709cf329cc5133a2ae9a3c06e6cec815da3a4b2fc46c13349837933bfdd5c6",
+      "mime_type": "image/gif",
+      "title": "event tension clustered",
+      "parent": null
+    },
+    {
+      "id": 716,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/event-tension-intact.gif",
+      "name": "716-event-tension-intact.gif",
+      "bytes": 3727681,
+      "sha256": "1211987c5f3f5612f1c3121195d89a9c6875dcb821874da61d54aaec0021c566",
+      "mime_type": "image/gif",
+      "title": "event tension intact",
+      "parent": null
+    },
+    {
+      "id": 715,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/event-network-work-shear.jpg",
+      "name": "715-event-network-work-shear.jpg",
+      "bytes": 55489,
+      "sha256": "d0e0670010537212d014a08b12d74344cdb0421b97a84e98e1ff2743c9971354",
+      "mime_type": "image/jpeg",
+      "title": "event network work&nbsp;shear",
+      "parent": null
+    },
+    {
+      "id": 714,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/event-network-work-tension.jpg",
+      "name": "714-event-network-work-tension.jpg",
+      "bytes": 54684,
+      "sha256": "7000d9559a0d49299e2791a869062472ea6949d2dfb4a37b2102d912e0034706",
+      "mime_type": "image/jpeg",
+      "title": "event network work&nbsp;tension",
+      "parent": null
+    },
+    {
+      "id": 713,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/fenicsx-damage-scatter.jpg",
+      "name": "713-fenicsx-damage-scatter.jpg",
+      "bytes": 42687,
+      "sha256": "b3dc99b8be14ae326a8ab692ee0877c632da99f229f4810f5ffdb59cd7fb8d30",
+      "mime_type": "image/jpeg",
+      "title": "fenicsx damage scatter",
+      "parent": null
+    },
+    {
+      "id": 712,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/fenicsx-heatmap.jpg",
+      "name": "712-fenicsx-heatmap.jpg",
+      "bytes": 49530,
+      "sha256": "01c07b786b45177dcefb432d4d09e1dd07c130812cad20961bb9cbae9eca906e",
+      "mime_type": "image/jpeg",
+      "title": "fenicsx heatmap",
+      "parent": null
+    },
+    {
+      "id": 711,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/fenicsx-acceptance.jpg",
+      "name": "711-fenicsx-acceptance.jpg",
+      "bytes": 57035,
+      "sha256": "c4647bc7a8fa0085b085f84cfc654c127fec2dae29757dd717c520fd6eff625f",
+      "mime_type": "image/jpeg",
+      "title": "FEniCSx numerical acceptance: two different&nbsp;denominators",
+      "parent": null
+    },
+    {
+      "id": 699,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-integrated-microrheology.jpg",
+      "name": "699-collagen-integrated-microrheology.jpg",
+      "bytes": 103543,
+      "sha256": "1b6d8cb35fa87f9147492e189a31b26dc299fecbbe973c6f4f0cd0f4a247ebc9",
+      "mime_type": "image/jpeg",
+      "title": "Microrheology comparisons inside the Collagen Evidence&nbsp;Atlas",
+      "parent": 689
+    },
+    {
+      "id": 698,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-integrated-crosslinks.jpg",
+      "name": "698-collagen-integrated-crosslinks.jpg",
+      "bytes": 109766,
+      "sha256": "dce06a0c6c260957ba6d2b78ff41b51b839a9e9ccb81c2fef6275c499789f009",
+      "mime_type": "image/jpeg",
+      "title": "Crosslink placement comparisons inside the Collagen Evidence&nbsp;Atlas",
+      "parent": 689
+    },
+    {
+      "id": 688,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-evidence-atlas-preview.jpg",
+      "name": "688-collagen-evidence-atlas-preview.jpg",
+      "bytes": 88917,
+      "sha256": "dd4c26518cdaefd2477757e50118fae3168960cc31f25944105f62f4e01cd054",
+      "mime_type": "image/jpeg",
+      "title": "Collagen Evidence Atlas — interactive measured, predicted and residual&nbsp;fields",
+      "parent": null
+    },
+    {
+      "id": 680,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/same-model-geometry-kde-stiffness.jpg",
+      "name": "680-same-model-geometry-kde-stiffness.jpg",
+      "bytes": 178501,
+      "sha256": "54580076175d739a26c39a79fdb49a1d73a2789d799d3554b40d3ed61f3760fb",
+      "mime_type": "image/jpeg",
+      "title": "Same-model junction geometry, KDE and solved&nbsp;stiffness",
+      "parent": null
+    },
+    {
+      "id": 679,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-shape-junction-opportunities.jpg",
+      "name": "679-collagen-shape-junction-opportunities.jpg",
+      "bytes": 138241,
+      "sha256": "f9a27018169d6b3553bf60707d58d53b3784e1f4eb67276652ffcffdc5c8a746",
+      "mime_type": "image/jpeg",
+      "title": "Actual collagen shape, formed junctions and 3D lysine–arginine&nbsp;proximity",
+      "parent": null
+    },
+    {
+      "id": 676,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/actual-crosslink-kde-h2.jpg",
+      "name": "676-actual-crosslink-kde-h2.jpg",
+      "bytes": 120705,
+      "sha256": "36f934c96fd1fa8a02dac06018e34ecea86a08e58c8ee58501f12db48cec1aa8",
+      "mime_type": "image/jpeg",
+      "title": "Actual collagen-model junction KDE at 2&nbsp;nm",
+      "parent": null
+    },
+    {
+      "id": 675,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/ownership-clustering-stiffness.jpg",
+      "name": "675-ownership-clustering-stiffness.jpg",
+      "bytes": 97759,
+      "sha256": "a1378795f33daafb00a6ffdbeb3edd6f56f7c7d7ae95df7b4975701ac80879c8",
+      "mime_type": "image/jpeg",
+      "title": "Actual mechanical-model stiffness: ownership, placement and grip&nbsp;conditions",
+      "parent": null
+    },
+    {
+      "id": 674,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/ownership-clustering-recorded-states.gif",
+      "name": "674-ownership-clustering-recorded-states.gif",
+      "bytes": 515487,
+      "sha256": "b75013cea0e54d3851c6a47365cbedca508db044aa506eec853712fd46cdf543",
+      "mime_type": "image/gif",
+      "title": "Two versus three mechanical owners: four actual solved&nbsp;states",
+      "parent": null
+    },
+    {
+      "id": 672,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/collagen-i-vii-architecture.jpg",
+      "name": "672-collagen-i-vii-architecture.jpg",
+      "bytes": 124218,
+      "sha256": "8bab253d438cfbc762c79b01772a0e8db5fb4837c7003b752d7f4e060ba9cfab",
+      "mime_type": "image/jpeg",
+      "title": "Collagen I and VII: architecture and connection&nbsp;placement",
+      "parent": 671
+    },
+    {
+      "id": 669,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/gcp-degree-fixed-constrained_mechanics-20261031.png",
+      "name": "669-gcp-degree-fixed-constrained_mechanics-20261031.png",
+      "bytes": 271218,
+      "sha256": "6241e1683973c02d49a2cdc8785fd4b81a17db95ec4681ca39307ecfb465e5ba",
+      "mime_type": "image/png",
+      "title": "Controlled triangle rewiring and weak-bending&nbsp;sensitivity",
+      "parent": null
+    },
+    {
+      "id": 668,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/11/gcp-degree-fixed-constrained_triangles-20261031.png",
+      "name": "668-gcp-degree-fixed-constrained_triangles-20261031.png",
+      "bytes": 266521,
+      "sha256": "a43617be98775fff429e47c25ed5475d65a5f85317399132f40499c72192a462",
+      "mime_type": "image/png",
+      "title": "Triangle variation at exact per-node degree and matched spatial&nbsp;budgets",
+      "parent": null
+    },
+    {
+      "id": 662,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/nonlinear-prediction-3d.gif",
+      "name": "662-nonlinear-prediction-3d.gif",
+      "bytes": 1626524,
+      "sha256": "975e5b3b2c88d76808234f1709fe524c87861a5c354ae4f1270e7dfeb3008297",
+      "mime_type": "image/gif",
+      "title": "Measured and nonlinear collagen displacement&nbsp;fields",
+      "parent": null
+    },
+    {
+      "id": 661,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/selection.jpg",
+      "name": "661-selection.jpg",
+      "bytes": 83181,
+      "sha256": "b5834b774e40f291352efa2979a7ecf1524f03c8d6ad0c98657c2ad7bc59389c",
+      "mime_type": "image/jpeg",
+      "title": "Frozen twelve-arm collagen parameter&nbsp;selection",
+      "parent": null
+    },
+    {
+      "id": 660,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/comparison.jpg",
+      "name": "660-comparison.jpg",
+      "bytes": 102875,
+      "sha256": "ec082c4dfb0f3b4296f04767bac29c8935f5c16797f2eaffda71b2e70d853440",
+      "mime_type": "image/jpeg",
+      "title": "Nonlinear collagen prediction&nbsp;comparison",
+      "parent": null
+    },
+    {
+      "id": 658,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-matched-budget-mechanical_comparison-20261031.png",
+      "name": "658-gcp-matched-budget-mechanical_comparison-20261031.png",
+      "bytes": 148878,
+      "sha256": "f8a589493bfd43fd39f70e99db63da3862601c7a2c156459a6cbc761234a2f7c",
+      "mime_type": "image/png",
+      "title": "Matched-budget axial and shear spring&nbsp;response",
+      "parent": null
+    },
+    {
+      "id": 657,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-matched-budget-topology_matching-20261031.png",
+      "name": "657-gcp-matched-budget-topology_matching-20261031.png",
+      "bytes": 214973,
+      "sha256": "d5b86ddaebee5c99ad29968884aa1363bf5f969a6635722eab5378b66a3b2e30",
+      "mime_type": "image/png",
+      "title": "Achieved topology under matched spring&nbsp;budgets",
+      "parent": null
+    },
+    {
+      "id": 655,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-fcc-whole-sample-rigidity-20261031.png",
+      "name": "655-gcp-fcc-whole-sample-rigidity-20261031.png",
+      "bytes": 133568,
+      "sha256": "f8fc9c718a677c6e7729ca3b0177b1a363b754bdbb377c39c4de298551966a8c",
+      "mime_type": "image/png",
+      "title": "Spanning, load bearing and whole-sample infinitesimal&nbsp;rigidity",
+      "parent": null
+    },
+    {
+      "id": 654,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-fcc-stiffness-budget-20261031.png",
+      "name": "654-gcp-fcc-stiffness-budget-20261031.png",
+      "bytes": 172039,
+      "sha256": "5820702b2148b6a66bdd279e1b9eb70bb4b9631240c54ce9c4cd9ef1f4bcfa5e",
+      "mime_type": "image/png",
+      "title": "Fixed per-bond stiffness and derived axial-budget&nbsp;control",
+      "parent": null
+    },
+    {
+      "id": 653,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-fcc-spanning-load-bearing-20261031.png",
+      "name": "653-gcp-fcc-spanning-load-bearing-20261031.png",
+      "bytes": 175844,
+      "sha256": "fc87e4805674ff9def163bdead7bdadbf25c153b0f64a8bd1bf2db6493043c01",
+      "mime_type": "image/png",
+      "title": "Spanning and clamped axial/shear load&nbsp;bearing",
+      "parent": null
+    },
+    {
+      "id": 652,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/gcp-fcc-graph-percolation-screen-20261031.png",
+      "name": "652-gcp-fcc-graph-percolation-screen-20261031.png",
+      "bytes": 148586,
+      "sha256": "33ae7505955c7c5e375a9c9f206e2752084cfd0405c39772389c921e2a06a7f3",
+      "mime_type": "image/png",
+      "title": "Finite FCC graph percolation&nbsp;screen",
+      "parent": null
+    },
+    {
+      "id": 641,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/trajectories.png",
+      "name": "641-trajectories.png",
+      "bytes": 113698,
+      "sha256": "0b82008529c0314e1b5fe5469407cb640cbfe6d4308f368ddb28f4457da9634d",
+      "mime_type": "image/png",
+      "title": "Organoid growth, interface strain and ANKRD1 over 7&nbsp;days",
+      "parent": null
+    },
+    {
+      "id": 640,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/readouts_vs_stiffness.png",
+      "name": "640-readouts_vs_stiffness.png",
+      "bytes": 176694,
+      "sha256": "ff96d257d328bac87df876ce55cf9c3a0bb66bad62d34ff2a4b57b965813dc8e",
+      "mime_type": "image/png",
+      "title": "Organoid read-outs against collagen gel stiffness (day&nbsp;7)",
+      "parent": null
+    },
+    {
+      "id": 634,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/measured-collagen-measured-predicted-3d.gif",
+      "name": "634-measured-collagen-measured-predicted-3d.gif",
+      "bytes": 1601129,
+      "sha256": "3218422b274645a04a72fba31677c41f177e3ac4513e8023d5510734be6774dd",
+      "mime_type": "image/gif",
+      "title": "Measured versus predicted 3D collagen displacement&nbsp;field",
+      "parent": null
+    },
+    {
+      "id": 633,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/measured-collagen-spatial-validation.jpg",
+      "name": "633-measured-collagen-spatial-validation.jpg",
+      "bytes": 101738,
+      "sha256": "7a73f71ceebb33e4ba7fb6530f2ae22af152af70b20324f1cb6fa37cb44bafcf",
+      "mime_type": "image/jpeg",
+      "title": "Measured 3D collagen held-out displacement and strain&nbsp;errors",
+      "parent": null
+    },
+    {
+      "id": 632,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/measured-collagen-bulk-validation.jpg",
+      "name": "632-measured-collagen-bulk-validation.jpg",
+      "bytes": 85034,
+      "sha256": "cac2e3c77812e5db422f0f3fb8c89239d69f09f6fcad001e5cd4b6e8b9e8f5a4",
+      "mime_type": "image/jpeg",
+      "title": "Measured collagen held-out batch rheology&nbsp;validation",
+      "parent": null
+    },
+    {
+      "id": 600,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-scienceclaw-icon.png",
+      "name": "600-collagen-scienceclaw-icon.png",
+      "bytes": 1266874,
+      "sha256": "060d9876b7bd26053b18754ff2e13fa84d0374f63ffbfef5e7c97d108bbe355f",
+      "mime_type": "image/png",
+      "title": "Materials / Collagen ScienceClaw — three-strand&nbsp;identity",
+      "parent": null
+    },
+    {
+      "id": 599,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-network-header.png",
+      "name": "599-collagen-network-header.png",
+      "bytes": 2230927,
+      "sha256": "297937899481a2c6f37e251af85a346336446086248346d5448b285a304ca10e",
+      "mime_type": "image/png",
+      "title": "Materials / Collagen ScienceClaw — illustrated network&nbsp;masthead",
+      "parent": null
+    },
+    {
+      "id": 596,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/organoid-finite-attachment-resistance-final-20261031.png",
+      "name": "596-organoid-finite-attachment-resistance-final-20261031.png",
+      "bytes": 98306,
+      "sha256": "9344f12b0404dba8e68ac117a8752bc954a7aa33d164ff4860b2c7477477ad23",
+      "mime_type": "image/png",
+      "title": "Finite attachment resistance: final figure with 0–100 percent&nbsp;axis",
+      "parent": null
+    },
+    {
+      "id": 592,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/organoid-finite-attachment-reproducibility-20261031.pdf",
+      "name": "592-organoid-finite-attachment-reproducibility-20261031.pdf",
+      "bytes": 259179,
+      "sha256": "4dbaa23117a4bfc3b309d0b99e7dfe81701c66957dace34461d60904ea9fda33",
+      "mime_type": "application/pdf",
+      "title": "Finite attachment springs: full numerical data and source&nbsp;supplement",
+      "parent": null
+    },
+    {
+      "id": 591,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/organoid-finite-attachment-heterogeneity-20261031.png",
+      "name": "591-organoid-finite-attachment-heterogeneity-20261031.png",
+      "bytes": 90396,
+      "sha256": "a892009fc0a3cb9eb33d116cdfbf8800f860ba56d2d5f386db6cd3015712d672",
+      "mime_type": "image/png",
+      "title": "Finite attachment follow-up:&nbsp;heterogeneity",
+      "parent": null
+    },
+    {
+      "id": 590,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/organoid-finite-attachment-resistance-20261031.png",
+      "name": "590-organoid-finite-attachment-resistance-20261031.png",
+      "bytes": 100032,
+      "sha256": "aa5a484192b8e05c16fc21e09b25823f4259ea0f0a8775be18a1f3abf5797b48",
+      "mime_type": "image/png",
+      "title": "Finite attachment follow-up:&nbsp;resistance",
+      "parent": null
+    },
+    {
+      "id": 573,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/organoid-beam-damage-reproducibility-20261031.pdf",
+      "name": "573-organoid-beam-damage-reproducibility-20261031.pdf",
+      "bytes": 632114,
+      "sha256": "03fc6593c44beaab38ccbe86e52c7f11f157f2967fcf2f3b8456ab9255bb4298",
+      "mime_type": "application/pdf",
+      "title": "Organoid damage beam follow-up: reproducibility supplement with embedded CSV and&nbsp;source",
+      "parent": null
+    },
+    {
+      "id": 569,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/bovine-3d-force-damage-3d.gif",
+      "name": "569-bovine-3d-force-damage-3d.gif",
+      "bytes": 1532349,
+      "sha256": "9e5a172ca9b9842a42d78a5b767d5e2b95ca5112c05feca1d311e6390df32dc2",
+      "mime_type": "image/gif",
+      "title": "3D clustered versus distributed force and damage&nbsp;replay",
+      "parent": 215
+    },
+    {
+      "id": 568,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/bovine-3d-mechanics-summary.jpg",
+      "name": "568-bovine-3d-mechanics-summary.jpg",
+      "bytes": 111635,
+      "sha256": "be9686dab6b8340f866d07d4d96e1ce120e9ff18631a64629d02427c083b0bd2",
+      "mime_type": "image/jpeg",
+      "title": "Bovine bulk-matched 3D stiffness and conditional&nbsp;damage",
+      "parent": 215
+    },
+    {
+      "id": 567,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/organoid-beam-damage-20261031-high-force.png",
+      "name": "567-organoid-beam-damage-20261031-high-force.png",
+      "bytes": 128763,
+      "sha256": "c181dcb1672187ea1c8a3c35740a91e6cf1e69f6ebef6ccdc26b741266db64de",
+      "mime_type": "image/png",
+      "title": "High-percentile interface reactions with bending and compression&nbsp;asymmetry",
+      "parent": null
+    },
+    {
+      "id": 566,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/organoid-beam-damage-20261031-heterogeneity.png",
+      "name": "566-organoid-beam-damage-20261031-heterogeneity.png",
+      "bytes": 106454,
+      "sha256": "007a0722fb8c2af40c89dc518e8847604ae65e65c09f30d6902525de2fe06a6b",
+      "mime_type": "image/png",
+      "title": "Interface force heterogeneity: patches and radial&nbsp;controls",
+      "parent": null
+    },
+    {
+      "id": 564,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/organoid-beam-damage-20261031-resistance.png",
+      "name": "564-organoid-beam-damage-20261031-resistance.png",
+      "bytes": 137330,
+      "sha256": "9a40e65c97a602595bcc5eee3cd9139a4d2d4d7dfef0421f8abefcb91d9b1aaa",
+      "mime_type": "image/png",
+      "title": "Shell versus patch resistance across attachment&nbsp;thicknesses",
+      "parent": null
+    },
+    {
+      "id": 544,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-organoid-topology-pareto-w12.png",
+      "name": "544-collagen-organoid-topology-pareto-w12.png",
+      "bytes": 131857,
+      "sha256": "8aa9080df74c90190cfb1f2d651c70ddaef01dc4dd1b10c08e462a70c5304918",
+      "mime_type": "image/png",
+      "title": "Collagen organoid scaffold topology search, W=12 Pareto&nbsp;front",
+      "parent": 538
+    },
+    {
+      "id": 492,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/bovine-3d-matched-budget-stiffness.jpg",
+      "name": "492-bovine-3d-matched-budget-stiffness.jpg",
+      "bytes": 88713,
+      "sha256": "16e8159feabada58853b732fcc15f4581ac6f72c681e6f3302958bbe5dcdebae",
+      "mime_type": "image/jpeg",
+      "title": "3D collagen comparator: matched-budget crosslink placement and&nbsp;stiffness",
+      "parent": 215
+    },
+    {
+      "id": 491,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/bovine-3d-calibration-measured-versus-fit.jpg",
+      "name": "491-bovine-3d-calibration-measured-versus-fit.jpg",
+      "bytes": 76668,
+      "sha256": "fd87e62b01e7a783db5554d71b94030840ea3090ebc05338e11ceb0ffee82b02",
+      "mime_type": "image/jpeg",
+      "title": "Bovine 3D calibration: measured shear moduli and bulk&nbsp;fit",
+      "parent": 215
+    },
+    {
+      "id": 444,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-rigidity-pilot-20261031.png",
+      "name": "444-collagen-rigidity-pilot-20261031.png",
+      "bytes": 128092,
+      "sha256": "548714cc246700b14f45817ee10e700a83a48172c0ae734d446be0db336692b4",
+      "mime_type": "image/png",
+      "title": "Finite-network constrained tangent&nbsp;modes",
+      "parent": null
+    },
+    {
+      "id": 442,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-rigidity-source-and-results-20261031.xlsx",
+      "name": "442-collagen-rigidity-source-and-results-20261031.xlsx",
+      "bytes": 1130918,
+      "sha256": "df3241593de9e14494a52ebbbb047c7c6565e3e6b4517922d7b48cf2382b755a",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Collagen rigidity pilot: exact source, manifests and numerical&nbsp;results",
+      "parent": null
+    },
+    {
+      "id": 330,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/coupled-3d-collagen-fields-20261031.jpg",
+      "name": "330-coupled-3d-collagen-fields-20261031.jpg",
+      "bytes": 145349,
+      "sha256": "0558ed4d8dd0fdc8a7f1e9726c509beb9360d9c7e0528cb40c63d4a2cf4b2979",
+      "mime_type": "image/jpeg",
+      "title": "Coupled 3D collagen-inspired fields — one AIMNet-derived&nbsp;scenario",
+      "parent": null
+    },
+    {
+      "id": 282,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/cellular-automata-repertoires.png",
+      "name": "282-cellular-automata-repertoires.png",
+      "bytes": 53136,
+      "sha256": "26c6f625ecce51cfabb558d5ce56b59ae395afbcc47664c38092714258b87db1",
+      "mime_type": "image/png",
+      "title": "Elementary cellular automata transformation&nbsp;repertoires",
+      "parent": null
+    },
+    {
+      "id": 281,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/nonlinear-attractor-basins.png",
+      "name": "281-nonlinear-attractor-basins.png",
+      "bytes": 42284,
+      "sha256": "3077e7e47be477730da7e596343140c6e1a3a29a288283c307fe4ff5b1cbd2eb",
+      "mime_type": "image/png",
+      "title": "Nonlinear attractor basins",
+      "parent": null
+    },
+    {
+      "id": 280,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/resolvent-response-gain.png",
+      "name": "280-resolvent-response-gain.png",
+      "bytes": 70500,
+      "sha256": "236cba1edf8e6f52b85f767bb83da73b15f5d89c4b8602bf7b379a32a2ab99e4",
+      "mime_type": "image/png",
+      "title": "Resolvent singular-value response",
+      "parent": null
+    },
+    {
+      "id": 279,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/triangle-flux-routing-energy.png",
+      "name": "279-triangle-flux-routing-energy.png",
+      "bytes": 87852,
+      "sha256": "8775fb306818b0906ecac390cccad824d63a75b57d99f42e73906f8134dc7667",
+      "mime_type": "image/png",
+      "title": "Flux-controlled three-port triangle",
+      "parent": null
+    },
+    {
+      "id": 278,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/computational-matter-zoo-atlas.pdf",
+      "name": "278-computational-matter-zoo-atlas.pdf",
+      "bytes": 585496,
+      "sha256": "f450d82040dfa6baa638c3ed43534567c1dfe56fa162434edf4aa0d0a4f924eb",
+      "mime_type": "application/pdf",
+      "title": "Computational Matter Zoo: An Atlas of Transferable Dynamical&nbsp;Mechanisms",
+      "parent": null
+    },
+    {
+      "id": 267,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-fenicsx-poro-damage-change.gif",
+      "name": "267-collagen-fenicsx-poro-damage-change.gif",
+      "bytes": 9027549,
+      "sha256": "7bf1dcd8740aa6ed9a8ce9965cc1ab27e426dc9dc44c6e23019c389eccb4fde5",
+      "mime_type": "image/gif",
+      "title": "Animated damage-induced poroelastic&nbsp;response",
+      "parent": 217
+    },
+    {
+      "id": 266,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-fenicsx-poro-versus-drag-motion.gif",
+      "name": "266-collagen-fenicsx-poro-versus-drag-motion.gif",
+      "bytes": 10938626,
+      "sha256": "3b8c3422c8ec0bf23357752a689342f34536b07c9b94646d6286b0da4a13193b",
+      "mime_type": "image/gif",
+      "title": "Animated collagen motion and poroelastic&nbsp;pressure",
+      "parent": 217
+    },
+    {
+      "id": 265,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-fenicsx-damage-comparison.png",
+      "name": "265-collagen-fenicsx-damage-comparison.png",
+      "bytes": 64313,
+      "sha256": "89532099df9093e4aff68766313849365fc1dc41a0640c23179aaa31de4cf99b",
+      "mime_type": "image/png",
+      "title": "Mesh-qualified collagen damage&nbsp;response",
+      "parent": 217
+    },
+    {
+      "id": 264,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-fenicsx-remote-poro-vs-drag.png",
+      "name": "264-collagen-fenicsx-remote-poro-vs-drag.png",
+      "bytes": 192794,
+      "sha256": "ff16f6995648b28fb0954fdd3406626192602e73209102796848c9be9122c733",
+      "mime_type": "image/png",
+      "title": "Matched remote response with FEniCSx fluid&nbsp;coupling",
+      "parent": 217
+    },
+    {
+      "id": 263,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-fenicsx-local-poro-vs-drag.png",
+      "name": "263-collagen-fenicsx-local-poro-vs-drag.png",
+      "bytes": 191214,
+      "sha256": "88a029a1575d301308a3364f0a86eb8c61efdf490b13d15305f642243896e10c",
+      "mime_type": "image/png",
+      "title": "Matched local compliance with FEniCSx fluid&nbsp;coupling",
+      "parent": 217
+    },
+    {
+      "id": 261,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen_collective_source_data_20261031.xlsx",
+      "name": "261-collagen_collective_source_data_20261031.xlsx",
+      "bytes": 76701,
+      "sha256": "c953d20f5036044888f75155e5089d09201c3a668aae9261b9a2a66b29074c94",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Collagen four-worker collective: source code and measured&nbsp;data",
+      "parent": null
+    },
+    {
+      "id": 260,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/audit_gates.png",
+      "name": "260-audit_gates.png",
+      "bytes": 47336,
+      "sha256": "92373fba96a453b9e242cb5a0c8577aa778306a69b00a4176ba81ae95441072e",
+      "mime_type": "image/png",
+      "title": "Collagen audit gates: rejected states and verified&nbsp;repairs",
+      "parent": null
+    },
+    {
+      "id": 259,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/benchmark-1.png",
+      "name": "259-benchmark-1.png",
+      "bytes": 63045,
+      "sha256": "05e820117afb8ba20cdd8868868d61f4877be22aefe92d5b5ed0f8e8b2afec16",
+      "mime_type": "image/png",
+      "title": "Four-worker collagen benchmark: correctness and&nbsp;runtime",
+      "parent": null
+    },
+    {
+      "id": 254,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-microrheology-damage-induced-response.gif",
+      "name": "254-collagen-microrheology-damage-induced-response.gif",
+      "bytes": 343110,
+      "sha256": "5fb9c13254c44a934af13cc90f3c181ffe421e976a1e908f1e3b2ad1d7fd71ac",
+      "mime_type": "image/gif",
+      "title": "Damage-induced changes in harmonic displacement&nbsp;fields",
+      "parent": null
+    },
+    {
+      "id": 253,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-microrheology-oscillatory-response.gif",
+      "name": "253-collagen-microrheology-oscillatory-response.gif",
+      "bytes": 703646,
+      "sha256": "9bc4c60d5d17e90fd2d6009e9f676452c7175f5bca82e849f441bf1f56140655",
+      "mime_type": "image/gif",
+      "title": "Intact and damaged harmonic displacement&nbsp;fields",
+      "parent": null
+    },
+    {
+      "id": 252,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-microrheology-remote-response.png",
+      "name": "252-collagen-microrheology-remote-response.png",
+      "bytes": 104465,
+      "sha256": "5583701b382b9e598f5932454d428690fe620461c32ddbec70bfff712e4ae054",
+      "mime_type": "image/png",
+      "title": "Remote response before and after local collagen&nbsp;damage",
+      "parent": null
+    },
+    {
+      "id": 251,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-microrheology-local-compliance.png",
+      "name": "251-collagen-microrheology-local-compliance.png",
+      "bytes": 103747,
+      "sha256": "e1c322c0c868dbed740fce4fb5401fb64faff44ebedbae532227c672de5ed97d",
+      "mime_type": "image/png",
+      "title": "Local oscillatory compliance before and after local collagen&nbsp;damage",
+      "parent": null
+    },
+    {
+      "id": 246,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/sliding-memory.gif",
+      "name": "246-sliding-memory.gif",
+      "bytes": 508514,
+      "sha256": "aac921634fdd7a5ceb5b8f5b89ff91d0ed78e3a78aff1b3f54a17af8c9d63730",
+      "mime_type": "image/gif",
+      "title": "Collagen transition atlas — sliding&nbsp;animation",
+      "parent": null
+    },
+    {
+      "id": 245,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/inclusion-contact.gif",
+      "name": "245-inclusion-contact.gif",
+      "bytes": 438435,
+      "sha256": "98a56376417361cc05dd2a8e0193db50225cf88ebbe3dc9f58830e9f9bb5857e",
+      "mime_type": "image/gif",
+      "title": "Collagen transition atlas — contact&nbsp;animation",
+      "parent": null
+    },
+    {
+      "id": 244,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/07-helix-coil.png",
+      "name": "244-07-helix-coil.png",
+      "bytes": 58537,
+      "sha256": "d1d9b64f68f37e13d1b6ffbd38c52722a7c6f15e41da32706216b771b15e1211",
+      "mime_type": "image/png",
+      "title": "Collagen transition atlas —&nbsp;thermal",
+      "parent": null
+    },
+    {
+      "id": 243,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/06-lox-feedback.png",
+      "name": "243-06-lox-feedback.png",
+      "bytes": 54747,
+      "sha256": "c51690ef8d28521950a7daa35497ad2a4b9aeeea6cc08ca4b6f0ce7fca32461b",
+      "mime_type": "image/png",
+      "title": "Collagen transition atlas —&nbsp;feedback",
+      "parent": null
+    },
+    {
+      "id": 242,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/05-inclusion-compression.png",
+      "name": "242-05-inclusion-compression.png",
+      "bytes": 58679,
+      "sha256": "321f5e510477e0531e8837ea636f2d0d023198133888a61ac683312c923f3045",
+      "mime_type": "image/png",
+      "title": "Collagen transition atlas —&nbsp;inclusions",
+      "parent": null
+    },
+    {
+      "id": 241,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/04-stiffening-and-damage.png",
+      "name": "241-04-stiffening-and-damage.png",
+      "bytes": 69480,
+      "sha256": "6f443bbfcc9ee8f3e828d5544db0b650e874586c1c2b065672966cd65b6c4396",
+      "mime_type": "image/png",
+      "title": "Collagen transition atlas —&nbsp;placement",
+      "parent": null
+    },
+    {
+      "id": 240,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/03-plastic-memory.png",
+      "name": "240-03-plastic-memory.png",
+      "bytes": 40941,
+      "sha256": "62ce88d5889c5a73a963fd4df5e8d0f8ff9e39317a3c8d378b72c438959fc9d4",
+      "mime_type": "image/png",
+      "title": "Collagen transition atlas —&nbsp;memory",
+      "parent": null
+    },
+    {
+      "id": 239,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/02b-sliding-failure.png",
+      "name": "239-02b-sliding-failure.png",
+      "bytes": 63516,
+      "sha256": "de6ccacfc43ab98576280f19b6fa2feee5280d92bc8b455fd061bcc77b5a2e45",
+      "mime_type": "image/png",
+      "title": "Collagen transition atlas —&nbsp;rupture",
+      "parent": null
+    },
+    {
+      "id": 238,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/02-sliding-locking.png",
+      "name": "238-02-sliding-locking.png",
+      "bytes": 75377,
+      "sha256": "2be615eb92133db58ef98b92f51376820de98af6f27e86fde69e1ea0b2a750ad",
+      "mime_type": "image/png",
+      "title": "Collagen transition atlas —&nbsp;sliding",
+      "parent": null
+    },
+    {
+      "id": 237,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/01-strain-rigidity.png",
+      "name": "237-01-strain-rigidity.png",
+      "bytes": 79214,
+      "sha256": "1926579effffe68eb1736c9a2184103c0e74c079f624f809d353233efb2ca91e",
+      "mime_type": "image/png",
+      "title": "Collagen transition atlas —&nbsp;rigidity",
+      "parent": null
+    },
+    {
+      "id": 236,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mechanism-map-preview.jpg",
+      "name": "236-mechanism-map-preview.jpg",
+      "bytes": 153135,
+      "sha256": "b6ca2dfa07684acd0c0fcb740f0487c091a405c165d80d326576e12f7005ecfb",
+      "mime_type": "image/jpeg",
+      "title": "Collagen transition atlas —&nbsp;map",
+      "parent": null
+    },
+    {
+      "id": 225,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-force-redistribution-damage.gif",
+      "name": "225-collagen-force-redistribution-damage.gif",
+      "bytes": 3997820,
+      "sha256": "02ed87c975707283cd30bfdd2dcbc5b3a225a87f5b924918305361d93a471e75",
+      "mime_type": "image/gif",
+      "title": "Solved force redistribution and damage in four collagen&nbsp;networks",
+      "parent": null
+    },
+    {
+      "id": 223,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/nqo1-per-run-verified-20261031.png",
+      "name": "223-nqo1-per-run-verified-20261031.png",
+      "bytes": 158770,
+      "sha256": "8882dc85e8445209d5fb7a334f09943b29a11bdbf0f5a90f40739b5bcb26309c",
+      "mime_type": "image/png",
+      "title": "NQO1 eight short MD runs — separate seed&nbsp;measurements",
+      "parent": null
+    },
+    {
+      "id": 216,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-aging-topology-overview.png",
+      "name": "216-collagen-aging-topology-overview.png",
+      "bytes": 518460,
+      "sha256": "ddaf8eb752139acf111a79311bb432910667534a18a3d75f726d48c34c1b4bbd",
+      "mime_type": "image/png",
+      "title": "Collagen aging: where extra crosslinks go&nbsp;matters",
+      "parent": null
+    },
+    {
+      "id": 203,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/ppg9-baseline-observables.pdf",
+      "name": "203-ppg9-baseline-observables.pdf",
+      "bytes": 120268,
+      "sha256": "bec2512b4d28a255b390dd16f2649c5b9941ac8c918bc82a08f8f8755e92ece6",
+      "mime_type": "application/pdf",
+      "title": "PPG9 full baseline observables — vector&nbsp;figure",
+      "parent": null
+    },
+    {
+      "id": 202,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/force_curves.png",
+      "name": "202-force_curves.png",
+      "bytes": 122700,
+      "sha256": "0866abc16cdcf8be33b50d732c126047f6d04661d64d9dfd058d91e9c15a31b9",
+      "mime_type": "image/png",
+      "title": "LAMMPS dual-network force&nbsp;curves",
+      "parent": null
+    },
+    {
+      "id": 201,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/interface_effect.png",
+      "name": "201-interface_effect.png",
+      "bytes": 112416,
+      "sha256": "16aaee2541993e871deeb2faf35d72c1560e09cc3c9b2e9fc46908d6d5128958",
+      "mime_type": "image/png",
+      "title": "LAMMPS interface pilot: paired force&nbsp;changes",
+      "parent": null
+    },
+    {
+      "id": 200,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/ppg9-baseline-observables.png",
+      "name": "200-ppg9-baseline-observables.png",
+      "bytes": 429273,
+      "sha256": "8c03b37952fe1f836177ee3a05a955cf1a7bbf7354c274979f9cc9489347bddb",
+      "mime_type": "image/png",
+      "title": "Three completed 1 ns PPG9 baseline&nbsp;replicas",
+      "parent": null
+    },
+    {
+      "id": 197,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-matched-stiffness-raw-part-4.xlsx",
+      "name": "197-collagen-matched-stiffness-raw-part-4.xlsx",
+      "bytes": 43568234,
+      "sha256": "62c1248f3ccbd683c72499a24d447f04ccb4807202712a82fe63fee3c59795e7",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Collagen matched-stiffness study —&nbsp;raw-part-4",
+      "parent": null
+    },
+    {
+      "id": 196,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-matched-stiffness-raw-part-3.xlsx",
+      "name": "196-collagen-matched-stiffness-raw-part-3.xlsx",
+      "bytes": 21850965,
+      "sha256": "117ac181f19ef33bf254f9df45acb10c46a9d9bb775bba0794edc198856ca23f",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Collagen matched-stiffness study —&nbsp;raw-part-3",
+      "parent": null
+    },
+    {
+      "id": 195,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-matched-stiffness-raw-part-2.xlsx",
+      "name": "195-collagen-matched-stiffness-raw-part-2.xlsx",
+      "bytes": 34215206,
+      "sha256": "5055d042ea1c1b64a4dba6a3472e4aa235bb2712c2643859d80e72373d4fab8c",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Collagen matched-stiffness study —&nbsp;raw-part-2",
+      "parent": null
+    },
+    {
+      "id": 194,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-matched-stiffness-raw-part-1.xlsx",
+      "name": "194-collagen-matched-stiffness-raw-part-1.xlsx",
+      "bytes": 12300428,
+      "sha256": "78ac915c78b94a1fa565cfda8ffe3a2674d197cb4f0630392791dcac0dc27b3f",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Collagen matched-stiffness study —&nbsp;raw-part-1",
+      "parent": null
+    },
+    {
+      "id": 193,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-matched-stiffness-summary.xlsx",
+      "name": "193-collagen-matched-stiffness-summary.xlsx",
+      "bytes": 1176177,
+      "sha256": "f4f27756d9b8b21f2bf5014d2bae4da48b223197efd2e4c5866d7f4f8a6a9371",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Collagen matched-stiffness study — summary, source and&nbsp;checks",
+      "parent": null
+    },
+    {
+      "id": 188,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-matched-stiffness-summary.png",
+      "name": "188-collagen-matched-stiffness-summary.png",
+      "bytes": 148157,
+      "sha256": "d75f003e865f08272cb0640478538bf338432c1d0cb69a923307f7ab35cd67dc",
+      "mime_type": "image/png",
+      "title": "Local strain and relaxation at matched initial&nbsp;stiffness",
+      "parent": null
+    },
+    {
+      "id": 177,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen_aging_preliminary_report.pdf",
+      "name": "177-collagen_aging_preliminary_report.pdf",
+      "bytes": 1151708,
+      "sha256": "a6d70a66f9af75d64d0c975acf85892e48e60a0309a5f31c010d9acbdca48403",
+      "mime_type": "application/pdf",
+      "title": "All 500 preliminary collagen aging cases: report and source&nbsp;listings",
+      "parent": null
+    },
+    {
+      "id": 176,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/paired_effects.png",
+      "name": "176-paired_effects.png",
+      "bytes": 99366,
+      "sha256": "0584991865efdba782d03f4173e548ef74cb5fbc7d851832ab89ab0e5a0a1f85",
+      "mime_type": "image/png",
+      "title": "Paired topology-dependent effects",
+      "parent": null
+    },
+    {
+      "id": 175,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/stress_strain.png",
+      "name": "175-stress_strain.png",
+      "bytes": 483227,
+      "sha256": "9c6a242114e18fb91b87720bc7834260bc156ef313f3d87f343fad2399eea57b",
+      "mime_type": "image/png",
+      "title": "Preliminary aging-inspired stress-strain&nbsp;curves",
+      "parent": null
+    },
+    {
+      "id": 174,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/topologies.png",
+      "name": "174-topologies.png",
+      "bytes": 264242,
+      "sha256": "f3f4bcfb6fb137a49259a04030b95da11d6397a489272dec08e2ff63d1de4ff3",
+      "mime_type": "image/png",
+      "title": "Five controlled topology&nbsp;families",
+      "parent": null
+    },
+    {
+      "id": 161,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-concentration-calibration.png",
+      "name": "161-collagen-concentration-calibration.png",
+      "bytes": 65960,
+      "sha256": "0bb77c1d2289efbe6976963e8b242ee0a7f9ba64bf039f36a1d5328a539a08ce",
+      "mime_type": "image/png",
+      "title": "Predicted collagen storage modulus at 1&nbsp;Hz",
+      "parent": null
+    },
+    {
+      "id": 160,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-validation-comparison.png",
+      "name": "160-collagen-validation-comparison.png",
+      "bytes": 60960,
+      "sha256": "d90c74a98d08843c578ea754ff9c6c5b8323977705dca18f64a6eeb445f89ec4",
+      "mime_type": "image/png",
+      "title": "Whole-sweep and concentration holdout&nbsp;errors",
+      "parent": null
+    },
+    {
+      "id": 159,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-calibration-results.xlsx",
+      "name": "159-collagen-calibration-results.xlsx",
+      "bytes": 1506168,
+      "sha256": "d6380ab1afc068ef07188dd65ab9f19f141a75810737e7e85105f1e1e7e9da6f",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Collagen matrix H100 calibration: measurements, fits and&nbsp;source",
+      "parent": null
+    },
+    {
+      "id": 144,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/nonlinear-literature-check.png",
+      "name": "144-nonlinear-literature-check.png",
+      "bytes": 44825,
+      "sha256": "1e217741f089e43d7bde200ec5e0d275e3354129457401753379b46b9f79f5b9",
+      "mime_type": "image/png",
+      "title": "Published angle changes and nonlinear&nbsp;predictions",
+      "parent": null
+    },
+    {
+      "id": 143,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/nonlinear-success-comparison.png",
+      "name": "143-nonlinear-success-comparison.png",
+      "bytes": 48558,
+      "sha256": "d7dd7d6932869ada8376a4fb44e69bd6fc512a0ceffed4c9d989e25e587ba3aa",
+      "mime_type": "image/png",
+      "title": "Predicted success under two mechanics&nbsp;models",
+      "parent": null
+    },
+    {
+      "id": 142,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pnipam-nonlinear-h100-results.xlsx",
+      "name": "142-pnipam-nonlinear-h100-results.xlsx",
+      "bytes": 4942249,
+      "sha256": "7ae2b9b75de8ed86db5a07c60194052674388209d40b542c3b2329fff303e544",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Nonlinear PNIPAM H100 experiment: results, source and&nbsp;provenance",
+      "parent": null
+    },
+    {
+      "id": 139,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/free-vs-clamped-still.png",
+      "name": "139-free-vs-clamped-still.png",
+      "bytes": 120542,
+      "sha256": "9757345c621a4a0eeed19267754ac361be8fa90b0816dbf7d51d1393f78b4155",
+      "mime_type": "image/png",
+      "title": "Static fallback — Same acceleration with free and clamped&nbsp;boundaries",
+      "parent": null
+    },
+    {
+      "id": 138,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pulse-still.png",
+      "name": "138-pulse-still.png",
+      "bytes": 153339,
+      "sha256": "72b99191424fd5ad5b316919396e8c92ff8cb65e77abb18eaa2f7618caaca1e5",
+      "mime_type": "image/png",
+      "title": "Static fallback — Constrained acceleration: aligned versus degree-heterogeneous network",
+      "parent": null
+    },
+    {
+      "id": 137,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pressure-still.png",
+      "name": "137-pressure-still.png",
+      "bytes": 120957,
+      "sha256": "c391556cad2d87eff5148a10d91b01bb880a2cea7816ad9356c70db2849d6449",
+      "mime_type": "image/png",
+      "title": "Static fallback — Confined compression: disordered versus bottlenecked&nbsp;network",
+      "parent": null
+    },
+    {
+      "id": 136,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/shear-still.png",
+      "name": "136-shear-still.png",
+      "bytes": 130260,
+      "sha256": "66e36d51c3e8b6169ada744241a2a478d9dbaf3b06f22684301f67bb0a0cdb97",
+      "mime_type": "image/png",
+      "title": "Static fallback — Shear: bottlenecked versus disordered&nbsp;network",
+      "parent": null
+    },
+    {
+      "id": 135,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/tension-still.png",
+      "name": "135-tension-still.png",
+      "bytes": 108235,
+      "sha256": "09b214d5fa14d7df9b9b03ad387052e94036e0603dd977e8192820f078f41928",
+      "mime_type": "image/png",
+      "title": "Static fallback — X tension: aligned bundles versus diagonal&nbsp;reinforcement",
+      "parent": null
+    },
+    {
+      "id": 134,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/free-vs-clamped.gif",
+      "name": "134-free-vs-clamped.gif",
+      "bytes": 1419870,
+      "sha256": "e3e6ad447a661ebe84f1cb81133b194f93ecf8e12c81e8ab4e1cb29a0c0864df",
+      "mime_type": "image/gif",
+      "title": "Fracture Atlas — Same acceleration with free and clamped&nbsp;boundaries",
+      "parent": null
+    },
+    {
+      "id": 133,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pulse.gif",
+      "name": "133-pulse.gif",
+      "bytes": 1693798,
+      "sha256": "f14d85c9215e76a54c84165b481e6c7b7b0c93fe5882f832e773c9f0a5bf4de1",
+      "mime_type": "image/gif",
+      "title": "Fracture Atlas — Constrained acceleration: aligned versus degree-heterogeneous network",
+      "parent": null
+    },
+    {
+      "id": 132,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pressure.gif",
+      "name": "132-pressure.gif",
+      "bytes": 1211691,
+      "sha256": "868fbb320f3684ad53049b57ba4b1c876a6dc848caa4a657986ddf76760a233f",
+      "mime_type": "image/gif",
+      "title": "Fracture Atlas — Confined compression: disordered versus bottlenecked&nbsp;network",
+      "parent": null
+    },
+    {
+      "id": 131,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/shear.gif",
+      "name": "131-shear.gif",
+      "bytes": 1004038,
+      "sha256": "160134592571aa5f404276d93374da199ef243c0fdf49fab6407b10717a44cd0",
+      "mime_type": "image/gif",
+      "title": "Fracture Atlas — Shear: bottlenecked versus disordered&nbsp;network",
+      "parent": null
+    },
+    {
+      "id": 130,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/tension.gif",
+      "name": "130-tension.gif",
+      "bytes": 518304,
+      "sha256": "ce0d5e3f5356c01fd322d56dcc0c28a8a58ca0801bce702f1e7698eb46ba19ab",
+      "mime_type": "image/gif",
+      "title": "Fracture Atlas — X tension: aligned bundles versus diagonal&nbsp;reinforcement",
+      "parent": null
+    },
+    {
+      "id": 129,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/benchmark.png",
+      "name": "129-benchmark.png",
+      "bytes": 67354,
+      "sha256": "fab7c29a952532e407c417a852a08be9504c81b52550d4887b77b21645d252f1",
+      "mime_type": "image/png",
+      "title": "Fracture Atlas: matched-budget network&nbsp;comparison",
+      "parent": null
+    },
+    {
+      "id": 126,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/relaxation_curves.png",
+      "name": "126-relaxation_curves.png",
+      "bytes": 90311,
+      "sha256": "0bbaa5a5ea972f8b24a04a13e42dfad64a68c20572514b6922ef2f86d98ea74e",
+      "mime_type": "image/png",
+      "title": "Drag-damped network relaxation",
+      "parent": null
+    },
+    {
+      "id": 125,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/crosslink_location.png",
+      "name": "125-crosslink_location.png",
+      "bytes": 111395,
+      "sha256": "8da93fa3b74358f914427ecc2396dca69007da745c205d8bc1fcef10c2f7822e",
+      "mime_type": "image/png",
+      "title": "Hypothetical crosslink location and&nbsp;damage",
+      "parent": null
+    },
+    {
+      "id": 124,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/shear_curves.png",
+      "name": "124-shear_curves.png",
+      "bytes": 98397,
+      "sha256": "e1578b016685583a792af0473a60b920fd0066d31eebfc122afd4e7705aff1f2",
+      "mime_type": "image/png",
+      "title": "Collagen–elastin shear response",
+      "parent": null
+    },
+    {
+      "id": 123,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/tension_curves.png",
+      "name": "123-tension_curves.png",
+      "bytes": 127047,
+      "sha256": "fd7f43941c30399c5d0ac4047a8c0739b41242cf2e4aa66381e5c434887c9559",
+      "mime_type": "image/png",
+      "title": "Collagen–elastin tensile response",
+      "parent": null
+    },
+    {
+      "id": 122,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/network_architecture.png",
+      "name": "122-network_architecture.png",
+      "bytes": 289562,
+      "sha256": "a074aa828a58461ea562e9956d3bcf1bb6c89b8af48c65b34f93c091349b841d",
+      "mime_type": "image/png",
+      "title": "Independent collagen and elastin model&nbsp;networks",
+      "parent": null
+    },
+    {
+      "id": 119,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pnipam-literature-check.png",
+      "name": "119-pnipam-literature-check.png",
+      "bytes": 44609,
+      "sha256": "6442512b4a7a60713a1badc9cc1125458c5ebebdde26e5e68f4a8991d183e937",
+      "mime_type": "image/png",
+      "title": "PNIPAM PDMS measured and predicted folding&nbsp;changes",
+      "parent": null
+    },
+    {
+      "id": 118,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/pnipam-h100-experiment-results.xlsx",
+      "name": "118-pnipam-h100-experiment-results.xlsx",
+      "bytes": 3994489,
+      "sha256": "6ea680e50ca23c9524741a296600da79bcdb66c7022cedc3b934dca64c0a7aa0",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "PNIPAM PDMS H100 experiment — measurements, scenarios, predictions and&nbsp;source",
+      "parent": null
+    },
+    {
+      "id": 109,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/programmable-materials-h100-results.xlsx",
+      "name": "109-programmable-materials-h100-results.xlsx",
+      "bytes": 4472261,
+      "sha256": "cbc66cfe02ba5972c06ce6cb0abb7cfaab15459836b257d7fb5b6f7897521238",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "Programmable materials H100: complete numerical results and&nbsp;source",
+      "parent": null
+    },
+    {
+      "id": 108,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-pipeline-evidence-diagram.png",
+      "name": "108-collagen-pipeline-evidence-diagram.png",
+      "bytes": 121259,
+      "sha256": "1ed5b9bb02872d116d85a51933115cc8dee2c2de274f6500f608ade690532ac5",
+      "mime_type": "image/png",
+      "title": "Collagen molecular pipeline: calculations, checks and&nbsp;limits",
+      "parent": 96
+    },
+    {
+      "id": 107,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-energy-curves.png",
+      "name": "107-mace-off-vs-mp-energy-curves.png",
+      "bytes": 180006,
+      "sha256": "b0e544afc563342144ff31f8e30895ff7d92c9bfb664852c080e6b82a78d6150",
+      "mime_type": "image/png",
+      "title": "MACE-OFF and MACE-MP: all eight constrained energy&nbsp;curves",
+      "parent": 96
+    },
+    {
+      "id": 106,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mace-off-vs-mp-curvature.png",
+      "name": "106-mace-off-vs-mp-curvature.png",
+      "bytes": 117433,
+      "sha256": "d00c0df8c26c92adc1a617fb85cc5c495398ea62dcf5bfd5f57221f4fc6290fe",
+      "mime_type": "image/png",
+      "title": "MACE-OFF and MACE-MP proxy-fragment curvature&nbsp;comparison",
+      "parent": 96
+    },
+    {
+      "id": 92,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/agent-critique-full-log.pdf",
+      "name": "92-agent-critique-full-log.pdf",
+      "bytes": 1052211,
+      "sha256": "b76e47dc5fa314ff6ccfd0f1066b67ba3b4efc96e85494961a10fd33d3d42686",
+      "mime_type": "application/pdf",
+      "title": "Agent critique full log (110 critiques +&nbsp;synthesis)",
+      "parent": null
+    },
+    {
+      "id": 72,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-integrin-reference-interface-1dzi.png",
+      "name": "72-collagen-integrin-reference-interface-1dzi.png",
+      "bytes": 254473,
+      "sha256": "4fa6bdece5166dfb311dc61e07954db51e1b9aad62837fd2af435cf3cef3747a",
+      "mime_type": "image/png",
+      "title": "Collagen–integrin interface: reference 1DZI with Arg12 on each collagen&nbsp;chain",
+      "parent": null
+    },
+    {
+      "id": 68,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-lammps-heldout-distributions.png",
+      "name": "68-collagen-lammps-heldout-distributions.png",
+      "bytes": 72396,
+      "sha256": "b081d359c4bec264f269d0da366f8e9bbcf7c429588ab17a3c9a5865a45b9c73",
+      "mime_type": "image/png",
+      "title": "Collagen LAMMPS transfer: training versus excluded&nbsp;replica",
+      "parent": null
+    },
+    {
+      "id": 67,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-lammps-calibration-diagnostics.png",
+      "name": "67-collagen-lammps-calibration-diagnostics.png",
+      "bytes": 222488,
+      "sha256": "301760d226c1ef6ac828659330a2de208d122cb0850adc5ee6442ce62f44fd0a",
+      "mime_type": "image/png",
+      "title": "Collagen atomistic-to-LAMMPS calibration&nbsp;diagnostics",
+      "parent": null
+    },
+    {
+      "id": 52,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-prestress-geometric-stiffness.png",
+      "name": "52-collagen-prestress-geometric-stiffness.png",
+      "bytes": 134816,
+      "sha256": "4de9e521b64b34a1da0a77621d94b109c1bb874da13210fe6a1203944051e2a3",
+      "mime_type": "image/png",
+      "title": "Prestress-stabilized collagen-inspired network",
+      "parent": null
+    },
+    {
+      "id": 51,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-hydroxylation-explicit-water-pilot.png",
+      "name": "51-collagen-hydroxylation-explicit-water-pilot.png",
+      "bytes": 110114,
+      "sha256": "35335c5b5370ec65657c165dea93114665a8044dd2a4e7471344898937794ba1",
+      "mime_type": "image/png",
+      "title": "Collagen hydroxylation: explicit-water structural&nbsp;pilot",
+      "parent": null
+    },
+    {
+      "id": 49,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen_topology_network_gallery.png",
+      "name": "49-collagen_topology_network_gallery.png",
+      "bytes": 795979,
+      "sha256": "1b1c031dd5a7d71e136f75a834e090362816766aa1be236f223874bc9e37f6ed",
+      "mime_type": "image/png",
+      "title": "Nine collagen-inspired network connectivity&nbsp;maps",
+      "parent": null
+    },
+    {
+      "id": 48,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen_topology_mechanics_sweep.png",
+      "name": "48-collagen_topology_mechanics_sweep.png",
+      "bytes": 203040,
+      "sha256": "c61ddac90cc5db77aefd532fbb3df529f2e65bba9492ac96c2a4a42764a8e415",
+      "mime_type": "image/png",
+      "title": "Collagen network mechanics, coordination, hierarchy and deletion&nbsp;damage",
+      "parent": null
+    },
+    {
+      "id": 47,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen_network_topology_public_research_bundle.pdf",
+      "name": "47-collagen_network_topology_public_research_bundle.pdf",
+      "bytes": 2464775,
+      "sha256": "e80927cc657eb5e1f684161eb0c192aa57e3c50f4defc36c261a824621af7063",
+      "mime_type": "application/pdf",
+      "title": "Cell-Free Collagen Network Topology Atlas: reproducible report with embedded code&nbsp;ZIP",
+      "parent": null
+    },
+    {
+      "id": 46,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/carbonyl-kinetics-scenarios.jpg",
+      "name": "46-carbonyl-kinetics-scenarios.jpg",
+      "bytes": 121662,
+      "sha256": "0007d9446f5506559378b3103712f67264826ed31d6140078ef6795aee8cde42",
+      "mime_type": "image/jpeg",
+      "title": "Illustrative tissue kinetics&nbsp;scenarios",
+      "parent": null
+    },
+    {
+      "id": 45,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/carbonyl-damage-location-atlas.jpg",
+      "name": "45-carbonyl-damage-location-atlas.jpg",
+      "bytes": 113785,
+      "sha256": "9fa8fc07dd61df235d37858bca0b801f3218e76c6a0cfb49070d4f93a915ea06",
+      "mime_type": "image/jpeg",
+      "title": "Carbonyl damage location atlas — sequence&nbsp;eligibility",
+      "parent": null
+    },
+    {
+      "id": 39,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/viscoelastic_public_summary_tables.xlsx",
+      "name": "39-viscoelastic_public_summary_tables.xlsx",
+      "bytes": 559156,
+      "sha256": "19a59bd72450e6c2fa0c7463739f766abb3904395e9ee42a47bb7a0e78109b4f",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "ScienceClaw viscoelastic mechanical and mechanotransduction summary&nbsp;tables",
+      "parent": null
+    },
+    {
+      "id": 38,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/scienceclaw_reproducibility_source_listings.xlsx",
+      "name": "38-scienceclaw_reproducibility_source_listings.xlsx",
+      "bytes": 505971,
+      "sha256": "bf77981a9bc81c7c2660a026a489787f813fc1a08e34c3f95febab7e1773e8c0",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "ScienceClaw source code and configuration listings&nbsp;workbook",
+      "parent": null
+    },
+    {
+      "id": 37,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/comparative_collagen_mechanics_public_data.xlsx",
+      "name": "37-comparative_collagen_mechanics_public_data.xlsx",
+      "bytes": 250512,
+      "sha256": "78ae9c877c600175fdd421c2ba0249f8895ec3ace3c23c0b4e9d42c0ce54220e",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "title": "ScienceClaw comparative collagen: public data&nbsp;workbook",
+      "parent": null
+    },
+    {
+      "id": 36,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/molecular_fragment_energy.png",
+      "name": "36-molecular_fragment_energy.png",
+      "bytes": 79765,
+      "sha256": "be87fb3c6bdf2d343fd253e113971d3dc668e1f40503ef431f25fe6a0a4054c9",
+      "mime_type": "image/png",
+      "title": "ScienceClaw atomistic MMFF proof-of-concept energy&nbsp;scans",
+      "parent": null
+    },
+    {
+      "id": 35,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/preprint_rodent_skin_max_stress.png",
+      "name": "35-preprint_rodent_skin_max_stress.png",
+      "bytes": 56059,
+      "sha256": "c64500f360c3047d99453efbdcde8588c3d787db5ea8921cc2471acb14e02e6b",
+      "mime_type": "image/png",
+      "title": "ScienceClaw rodent skin strength preprint&nbsp;comparison",
+      "parent": null
+    },
+    {
+      "id": 34,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/measured_pentosidine_vs_longevity.png",
+      "name": "34-measured_pentosidine_vs_longevity.png",
+      "bytes": 66238,
+      "sha256": "34f80265091dec94666530f00adfcaf5ff10c7e3ae0cdad3a66311a630a162e3",
+      "mime_type": "image/png",
+      "title": "ScienceClaw observed mammalian skin pentosidine versus&nbsp;lifespan",
+      "parent": null
+    },
+    {
+      "id": 32,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/mechanical_comparisons.png",
+      "name": "32-mechanical_comparisons.png",
+      "bytes": 505124,
+      "sha256": "1d3cb86d18a253cc3db5a7d875082da2c2e91fef7145a32c936936efe4eb1e53",
+      "mime_type": "image/png",
+      "title": "ScienceClaw comparative collagen: mechanical stress&nbsp;responses",
+      "parent": null
+    },
+    {
+      "id": 28,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-nqo1-cpu-dynamics-reproducibility-20261030.pdf",
+      "name": "28-collagen-nqo1-cpu-dynamics-reproducibility-20261030.pdf",
+      "bytes": 511640,
+      "sha256": "12b3ccbeb07e10fbbe0aa60e665e4aaad63003628b8d2d4ee8513938715c165d",
+      "mime_type": "application/pdf",
+      "title": "CPU dynamics reproducibility supplement: collagen network and isolated NQO1&nbsp;ligands",
+      "parent": null
+    },
+    {
+      "id": 27,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/nqo1-ligand-isolated-mmff-trajectories.png",
+      "name": "27-nqo1-ligand-isolated-mmff-trajectories.png",
+      "bytes": 230752,
+      "sha256": "67dccac298b75c823ca44dfb59f26819d5c9bf00f0f0d46ef6a6ab4893317362",
+      "mime_type": "image/png",
+      "title": "Isolated NQO1-candidate ligand MMFF94s&nbsp;dynamics",
+      "parent": null
+    },
+    {
+      "id": 26,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-langevin-network-reaction-48-runs.png",
+      "name": "26-collagen-langevin-network-reaction-48-runs.png",
+      "bytes": 120266,
+      "sha256": "d331afafa09e6e7655d6bd17ac957ec50ca5ee9f392b0047d79feefe86a9261e",
+      "mime_type": "image/png",
+      "title": "48 synthetic collagen-network Langevin&nbsp;trajectories",
+      "parent": null
+    },
+    {
+      "id": 23,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/snt5382-ligand-md-molecular-controls.png",
+      "name": "23-snt5382-ligand-md-molecular-controls.png",
+      "bytes": 39585,
+      "sha256": "421529d622ce012de7f7c38ffd673a08e6a217f90d8e10ab53e61059154ee306",
+      "mime_type": "image/png",
+      "title": "SNT-5382 and constructed des-fluoro molecular&nbsp;controls",
+      "parent": null
+    },
+    {
+      "id": 22,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/snt5382-ligand-md-conformational-comparison.png",
+      "name": "22-snt5382-ligand-md-conformational-comparison.png",
+      "bytes": 105218,
+      "sha256": "20770b175877e25f1ca43a7789ee455ea5bf3318c0c233b9b63bd0d6c47d5cd4",
+      "mime_type": "image/png",
+      "title": "SNT-5382 isolated-ligand MD: model&nbsp;sensitivity",
+      "parent": null
+    },
+    {
+      "id": 20,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-crosslink-network-geometries.png",
+      "name": "20-collagen-crosslink-network-geometries.png",
+      "bytes": 193624,
+      "sha256": "05660b6264ecf557a5e71968a1116e6a5e9feca79fa0ca40713e30ecbc81ee11",
+      "mime_type": "image/png",
+      "title": "Synthetic network topologies: dispersed, random and clustered&nbsp;crosslinks",
+      "parent": null
+    },
+    {
+      "id": 19,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-crosslink-topology-sweep.png",
+      "name": "19-collagen-crosslink-topology-sweep.png",
+      "bytes": 111035,
+      "sha256": "59d28a3a89893b4595644620a37e263d0ae69edc132b8fd42cc38b61dbdb3d07",
+      "mime_type": "image/png",
+      "title": "Synthetic collagen-inspired crosslink topology: 80 paired&nbsp;seeds",
+      "parent": null
+    },
+    {
+      "id": 17,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-nqo1-pilot-reproducibility-supplement.pdf",
+      "name": "17-collagen-nqo1-pilot-reproducibility-supplement.pdf",
+      "bytes": 417103,
+      "sha256": "5a198a50eb184b86a8f068dcc029207c70e470e13a77ffb9146b677539f86189",
+      "mime_type": "application/pdf",
+      "title": "Collagen and NQO1 pilot: complete reproducibility&nbsp;supplement",
+      "parent": null
+    },
+    {
+      "id": 16,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/nqo1-prior-boltz-confidence.png",
+      "name": "16-nqo1-prior-boltz-confidence.png",
+      "bytes": 47433,
+      "sha256": "fe86d31d222496f41ed852602f303cad5be13b144ea46d2bad6b2e1315c61d19",
+      "mime_type": "image/png",
+      "title": "NQO1 historical Boltz confidence&nbsp;reanalysis",
+      "parent": null
+    },
+    {
+      "id": 15,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-paired-crosslink-designs.png",
+      "name": "15-collagen-paired-crosslink-designs.png",
+      "bytes": 76404,
+      "sha256": "ae05493017a0a0f6a4b09df5babaf48d7051ede360b206fcbb62bb758bc47406",
+      "mime_type": "image/png",
+      "title": "Paired crosslink design differences across 24 network&nbsp;geometries",
+      "parent": null
+    },
+    {
+      "id": 14,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-pilot-overview.png",
+      "name": "14-collagen-pilot-overview.png",
+      "bytes": 102374,
+      "sha256": "61f2d37e084242e69ed22275a7cec03176f137de35f26f022ef076dc84a777d2",
+      "mime_type": "image/png",
+      "title": "Collagen pilot network&nbsp;mechanics",
+      "parent": null
+    },
+    {
+      "id": 11,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-crosslink-spatial-patterns.png",
+      "name": "11-collagen-crosslink-spatial-patterns.png",
+      "bytes": 175169,
+      "sha256": "bae8740fb042dcbab9bde4bf778b0feff4dbe7cd2bd64e9cd499f43d2f292566",
+      "mime_type": "image/png",
+      "title": "Crosslink spatial topology at matched network&nbsp;geometry",
+      "parent": null
+    },
+    {
+      "id": 10,
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/collagen-jamming-rigidity-characterization.png",
+      "name": "10-collagen-jamming-rigidity-characterization.png",
+      "bytes": 111435,
+      "sha256": "c5bdb488dbff0c8e0ee2e68b4e85e64ddefcd83bb6d45139b53c914ffb7e70a7",
+      "mime_type": "image/png",
+      "title": "Collagen crosslink topology: numerical rigidity characterization",
+      "parent": null
+    }
+  ]
+}
