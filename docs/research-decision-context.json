@@ -127,6 +127,15 @@
       "operational_test": "Reconstruct seed 17, quantify within-row/through-cut edges and compare isotropic counterpart. Propose independent orientation and transverse-connectivity controls without changing frozen results.",
       "observed_outcome_and_limit": "Aligned seed 17 has 71 within-row/11 between-row struts and three single-edge row cuts; isotropic has 27/55 and no single-edge row cuts. Two-dimensional lattice rows are imposed, not measured collagen planes.",
       "public_evidence": "network-connectivity-audit.html"
+    },
+    {
+      "id": "D15",
+      "date": "2026-12-31",
+      "decision": "Clarify the original research motivation and actual assigned constitutive assumptions; rerun transverse connectivity",
+      "original_project_prompt_excerpt": "What motivated the variation in network connectivity between each of the nodes here",
+      "operational_test": "Hold node coordinates, individual degree, 82-edge count, 0.06 material budget, threshold multiset and force-law form fixed; increase transverse crossing counts through degree-preserving rewires with geometric matching penalties. Rerun 12 angles per graph and verify old originals.",
+      "observed_outcome_and_limit": "84 fresh valid calculations: 36 archived baseline reproductions, 36 reinforced configurations and 12 one-seed same-count redistributed cases. Median 90° initial stiffness 2.89×, 0° 0.843×, three reinforced 90° outcomes capped. Two same-count searches did not generate distinct graphs. Model is not measured collagen.",
+      "public_evidence": "transverse-connectivity-rerun.html"
     }
   ]
 }
