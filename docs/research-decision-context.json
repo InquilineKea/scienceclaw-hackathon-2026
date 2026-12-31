@@ -136,6 +136,24 @@
       "operational_test": "Hold node coordinates, individual degree, 82-edge count, 0.06 material budget, threshold multiset and force-law form fixed; increase transverse crossing counts through degree-preserving rewires with geometric matching penalties. Rerun 12 angles per graph and verify old originals.",
       "observed_outcome_and_limit": "84 fresh valid calculations: 36 archived baseline reproductions, 36 reinforced configurations and 12 one-seed same-count redistributed cases. Median 90° initial stiffness 2.89×, 0° 0.843×, three reinforced 90° outcomes capped. Two same-count searches did not generate distinct graphs. Model is not measured collagen.",
       "public_evidence": "transverse-connectivity-rerun.html"
+    },
+    {
+      "id": "D16",
+      "date": "2026-12-31",
+      "decision": "Initialization specification must state transverse connectivity bias and pre-mechanics representativeness gates.",
+      "original_project_prompt_excerpt": "Why is between plane connections always so unrealistically so low compared to within plane connections , why was this initialization so bad",
+      "operational_test": "Audit every original family and five seeds, identify angular edge scoring and greedy spanning-tree bias, and explicitly specify geometric, junction, directional-cut and budget gates before modeling or claiming representativeness.",
+      "observed_outcome_and_limit": "All five aligned seeds contain single-edge row cuts; median 14 between-row links, compared with isotropic 53. Original generator remains preserved as an engineering limit, not claimed representative collagen. No actual 3D specimen segmentation or calibration yet.",
+      "public_evidence": "evolving-mode-analysis.html#initialization"
+    },
+    {
+      "id": "D17",
+      "date": "2026-12-31",
+      "decision": "Organize the analysis swarm around complementary representations and selective peer review rather than duplicating generic tasks.",
+      "original_project_prompt_excerpt": "one swarm orchestrating the topologically elegant way to do things",
+      "operational_test": "Shared intervention/family/seed/direction/protocol/target contract; compare invariant modal operator, Walsh interactions, conditional prefix forecasting and skeptical seed/matching audits; independent root evolving-tangent rerun.",
+      "observed_outcome_and_limit": "Cross-review corrected threshold permutation wording, verified 35 original graphs, identified 162 smooth anchors and demonstrated modest gain over recent force slope. One factual collaboration instance does not establish optimal swarm topology.",
+      "public_evidence": "evolving-mode-analysis.html#swarm"
     }
   ]
 }

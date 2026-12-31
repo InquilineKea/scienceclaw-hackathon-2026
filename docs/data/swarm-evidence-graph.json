@@ -1,0 +1,169 @@
+{
+  "schema": "scienceclaw-analysis-orchestration-v1",
+  "title": "Shared evidence graph with selective cross-check edges",
+  "date": "2026-12-31",
+  "principle": "Choose representations to remove specific ambiguities, not maximize messages. A common sample key (intervention/family/seed/direction/protocol/target) joins the evidence; do not pretend squared overlap has signed phase or a prefix measurement is available ex ante.",
+  "nodes": [
+    {
+      "id": "root",
+      "label": "Integrator + evolving tangent",
+      "role": "Independent deformed-state Hessian and publication gate"
+    },
+    {
+      "id": "coord",
+      "label": "Coordinator + Walsh operator",
+      "role": "Orthogonal treatment decomposition, reconcile handoffs, preserve disagreements"
+    },
+    {
+      "id": "modal",
+      "label": "Modal invariants",
+      "role": "Basis-invariant strain Gram, spectral measure, off-angle check"
+    },
+    {
+      "id": "prefix",
+      "label": "Nonlinear prefix forecast",
+      "role": "Conditional future work increment, held-arm prediction, simple comparator"
+    },
+    {
+      "id": "audit",
+      "label": "Evidence skeptic",
+      "role": "Seed sensitivity, matching confounds, threshold/censor correction"
+    },
+    {
+      "id": "record",
+      "label": "Shared evidence contract",
+      "role": "Join by intervention, family, coordinate seed, direction, protocol and target; preserve uncertainty and censoring"
+    }
+  ],
+  "edges": [
+    {
+      "from": "root",
+      "to": "coord",
+      "type": "assignment/decision",
+      "evidence": "Requested topologically elegant coordinated analysis; root shared evolving tangent design and admission results."
+    },
+    {
+      "from": "coord",
+      "to": "modal",
+      "type": "assignment/question",
+      "evidence": "Compute invariant representations rather than repeat tangent projection; asked about changing eigenbasis and shared Walsh result."
+    },
+    {
+      "from": "coord",
+      "to": "prefix",
+      "type": "assignment/question",
+      "evidence": "Predict strictly future work increment and avoid duplicating root deformed-Hessian computation; asked for prefix damage QC."
+    },
+    {
+      "from": "coord",
+      "to": "audit",
+      "type": "assignment/question",
+      "evidence": "Audit matching, stopping rule, seed stability, and evolving/prefix eligibility."
+    },
+    {
+      "from": "audit",
+      "to": "modal",
+      "type": "peer review",
+      "evidence": "Corrected universal decline claim: aligned corrugation actual stiffness falls in only 2/3 seeds; modal specialist explicitly acknowledged this."
+    },
+    {
+      "from": "prefix",
+      "to": "modal",
+      "type": "peer finding",
+      "evidence": "Conditional prefix-only held-source R² .414; modal specialist explicitly acknowledged and separated representation levels."
+    },
+    {
+      "from": "modal",
+      "to": "audit",
+      "type": "peer finding",
+      "evidence": "Reported invariant strain-Gram, directional shape and no raw rank matching; modal specialist confirmed direct handoff."
+    },
+    {
+      "from": "modal",
+      "to": "prefix",
+      "type": "peer finding",
+      "evidence": "Reported strain-Gram and coherence distinction; modal specialist confirmed direct handoff."
+    },
+    {
+      "from": "modal",
+      "to": "coord",
+      "type": "artifact",
+      "evidence": "26 signed strain-Grams; 234 off-angle Schur checks; immutable code/data."
+    },
+    {
+      "from": "prefix",
+      "to": "coord",
+      "type": "artifact",
+      "evidence": "141 strict-prefix matched contrasts; 42 evaluations; 5922 predictions; damage QC."
+    },
+    {
+      "from": "audit",
+      "to": "coord",
+      "type": "correction",
+      "evidence": "13/18 exact threshold-permutation q=.17 work, five differ after rupture; q=.085 all exact. Hinge and threshold assignment confounds."
+    },
+    {
+      "from": "coord",
+      "to": "root",
+      "type": "reconciliation",
+      "evidence": "Passed correction promptly; added Walsh interaction decomposition and explicit separation of targets, plus artifact SHAs."
+    },
+    {
+      "from": "coord",
+      "to": "record",
+      "type": "shared key",
+      "evidence": "Assigned all three specialists a matching evidence schema."
+    },
+    {
+      "from": "record",
+      "to": "modal",
+      "type": "schema",
+      "evidence": "Requested evidence keyed by intervention, family, seed, direction, protocol, target, limitations."
+    },
+    {
+      "from": "record",
+      "to": "prefix",
+      "type": "schema",
+      "evidence": "Same schema; paired baseline within source, target work increment."
+    },
+    {
+      "from": "record",
+      "to": "audit",
+      "type": "schema",
+      "evidence": "Same schema; separate seed-level sensitivity and matched/censored endpoints."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D1",
+      "issue": "What changes when geometry and topology co-vary?",
+      "result": "Exact Walsh-Hadamard decomposition identifies interaction contribution, particularly nonaffinity on 45° topology×geometry coefficient; report seed heterogeneity and no population Sobol claim.",
+      "artifact": "data/factorial-walsh.json"
+    },
+    {
+      "id": "D2",
+      "issue": "Can sorted eigenvalue ranks identify equivalent modes across treatment?",
+      "result": "No. Use invariant 3×3 strain-Gram from signed overlaps and invariant distributions; preserve absolute relaxation magnitude separately; validate off-angle against reconstructed Hessian.",
+      "artifact": "data/modal-strain-gram-audit.json"
+    },
+    {
+      "id": "D3",
+      "issue": "Does more representation imply better transfer?",
+      "result": "Not necessarily. Predict future work increments only; force ratio baseline outperforms pooled learned prefix RMSE, and combined model fails held-source. Report distinct rest, prefix, site-specific tangent, and law information budgets.",
+      "artifact": "data/strict-prefix-prediction.json"
+    },
+    {
+      "id": "D4",
+      "issue": "Does a threshold permutation leave all work through q=.17 unchanged?",
+      "result": "Correct claim: all 18 q=.085 ratios identical and damage-free, 13/18 q=.17 exact; five diverge with damage. Update public language; preserve negative finding.",
+      "artifact": "data/seed-robustness-audit.json"
+    },
+    {
+      "id": "D5",
+      "issue": "Can we equate orientation matching with a graph-only intervention?",
+      "result": "No. Hinge sets and threshold assignment alter; topology effects only within admitted matched modular contrasts.",
+      "artifact": "data/seed-robustness-audit.json"
+    }
+  ],
+  "limits": "Factual selective message graph based on reported exchanges; shared contract arrows are conceptual, not transport receipts. This run did not compare against equal-budget star/ring/fully-connected orchestration and does not establish superior efficiency. No private agent identifiers or computer paths. The shared representation graph is a proposal for reproducible collaboration and actually recorded findings, not proof of information-theoretic optimality."
+}

@@ -1,5 +1,11 @@
 # Architected Flexible Networks & Collagen Mechanics — ScienceClaw
 
+## Initialization specification and limits
+
+**[Original methods and corrected initialization contract](collagen-network-atlas/METHODS.md#initialization-audit-and-acceptance-contract-clarification-added-31-december-2026).** The aligned reference graphs are a deliberately sparse-transverse 2D extreme, not measured collagen. All five aligned seeds have at least one single-edge row cut. The contract now requires geometric/cut/junction acceptance before mechanics; the original code and data are unchanged.
+
+[Further mode, interaction and swarm analysis](https://inquilinekea.github.io/scienceclaw-hackathon-2026/evolving-mode-analysis.html).
+
 ## Shared research outline
 
 **[Architecture and mechanics of flexible networks — research report](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html)**: architecture → constitutive mechanics → independent measurement validation → biological transfer. The core engineering work is a family of dimensionless nonlinear damageable fibrous lattices, rotational-particle bundles, composite meshes, porous solid–fluid models and scaffold–inclusion contact systems. Most are not calibrated collagen networks. The central scientific gap is whether spectral/geometric descriptors predict mechanics across unseen flexible-network classes, loading conditions and constitutive laws. Molecular-to-network transfer is a later, stricter collagen validation stage.

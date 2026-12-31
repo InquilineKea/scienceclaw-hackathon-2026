@@ -18,6 +18,34 @@ Every baseline has ΣAₑLₑ = φ = 0.06. Areas are normalized after edge selec
 
 `distribution` assigns log-uniform relative bundle areas, renormalized to φ. `lengthBias` changes edge selection and therefore geometry/topology. Fibril diameter d changes effective bending per bundle at constant total collagen volume: the implied count of constituent fibrils changes. It is not an independent increase in solid fraction. Adding the elastin-like parallel component adds a separate material budget; those rows are not pure-topology comparisons.
 
+### Initialization audit and acceptance contract (clarification added 31 December 2026)
+
+The aligned graph generator is a deliberately extreme **weakly transversely coupled 2D limiting case**, not a representative collagen architecture. The six indexed grid rows are not physical planes, layers, fibrils or observed tissue. The historical implementation is preserved unchanged; this clarification records a missing specification and a prospective acceptance gate, not a retroactive calibration.
+
+For every possible pair of nodes, the generic candidate score is lengthBias × L + 0.16 × seeded random draw. For aligned graphs, add **0.65 × |dy|/L**. Since the base lengths of short horizontal and vertical neighbors are comparable, the angular penalty strongly disfavors vertical/inter-row edges. A minimum-score spanning tree guarantees one connected component, not multiple independent load paths or any minimum transverse cut. Remaining edges are filled in score order to 82. The angular preference and unconstrained greedy budget jointly produce sparse transverse bottlenecks. The sampled graph was never estimated from a collagen image. This is a generator artifact and a purposeful stress-test limit; it is not supported as typical tissue.
+
+Original generator reconstruction (five original seeds 17, 29, 43, 71, 101; all 36 nodes and 82 edges). A row cut separates indexed rows ≤ i and > i; its crossing count can include long edges crossing several cuts. “Between” counts every edge with endpoints in different rows once. X alignment is material-volume-weighted cos² of edge angle. Do not conflate row cuts with all graph min-cuts (e.g. the bottleneck family deliberately constrains the X midline).
+
+| Family | Median within-row edges | Median between-row edges (range) | Median minimum row cut | Seeds with at least one single-edge row cut | Median X alignment |
+|---|---:|---:|---:|---:|---:|
+| aligned | 68 | 14 (11–17) | 1 | 5/5 | 0.950 |
+| isotropic | 29 | 53 (52–55) | 8 | 0/5 | 0.496 |
+| hierarchical | 33 | 49 (48–51) | 4 | 0/5 | 0.631 |
+| modular | 29 | 53 (53–55) | 2 | 1/5 | 0.515 |
+| loops | 15 | 67 (67–71) | 12 | 0/5 | 0.508 |
+| bottleneck | 25 | 57 (56–57) | 10 | 0/5 | 0.472 |
+| heterogeneous | 20 | 62 (59–65) | 11 | 0/5 | 0.502 |
+
+Aligned seed 17 has 71 within-row, 11 between-row edges, cuts [5,1,1,3,1]; every single-edge row cut is a graph bridge. The failure is systematic across all five aligned seeds. The isotropic family has 52–55 between-row edges; this proves sparse coupling is not universal to the frozen generator. Neither family is empirical collagen. The orientation-matched rewire experiment also cannot be claimed to isolate topology completely: changing edges changes local hinge geometry and rupture-threshold assignment.
+
+**Prospective initialization acceptance (before mechanical outcomes):**
+1. Define the physical object, specimen imaging/segmentation resolution, distinction between actual junctions and projected crossings, and its dimensionality. For collagen, use segmented 3D fibril paths or a validated statistical reconstruction with observed orientations, junction degree, junction spacing, interior cross-plane contacts and their uncertainty. No real specimen calibration currently exists.
+2. Generate from a declared joint target for edge length, orientation distribution (including fourth moments), degree and spatial degree distribution, cross-region/cut counts in each loading direction, connected components/edge connectivity, hinge continuations and material budget. Test the constraints before calculating mechanics. A minimum spanning tree alone is insufficient.
+3. For synthetic balanced comparators, predeclare transverse-cut floors and target ranges from the scientific contrast; if constraints cannot be jointly met, retain a rejected initialization, not a visibly disconnected substitute. Report graph statistics and actual reference graph next to every run. The historical aligned and bottleneck extremes remain flagged as deliberately weak-path limits, never defaults for representativeness.
+4. Use independently sampled graph/geometry seeds and threshold permutations; do not silently alter same-graph controls. Match geometry and support constraints when studying topology, and vice versa. Retain failed matching attempts. A real 3D network needs cut/connection tests across x, y and z, spatial correlation and boundary effects, not merely more inter-row edges in a 2D grid.
+
+[Exact 35-graph audit](data/initialization-row-audit.json) · [Reproduction script](initialization-row-audit.mjs) · [Original cut explorer](network-connectivity-audit.html) · [New controlled experiments](covarying-network-experiments.html) · [Further mode and interaction analysis](evolving-mode-analysis.html).
+
 ## Constitutive law: all constants hypothetical
 
 For an edge with reference length L, area A, current axial strain e=l/L−1, energy is A L w(e), axial force A w′(e). E₀=1. Crimp is modeled with a compliant toe slope t=0.08, recruitment strain c=0.04 and a cubic tensile force above recruitment:

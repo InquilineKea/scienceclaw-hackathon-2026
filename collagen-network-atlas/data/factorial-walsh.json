@@ -1,0 +1,3921 @@
+{
+  "schema": "scienceclaw-factorial-walsh-v1",
+  "source": "data/covarying-factorial.json",
+  "note": "Exact orthogonal Walsh-Hadamard expansion within complete 2³ seed×direction factorial; coefficients on natural logs; exp(2β) is geometric averaged high/low ratio for main factors; interaction contrast ratio exp(4β). Squares/total variance are descriptive treatment-contrast fractions within each block, not population Sobol indices; 3 seeds, topology intervention also changes embedded orientation. High levels = reinforced, staggered, bend 5 vs 20. Constant excluded from variance. Nonlinear work/given constant-tangent work residual; local mechanical decomposition exact algebraically.",
+  "terms": [
+    "mean",
+    "topology",
+    "geometry",
+    "topology×geometry",
+    "bend",
+    "topology×bend",
+    "geometry×bend",
+    "topology×geometry×bend"
+  ],
+  "rows": [
+    {
+      "seed": 17,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 4,
+      "y": {
+        "stiffness": -5.580081300739861,
+        "work12": -8.67068429996502,
+        "work20": -7.389875881708489,
+        "axial": -5.404033338065796,
+        "hinges": 0.00003422743833024453,
+        "nonaffinity": -0.17955532357607967,
+        "probeDifference": 0.0034731334636838225,
+        "nonlinear12": 1.8465443871986533,
+        "nonlinear20": 2.1057015579232017
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 4,
+      "y": {
+        "stiffness": -6.897653291749472,
+        "work12": -10.744463112272971,
+        "work20": -8.933957684717226,
+        "axial": -6.663869826339497,
+        "hinges": 0.000007921600549129177,
+        "nonaffinity": -0.2373647418610067,
+        "probeDifference": 0.0035733548504829613,
+        "nonlinear12": 1.0904377872871118,
+        "nonlinear20": 1.8792919673108741
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 4,
+      "y": {
+        "stiffness": -11.10397106781813,
+        "work12": -15.900154201532487,
+        "work20": -14.797088519720967,
+        "axial": -9.91330722068923,
+        "hinges": 0.0031049898099871254,
+        "nonaffinity": -1.2024680349206613,
+        "probeDifference": 0.0086991979817741,
+        "nonlinear12": 0.1461903172275448,
+        "nonlinear20": 0.22760475150708376
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 0,
+      "y": {
+        "stiffness": -5.546608754986086,
+        "work12": -8.668398061224158,
+        "work20": -7.38835423177957,
+        "axial": -5.404033338065796,
+        "hinges": 0.00013690272477842483,
+        "nonaffinity": -0.1435090997834113,
+        "probeDifference": 0.0007967801383432203,
+        "nonlinear12": 1.812681726860399,
+        "nonlinear20": 2.0710743087730044
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 0,
+      "y": {
+        "stiffness": -6.859483534302471,
+        "work12": -10.730414505185328,
+        "work20": -8.930507576803244,
+        "axial": -6.663869826339497,
+        "hinges": 0.000031686025690057836,
+        "nonaffinity": -0.1978733103005771,
+        "probeDifference": 0.0022279163119137773,
+        "nonlinear12": 1.064971198389184,
+        "nonlinear20": 1.8432268792392876
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 0,
+      "y": {
+        "stiffness": -10.716097754094616,
+        "work12": -15.564465917818413,
+        "work20": -14.487839037639073,
+        "axial": -9.91330722068923,
+        "hinges": 0.012362529197286358,
+        "nonaffinity": -0.8171890293864086,
+        "probeDifference": 0.0020359667837359647,
+        "nonlinear12": 0.08734205602006545,
+        "nonlinear20": 0.1423176886674249
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 6,
+      "y": {
+        "stiffness": -5.64349314102344,
+        "work12": -8.76470235042073,
+        "work20": -7.416674127257569,
+        "axial": -5.427079970998856,
+        "hinges": 0.00037233807159400324,
+        "nonaffinity": -0.21806167855107336,
+        "probeDifference": 0.0012761704548954736,
+        "nonlinear12": 1.8137412140177338,
+        "nonlinear20": 2.1401181896489128
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 6,
+      "y": {
+        "stiffness": -6.91061406897003,
+        "work12": -10.748370765685205,
+        "work20": -8.964279370693925,
+        "axial": -6.660973273525653,
+        "hinges": 0.0001039668549106562,
+        "nonaffinity": -0.2525954729890175,
+        "probeDifference": 0.0028507106897297406,
+        "nonlinear12": 1.098768266934682,
+        "nonlinear20": 1.861208414393982
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 6,
+      "y": {
+        "stiffness": -10.923573239806007,
+        "work12": -15.7748948489095,
+        "work20": -14.697613524027643,
+        "axial": -10.012871535293959,
+        "hinges": 0.03587474970253311,
+        "nonaffinity": -0.9557787567555556,
+        "probeDifference": 0.009202302540975475,
+        "nonlinear12": 0.09155494639760829,
+        "nonlinear20": 0.1471850237474843
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 2,
+      "y": {
+        "stiffness": -5.597248423986911,
+        "work12": -8.75484848961215,
+        "work20": -7.413074357868263,
+        "axial": -5.427079970998856,
+        "hinges": 0.0014885211945073293,
+        "nonaffinity": -0.1723158777422661,
+        "probeDifference": 0.000658903559704544,
+        "nonlinear12": 1.776733090894592,
+        "nonlinear20": 2.0968559751064983
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 2,
+      "y": {
+        "stiffness": -6.867405347691714,
+        "work12": -10.721519018756736,
+        "work20": -8.95474889246445,
+        "axial": -6.660973273525653,
+        "hinges": 0.00041580258072855357,
+        "nonaffinity": -0.20854383665599535,
+        "probeDifference": 0.0016959599092059056,
+        "nonlinear12": 1.0812565418043127,
+        "nonlinear20": 1.8263754205646157
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 2,
+      "y": {
+        "stiffness": -10.706498352351048,
+        "work12": -15.552465338398346,
+        "work20": -14.474178752972827,
+        "axial": -10.012871535293959,
+        "hinges": 0.13636841057143498,
+        "nonaffinity": -0.8313871864381659,
+        "probeDifference": 0.0013919588096430375,
+        "nonlinear12": 0.08909922572247139,
+        "nonlinear20": 0.145734563616008
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 5,
+      "y": {
+        "stiffness": -5.67105789305294,
+        "work12": -8.76534919660384,
+        "work20": -7.47708586129891,
+        "axial": -5.480217196309251,
+        "hinges": 0.00003318907194458844,
+        "nonaffinity": -0.19393355778587754,
+        "probeDifference": 0.003059671970243722,
+        "nonlinear12": 1.8424426213794722,
+        "nonlinear20": 2.10905470915242
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 5,
+      "y": {
+        "stiffness": -6.861284881622124,
+        "work12": -10.533764221124086,
+        "work20": -8.804414118799345,
+        "axial": -6.526154795236227,
+        "hinges": 0.00006430807921927197,
+        "nonaffinity": -0.33981815374163626,
+        "probeDifference": 0.004623759276520193,
+        "nonlinear12": 1.2658186727346858,
+        "nonlinear20": 1.9735175275274452
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 5,
+      "y": {
+        "stiffness": -10.15720516670789,
+        "work12": -14.997754047313048,
+        "work20": -13.807187526734507,
+        "axial": -8.903302841200155,
+        "hinges": 0.0010172053134688646,
+        "nonaffinity": -1.25688546360168,
+        "probeDifference": 0.001965932780476748,
+        "nonlinear12": 0.09509130513544486,
+        "nonlinear20": 0.26400657818200335
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 1,
+      "y": {
+        "stiffness": -5.6381769247842,
+        "work12": -8.763980545109805,
+        "work20": -7.47653048983655,
+        "axial": -5.480217196309251,
+        "hinges": 0.00013274967920447772,
+        "nonaffinity": -0.15983078856599478,
+        "probeDifference": 0.0017383104118413176,
+        "nonlinear12": 1.8096089430463649,
+        "nonlinear20": 2.0754077507876367
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 1,
+      "y": {
+        "stiffness": -6.797502313674858,
+        "work12": -10.518168196388386,
+        "work20": -8.802595475336783,
+        "axial": -6.526154795236227,
+        "hinges": 0.0002572075074265274,
+        "nonaffinity": -0.2741076270978213,
+        "probeDifference": 0.0025029011517639734,
+        "nonlinear12": 1.215511271398364,
+        "nonlinear20": 1.9094327449179835
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 1,
+      "y": {
+        "stiffness": -9.724218398259831,
+        "work12": -14.593470089356758,
+        "work20": -13.464863002094596,
+        "axial": -8.903302841200155,
+        "hinges": 0.004062627710137494,
+        "nonaffinity": -0.8285380874840946,
+        "probeDifference": 0.003559902714281552,
+        "nonlinear12": 0.06798246457748125,
+        "nonlinear20": 0.17493830430766205
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 7,
+      "y": {
+        "stiffness": -5.68276729709716,
+        "work12": -8.810762225509562,
+        "work20": -7.4856611744676815,
+        "axial": -5.495798307303678,
+        "hinges": 0.00021946416969626214,
+        "nonaffinity": -0.1881978741252287,
+        "probeDifference": 0.0010094201620502925,
+        "nonlinear12": 1.8066887447097764,
+        "nonlinear20": 2.1101385482196746
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 7,
+      "y": {
+        "stiffness": -6.815120149332789,
+        "work12": -10.470369376475917,
+        "work20": -8.810164588709513,
+        "axial": -6.53595651250934,
+        "hinges": 0.00006969355594975669,
+        "nonaffinity": -0.28117141309344823,
+        "probeDifference": 0.0019380827140497612,
+        "nonlinear12": 1.2803631085310498,
+        "nonlinear20": 1.9189166487654712
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 7,
+      "y": {
+        "stiffness": -9.90732817794108,
+        "work12": -14.770322693161235,
+        "work20": -13.606366759123874,
+        "axial": -9.018826433472013,
+        "hinges": 0.007410249812036101,
+        "nonaffinity": -0.9039121640306346,
+        "probeDifference": 0.008000169749530559,
+        "nonlinear12": 0.0786799074895025,
+        "nonlinear20": 0.2209845939948824
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 3,
+      "y": {
+        "stiffness": -5.656809908378655,
+        "work12": -8.807125759844324,
+        "work20": -7.4839973019285315,
+        "axial": -5.495798307303678,
+        "hinges": 0.0008775678395560463,
+        "nonaffinity": -0.16256851088709998,
+        "probeDifference": 0.0006793419725667243,
+        "nonlinear12": 1.784037743467025,
+        "nonlinear20": 2.085514953850836
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 3,
+      "y": {
+        "stiffness": -6.782067031276699,
+        "work12": -10.461747515949988,
+        "work20": -8.807586580082072,
+        "axial": -6.53595651250934,
+        "hinges": 0.0002787450853875957,
+        "nonaffinity": -0.2480446946345794,
+        "probeDifference": 0.0016554307818323222,
+        "nonlinear12": 1.2556491990686725,
+        "nonlinear20": 1.8881588874046054
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 3,
+      "y": {
+        "stiffness": -9.709951298574815,
+        "work12": -14.575401771066188,
+        "work20": -13.399142220633653,
+        "axial": -9.018826433472013,
+        "hinges": 0.029317117338530867,
+        "nonaffinity": -0.7245173036818064,
+        "probeDifference": 0.0040753212404718115,
+        "nonlinear12": 0.07229910170922733,
+        "nonlinear20": 0.22690740460978073
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 4,
+      "y": {
+        "stiffness": -5.6041208804252305,
+        "work12": -8.714035024579548,
+        "work20": -7.52956705267772,
+        "axial": -5.442236272598737,
+        "hinges": 0.00002819570765555028,
+        "nonaffinity": -0.16331266403711517,
+        "probeDifference": 0.0013998605029655353,
+        "nonlinear12": 1.825159969308775,
+        "nonlinear20": 1.9879766936786216
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 4,
+      "y": {
+        "stiffness": -6.789976571036389,
+        "work12": -10.502347611082278,
+        "work20": -8.786233699464757,
+        "axial": -6.56678884911951,
+        "hinges": 0.000001038544962309093,
+        "nonaffinity": -0.22603217530076264,
+        "probeDifference": 0.002843414838921427,
+        "nonlinear12": 1.2241466277531592,
+        "nonlinear20": 1.918609291838699
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 4,
+      "y": {
+        "stiffness": -10.293275374949463,
+        "work12": -14.695440704626007,
+        "work20": -12.91682021714082,
+        "axial": -9.380082303359778,
+        "hinges": 0.0014456393759982376,
+        "nonaffinity": -0.9201236553432455,
+        "probeDifference": 0.0054849443775623,
+        "nonlinear12": 0.5369938676611458,
+        "nonlinear20": 1.2939631076143507
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 0,
+      "y": {
+        "stiffness": -5.587771975571159,
+        "work12": -8.712974913666205,
+        "work20": -7.5288775409449,
+        "axial": -5.442236272598737,
+        "hinges": 0.00011277806094619409,
+        "nonaffinity": -0.14603493963176692,
+        "probeDifference": 0.00038645859839851564,
+        "nonlinear12": 1.80885777346348,
+        "nonlinear20": 1.9713038986528026
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 0,
+      "y": {
+        "stiffness": -6.756229479872886,
+        "work12": -10.49164755732721,
+        "work20": -8.783117982839066,
+        "axial": -6.56678884911951,
+        "hinges": 0.000004154173378020265,
+        "nonaffinity": -0.19125417761376853,
+        "probeDifference": 0.0018093926870149462,
+        "nonlinear12": 1.2000655681928167,
+        "nonlinear20": 1.8869438951489796
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 0,
+      "y": {
+        "stiffness": -10.093190837573092,
+        "work12": -14.577647387430192,
+        "work20": -12.859337878817108,
+        "axial": -9.380082303359778,
+        "hinges": 0.005770060402824391,
+        "nonaffinity": -0.7210115057028372,
+        "probeDifference": 0.0021329110866994787,
+        "nonlinear12": 0.45135061418972716,
+        "nonlinear20": 1.148008875270829
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 6,
+      "y": {
+        "stiffness": -5.6768016874821585,
+        "work12": -8.797685680477626,
+        "work20": -7.514581722122039,
+        "axial": -5.4671294101951196,
+        "hinges": 0.0006439647091093093,
+        "nonaffinity": -0.21220038586352932,
+        "probeDifference": 0.001884143867380595,
+        "nonlinear12": 1.8146744038320417,
+        "nonlinear20": 2.076127114655646
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 6,
+      "y": {
+        "stiffness": -6.833339158025843,
+        "work12": -10.545926833611091,
+        "work20": -8.844437380531373,
+        "axial": -6.574004915631393,
+        "hinges": 0.00014787112517161628,
+        "nonaffinity": -0.2615610906470501,
+        "probeDifference": 0.002078977127429042,
+        "nonlinear12": 1.2231655545023088,
+        "nonlinear20": 1.9030037600500442
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 6,
+      "y": {
+        "stiffness": -10.147385223497102,
+        "work12": -14.619722443222164,
+        "work20": -12.88517586060996,
+        "axial": -9.249351310611676,
+        "hinges": 0.027895142030303344,
+        "nonaffinity": -0.931904189399891,
+        "probeDifference": 0.005975134484161788,
+        "nonlinear12": 0.46731216771922673,
+        "nonlinear20": 1.1802075027994485
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 2,
+      "y": {
+        "stiffness": -5.642614908729762,
+        "work12": -8.790297880345156,
+        "work20": -7.505462541387777,
+        "axial": -5.4671294101951196,
+        "hinges": 0.0025733744255356764,
+        "nonaffinity": -0.1789775817244702,
+        "probeDifference": 0.0009187087642923265,
+        "nonlinear12": 1.7869099901090264,
+        "nonlinear20": 2.0500940815344233
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 2,
+      "y": {
+        "stiffness": -6.800377871789106,
+        "work12": -10.529981089067618,
+        "work20": -8.836971165570287,
+        "axial": -6.574004915631393,
+        "hinges": 0.000591353350718804,
+        "nonaffinity": -0.22862805147399312,
+        "probeDifference": 0.0016637419655619707,
+        "nonlinear12": 1.2057347776471772,
+        "nonlinear20": 1.8770934536125279
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 2,
+      "y": {
+        "stiffness": -10.01790595379408,
+        "work12": -14.531268326773036,
+        "work20": -12.839024505131315,
+        "axial": -9.249351310611676,
+        "hinges": 0.1071951082922691,
+        "nonaffinity": -0.8784314300176026,
+        "probeDifference": 0.002681678542929688,
+        "nonlinear12": 0.42299355852410137,
+        "nonlinear20": 1.0935861326338412
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 5,
+      "y": {
+        "stiffness": -5.780070430517782,
+        "work12": -8.928050713051626,
+        "work20": -7.646613305660469,
+        "axial": -5.5324343625027375,
+        "hinges": 0.00011635208429088448,
+        "nonaffinity": -0.24908947628570544,
+        "probeDifference": 0.0013370561863699964,
+        "nonlinear12": 1.7870310266126528,
+        "nonlinear20": 2.0468171864718285
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 5,
+      "y": {
+        "stiffness": -6.955202875073496,
+        "work12": -10.647332461108961,
+        "work20": -8.936789286775628,
+        "axial": -6.578241287782685,
+        "hinges": 0.0005110687974851688,
+        "nonaffinity": -0.3804643865809115,
+        "probeDifference": 0.0029917304926150427,
+        "nonlinear12": 1.2445363974172778,
+        "nonlinear20": 1.933428324218628
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 5,
+      "y": {
+        "stiffness": -9.153310074813975,
+        "work12": -13.103800515357964,
+        "work20": -11.65141429207067,
+        "axial": -8.571134291740243,
+        "hinges": 0.0024264036539060367,
+        "nonaffinity": -0.5884393023560117,
+        "probeDifference": 0.0038371156283734465,
+        "nonlinear12": 0.9870209280445117,
+        "nonlinear20": 1.4177559037998235
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 1,
+      "y": {
+        "stiffness": -5.758729610437303,
+        "work12": -8.926528531020546,
+        "work20": -7.643235786220634,
+        "axial": -5.5324343625027375,
+        "hinges": 0.0004653271323636454,
+        "nonaffinity": -0.2272383714375012,
+        "probeDifference": 0.000477796370571809,
+        "nonlinear12": 1.7663531287474554,
+        "nonlinear20": 2.027994626015386
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 1,
+      "y": {
+        "stiffness": -6.8870236037554555,
+        "work12": -10.625594439826692,
+        "work20": -8.928491315633377,
+        "axial": -6.578241287782685,
+        "hinges": 0.0020427099083742545,
+        "nonaffinity": -0.31278046394961495,
+        "probeDifference": 0.0019554380684696777,
+        "nonlinear12": 1.1970588549573615,
+        "nonlinear20": 1.872510731618695
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 1,
+      "y": {
+        "stiffness": -8.96765302252435,
+        "work12": -13.028187028969711,
+        "work20": -11.587170778996734,
+        "axial": -8.571134291740243,
+        "hinges": 0.009670488744895202,
+        "nonaffinity": -0.4082098962808063,
+        "probeDifference": 0.0020206767518025693,
+        "nonlinear12": 0.8751609232665708,
+        "nonlinear20": 1.2945259257075659
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 7,
+      "y": {
+        "stiffness": -5.830811897007085,
+        "work12": -9.007867633508793,
+        "work20": -7.674250361037118,
+        "axial": -5.565684297934138,
+        "hinges": 0.0004807187369706778,
+        "nonaffinity": -0.2665584356749881,
+        "probeDifference": 0.000950117865070045,
+        "nonlinear12": 1.7575686343234904,
+        "nonlinear20": 2.069534659263183
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 7,
+      "y": {
+        "stiffness": -6.896295511266604,
+        "work12": -10.547478757038752,
+        "work20": -8.899298935403555,
+        "axial": -6.58133105999789,
+        "hinges": 0.000520593155238752,
+        "nonaffinity": -0.31704562413940784,
+        "probeDifference": 0.0015605797154556113,
+        "nonlinear12": 1.2840515869034346,
+        "nonlinear20": 1.9105801610066493
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 7,
+      "y": {
+        "stiffness": -9.083988523648197,
+        "work12": -13.091754660540365,
+        "work20": -11.655327543406704,
+        "axial": -8.372642672774038,
+        "hinges": 0.007930830677459018,
+        "nonaffinity": -0.7195680824449078,
+        "probeDifference": 0.00029140089329106426,
+        "nonlinear12": 0.9261995169612484,
+        "nonlinear20": 1.3409753865629277
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 3,
+      "y": {
+        "stiffness": -5.803395256426522,
+        "work12": -9.001741799067034,
+        "work20": -7.671330626226577,
+        "axial": -5.565684297934138,
+        "hinges": 0.0019214899581649339,
+        "nonaffinity": -0.24017529763073697,
+        "probeDifference": 0.0005428491801875481,
+        "nonlinear12": 1.7358705594998027,
+        "nonlinear20": 2.0446304848082786
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 3,
+      "y": {
+        "stiffness": -6.854200988788055,
+        "work12": -10.52930086416141,
+        "work20": -8.890689953791098,
+        "axial": -6.58133105999789,
+        "hinges": 0.0020807484901345114,
+        "nonaffinity": -0.2762097907507658,
+        "probeDifference": 0.0012591134704661628,
+        "nonlinear12": 1.259833491057238,
+        "nonlinear20": 1.8767931538955689
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 3,
+      "y": {
+        "stiffness": -8.965220973671505,
+        "work12": -13.037436865319389,
+        "work20": -11.606857730925293,
+        "axial": -8.372642672774038,
+        "hinges": 0.03135277664724675,
+        "nonaffinity": -0.6256838250844111,
+        "probeDifference": 0.0017527475396984758,
+        "nonlinear12": 0.8632111088519413,
+        "nonlinear20": 1.2721389957140559
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 4,
+      "y": {
+        "stiffness": -5.593056037605515,
+        "work12": -8.694808316877172,
+        "work20": -7.4601981468473,
+        "axial": -5.435122518110012,
+        "hinges": 0.00005088997505895906,
+        "nonaffinity": -0.16051238975552667,
+        "probeDifference": 0.0025279802849645524,
+        "nonlinear12": 1.8344499539734345,
+        "nonlinear20": 2.0474088764713247
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 4,
+      "y": {
+        "stiffness": -6.803609499005308,
+        "work12": -10.58596631527246,
+        "work20": -8.798713818943542,
+        "axial": -6.498488084301544,
+        "hinges": 0.000006239441640649228,
+        "nonaffinity": -0.30966273684609547,
+        "probeDifference": 0.004535082700690745,
+        "nonlinear12": 1.155852519393666,
+        "nonlinear20": 1.9214537681906019
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 4,
+      "y": {
+        "stiffness": -10.458034151069125,
+        "work12": -14.912405833351054,
+        "work20": -13.113286739411704,
+        "axial": -9.252702744196649,
+        "hinges": 0.0023125708654338465,
+        "nonaffinity": -1.210280725263632,
+        "probeDifference": 0.0026367475257217483,
+        "nonlinear12": 0.48193931820391955,
+        "nonlinear20": 1.2594071646112888
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 0,
+      "y": {
+        "stiffness": -5.573133618106479,
+        "work12": -8.694151302314872,
+        "work20": -7.478409047392094,
+        "axial": -5.435122518110012,
+        "hinges": 0.00020354436334467501,
+        "nonaffinity": -0.13892420788474935,
+        "probeDifference": 0.0007095635249372009,
+        "nonlinear12": 1.8133661322766714,
+        "nonlinear20": 2.0074571396674674
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 0,
+      "y": {
+        "stiffness": -6.7473538020543815,
+        "work12": -10.5730911963545,
+        "work20": -8.794691689816839,
+        "axial": -6.498488084301544,
+        "hinges": 0.00002495753298264969,
+        "nonaffinity": -0.2515416506613565,
+        "probeDifference": 0.002650975375535764,
+        "nonlinear12": 1.110587834035544,
+        "nonlinear20": 1.867336093041225
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 0,
+      "y": {
+        "stiffness": -10.109380319260467,
+        "work12": -14.688101264010927,
+        "work20": -13.00505121241021,
+        "axial": -9.252702744196649,
+        "hinges": 0.009218367666711318,
+        "nonaffinity": -0.8727627329584441,
+        "probeDifference": 0.006866790227913732,
+        "nonlinear12": 0.3618200984375811,
+        "nonlinear20": 1.0232189025063159
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 6,
+      "y": {
+        "stiffness": -5.690750823451614,
+        "work12": -8.776794980245395,
+        "work20": -7.503802262647543,
+        "axial": -5.457134436667928,
+        "hinges": 0.00046198519434009186,
+        "nonaffinity": -0.23986817719960632,
+        "probeDifference": 0.005789805221579874,
+        "nonlinear12": 1.8534199013879278,
+        "nonlinear20": 2.104761371453797
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 6,
+      "y": {
+        "stiffness": -6.9542513221060345,
+        "work12": -10.810531822924032,
+        "work20": -8.965522246119855,
+        "axial": -6.516132457417963,
+        "hinges": 0.00007872929812670218,
+        "nonaffinity": -0.44328434865898414,
+        "probeDifference": 0.00508675467278617,
+        "nonlinear12": 1.0824805068149153,
+        "nonlinear20": 1.905838836087112
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 6,
+      "y": {
+        "stiffness": -10.461971634663575,
+        "work12": -14.947672216099072,
+        "work20": -13.13917071310304,
+        "axial": -9.00863199906075,
+        "hinges": 0.015982656360996834,
+        "nonaffinity": -1.482842000642063,
+        "probeDifference": 0.01351970867824135,
+        "nonlinear12": 0.4614933802028734,
+        "nonlinear20": 1.248343635666923
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 2,
+      "y": {
+        "stiffness": -5.639569435129918,
+        "work12": -8.769349494701174,
+        "work20": -7.500679603015897,
+        "axial": -5.457134436667928,
+        "hinges": 0.001846661574203723,
+        "nonaffinity": -0.1857162003821203,
+        "probeDifference": 0.0014345403459271558,
+        "nonlinear12": 1.805328733734798,
+        "nonlinear20": 2.052347377888094
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 2,
+      "y": {
+        "stiffness": -6.874858193066192,
+        "work12": -10.784210173491408,
+        "work20": -8.953024479810605,
+        "axial": -6.516132457417963,
+        "hinges": 0.0003148800095233815,
+        "nonaffinity": -0.3616505827831283,
+        "probeDifference": 0.002609967125375426,
+        "nonlinear12": 1.0269322396602876,
+        "nonlinear20": 1.8364666858091085
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 2,
+      "y": {
+        "stiffness": -10.080080890795132,
+        "work12": -14.694103035086767,
+        "work20": -13.016680150494608,
+        "axial": -9.00863199906075,
+        "hinges": 0.062452830808695535,
+        "nonaffinity": -1.1535896849020906,
+        "probeDifference": 0.019687962359013794,
+        "nonlinear12": 0.3393400710275057,
+        "nonlinear20": 0.9951117080876837
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 5,
+      "y": {
+        "stiffness": -5.826312942291142,
+        "work12": -8.959678691810135,
+        "work20": -7.599852431755617,
+        "axial": -5.526703580329897,
+        "hinges": 0.00009979498445100719,
+        "nonaffinity": -0.303710869018492,
+        "probeDifference": 0.004001712072797169,
+        "nonlinear12": 1.8043102155139312,
+        "nonlinear20": 2.1424852280364672
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 5,
+      "y": {
+        "stiffness": -6.936683855533312,
+        "work12": -10.610580629097019,
+        "work20": -8.880656883593995,
+        "axial": -6.460458059466435,
+        "hinges": 0.0007051878996581531,
+        "nonaffinity": -0.48162577822035246,
+        "probeDifference": 0.004694794253816674,
+        "nonlinear12": 1.2644722736502383,
+        "nonlinear20": 1.9727447716212811
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 5,
+      "y": {
+        "stiffness": -9.419199888043009,
+        "work12": -14.2334288848721,
+        "work20": -12.761761661803424,
+        "axial": -8.282390947248118,
+        "hinges": 0.0015688069184020428,
+        "nonaffinity": -1.1403782101447366,
+        "probeDifference": 0.0020004624314425897,
+        "nonlinear12": 0.12144571856248021,
+        "nonlinear20": 0.5714616940991739
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 1,
+      "y": {
+        "stiffness": -5.780824202934795,
+        "work12": -8.954088454179498,
+        "work20": -7.590589139484859,
+        "axial": -5.526703580329897,
+        "hinges": 0.0003991201974807281,
+        "nonaffinity": -0.25568636099838066,
+        "probeDifference": 0.0011666181960027955,
+        "nonlinear12": 1.7615766199114276,
+        "nonlinear20": 2.1034246870740847
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 1,
+      "y": {
+        "stiffness": -6.8580696430072745,
+        "work12": -10.584030921718966,
+        "work20": -8.872514011777739,
+        "axial": -6.460458059466435,
+        "hinges": 0.002817772759339861,
+        "nonaffinity": -0.4025415697333569,
+        "probeDifference": 0.0021122134331776005,
+        "nonlinear12": 1.2098251876816137,
+        "nonlinear20": 1.8996908500908585
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 1,
+      "y": {
+        "stiffness": -9.048938381696143,
+        "work12": -13.891337204372373,
+        "work20": -12.467728295566596,
+        "axial": -8.282390947248118,
+        "hinges": 0.006260514577677625,
+        "nonaffinity": -0.7766963627936357,
+        "probeDifference": 0.0038884137679327346,
+        "nonlinear12": 0.09516384405182983,
+        "nonlinear20": 0.4971215053256252
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 7,
+      "y": {
+        "stiffness": -5.84553278853033,
+        "work12": -9.006909957927975,
+        "work20": -7.626278037432125,
+        "axial": -5.542011468293288,
+        "hinges": 0.000531061810392438,
+        "nonaffinity": -0.3062693822393606,
+        "probeDifference": 0.00221700019192578,
+        "nonlinear12": 1.7745140837544087,
+        "nonlinear20": 2.133494756718277
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 7,
+      "y": {
+        "stiffness": -6.983737343085123,
+        "work12": -10.722391242578592,
+        "work20": -8.94798856264567,
+        "axial": -6.462614826393268,
+        "hinges": 0.0007369681138761219,
+        "nonaffinity": -0.5268760159808864,
+        "probeDifference": 0.005016531175155987,
+        "nonlinear12": 1.2000368846418137,
+        "nonlinear20": 1.9527883170427547
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 7,
+      "y": {
+        "stiffness": -9.461155114339249,
+        "work12": -14.270818971720681,
+        "work20": -12.808773845263977,
+        "axial": -8.260635924487403,
+        "hinges": 0.008020495555755259,
+        "nonaffinity": -1.2084960096127204,
+        "probeDifference": -0.000043675794881098596,
+        "nonlinear12": 0.1239667197838139,
+        "nonlinear20": 0.5643605987085367
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 0,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 3,
+      "y": {
+        "stiffness": -5.792393974521128,
+        "work12": -8.992602781123766,
+        "work20": -7.6207037337178125,
+        "axial": -5.542011468293288,
+        "hinges": 0.0021225571756226984,
+        "nonaffinity": -0.25364883806847943,
+        "probeDifference": 0.0011437746650169419,
+        "nonlinear12": 1.7346092210225061,
+        "nonlinear20": 2.0848570208964783
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 45,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 3,
+      "y": {
+        "stiffness": -6.877565059755976,
+        "work12": -10.67140628307978,
+        "work20": -8.928829035889075,
+        "axial": -6.462614826393268,
+        "hinges": 0.002944619316443484,
+        "nonaffinity": -0.42010600279768245,
+        "probeDifference": 0.0022111501185310307,
+        "nonlinear12": 1.1420441797548542,
+        "nonlinear20": 1.862970179413578
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 90,
+      "intervention": "factorial",
+      "family": "aligned",
+      "protocol": "160-step cap .64, fixed perimeter",
+      "bits": 3,
+      "y": {
+        "stiffness": -9.089323794135442,
+        "work12": -13.92953831786391,
+        "work20": -12.513022584938739,
+        "axial": -8.260635924487403,
+        "hinges": 0.03170308761293234,
+        "nonaffinity": -0.862034507266368,
+        "probeDifference": 0.0016435500053961496,
+        "nonlinear12": 0.09510327923705532,
+        "nonlinear20": 0.4899677646302453
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "seed": 17,
+      "direction": 0,
+      "coefficients": {
+        "stiffness": [
+          -5.627030455506157,
+          -0.03517255032208211,
+          -0.018049237115384864,
+          0.010463640205716107,
+          -0.017319452472193797,
+          0.0026098632253823695,
+          -0.0007310739665649102,
+          0.0024619688541236417
+        ],
+        "work12": [
+          -8.750731366036199,
+          -0.036073065730683807,
+          -0.03362834031049311,
+          0.011488779400432803,
+          -0.00214315208858884,
+          0.0008918727987710096,
+          -0.0012294295298651559,
+          0.0006624759870643704
+        ],
+        "work20": [
+          -7.441406678268196,
+          -0.039412028614722705,
+          -0.00844506211231566,
+          0.004434530797127523,
+          -0.00091758291496713,
+          0.0003627719145894437,
+          -0.0003983275671471942,
+          0.00012120229794965187
+        ],
+        "axial": [
+          -5.451782203169396,
+          -0.03622554863706928,
+          -0.009656935981871784,
+          0.0018663804846583698,
+          3.3306690738754696e-16,
+          0,
+          -1.1102230246251565e-16,
+          0
+        ],
+        "hinges": [
+          0.00041187002370142206,
+          -0.00009612733360107843,
+          0.0003276027951369882,
+          -0.00009482948061117759,
+          -0.00024706533581014746,
+          0.00005764926653022912,
+          -0.00019650636238313011,
+          0.00005687059673315636
+        ],
+        "nonaffinity": [
+          -0.17724658887712896,
+          0.0011139060360786796,
+          -0.008039396449288107,
+          0.008788886784174013,
+          -0.017690519632435894,
+          0.0027574865179330194,
+          -0.00015327137929810677,
+          0.0022716228747366174
+        ],
+        "probeDifference": [
+          0.0015864665166661395,
+          0.000035219612509374535,
+          -0.000680507479361881,
+          -0.0000967975825051247,
+          0.000618132496052188,
+          -0.00020527255908069493,
+          -0.0003812962248835636,
+          0.00013347538265385452
+        ],
+        "nonlinear12": [
+          1.811559808946752,
+          -0.0008652957960924579,
+          -0.016259610674470265,
+          0.0009283416122113364,
+          0.015794432879656956,
+          -0.0019232629856921757,
+          -0.0008796517881835275,
+          -0.0016660174844054243
+        ],
+        "nonlinear20": [
+          2.099233249182773,
+          -0.004204258680131245,
+          0.00892366752370738,
+          -0.006125906991093888,
+          0.017020002053279082,
+          -0.0024523638698737416,
+          -0.00004854982546592668,
+          -0.0022072911735201983
+        ]
+      },
+      "varianceFractions": {
+        "stiffness": [
+          0,
+          0.6229956075123592,
+          0.16405707570332545,
+          0.05513696555674501,
+          0.15105864404674116,
+          0.003430147228529951,
+          0.0002691534204915737,
+          0.00305240653180753
+        ],
+        "work12": [
+          0,
+          0.5060412780768022,
+          0.4397751699333242,
+          0.051329569120724824,
+          0.0017861824637210905,
+          0.00030933258781414046,
+          0.0005877966657827732,
+          0.00017067115183068993
+        ],
+        "work20": [
+          0,
+          0.9440082244437006,
+          0.04334349176887038,
+          0.01195125601660833,
+          0.0005116922464789517,
+          0.00007998075754782317,
+          0.00009642706023731846,
+          0.000008927706556563544
+        ],
+        "axial": [
+          0,
+          0.9313429966011681,
+          0.06618482345147775,
+          0.0024721799473540864,
+          7.873044007937764e-29,
+          0,
+          8.747826675486404e-30,
+          0
+        ],
+        "hinges": [
+          0,
+          0.03986904062548355,
+          0.4630599179907488,
+          0.03879973301948461,
+          0.26336958930096527,
+          0.014339353316308468,
+          0.16660776022955412,
+          0.013954605517455181
+        ],
+        "nonaffinity": [
+          0,
+          0.0026463950752599248,
+          0.13784926550418386,
+          0.16474995519138524,
+          0.6674807491800576,
+          0.016217516950027853,
+          0.00005010484192922546,
+          0.011006013257156359
+        ],
+        "probeDifference": [
+          0,
+          0.001168964946168841,
+          0.43641347009992487,
+          0.008830013412350955,
+          0.3600770918804064,
+          0.039709473997994266,
+          0.13701160444287508,
+          0.01678938122027957
+        ],
+        "nonlinear12": [
+          0,
+          0.0014324464445802652,
+          0.5057891295879602,
+          0.0016487880909041,
+          0.4772624644240049,
+          0.007076631041834075,
+          0.0014803717404372253,
+          0.00531016867027927
+        ],
+        "nonlinear20": [
+          0,
+          0.04059635331334872,
+          0.1828920916053964,
+          0.0861884284504,
+          0.6653151007993179,
+          0.013812681025762616,
+          0.0000054135669301798414,
+          0.011189931238844136
+        ]
+      },
+      "interactionFraction": {
+        "stiffness": 0.06188867273757406,
+        "work12": 0.052397369526152426,
+        "work20": 0.012136591540950035,
+        "axial": 0.0024721799473540864,
+        "hinges": 0.23370145208280238,
+        "nonaffinity": 0.19202359024049867,
+        "probeDifference": 0.20234047307349987,
+        "nonlinear12": 0.01551595954345467,
+        "nonlinear20": 0.11119645428193695
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 45,
+      "coefficients": {
+        "stiffness": [
+          -6.848891327327521,
+          0.03489773335090207,
+          0.005089678009711274,
+          0.010310325662162056,
+          -0.022276770591083905,
+          -0.0019321509097548484,
+          0.0032113107574825994,
+          0.004471051715311369
+        ],
+        "work12": [
+          -10.616102088979828,
+          0.12008976149523298,
+          0.015600419762865636,
+          0.014353461508776144,
+          -0.008139779909717815,
+          0.002085308594310442,
+          -0.0007286219538820138,
+          0.00247216300632469
+        ],
+        "work20": [
+          -8.87603178595082,
+          0.06984159521889133,
+          -0.008163072036670105,
+          0.005477678372805883,
+          -0.0021721547791826445,
+          0.0010729917566818514,
+          -0.0008549669350466083,
+          0.0006651256438265918
+        ],
+        "axial": [
+          -6.596738601902681,
+          0.06568294802989572,
+          -0.0017262911148173687,
+          -0.003174567521739391,
+          -1.1102230246251565e-16,
+          0,
+          1.1102230246251565e-16,
+          0
+        ],
+        "hinges": [
+          0.00015366641123269357,
+          0.000013822145763094373,
+          0.00006338560801144698,
+          -0.000056654844338558715,
+          -0.00009219388857549006,
+          -0.000008293850835783554,
+          -0.000038027925238444034,
+          0.000033989899930798145
+        ],
+        "nonaffinity": [
+          -0.2549399062967603,
+          -0.03084556584511107,
+          0.0073510519535001165,
+          0.013826366324357381,
+          -0.02279753912451695,
+          -0.0019117721511539981,
+          0.0035029504265442005,
+          0.004643001619692333
+        ],
+        "probeDifference": [
+          0.0026335144606873294,
+          0.0000465290203542331,
+          -0.000598468436982897,
+          -0.00028481829611762374,
+          0.0006129624220083346,
+          -0.000012084907764920051,
+          -0.00025361174382301625,
+          -0.00020593980431167895
+        ],
+        "nonlinear12": [
+          1.169097005768508,
+          0.08523855716468517,
+          0.00991227331617145,
+          0.003758317550496687,
+          0.014749953103374513,
+          0.004005374596300265,
+          -0.004193544455187881,
+          -0.002204828513298257
+        ],
+        "nonlinear20": [
+          1.887516061265533,
+          0.03499039088834324,
+          -0.013851218483364541,
+          -0.0051174655854735185,
+          0.020717578233910017,
+          0.002993057758671841,
+          -0.004319889436352031,
+          -0.004011865875796966
+        ]
+      },
+      "varianceFractions": {
+        "stiffness": [
+          0,
+          0.6476729412830431,
+          0.013776596225627012,
+          0.056533526838001225,
+          0.2639160353006678,
+          0.0019853788953361562,
+          0.005484360341614088,
+          0.010631161115710355
+        ],
+        "work12": [
+          0,
+          0.9647688539579988,
+          0.016281105039143158,
+          0.013782392315383647,
+          0.004432376405557702,
+          0.00029090552937351637,
+          0.00003551532680461877,
+          0.00040885142573842076
+        ],
+        "work20": [
+          0,
+          0.9791863963668138,
+          0.013376556513348408,
+          0.0060232394404023,
+          0.0009471496582337068,
+          0.0002311159090949942,
+          0.00014673567323124603,
+          0.000088806438875545
+        ],
+        "axial": [
+          0,
+          0.9969824285435098,
+          0.0006886686303608962,
+          0.002328902826129128,
+          2.84841123422997e-30,
+          0,
+          2.84841123422997e-30,
+          0
+        ],
+        "hinges": [
+          0,
+          0.0102779544416372,
+          0.21614095810456863,
+          0.1726751541779735,
+          0.45725663651070686,
+          0.0037005663200089097,
+          0.07779667109830511,
+          0.06215205934679985
+        ],
+        "nonaffinity": [
+          0,
+          0.5424866453165992,
+          0.03081077003846722,
+          0.10899829049850136,
+          0.2963326519947502,
+          0.002083894988145953,
+          0.006996350377254664,
+          0.01229139678628125
+        ],
+        "probeDifference": [
+          0,
+          0.002342892472285673,
+          0.38760292081635067,
+          0.08778904152660534,
+          0.40660455618959374,
+          0.0001580488061490667,
+          0.06960545230886606,
+          0.04589708788014941
+        ],
+        "nonlinear12": [
+          0,
+          0.9517386216826681,
+          0.012870400188190287,
+          0.0018502587125197075,
+          0.028498814389485386,
+          0.002101511601347851,
+          0.0023036050205054066,
+          0.0006367884052832884
+        ],
+        "nonlinear20": [
+          0,
+          0.6392336362151461,
+          0.10017007303565854,
+          0.013673254346549575,
+          0.22409904512197398,
+          0.004677267692949377,
+          0.009743327355456728,
+          0.008403396232265842
+        ]
+      },
+      "interactionFraction": {
+        "stiffness": 0.07463442719066182,
+        "work12": 0.014517664597300202,
+        "work20": 0.006489897461604085,
+        "axial": 0.002328902826129128,
+        "hinges": 0.31632445094308737,
+        "nonaffinity": 0.13036993265018323,
+        "probeDifference": 0.20344963052176987,
+        "nonlinear12": 0.006892163739656254,
+        "nonlinear20": 0.03649724562722152
+      }
+    },
+    {
+      "seed": 17,
+      "direction": 90,
+      "coefficients": {
+        "stiffness": [
+          -10.368605431944177,
+          0.49392967157327305,
+          0.05676766477593964,
+          0.00926835733701692,
+          -0.15441398112409943,
+          -0.003176930829481339,
+          0.050801039418793215,
+          0.008101432851654877
+        ],
+        "work12": [
+          -15.216116113444498,
+          0.48187896322018964,
+          0.04784495056067972,
+          0.013529967549916089,
+          -0.14466533428457073,
+          -0.005135885728263734,
+          0.04032772613302016,
+          0.012013032832290493
+        ],
+        "work20": [
+          -14.091784917868393,
+          0.522395040721735,
+          0.04745960367889346,
+          0.01917578358900074,
+          -0.13527916453335553,
+          -0.0021081012491779294,
+          0.027614337147095824,
+          0.006160659390326506
+        ],
+        "axial": [
+          -9.46207700766384,
+          0.5010123703277554,
+          -0.053771976719146686,
+          -0.003989819416782225,
+          4.440892098500626e-16,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0.028689734931926867,
+          -0.018237934888383527,
+          0.023552896924206906,
+          -0.015641013392466745,
+          -0.01683793627242056,
+          0.010599863791629714,
+          -0.013762195826428597,
+          0.009046834543972058
+        ],
+        "nonaffinity": [
+          -0.9400845032873759,
+          0.011621248587821972,
+          0.08618565056083526,
+          0.02806287028249814,
+          -0.13967660153975697,
+          -0.012258957576846377,
+          0.06372999387320254,
+          -0.0014918649310132343
+        ],
+        "probeDifference": [
+          0.004866344075111156,
+          -0.0004660124539209885,
+          0.000801094010044065,
+          0.0008363198637669528,
+          0.002100556688078064,
+          -0.001517837044264579,
+          0.0008332413720197316,
+          0.0005464632386961562
+        ],
+        "nonlinear12": [
+          0.09102991553491824,
+          -0.012516720807004248,
+          -0.00812162020521586,
+          0.0050979300766667845,
+          0.011849203527606877,
+          -0.0034767919430471837,
+          -0.009640071913753863,
+          0.004458063219331752
+        ],
+        "nonlinear20": [
+          0.19370986357904119,
+          0.02799935669454095,
+          -0.00850696708700232,
+          0.010743746115751764,
+          0.02123537327882227,
+          -0.0004490074639615267,
+          -0.022353460899677775,
+          -0.0013943102226321308
+        ]
+      },
+      "varianceFractions": {
+        "stiffness": [
+          0,
+          0.8911200648320537,
+          0.011770856056241698,
+          0.0003137700805951002,
+          0.08709219387509917,
+          0.00003686561715282314,
+          0.009426515521144305,
+          0.00023973401771312612
+        ],
+        "work12": [
+          0,
+          0.9021102453825535,
+          0.008893155802495514,
+          0.00071117616133645,
+          0.08130413439896379,
+          0.00010247416428474868,
+          0.006318167727964332,
+          0.0005606463624017963
+        ],
+        "work20": [
+          0,
+          0.9262596863044863,
+          0.007645094997993673,
+          0.0012480756534951247,
+          0.06211500103102265,
+          0.000015084037487755179,
+          0.002588236262963276,
+          0.00012882171255117666
+        ],
+        "axial": [
+          0,
+          0.988550190320874,
+          0.011387118230532295,
+          0.00006269144859380597,
+          7.766802617296465e-31,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0,
+          0.18488064009100796,
+          0.3083392255159124,
+          0.13597838852810287,
+          0.15758607448973636,
+          0.062451185010512715,
+          0.10527265614969249,
+          0.045491830215035195
+        ],
+        "nonaffinity": [
+          0,
+          0.004210666732967189,
+          0.231587553639045,
+          0.0245532770526152,
+          0.6082646898768926,
+          0.004685461471182966,
+          0.12662896004340296,
+          0.0000693911838939727
+        ],
+        "probeDifference": [
+          0,
+          0.023433420251067046,
+          0.0692480588417056,
+          0.07547193049370715,
+          0.4761123509244076,
+          0.24859416513326382,
+          0.07491732906856932,
+          0.03222274528727955
+        ],
+        "nonlinear12": [
+          0,
+          0.30485259674455983,
+          0.1283494823635294,
+          0.05057041494847094,
+          0.27320402089595985,
+          0.02352156280888064,
+          0.18082951430878969,
+          0.038672407929809645
+        ],
+        "nonlinear20": [
+          0,
+          0.4073546252721299,
+          0.03760330787444269,
+          0.059977453045726395,
+          0.23431297834164816,
+          0.00010475714799301654,
+          0.259636706220819,
+          0.001010172097240766
+        ]
+      },
+      "interactionFraction": {
+        "stiffness": 0.010016885236605355,
+        "work12": 0.007692464415987327,
+        "work20": 0.0039802176664973325,
+        "axial": 0.00006269144859380597,
+        "hinges": 0.3491940599033433,
+        "nonaffinity": 0.1559370897510951,
+        "probeDifference": 0.4312061699828198,
+        "nonlinear12": 0.29359389999595087,
+        "nonlinear20": 0.32072908851177917
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 0,
+      "coefficients": {
+        "stiffness": [
+          -5.710539580824626,
+          -0.08271221777254778,
+          -0.027866356586756735,
+          0.004014578467126051,
+          -0.01241164303343889,
+          0.00022227786817829998,
+          -0.0029892117998011614,
+          0.0014702566747800683
+        ],
+        "work12": [
+          -8.859897771964567,
+          -0.106149397197433,
+          -0.039500476385085026,
+          0.0007429292591716319,
+          -0.0020119909398310654,
+          0.00009998682162182249,
+          -0.0013664177037262526,
+          0.00021550460105590474
+        ],
+        "work20": [
+          -7.589239867034654,
+          -0.06961765275154519,
+          -0.0021664456587235925,
+          -0.011766528186924474,
+          -0.0020132433396822247,
+          0.0004389297770882594,
+          -0.000996485546518544,
+          0.0011109317038419109
+        ],
+        "axial": [
+          -5.501871085807683,
+          -0.047188244410754754,
+          -0.01453576825694558,
+          -0.0020891994587544094,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0.0007927751018796089,
+          -0.00004680312393207359,
+          0.0006121118555655403,
+          -0.00015697948594526988,
+          -0.00047546729237300355,
+          0.00002803072505624926,
+          -0.00036707794203215226,
+          0.00009412889875177848
+        ],
+        "nonaffinity": [
+          -0.21044839403572665,
+          -0.03531700122150626,
+          -0.014029531187704485,
+          0.006428059792074878,
+          -0.01234184642960785,
+          0.00028328570649400336,
+          -0.0025596391162197134,
+          0.001426630817207994
+        ],
+        "probeDifference": [
+          0.0009871239169045463,
+          -0.00016016901635469678,
+          0.0000868310023280823,
+          -0.00016730238024913538,
+          0.0004056706885419966,
+          -0.0000890385633718255,
+          -0.00006249474154930518,
+          -0.00005050304117961744
+        ],
+        "nonlinear12": [
+          1.7853031857370905,
+          -0.02359734844124023,
+          -0.011547288796000227,
+          -0.0034389515882035093,
+          0.010805322782149435,
+          -0.00021132960992814587,
+          0.0015602993545263677,
+          -0.0013052551149037583
+        ],
+        "nonlinear20": [
+          2.0343098431350213,
+          0.012934396004647825,
+          0.025786741930361567,
+          -0.01594840903429967,
+          0.010804070382298803,
+          0.00012761334553818005,
+          0.0019302315117332158,
+          -0.0004098280121176967
+        ]
+      },
+      "varianceFractions": {
+        "stiffness": [
+          0,
+          0.8771859567121417,
+          0.09956638035904655,
+          0.0020664849200176818,
+          0.019751991576667512,
+          0.000006334973237207671,
+          0.0011456862860549036,
+          0.00027716517283449715
+        ],
+        "work12": [
+          0,
+          0.8779219664762146,
+          0.12156974839831057,
+          0.000043004685568236285,
+          0.0003154081365750713,
+          7.789442534074098e-7,
+          0.00014547481435274435,
+          0.0000036185447251900654
+        ],
+        "work20": [
+          0,
+          0.9700539252192065,
+          0.0009394046911331731,
+          0.027711102423246405,
+          0.0008112405793977784,
+          0.00003856090460160362,
+          0.0001987463366160587,
+          0.00024701984579847213
+        ],
+        "axial": [
+          0,
+          0.9117037543693357,
+          0.08650915773944327,
+          0.0017870878912210303,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0,
+          0.0028375678261312685,
+          0.48535348277299284,
+          0.03192143256167345,
+          0.29284503284726887,
+          0.001017806526211511,
+          0.1745473037332713,
+          0.01147737373245081
+        ],
+        "nonaffinity": [
+          0,
+          0.7575743008281937,
+          0.11954843924897982,
+          0.025096745610162126,
+          0.09251621766815826,
+          0.000048742400904266987,
+          0.003979376855723653,
+          0.001236177387878241
+        ],
+        "probeDifference": [
+          0,
+          0.10683135984281396,
+          0.031397232442465846,
+          0.11655904466213889,
+          0.6853130438003898,
+          0.033013990940233176,
+          0.016264049682734046,
+          0.01062127862922416
+        ],
+        "nonlinear12": [
+          0,
+          0.6766417069056102,
+          0.16202887167086158,
+          0.014370916854002826,
+          0.1418756428190566,
+          0.00005426915448916152,
+          0.002958340847914949,
+          0.002070251748064621
+        ],
+        "nonlinear20": [
+          0,
+          0.1385789009353472,
+          0.5508048476007785,
+          0.21068787225615712,
+          0.09668956699735215,
+          0.00001348953547813173,
+          0.0030861967434416874,
+          0.0001391259314451692
+        ]
+      },
+      "interactionFraction": {
+        "stiffness": 0.00349567135214429,
+        "work12": 0.0001928769888995781,
+        "work20": 0.028195429510262535,
+        "axial": 0.0017870878912210303,
+        "hinges": 0.21896391655360706,
+        "nonaffinity": 0.030361042254668284,
+        "probeDifference": 0.17645836391433026,
+        "nonlinear12": 0.01945377860447156,
+        "nonlinear20": 0.2139266844665221
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 45,
+      "coefficients": {
+        "stiffness": [
+          -6.846580757450979,
+          -0.05159998726992332,
+          0.0005273749835774666,
+          0.022405119709995924,
+          -0.022122771399603502,
+          -0.005445677049543685,
+          0.0033588192207822942,
+          0.003162367989090642
+        ],
+        "work12": [
+          -10.552451201653001,
+          -0.034975428880952064,
+          0.014279315683284333,
+          0.03475750425058899,
+          -0.008320214057268904,
+          -0.001658764482633801,
+          -0.0002106952979346044,
+          0.0011007273991665567
+        ],
+        "work20": [
+          -8.863253715001143,
+          -0.05056365789977191,
+          -0.004595643822935536,
+          0.02341857212652343,
+          -0.0034361105426863325,
+          -0.0007906276459914707,
+          -0.0005826886007000986,
+          0.0005049359831486022
+        ],
+        "axial": [
+          -6.5750915281328695,
+          -0.004694645757417959,
+          -0.002576459681772114,
+          0.0010315735741697196,
+          -2.220446049250313e-16,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0.0007374421931829296,
+          0.0005513378946252421,
+          0.00009769933713299138,
+          -0.00008580860225453132,
+          -0.00044229928746846803,
+          -0.00033064982397774327,
+          -0.00005861010264226876,
+          0.00005148154664060034
+        ],
+        "nonaffinity": [
+          -0.2742469700570343,
+          -0.04737809629814071,
+          0.0033858308042300986,
+          0.021611528105858098,
+          -0.022028849109998694,
+          -0.005101089894985936,
+          0.0035866309695739493,
+          0.0031253913410896686
+        ],
+        "probeDifference": [
+          0.002020298545741735,
+          -0.00007858310899011139,
+          -0.0003796954760135384,
+          -0.0001521733677771982,
+          0.0003483769978635457,
+          -0.000013937330579842308,
+          -0.00016920164614941577,
+          -0.000014504898639563352
+        ],
+        "nonlinear12": [
+          1.2298241073038465,
+          0.01654597527998125,
+          0.013372245223692902,
+          0.01220021117281539,
+          0.014150934340198373,
+          0.0037729752363298563,
+          -0.003738716164866318,
+          -0.0020761454885636077
+        ],
+        "nonlinear20": [
+          1.8973703464237242,
+          0.0009577462611613241,
+          -0.005502714282526466,
+          0.0008612790487501909,
+          0.019035037854781,
+          0.004641112072972214,
+          -0.004110709467631923,
+          -0.0026719369045812014
+        ]
+      },
+      "varianceFractions": {
+        "stiffness": [
+          0,
+          0.7186042445949632,
+          0.00007506364318380862,
+          0.1354831004088776,
+          0.13208991251145336,
+          0.00800376546339624,
+          0.0030448355998524998,
+          0.0026990777782733423
+        ],
+        "work12": [
+          0,
+          0.4516455466120764,
+          0.07528118122039501,
+          0.4460348616228151,
+          0.025558810283803197,
+          0.0010158769124850643,
+          0.000016390089389919776,
+          0.0004473332590352541
+        ],
+        "work20": [
+          0,
+          0.8144225044738465,
+          0.0067276830223822175,
+          0.17470028790521455,
+          0.0037610321954506315,
+          0.00019912087393161095,
+          0.00010815481056538519,
+          0.000081216718609215
+        ],
+        "axial": [
+          0,
+          0.7410297957471534,
+          0.22319102018103415,
+          0.03577918407181236,
+          1.6577172886449744e-27,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0,
+          0.48102761068573563,
+          0.015104889503413464,
+          0.01165187921084633,
+          0.30957565310247637,
+          0.17300988204293097,
+          0.005435997924542673,
+          0.004194087530054605
+        ],
+        "nonaffinity": [
+          0,
+          0.6891602374718513,
+          0.0035196177809919548,
+          0.1433956415607267,
+          0.14898708246061182,
+          0.007988973000216237,
+          0.003949466074913015,
+          0.0029989816506889497
+        ],
+        "probeDifference": [
+          0,
+          0.019065405144293585,
+          0.4451008976869862,
+          0.07149323175869622,
+          0.37470248170678255,
+          0.0005997176455101116,
+          0.08838870942547847,
+          0.0006495566322527489
+        ],
+        "nonlinear12": [
+          0,
+          0.328180252605838,
+          0.2143563567488443,
+          0.17842774979701168,
+          0.24004791292469252,
+          0.017064580331565982,
+          0.01675609037573275,
+          0.005167057216314727
+        ],
+        "nonlinear20": [
+          0,
+          0.002085439558659361,
+          0.06884154426303818,
+          0.0016864926099681413,
+          0.8237665757728374,
+          0.04897120477593668,
+          0.03841760114937051,
+          0.016231141870189716
+        ]
+      },
+      "interactionFraction": {
+        "stiffness": 0.14923077925039965,
+        "work12": 0.4475144618837253,
+        "work20": 0.17508878030832078,
+        "axial": 0.03577918407181236,
+        "hinges": 0.19429184670837457,
+        "nonaffinity": 0.1583330622865449,
+        "probeDifference": 0.16113121546193754,
+        "nonlinear12": 0.21741547772062514,
+        "nonlinear20": 0.10530644040546505
+      }
+    },
+    {
+      "seed": 29,
+      "direction": 90,
+      "coefficients": {
+        "stiffness": [
+          -9.59024124805897,
+          0.5476980993944638,
+          0.03661607940624956,
+          -0.018677679401593483,
+          -0.07924855116821394,
+          0.0031424006016345096,
+          0.01718684624828537,
+          -0.00046447067005228604
+        ],
+        "work12": [
+          -13.835657241529852,
+          0.7703624739829957,
+          0.015611667566114651,
+          -0.014912662949134736,
+          -0.04202233940677225,
+          0.009539519004464259,
+          0.006329361489245677,
+          -0.0010054386974263085
+        ],
+        "work20": [
+          -12.250141100887324,
+          0.6249485145374749,
+          0.0035446908690075496,
+          -0.009444741685155744,
+          -0.027043377419712744,
+          -0.0011349539691236643,
+          0.003388085429698595,
+          0.0005553397184323572
+        ],
+        "axial": [
+          -8.893302644621434,
+          0.4214141623642931,
+          0.08230565292857683,
+          0.016940156554525743,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0.02421080622811276,
+          -0.011365681297236006,
+          0.019382658183706793,
+          -0.01258597945223066,
+          -0.014286302293696103,
+          0.006619794528501876,
+          -0.01139417576424227,
+          0.007349710544542629
+        ],
+        "nonaffinity": [
+          -0.724171485828714,
+          0.13869620928717993,
+          -0.06472539590798898,
+          -0.022425281315136256,
+          -0.06583732155729988,
+          -0.0026910943016256877,
+          0.02899806737160357,
+          -0.00741178019292639
+        ],
+        "probeDifference": [
+          0.003022076163064851,
+          -0.0010465909597734623,
+          -0.0003468357980445974,
+          -0.0006065751887520215,
+          0.0008750726827822983,
+          -0.0007862996252414319,
+          -0.00041704535907612626,
+          -0.00040240102166844594
+        ],
+        "nonlinear12": [
+          0.6912803356523092,
+          0.2216177836287589,
+          -0.021351247638179707,
+          0.003158441263706499,
+          0.03810128444422399,
+          0.0056108187775879975,
+          -0.011274530118115897,
+          -0.0009433690490425611
+        ],
+        "nonlinear20": [
+          1.2551452287628555,
+          0.07620382418323793,
+          -0.03341822433528696,
+          0.008626362527685533,
+          0.05308024643128234,
+          -0.005063654195999939,
+          -0.014215806177662493,
+          0.000617409366816063
+        ]
+      },
+      "varianceFractions": {
+        "stiffness": [
+          0,
+          0.973153475418911,
+          0.004349532224326219,
+          0.0011317348861447172,
+          0.02037424538947724,
+          0.00003203479644707234,
+          0.0009582774177845957,
+          6.998669091325213e-7
+        ],
+        "work12": [
+          0,
+          0.9960322693141048,
+          0.0004090550514620146,
+          0.00037324463578865675,
+          0.00296376402917388,
+          0.00015273414057870148,
+          0.00006723617068107953,
+          0.0000016966582109508123
+        ],
+        "work20": [
+          0,
+          0.9978380860684118,
+          0.000032101721980043665,
+          0.000227903904114172,
+          0.001868501516271893,
+          0.0000032910015898859245,
+          0.00002932785503551322,
+          7.879325967455457e-7
+        ],
+        "axial": [
+          0,
+          0.9617592857184573,
+          0.0366865999199469,
+          0.0015541143615959293,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0,
+          0.11796726443115667,
+          0.343081448252281,
+          0.14465871319251405,
+          0.18638468824139653,
+          0.040018387016738544,
+          0.1185595083755527,
+          0.049329990490360534
+        ],
+        "nonaffinity": [
+          0,
+          0.6595450739491949,
+          0.1436364718989321,
+          0.017242137238859964,
+          0.14861395996088272,
+          0.00024829794844899786,
+          0.028830581833729874,
+          0.001883477169951534
+        ],
+        "probeDifference": [
+          0,
+          0.3315780017470492,
+          0.03641493875795777,
+          0.11137841566574393,
+          0.23180350853649914,
+          0.18715778174200878,
+          0.05264999534913175,
+          0.0490173582016094
+        ],
+        "nonlinear12": [
+          0,
+          0.9594259561691334,
+          0.00890530430579149,
+          0.00019487128949137125,
+          0.028358384214465026,
+          0.0006149711363782078,
+          0.00248312825297984,
+          0.00001738463176058405
+        ],
+        "nonlinear20": [
+          0,
+          0.578167701025299,
+          0.11119033377517427,
+          0.007408933641869104,
+          0.2805215013913354,
+          0.0025528680769888548,
+          0.02012070903592415,
+          0.000037953053409195815
+        ]
+      },
+      "interactionFraction": {
+        "stiffness": 0.0021227469672855178,
+        "work12": 0.0005949116052593887,
+        "work20": 0.00026131069333631664,
+        "axial": 0.0015541143615959293,
+        "hinges": 0.3525665990751658,
+        "nonaffinity": 0.04820449419099037,
+        "probeDifference": 0.40020355095849386,
+        "nonlinear12": 0.003310355310610003,
+        "nonlinear20": 0.030120463808191306
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 0,
+      "coefficients": {
+        "stiffness": [
+          -5.717696727821365,
+          -0.09356924924798371,
+          -0.024365027586882637,
+          0.016667623130501963,
+          -0.021216420148285065,
+          -0.003440468193102064,
+          -0.00486363043443927,
+          0.002951111771225645
+        ],
+        "work12": [
+          -8.856047997397498,
+          -0.12227197386284527,
+          -0.030366306102079355,
+          0.00892990783655212,
+          -0.0034999893176708152,
+          -0.0014743642910406418,
+          -0.0019381762694365978,
+          -0.0002410585239565055
+        ],
+        "work20": [
+          -7.547564050286655,
+          -0.06179178531094753,
+          -0.015301858916688338,
+          0.001166808939323083,
+          0.0000313306160092397,
+          -0.003740729612277338,
+          -0.002205571452499444,
+          0.0031278185916108203
+        ],
+        "axial": [
+          -5.490243000850282,
+          -0.044114523461311395,
+          -0.009329951630327016,
+          0.0016760076486315167,
+          -3.3306690738754696e-16,
+          0,
+          1.1102230246251565e-16,
+          0
+        ],
+        "hinges": [
+          0.00071445190936179,
+          0.00007368163262492784,
+          0.0005261145292779478,
+          0.000012561421742902534,
+          -0.00042851891830116603,
+          -0.000044186226263829274,
+          -0.00031552401797230677,
+          -0.000007518520077828031
+        ],
+        "nonaffinity": [
+          -0.23054205319333942,
+          -0.04928680938783876,
+          -0.01583359627905225,
+          0.01570334870631039,
+          -0.022048151359907,
+          -0.003113111687841147,
+          -0.00464497888718482,
+          0.003495969849492353
+        ],
+        "probeDifference": [
+          0.0023738743128939336,
+          -0.0002415980314582621,
+          0.0002724057932185043,
+          -0.0007242946461828147,
+          0.0012602501299229102,
+          -0.0002831702789971072,
+          0.0000968724707174789,
+          -0.0005373395581888626
+        ],
+        "nonlinear12": [
+          1.7976968576968884,
+          -0.028944322646319742,
+          -0.005728872721978001,
+          -0.008462009940132992,
+          0.018976680960537423,
+          0.0016829336230641812,
+          0.00302232663572069,
+          -0.003729509853370977
+        ],
+        "nonlinear20": [
+          2.084529557275749,
+          0.03153586590557805,
+          0.009335574463412766,
+          -0.01622510883736189,
+          0.022508000894217617,
+          -0.0005834316981723764,
+          0.0027549314526578716,
+          -0.0003606327378036789
+        ]
+      },
+      "varianceFractions": {
+        "stiffness": [
+          0,
+          0.8650527911605436,
+          0.0586556884820479,
+          0.027448819169941432,
+          0.04447546896716832,
+          0.001169530133904012,
+          0.0023372084980460444,
+          0.000860493588348908
+        ],
+        "work12": [
+          0,
+          0.9361264697608368,
+          0.05773838209234297,
+          0.004993150223924073,
+          0.0007670331197903661,
+          0.0001361100791858947,
+          0.0002352161963914615,
+          0.0000036385275283867484
+        ],
+        "work20": [
+          0,
+          0.9352949764829794,
+          0.05735555707103719,
+          0.00033349291422825024,
+          2.40450111672009e-7,
+          0.003427675897055096,
+          0.001191596939663929,
+          0.002396460244924147
+        ],
+        "axial": [
+          0,
+          0.9558647906774121,
+          0.04275550738967158,
+          0.0013797019329161925,
+          5.448742061591933e-29,
+          0,
+          6.054157846213259e-30,
+          0
+        ],
+        "hinges": [
+          0,
+          0.009565207343776585,
+          0.48768174468482467,
+          0.0002780055730383963,
+          0.32353100581192445,
+          0.003439931006782435,
+          0.17540450986881345,
+          0.00009959571083994696
+        ],
+        "nonaffinity": [
+          0,
+          0.7028706561831438,
+          0.07253926277598019,
+          0.07135075162106032,
+          0.14065603357170955,
+          0.0028041639837179245,
+          0.006242829755796731,
+          0.003536302108591589
+        ],
+        "probeDifference": [
+          0,
+          0.02224696464348001,
+          0.02828242608470569,
+          0.19994683406462113,
+          0.605337367425536,
+          0.030561827446271946,
+          0.0035767182849702995,
+          0.11004786205041489
+        ],
+        "nonlinear12": [
+          0,
+          0.6307636271744765,
+          0.024710310798550336,
+          0.053912183657385905,
+          0.2711317473577277,
+          0.0021324253413569434,
+          0.00687737424186377,
+          0.01047233142863882
+        ],
+        "nonlinear20": [
+          0,
+          0.5348016659702081,
+          0.0468668026072386,
+          0.14156583938917325,
+          0.2724313474394574,
+          0.0001830472769970412,
+          0.004081359265391673,
+          0.00006993805153393738
+        ]
+      },
+      "interactionFraction": {
+        "stiffness": 0.031816051390240394,
+        "work12": 0.005368115027029816,
+        "work20": 0.007349225995871423,
+        "axial": 0.0013797019329161925,
+        "hinges": 0.17922204215947424,
+        "nonaffinity": 0.08393404746916656,
+        "probeDifference": 0.34413324184627825,
+        "nonlinear12": 0.07339431466924544,
+        "nonlinear20": 0.14590018398309587
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 45,
+      "coefficients": {
+        "stiffness": [
+          -6.8795160897017,
+          -0.03449788564372114,
+          -0.04308688980163089,
+          0.026449663726503148,
+          -0.040054415230743934,
+          -0.006142208733051935,
+          -0.006336937861503356,
+          -0.0005525798392741477
+        ],
+        "work12": [
+          -10.667776073064594,
+          0.020673803946005487,
+          -0.07935880745385826,
+          0.02956231374326168,
+          -0.014591429403431055,
+          -0.004792237315785153,
+          -0.004735222829428176,
+          -0.0013735902007618872
+        ],
+        "work20": [
+          -8.892742591074665,
+          -0.014754532401954679,
+          -0.05609849004163636,
+          0.025186814250883538,
+          -0.0054777867511,
+          -0.0013478128921120547,
+          -0.0024365365153606877,
+          -0.00031762721972383723
+        ],
+        "axial": [
+          -6.484423356894802,
+          0.022886913964950795,
+          -0.004950285010813182,
+          0.0038719015473966945,
+          -4.440892098500626e-16,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0.0009536692964488754,
+          0.0008474677258805298,
+          0.0000651298880435471,
+          -0.00002547319521314913,
+          -0.0005718881081234688,
+          -0.0005081709074387988,
+          -0.00003906237036754166,
+          0.000015295784646128082
+        ],
+        "nonaffinity": [
+          -0.3996610857102303,
+          -0.058126255972839234,
+          -0.03831815184494,
+          0.02261448413872512,
+          -0.0407011342163493,
+          -0.005762421201200574,
+          -0.006399810548415652,
+          -0.0005216406256364353
+        ],
+        "probeDifference": [
+          0.003614683606883675,
+          -0.00010601136171335169,
+          0.00011641716607847883,
+          -0.000011248764405293022,
+          0.0012186070937287195,
+          0.00012838337558728808,
+          0.0001019350572802058,
+          -0.0000462349982837349
+        ],
+        "nonlinear12": [
+          1.1490289532041165,
+          0.05506567822801339,
+          -0.03615550048614888,
+          0.0031014012523528645,
+          0.02668159292104169,
+          0.0014783547928542973,
+          0.0017036500893550521,
+          -0.0008672453597713403
+        ],
+        "nonlinear20": [
+          1.9024111876620649,
+          0.019637341880053116,
+          -0.012895183073926675,
+          -0.0012740982400250567,
+          0.035795235573372414,
+          0.004922779216527395,
+          0.004002336403422541,
+          0.0001887176212659325
+        ]
+      },
+      "varianceFractions": {
+        "stiffness": [
+          0,
+          0.2192239504449423,
+          0.3419741942974542,
+          0.12886748502119932,
+          0.2955315383600029,
+          0.006949478015748927,
+          0.007397107670002533,
+          0.000056246190649958585
+        ],
+        "work12": [
+          0,
+          0.05438193255752886,
+          0.801316556218687,
+          0.11119639144028855,
+          0.02709003253236649,
+          0.0029220691094124,
+          0.0028529534896212004,
+          0.00024006465209559403
+        ],
+        "work20": [
+          0,
+          0.053925611816553976,
+          0.7795545736422644,
+          0.15714141475995927,
+          0.007432833812626314,
+          0.0004499905489950644,
+          0.0014705846513921358,
+          0.000024990768208690233
+        ],
+        "axial": [
+          0,
+          0.9298839016686543,
+          0.043502544814973794,
+          0.026613553516371874,
+          3.501020851581833e-28,
+          0,
+          0,
+          0
+        ],
+        "hinges": [
+          0,
+          0.548184426200357,
+          0.0032377329163804495,
+          0.0004952759103377636,
+          0.24963328343422364,
+          0.19710604954817704,
+          0.0011646556667941383,
+          0.00017857632372998938
+        ],
+        "nonaffinity": [
+          0,
+          0.47658104286927205,
+          0.207110048929135,
+          0.07213822200114511,
+          0.2336711450923591,
+          0.004683840120886748,
+          0.005777318344140183,
+          0.0000383826430618233
+        ],
+        "probeDifference": [
+          0,
+          0.007302733164288994,
+          0.008806729402823923,
+          0.00008222241869564893,
+          0.9649571087705034,
+          0.010710214946624141,
+          0.00675192716335776,
+          0.0013890641337062366
+        ],
+        "nonlinear12": [
+          0,
+          0.5984486786592151,
+          0.25799642164141584,
+          0.0018983699161667384,
+          0.14050391799576706,
+          0.00043134252306727475,
+          0.0005728299646985431,
+          0.0001484392996693413
+        ],
+        "nonlinear20": [
+          0,
+          0.20565347508430837,
+          0.08867999801721996,
+          0.0008657180685922787,
+          0.6833152292814884,
+          0.01292383387927211,
+          0.008542752582110675,
+          0.000018993087008193127
+        ]
+      },
+      "interactionFraction": {
+        "stiffness": 0.14327031689760075,
+        "work12": 0.11721147869141774,
+        "work20": 0.15908698072855515,
+        "axial": 0.026613553516371874,
+        "hinges": 0.19894455744903894,
+        "nonaffinity": 0.08263776310923387,
+        "probeDifference": 0.018933428662383785,
+        "nonlinear12": 0.0030509817036018976,
+        "nonlinear20": 0.022351297616983255
+      }
+    },
+    {
+      "seed": 43,
+      "direction": 90,
+      "coefficients": {
+        "stiffness": [
+          -9.766010521750268,
+          0.5113562271968071,
+          -0.007122336733081935,
+          -0.013462822950802922,
+          -0.1840796752784717,
+          -0.0014435313591965038,
+          -0.004350840739590689,
+          0.003958387275355468
+        ],
+        "work12": [
+          -14.44592571592211,
+          0.36464487121484424,
+          -0.014607419270497024,
+          -0.0042903808145324795,
+          -0.14515576058861535,
+          -0.025687323000508133,
+          -0.003556698128653002,
+          0.0037594547893915475
+        ],
+        "work20": [
+          -12.853184400374037,
+          0.21536280348085324,
+          -0.016227423076053515,
+          -0.006849195132120123,
+          -0.10256383952149895,
+          -0.04488231711901758,
+          -0.0019966162119184894,
+          0.001567142689816059
+        ],
+        "axial": [
+          -8.701090403748228,
+          0.4295769678804695,
+          0.06645644197415335,
+          -0.05557893059379593,
+          -4.440892098500626e-16,
+          0,
+          4.440892098500626e-16,
+          0
+        ],
+        "hinges": [
+          0.017189916295825603,
+          -0.005301690129633783,
+          0.012349851288769392,
+          -0.0043762858706174095,
+          -0.010218783870678604,
+          0.0031252089415654367,
+          -0.0073194077555403395,
+          0.0025716866560649655
+        ],
+        "nonaffinity": [
+          -1.0883850291979613,
+          0.09148375674359613,
+          -0.08835552140784919,
+          0.04999153542267018,
+          -0.17211420721782678,
+          -0.005421630206536604,
+          0.003185752696245464,
+          0.0011193335549416206
+        ],
+        "probeDifference": [
+          0.006274994900097625,
+          -0.004402807297625031,
+          0.002426891411844924,
+          -0.003499141909059992,
+          -0.0017466841899664775,
+          0.0008528899057746297,
+          -0.0002171856802959452,
+          0.00026736706434916935
+        ],
+        "nonlinear12": [
+          0.2600340536883824,
+          -0.15111416327958757,
+          -0.005058191125570301,
+          0.005673300227210097,
+          0.03717723049988939,
+          -0.023390901735537144,
+          0.0005769569306421848,
+          0.00006843457838486694
+        ],
+        "nonlinear20": [
+          0.831124121704474,
+          -0.3003962310135787,
+          -0.006678194931126896,
+          0.003114485909622572,
+          0.07976915156700654,
+          -0.04258589585404654,
+          0.002137038847376177,
+          -0.002123877521190448
+        ]
+      },
+      "varianceFractions": {
+        "stiffness": [
+          0,
+          0.8844740908061202,
+          0.00017158646321904723,
+          0.0006130703124980608,
+          0.1146171740457114,
+          0.0000070483987123031435,
+          0.00006403013098459411,
+          0.000052999842754437286
+        ],
+        "work12": [
+          0,
+          0.8580963866745096,
+          0.0013770282303885069,
+          0.00011879209402450145,
+          0.13597667135297936,
+          0.004258273458457443,
+          0.00008163753200258613,
+          0.00009121065763801151
+        ],
+        "work20": [
+          0,
+          0.7830473899033704,
+          0.004445757527190932,
+          0.0007920010055316125,
+          0.1775968241268369,
+          0.03400926092956454,
+          0.00006730321965878236,
+          0.00004146328784685007
+        ],
+        "axial": [
+          0,
+          0.9609174963582754,
+          0.022997376542957384,
+          0.01608512709876725,
+          1.0269388095998464e-30,
+          0,
+          1.0269388095998464e-30,
+          0
+        ],
+        "hinges": [
+          0,
+          0.07512344632400673,
+          0.4076338848219796,
+          0.05118682460705267,
+          0.279090625741843,
+          0.026103872415308857,
+          0.14318538957178104,
+          0.017675956518028207
+        ],
+        "nonaffinity": [
+          0,
+          0.17313636286456185,
+          0.16149820410760543,
+          0.05170032349096281,
+          0.6128211572139856,
+          0.0006080791236843892,
+          0.00020995413274603515,
+          0.000025919066453850415
+        ],
+        "probeDifference": [
+          0,
+          0.46805463899201666,
+          0.14221253838917877,
+          0.2956380372638194,
+          0.07366581147442387,
+          0.017563988640436345,
+          0.0011389366640136604,
+          0.0017260485761114283
+        ],
+        "nonlinear12": [
+          0,
+          0.9199371739347351,
+          0.0010307142911301676,
+          0.0012966398375582244,
+          0.05568034214591424,
+          0.02204153094204435,
+          0.000013410180281886147,
+          1.8866833598032428e-7
+        ],
+        "nonlinear20": [
+          0,
+          0.9163259150466018,
+          0.00045287588283079793,
+          0.00009849943769507642,
+          0.06461464404432389,
+          0.01841588463874918,
+          0.00004637520519429255,
+          0.0000458057446049559
+        ]
+      },
+      "interactionFraction": {
+        "stiffness": 0.0007371486849493953,
+        "work12": 0.004549913742122541,
+        "work20": 0.034910028442601784,
+        "axial": 0.01608512709876725,
+        "hinges": 0.23815204311217075,
+        "nonaffinity": 0.05254427581384708,
+        "probeDifference": 0.3160670111443808,
+        "nonlinear12": 0.02335176962822044,
+        "nonlinear20": 0.018606565026243506
+      }
+    }
+  ],
+  "summary": {
+    "0": {
+      "stiffness": {
+        "termMedians": [
+          {
+            "term": "mean",
+            "medianBeta": -5.710539580824626,
+            "medianVariance": 0,
+            "betaRange": [
+              -5.717696727821365,
+              -5.627030455506157
+            ]
+          },
+          {
+            "term": "topology",
+            "medianBeta": -0.08271221777254778,
+            "medianVariance": 0.8650527911605436,
+            "betaRange": [
+              -0.09356924924798371,
+              -0.03517255032208211
+            ]
+          },
+          {
+            "term": "geometry",
+            "medianBeta": -0.024365027586882637,
+            "medianVariance": 0.09956638035904655,
+            "betaRange": [
+              -0.027866356586756735,
+              -0.018049237115384864
+            ]
+          },
+          {
+            "term": "topology×geometry",
+            "medianBeta": 0.010463640205716107,
+            "medianVariance": 0.027448819169941432,
+            "betaRange": [
+              0.004014578467126051,
+              0.016667623130501963
+            ]
+          },
+          {
+            "term": "bend",
+            "medianBeta": -0.017319452472193797,
+            "medianVariance": 0.04447546896716832,
+            "betaRange": [
+              -0.021216420148285065,
+              -0.01241164303343889
+            ]
+          },
+          {
+            "term": "topology×bend",
+            "medianBeta": 0.00022227786817829998,
+            "medianVariance": 0.001169530133904012,
+            "betaRange": [
+              -0.003440468193102064,
+              0.0026098632253823695
+            ]
+          },
+          {
+            "term": "geometry×bend",
+            "medianBeta": -0.0029892117998011614,
+            "medianVariance": 0.0011456862860549036,
+            "betaRange": [
+              -0.00486363043443927,
+              -0.0007310739665649102
+            ]
+          },
+          {
+            "term": "topology×geometry×bend",
+            "medianBeta": 0.0024619688541236417,
+            "medianVariance": 0.000860493588348908,
+            "betaRange": [
+              0.0014702566747800683,
+              0.002951111771225645
+            ]
+          }
+        ],
+        "interactionMedian": 0.031816051390240394,
+        "interactionRange": [
+          0.00349567135214429,
+          0.06188867273757406
+        ]
+      },
+      "work12": {
+        "termMedians": [
+          {
+            "term": "mean",
+            "medianBeta": -8.856047997397498,
+            "medianVariance": 0,
+            "betaRange": [
+              -8.859897771964567,
+              -8.750731366036199
+            ]
+          },
+          {
+            "term": "topology",
+            "medianBeta": -0.106149397197433,
+            "medianVariance": 0.8779219664762146,
+            "betaRange": [
+              -0.12227197386284527,
+              -0.036073065730683807
+            ]
+          },
+          {
+            "term": "geometry",
+            "medianBeta": -0.03362834031049311,
+            "medianVariance": 0.12156974839831057,
+            "betaRange": [
+              -0.039500476385085026,
+              -0.030366306102079355
+            ]
+          },
+          {
+            "term": "topology×geometry",
+            "medianBeta": 0.00892990783655212,
+            "medianVariance": 0.004993150223924073,
+            "betaRange": [
+              0.0007429292591716319,
+              0.011488779400432803
+            ]
+          },
+          {
+            "term": "bend",
+            "medianBeta": -0.00214315208858884,
+            "medianVariance": 0.0007670331197903661,
+            "betaRange": [
+              -0.0034999893176708152,
+              -0.0020119909398310654
+            ]
+          },
+          {
+            "term": "topology×bend",
+            "medianBeta": 0.00009998682162182249,
+            "medianVariance": 0.0001361100791858947,
+            "betaRange": [
+              -0.0014743642910406418,
+              0.0008918727987710096
+            ]
+          },
+          {
+            "term": "geometry×bend",
+            "medianBeta": -0.0013664177037262526,
+            "medianVariance": 0.0002352161963914615,
+            "betaRange": [
+              -0.0019381762694365978,
+              -0.0012294295298651559
+            ]
+          },
+          {
+            "term": "topology×geometry×bend",
+            "medianBeta": 0.00021550460105590474,
+            "medianVariance": 0.0000036385275283867484,
+            "betaRange": [
+              -0.0002410585239565055,
+              0.0006624759870643704
+            ]
+          }
+        ],
+        "interactionMedian": 0.005368115027029816,
+        "interactionRange": [
+          0.0001928769888995781,
+          0.052397369526152426
+        ]
+      },
+      "work20": {
+        "termMedians": [
+          {
+            "term": "mean",
+            "medianBeta": -7.547564050286655,
+            "medianVariance": 0,
+            "betaRange": [
+              -7.589239867034654,
+              -7.441406678268196
+            ]
+          },
+          {
+            "term": "topology",
+            "medianBeta": -0.06179178531094753,
+            "medianVariance": 0.9440082244437006,
+            "betaRange": [
+              -0.06961765275154519,
+              -0.039412028614722705
+            ]
+          },
+          {
+            "term": "geometry",
+            "medianBeta": -0.00844506211231566,
+            "medianVariance": 0.04334349176887038,
+            "betaRange": [
+              -0.015301858916688338,
+              -0.0021664456587235925
+            ]
+          },
+          {
+            "term": "topology×geometry",
+            "medianBeta": 0.001166808939323083,
+            "medianVariance": 0.01195125601660833,
+            "betaRange": [
+              -0.011766528186924474,
+              0.004434530797127523
+            ]
+          },
+          {
+            "term": "bend",
+            "medianBeta": -0.00091758291496713,
+            "medianVariance": 0.0005116922464789517,
+            "betaRange": [
+              -0.0020132433396822247,
+              0.0000313306160092397
+            ]
+          },
+          {
+            "term": "topology×bend",
+            "medianBeta": 0.0003627719145894437,
+            "medianVariance": 0.00007998075754782317,
+            "betaRange": [
+              -0.003740729612277338,
+              0.0004389297770882594
+            ]
+          },
+          {
+            "term": "geometry×bend",
+            "medianBeta": -0.000996485546518544,
+            "medianVariance": 0.0001987463366160587,
+            "betaRange": [
+              -0.002205571452499444,
+              -0.0003983275671471942
+            ]
+          },
+          {
+            "term": "topology×geometry×bend",
+            "medianBeta": 0.0011109317038419109,
+            "medianVariance": 0.00024701984579847213,
+            "betaRange": [
+              0.00012120229794965187,
+              0.0031278185916108203
+            ]
+          }
+        ],
+        "interactionMedian": 0.012136591540950035,
+        "interactionRange": [
+          0.007349225995871423,
+          0.028195429510262535
+        ]
+      }
+    },
+    "45": {
+      "stiffness": {
+        "termMedians": [
+          {
+            "term": "mean",
+            "medianBeta": -6.848891327327521,
+            "medianVariance": 0,
+            "betaRange": [
+              -6.8795160897017,
+              -6.846580757450979
+            ]
+          },
+          {
+            "term": "topology",
+            "medianBeta": -0.03449788564372114,
+            "medianVariance": 0.6476729412830431,
+            "betaRange": [
+              -0.05159998726992332,
+              0.03489773335090207
+            ]
+          },
+          {
+            "term": "geometry",
+            "medianBeta": 0.0005273749835774666,
+            "medianVariance": 0.013776596225627012,
+            "betaRange": [
+              -0.04308688980163089,
+              0.005089678009711274
+            ]
+          },
+          {
+            "term": "topology×geometry",
+            "medianBeta": 0.022405119709995924,
+            "medianVariance": 0.12886748502119932,
+            "betaRange": [
+              0.010310325662162056,
+              0.026449663726503148
+            ]
+          },
+          {
+            "term": "bend",
+            "medianBeta": -0.022276770591083905,
+            "medianVariance": 0.2639160353006678,
+            "betaRange": [
+              -0.040054415230743934,
+              -0.022122771399603502
+            ]
+          },
+          {
+            "term": "topology×bend",
+            "medianBeta": -0.005445677049543685,
+            "medianVariance": 0.006949478015748927,
+            "betaRange": [
+              -0.006142208733051935,
+              -0.0019321509097548484
+            ]
+          },
+          {
+            "term": "geometry×bend",
+            "medianBeta": 0.0032113107574825994,
+            "medianVariance": 0.005484360341614088,
+            "betaRange": [
+              -0.006336937861503356,
+              0.0033588192207822942
+            ]
+          },
+          {
+            "term": "topology×geometry×bend",
+            "medianBeta": 0.003162367989090642,
+            "medianVariance": 0.0026990777782733423,
+            "betaRange": [
+              -0.0005525798392741477,
+              0.004471051715311369
+            ]
+          }
+        ],
+        "interactionMedian": 0.14327031689760075,
+        "interactionRange": [
+          0.07463442719066182,
+          0.14923077925039965
+        ]
+      },
+      "work12": {
+        "termMedians": [
+          {
+            "term": "mean",
+            "medianBeta": -10.616102088979828,
+            "medianVariance": 0,
+            "betaRange": [
+              -10.667776073064594,
+              -10.552451201653001
+            ]
+          },
+          {
+            "term": "topology",
+            "medianBeta": 0.020673803946005487,
+            "medianVariance": 0.4516455466120764,
+            "betaRange": [
+              -0.034975428880952064,
+              0.12008976149523298
+            ]
+          },
+          {
+            "term": "geometry",
+            "medianBeta": 0.014279315683284333,
+            "medianVariance": 0.07528118122039501,
+            "betaRange": [
+              -0.07935880745385826,
+              0.015600419762865636
+            ]
+          },
+          {
+            "term": "topology×geometry",
+            "medianBeta": 0.02956231374326168,
+            "medianVariance": 0.11119639144028855,
+            "betaRange": [
+              0.014353461508776144,
+              0.03475750425058899
+            ]
+          },
+          {
+            "term": "bend",
+            "medianBeta": -0.008320214057268904,
+            "medianVariance": 0.025558810283803197,
+            "betaRange": [
+              -0.014591429403431055,
+              -0.008139779909717815
+            ]
+          },
+          {
+            "term": "topology×bend",
+            "medianBeta": -0.001658764482633801,
+            "medianVariance": 0.0010158769124850643,
+            "betaRange": [
+              -0.004792237315785153,
+              0.002085308594310442
+            ]
+          },
+          {
+            "term": "geometry×bend",
+            "medianBeta": -0.0007286219538820138,
+            "medianVariance": 0.00003551532680461877,
+            "betaRange": [
+              -0.004735222829428176,
+              -0.0002106952979346044
+            ]
+          },
+          {
+            "term": "topology×geometry×bend",
+            "medianBeta": 0.0011007273991665567,
+            "medianVariance": 0.00040885142573842076,
+            "betaRange": [
+              -0.0013735902007618872,
+              0.00247216300632469
+            ]
+          }
+        ],
+        "interactionMedian": 0.11721147869141774,
+        "interactionRange": [
+          0.014517664597300202,
+          0.4475144618837253
+        ]
+      },
+      "work20": {
+        "termMedians": [
+          {
+            "term": "mean",
+            "medianBeta": -8.87603178595082,
+            "medianVariance": 0,
+            "betaRange": [
+              -8.892742591074665,
+              -8.863253715001143
+            ]
+          },
+          {
+            "term": "topology",
+            "medianBeta": -0.014754532401954679,
+            "medianVariance": 0.8144225044738465,
+            "betaRange": [
+              -0.05056365789977191,
+              0.06984159521889133
+            ]
+          },
+          {
+            "term": "geometry",
+            "medianBeta": -0.008163072036670105,
+            "medianVariance": 0.013376556513348408,
+            "betaRange": [
+              -0.05609849004163636,
+              -0.004595643822935536
+            ]
+          },
+          {
+            "term": "topology×geometry",
+            "medianBeta": 0.02341857212652343,
+            "medianVariance": 0.15714141475995927,
+            "betaRange": [
+              0.005477678372805883,
+              0.025186814250883538
+            ]
+          },
+          {
+            "term": "bend",
+            "medianBeta": -0.0034361105426863325,
+            "medianVariance": 0.0037610321954506315,
+            "betaRange": [
+              -0.0054777867511,
+              -0.0021721547791826445
+            ]
+          },
+          {
+            "term": "topology×bend",
+            "medianBeta": -0.0007906276459914707,
+            "medianVariance": 0.0002311159090949942,
+            "betaRange": [
+              -0.0013478128921120547,
+              0.0010729917566818514
+            ]
+          },
+          {
+            "term": "geometry×bend",
+            "medianBeta": -0.0008549669350466083,
+            "medianVariance": 0.00014673567323124603,
+            "betaRange": [
+              -0.0024365365153606877,
+              -0.0005826886007000986
+            ]
+          },
+          {
+            "term": "topology×geometry×bend",
+            "medianBeta": 0.0005049359831486022,
+            "medianVariance": 0.000081216718609215,
+            "betaRange": [
+              -0.00031762721972383723,
+              0.0006651256438265918
+            ]
+          }
+        ],
+        "interactionMedian": 0.15908698072855515,
+        "interactionRange": [
+          0.006489897461604085,
+          0.17508878030832078
+        ]
+      }
+    },
+    "90": {
+      "stiffness": {
+        "termMedians": [
+          {
+            "term": "mean",
+            "medianBeta": -9.766010521750268,
+            "medianVariance": 0,
+            "betaRange": [
+              -10.368605431944177,
+              -9.59024124805897
+            ]
+          },
+          {
+            "term": "topology",
+            "medianBeta": 0.5113562271968071,
+            "medianVariance": 0.8911200648320537,
+            "betaRange": [
+              0.49392967157327305,
+              0.5476980993944638
+            ]
+          },
+          {
+            "term": "geometry",
+            "medianBeta": 0.03661607940624956,
+            "medianVariance": 0.004349532224326219,
+            "betaRange": [
+              -0.007122336733081935,
+              0.05676766477593964
+            ]
+          },
+          {
+            "term": "topology×geometry",
+            "medianBeta": -0.013462822950802922,
+            "medianVariance": 0.0006130703124980608,
+            "betaRange": [
+              -0.018677679401593483,
+              0.00926835733701692
+            ]
+          },
+          {
+            "term": "bend",
+            "medianBeta": -0.15441398112409943,
+            "medianVariance": 0.08709219387509917,
+            "betaRange": [
+              -0.1840796752784717,
+              -0.07924855116821394
+            ]
+          },
+          {
+            "term": "topology×bend",
+            "medianBeta": -0.0014435313591965038,
+            "medianVariance": 0.00003203479644707234,
+            "betaRange": [
+              -0.003176930829481339,
+              0.0031424006016345096
+            ]
+          },
+          {
+            "term": "geometry×bend",
+            "medianBeta": 0.01718684624828537,
+            "medianVariance": 0.0009582774177845957,
+            "betaRange": [
+              -0.004350840739590689,
+              0.050801039418793215
+            ]
+          },
+          {
+            "term": "topology×geometry×bend",
+            "medianBeta": 0.003958387275355468,
+            "medianVariance": 0.000052999842754437286,
+            "betaRange": [
+              -0.00046447067005228604,
+              0.008101432851654877
+            ]
+          }
+        ],
+        "interactionMedian": 0.0021227469672855178,
+        "interactionRange": [
+          0.0007371486849493953,
+          0.010016885236605355
+        ]
+      },
+      "work12": {
+        "termMedians": [
+          {
+            "term": "mean",
+            "medianBeta": -14.44592571592211,
+            "medianVariance": 0,
+            "betaRange": [
+              -15.216116113444498,
+              -13.835657241529852
+            ]
+          },
+          {
+            "term": "topology",
+            "medianBeta": 0.48187896322018964,
+            "medianVariance": 0.9021102453825535,
+            "betaRange": [
+              0.36464487121484424,
+              0.7703624739829957
+            ]
+          },
+          {
+            "term": "geometry",
+            "medianBeta": 0.015611667566114651,
+            "medianVariance": 0.0013770282303885069,
+            "betaRange": [
+              -0.014607419270497024,
+              0.04784495056067972
+            ]
+          },
+          {
+            "term": "topology×geometry",
+            "medianBeta": -0.0042903808145324795,
+            "medianVariance": 0.00037324463578865675,
+            "betaRange": [
+              -0.014912662949134736,
+              0.013529967549916089
+            ]
+          },
+          {
+            "term": "bend",
+            "medianBeta": -0.14466533428457073,
+            "medianVariance": 0.08130413439896379,
+            "betaRange": [
+              -0.14515576058861535,
+              -0.04202233940677225
+            ]
+          },
+          {
+            "term": "topology×bend",
+            "medianBeta": -0.005135885728263734,
+            "medianVariance": 0.00015273414057870148,
+            "betaRange": [
+              -0.025687323000508133,
+              0.009539519004464259
+            ]
+          },
+          {
+            "term": "geometry×bend",
+            "medianBeta": 0.006329361489245677,
+            "medianVariance": 0.00008163753200258613,
+            "betaRange": [
+              -0.003556698128653002,
+              0.04032772613302016
+            ]
+          },
+          {
+            "term": "topology×geometry×bend",
+            "medianBeta": 0.0037594547893915475,
+            "medianVariance": 0.00009121065763801151,
+            "betaRange": [
+              -0.0010054386974263085,
+              0.012013032832290493
+            ]
+          }
+        ],
+        "interactionMedian": 0.004549913742122541,
+        "interactionRange": [
+          0.0005949116052593887,
+          0.007692464415987327
+        ]
+      },
+      "work20": {
+        "termMedians": [
+          {
+            "term": "mean",
+            "medianBeta": -12.853184400374037,
+            "medianVariance": 0,
+            "betaRange": [
+              -14.091784917868393,
+              -12.250141100887324
+            ]
+          },
+          {
+            "term": "topology",
+            "medianBeta": 0.522395040721735,
+            "medianVariance": 0.9262596863044863,
+            "betaRange": [
+              0.21536280348085324,
+              0.6249485145374749
+            ]
+          },
+          {
+            "term": "geometry",
+            "medianBeta": 0.0035446908690075496,
+            "medianVariance": 0.004445757527190932,
+            "betaRange": [
+              -0.016227423076053515,
+              0.04745960367889346
+            ]
+          },
+          {
+            "term": "topology×geometry",
+            "medianBeta": -0.006849195132120123,
+            "medianVariance": 0.0007920010055316125,
+            "betaRange": [
+              -0.009444741685155744,
+              0.01917578358900074
+            ]
+          },
+          {
+            "term": "bend",
+            "medianBeta": -0.10256383952149895,
+            "medianVariance": 0.06211500103102265,
+            "betaRange": [
+              -0.13527916453335553,
+              -0.027043377419712744
+            ]
+          },
+          {
+            "term": "topology×bend",
+            "medianBeta": -0.0021081012491779294,
+            "medianVariance": 0.000015084037487755179,
+            "betaRange": [
+              -0.04488231711901758,
+              -0.0011349539691236643
+            ]
+          },
+          {
+            "term": "geometry×bend",
+            "medianBeta": 0.003388085429698595,
+            "medianVariance": 0.00006730321965878236,
+            "betaRange": [
+              -0.0019966162119184894,
+              0.027614337147095824
+            ]
+          },
+          {
+            "term": "topology×geometry×bend",
+            "medianBeta": 0.001567142689816059,
+            "medianVariance": 0.00004146328784685007,
+            "betaRange": [
+              0.0005553397184323572,
+              0.006160659390326506
+            ]
+          }
+        ],
+        "interactionMedian": 0.0039802176664973325,
+        "interactionRange": [
+          0.00026131069333631664,
+          0.034910028442601784
+        ]
+      }
+    }
+  },
+  "qc": {
+    "blocks": 9,
+    "rows": 72,
+    "maxReconstruction": 5.329070518200751e-15,
+    "maxComponent": 1.7763568394002505e-15
+  }
+}
