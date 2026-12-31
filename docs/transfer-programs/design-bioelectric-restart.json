@@ -1,0 +1,397 @@
+{
+  "schema": "scienceclaw-cpu-restart-v1",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "anchor_commit": "bc3ab8ea5c749221079a7adbee41802db15504a7",
+  "scope": "Design, bioelectric, hydrogel and mechanosignaling initialization audit; source archives already recovered.",
+  "archive_catalog": "../recovered-data-catalog.json",
+  "archives": [
+    {
+      "asset": "programmable-materials-pipeline-and-results.zip",
+      "bytes": 8229832,
+      "sha256": "371dbd0e123e41e730b25af9cf3da13181351d5b1a311d827b64e33a38eaf19c",
+      "url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/programmable-materials-pipeline-and-results.zip",
+      "records": 217,
+      "purpose": "Complete H100 programmable-materials optimization and trajectories; 20,480 designs, CPU controls, original solver source and outputs."
+    },
+    {
+      "asset": "pnipam-materials-pipeline-and-results.zip",
+      "bytes": 54710375,
+      "sha256": "c1d6d674f7878651541085b518f09a5abc4ad6ba786fadb248101c9a989db262",
+      "url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/pnipam-materials-pipeline-and-results.zip",
+      "records": 25,
+      "purpose": "Complete linear PNIPAM/PDMS H100 design and held-out test: actual CSV/binary records, original CUDA/Python code and check receipts."
+    },
+    {
+      "asset": "pnipam-nonlinear-pipeline-and-results.zip",
+      "bytes": 36085473,
+      "sha256": "d5274ffc10804c8dddf023b23de00eb827bda080c6f114066aef7367b0e89e4a",
+      "url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/pnipam-nonlinear-pipeline-and-results.zip",
+      "records": 43,
+      "purpose": "Complete nonlinear PNIPAM/PDMS H100 pipeline and original input: source, search and validation arrays and results."
+    },
+    {
+      "asset": "bioelectric-h100-gpu2-recovered.zip",
+      "bytes": 32869397,
+      "sha256": "a6667c16cec65171ce21d96f6beae9fb2419c4f2ee116a3462970e6a62c0749c",
+      "url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/bioelectric-h100-gpu2-recovered.zip",
+      "records": 14,
+      "purpose": "Original larger bioelectric ageing GPU2 run: 768 network realizations, 197,376 cell conditions, 62,208 sheet summary records, actual/shuffled/uniform resting voltage maps, local and cell fields, exact raw tables, figures and run log. Saved representative maps, not complete time histories."
+    },
+    {
+      "asset": "10-organoid-contact.zip",
+      "bytes": 5778036,
+      "sha256": "025c1005a73b6334f7daf8c4ed92d1647be96a5ee565d2a2c8c814438293c4ce",
+      "url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/10-organoid-contact.zip",
+      "records": 65,
+      "purpose": "Local organoid damage experiments, finite-attachment and contact-grounded follow-ups. Data include rejected cases; no measured gene expression."
+    },
+    {
+      "asset": "13-protein-network-3d.zip",
+      "bytes": 649187986,
+      "sha256": "fd0ee2be845f8ebc4081fcf90991973693c2a6b82feea0f6c1572a9be701dab6",
+      "url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/13-protein-network-3d.zip",
+      "records": 6773,
+      "purpose": "3D continuous-fiber and hypothetical protein-adapter network campaign, actual saved graph fields and failure/rejection records. Neither names nor adapter geometry validate a biological protein interaction."
+    },
+    {
+      "asset": "core-network-supplement.zip",
+      "bytes": 37588612,
+      "sha256": "ba707e6b1f3e3985297e2545bded0cebaed82a0328daf510bd6c356e76cccba3",
+      "url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/core-network-supplement.zip",
+      "records": 1314,
+      "purpose": "Supplemental distinct original mechanical network data: recoil fields and paired geometries, graph/rank diagnostics, elastin/GCP output comparisons, organoid damage records, scientific source and provenance."
+    },
+    {
+      "asset": "december-model-supplement.zip",
+      "bytes": 85484087,
+      "sha256": "1f39a939ac9223025f80b09519a1936779dbaa4810326fdef53bce8287ba0942",
+      "url": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/releases/download/scienceclaw-recovered-run-data-20261231/december-model-supplement.zip",
+      "records": 254,
+      "purpose": "Supplemental distinct December multiscale model data: bridge examples, intervention and field readback, spring/strain ensembles and calibration tables, source snapshots."
+    }
+  ],
+  "design": {
+    "original_workbook": {
+      "url": "https://humanavianaisymbiosis.wordpress.com/wp-content/uploads/2026/10/programmable-materials-h100-results.xlsx",
+      "sha256": "cbc66cfe02ba5972c06ce6cb0abb7cfaab15459836b257d7fb5b6f7897521238",
+      "bytes": 4472261,
+      "expected_rows": 20480,
+      "champions": 20
+    },
+    "source_parity_script": "../transfer-pilots/design/design_transfer.py",
+    "source_revision": "26bc4324f08b138f8cbcf0eeb51a012bfc0eeb2c",
+    "source_bounds": [
+      [
+        0.4,
+        2
+      ],
+      [
+        0.5,
+        1.5
+      ],
+      [
+        0.02,
+        0.6
+      ],
+      [
+        0,
+        0.6
+      ],
+      [
+        -0.15,
+        0.15
+      ],
+      [
+        0.4,
+        3
+      ],
+      [
+        0.1,
+        1
+      ],
+      [
+        0.2,
+        0.8
+      ]
+    ],
+    "parameter_order": [
+      "barrier",
+      "sensitivity",
+      "coupling",
+      "architecture_contrast",
+      "processing_bias",
+      "amplitude",
+      "spatial_contrast",
+      "pulse_fraction"
+    ],
+    "historical": {
+      "N": 16,
+      "T": 12,
+      "steps": 1200,
+      "initial_state": -1,
+      "topology": "periodic ring",
+      "phase_offset": "theta=2*pi*(i+0.5)/16",
+      "barrier": "cos(2*theta)",
+      "score": "shape/reset mean + .025*dose + .03*material_proxy",
+      "parity_gate": 1e-8
+    },
+    "second_pass": {
+      "bundle": "../transfer-audit-results.zip",
+      "archive_sha256": "9f8da88d73268fb5dd2d578f562f07ff1a54d99ef5b8e44b2105322660ee0f",
+      "description": "Quartic synthetic response-law and exact marginal shuffle control. 7680 screening evaluations, 60 finalist refinements; 92.3% of joint gain survives independent column shuffle."
+    },
+    "proposal": {
+      "whole_task_pilot_seed": [
+        6101,
+        6102,
+        6103,
+        6104,
+        6105
+      ],
+      "held_task_test_seeds": [
+        7101,
+        7102,
+        7103,
+        7104,
+        7105
+      ],
+      "N": [
+        16,
+        32
+      ],
+      "topologies": [
+        "periodic_ring",
+        "open_chain"
+      ],
+      "orientation_phase": [
+        "barrier and target phases fixed independently before outcomes"
+      ],
+      "target_patterns": [
+        "unseen duty-modulated shortwave",
+        "asymmetric two-island pattern with no zero threshold ties"
+      ],
+      "initial_states": [
+        "all_negative",
+        "balanced_random +/-1",
+        "zero_mean_noisy"
+      ],
+      "response_laws": [
+        {
+          "name": "linear",
+          "gamma": 0
+        },
+        {
+          "name": "quartic",
+          "gamma": 0.5
+        }
+      ],
+      "arms": [
+        "joint 20 source champions + 12 shared LHS",
+        "exact independent-column-shuffled champions + 12 shared LHS",
+        "cheap physical prior chosen from source only + 12 shared LHS",
+        "32 cold LHS plus adaptive search",
+        "128 pure LHS",
+        "64+64 sequential",
+        "frozen source-only replay, reported separately"
+      ],
+      "budget_per_task_seed_arm": 128,
+      "checkpoints": [
+        16,
+        32,
+        64,
+        96,
+        128
+      ],
+      "timestep_refinement": [
+        1200,
+        2400
+      ],
+      "risk_gate": "Declare feasibility/error, Pareto reference, source-only hyperparameters and phase/starting-state split before seeing new tasks. Save all invalid candidates, duplicate counts and actual evaluation times. Treat same-source optimizer seeds as paired repeats, not independent task evidence."
+    }
+  },
+  "bioelectric": {
+    "source_solver": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/bc3ab8ea5c749221079a7adbee41802db15504a7/oxidative-tensegrity/oxt/bioelectric.py",
+    "source_manifest": "https://github.com/InquilineKea/scienceclaw-hackathon-2026/blob/main/recovered-data/bioelectric-h100-gpu2/manifest.json",
+    "required_members": [
+      "raw.json",
+      "sheets.csv",
+      "conditions.csv",
+      "cells.npz",
+      "local_maps.npz",
+      "vmem_rest_maps.npz",
+      "ageing_contrasts.csv",
+      "ageing_contrasts_default.csv",
+      "bootstrap_contrasts.csv",
+      "run.log",
+      "DIAGNOSTICS.md"
+    ],
+    "expected_networks": 768,
+    "expected_condition_rows": 197376,
+    "expected_sheet_rows": 62208,
+    "expected_rest_map_shape": [
+      768,
+      16,
+      16
+    ],
+    "historical_defaults": {
+      "E_K": -85,
+      "E_L": 0,
+      "E_cat": 0,
+      "gK_max": 1,
+      "V_half": -40,
+      "V_slope": 5,
+      "gL": 0.25,
+      "gM_max": 0.6,
+      "F50": 400,
+      "nF": 4,
+      "ps50": 0.5,
+      "F_unc": 400,
+      "G0": 1,
+      "gj_mode": "prestress",
+      "dt": 0.05,
+      "T": 200,
+      "V_depol": -35,
+      "sigma": 2,
+      "T_info": 200,
+      "sample": 0.25,
+      "rest_initial": "-70+5*N(0,1) mV",
+      "pattern_initial": "central disk forced -5 mV; surround -70 mV; all-cell clamp T/4",
+      "flip_fractions": [
+        0.1,
+        0.25
+      ],
+      "boundary": "periodic 4-neighbor"
+    },
+    "historical_gates": {
+      "rest_max_residual": 1.87e-13,
+      "rest_newton_max_abs_difference_mV": 7.2e-10,
+      "phenotype_signatures": "0/162",
+      "warning": "Steady-state maps are not observed trajectories; compare exact deterministic law before surrogate claims."
+    },
+    "separate_surrogate_replay": "../transfer-pilots/bioelectric/pilot.cjs",
+    "proposal": {
+      "source_families": [
+        "collagen-I"
+      ],
+      "held_families": [
+        "synthetic-skin"
+      ],
+      "reverse_holdout": true,
+      "fit_hyperparameters_on": "source only",
+      "identity_split": "Network id groups all actual/shuffled/uniform fields and all cells/condition rows; do not positional-join or row-split.",
+      "law_holdout": [
+        "const",
+        "prestress",
+        "stress_uncouple"
+      ],
+      "F50_pN": [
+        300,
+        400,
+        600
+      ],
+      "G0": [
+        0.25,
+        1,
+        2
+      ],
+      "lod_initial_branch": [
+        "hyperpolarized -70",
+        "depolarized -5",
+        "uniform -40",
+        "random mixed ± branches"
+      ],
+      "boundary": [
+        "periodic",
+        "open"
+      ],
+      "prepattern": [
+        "disk",
+        "stripes",
+        "checkerboard/quadrants",
+        "no clamp"
+      ],
+      "flip": [
+        "matched random",
+        "spatial cluster",
+        "no flip"
+      ],
+      "proposed_pilot_seed": [
+        8101,
+        8102,
+        8103,
+        8104
+      ],
+      "new_test_seed": [
+        9101,
+        9102,
+        9103,
+        9104,
+        9105,
+        9106,
+        9107,
+        9108
+      ],
+      "budget": "Predeclare balanced whole-network subset before outcomes; sweep one factor at a time then limited crossed levels; cap initial CPU pilot at 16 networks per family, short test before full sweep. Halve dt on finalists and report endpoint sensitivity.",
+      "comparators": [
+        "zero-label exact nonlinear solve",
+        "linearized physics",
+        "persistence/no-repair twin",
+        "target-only tuned on source",
+        "source-informed learner",
+        "frozen source-only"
+      ],
+      "record": [
+        "network-id",
+        "condition-id",
+        "initial V exact array",
+        "field and junction law inputs",
+        "map type",
+        "pattern/clamp mask",
+        "flip mask",
+        "boundary/connectivity",
+        "rng seed",
+        "initial/rest/held/flipped/recovery arrays and sampled trajectories",
+        "eligibility masks",
+        "convergence checks",
+        "all failures"
+      ],
+      "acceptance": "Model-specific gain only if unseen whole network AND changed law/branch beats same-class target-only and designated physics baseline or offers measured speed/labels tradeoff at locked error. No biological autonomy claim."
+    },
+    "member_sha256": {
+      "DIAGNOSTICS.md": "95387c073640c73ec47bb5810282fdc7c35093993d6b606f5f6096125e8fb63d",
+      "SUMMARY.md": "7a0881b9cd2ff3746623f8cac9d24ab3c8de31b10acdcb8504e6ac7d8ab9eb55",
+      "ageing_contrasts.csv": "bdbe0c57a6fad6c6e782e9686ff0ce7b5b95a72a7debdcd968168f3d9b4396e1",
+      "ageing_contrasts_default.csv": "02eefc09634229c63acc7d7e55de8a19700ee3439beaed126bcb06d1fa3341ef",
+      "ageing_significance.png": "df45a998c11668d5a93b693d496d3cbe7602f5a4048f6af103ba93d1cae54018",
+      "bioelectric_maps.png": "69f4b65f76597361837070422a28ed9b3ec73bb128d48f1571be4251e41160c5",
+      "bootstrap_contrasts.csv": "20fc18dd2928ca2f4f8e2d16fe0e9d45475ae67c1ed200350b081eae4d1ea7ed",
+      "cells.npz": "766c152960d474cae4bd9b128dae997f86ab35baca16375523b22a8a1adb8524",
+      "conditions.csv": "a6a66f2318e7abc364e6fa65858791939c1c9a5d39181dee30c48e577d6d505b",
+      "local_maps.npz": "942754594f426db6d2e53b343ab8a7105d33a5d6534bd173642887fcf7fcd1de",
+      "raw.json": "2d3dd8fc71ad60ea17ac7b18351a3eed6b01ea0c5385bfc02f6e54e4eba81d0a",
+      "run.log": "028004026b63252cab3d50c15618c9337945d56535b1e0752b7af431dd3ab3e0",
+      "sheets.csv": "56620d603c16f9a70c7c5b6b49fbad6eb5a49c9cc512e5853dc28ac081ae6195",
+      "vmem_rest_maps.npz": "3138741883346bf612179cd57728f4eeb849170ab39a9b89420c86897d8b5408"
+    }
+  },
+  "hydrogel": {
+    "archive_reuse": "Reuse exact linear/nonlinear archived scenarios/candidates, same measurements and withheld specimens; no new H100 required to pick disagreement cases.",
+    "next": [
+      "Verify units and split; preserve actual input distributions, geometry/stimulus and source-fit provenance.",
+      "Compare both laws on shared scenario draws/fixed material bounds; report prediction residuals by component and calibration.",
+      "Allocate new physical measurements at model-disagreement extremes and independent batch/temperature cycle (if available); label unavailable data as blocked. Do not report simulated probability as fabrication yield."
+    ]
+  },
+  "mechanosignaling": {
+    "next": [
+      "Fix generator artifacts before response-law transfer; retain exact paired geometry IDs, loads, degree, density, stiffness, rejected cases, and angle histograms.",
+      "Separate simulated label prediction from experimental gene expression; source-only preprocessing, whole-gel/network groups, stiffness-only baseline.",
+      "Test purported feedback memory across independent starting states and bounds; require interior equilibrium/Jacobian stability, not clipping."
+    ]
+  },
+  "data_contract": [
+    "Pin commit, archive and member SHA-256; write versions, physical units, array shapes, identity joins and held-out task/family/seed registry.",
+    "Never count archive rows as independent observations, reuse prior data as source, and keep newly simulated trajectories distinct from archived ones.",
+    "Publish complete provenance, seeds, target budgets, masks, failures, matched control and test metrics; no paid H100 in this plan."
+  ]
+}
