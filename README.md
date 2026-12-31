@@ -22,6 +22,10 @@
 
 The WordPress site collects the project's research articles, results, scientific limitations and links to the public interactive applications. This repository holds the corresponding code, data and reproducibility records.
 
+## Molecular mechanics results
+
+[Quantitative molecular results and saved figures](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#molecular-mechanics-results): 94/96 separate dry profile fits; axial and angular linked/control ratios depend on pose; five admitted dry mixed-coordinate pairs reverse normalized coupling sign under the declared convention; 0/3 hydrated mixed pairs and 0/36 later hydrated stiffness estimates qualify. Hydroxyproline force-field comparisons distinguish population from ring-pucker dynamics. These results identify candidate local-law dimensions, not universal stiffness multipliers or tissue-level effects.
+
 ## Why study architected flexible networks?
 
 **Central hypothesis:** geometry and support-aware mechanical modes, augmented with dimensionless local-law ratios, should transfer better between network classes than purely combinatorial spectral descriptors. This is a prospective hypothesis, not an established result: the archived X-tension combined predictor scores R² 0.802 on held seeds and −0.570 on withheld families. The program therefore tests whole-family, load, size and constitutive-law holdouts before adding molecular constraints. This is complementary to [Depalle, Buehler and colleagues (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4653952/). [Motivation and falsification](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#transfer-hypothesis) · [H100 results and limitations](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#h100-achievements).
