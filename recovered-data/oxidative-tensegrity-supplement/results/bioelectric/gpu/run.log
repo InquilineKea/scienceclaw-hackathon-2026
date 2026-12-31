@@ -1,0 +1,67 @@
+[network] 32/312 (324s)
+[network] 64/312 (408s)
+[network] 96/312 (334s)
+[network] 128/312 (308s)
+[network] 160/312 (218s)
+[network] 192/312 (109s)
+[network] 224/312 (160s)
+[network] 256/312 (123s)
+[network] 288/312 (136s)
+[network] 312/312 (134s)
+[cell] tensegrity table 0s
+[cell] 80184 cells in 60s
+[vmem] G0=0.25 F50=300.0 gj=const actual: 2.9s
+[vmem] G0=0.25 F50=300.0 gj=const shuffled: 2.9s
+[vmem] G0=0.25 F50=300.0 gj=const uniform: 2.9s
+[vmem] G0=0.25 F50=300.0 gj=prestress actual: 2.9s
+[vmem] G0=0.25 F50=300.0 gj=prestress shuffled: 2.9s
+[vmem] G0=0.25 F50=300.0 gj=prestress uniform: 2.9s
+[vmem] G0=0.25 F50=400.0 gj=const actual: 2.9s
+[vmem] G0=0.25 F50=400.0 gj=const shuffled: 2.9s
+[vmem] G0=0.25 F50=400.0 gj=const uniform: 2.9s
+[vmem] G0=0.25 F50=400.0 gj=prestress actual: 2.9s
+[vmem] G0=0.25 F50=400.0 gj=prestress shuffled: 2.8s
+[vmem] G0=0.25 F50=400.0 gj=prestress uniform: 2.9s
+[vmem] G0=0.25 F50=500.0 gj=const actual: 2.9s
+[vmem] G0=0.25 F50=500.0 gj=const shuffled: 2.9s
+[vmem] G0=0.25 F50=500.0 gj=const uniform: 2.9s
+[vmem] G0=0.25 F50=500.0 gj=prestress actual: 2.9s
+[vmem] G0=0.25 F50=500.0 gj=prestress shuffled: 2.9s
+[vmem] G0=0.25 F50=500.0 gj=prestress uniform: 2.9s
+[vmem] G0=1.0 F50=300.0 gj=const actual: 2.9s
+[vmem] G0=1.0 F50=300.0 gj=const shuffled: 2.9s
+[vmem] G0=1.0 F50=300.0 gj=const uniform: 2.9s
+[vmem] G0=1.0 F50=300.0 gj=prestress actual: 2.9s
+[vmem] G0=1.0 F50=300.0 gj=prestress shuffled: 2.9s
+[vmem] G0=1.0 F50=300.0 gj=prestress uniform: 2.9s
+[vmem] G0=1.0 F50=400.0 gj=const actual: 2.9s
+[vmem] G0=1.0 F50=400.0 gj=const shuffled: 2.9s
+[vmem] G0=1.0 F50=400.0 gj=const uniform: 2.9s
+[vmem] G0=1.0 F50=400.0 gj=prestress actual: 2.9s
+[vmem] G0=1.0 F50=400.0 gj=prestress shuffled: 2.9s
+[vmem] G0=1.0 F50=400.0 gj=prestress uniform: 2.9s
+[vmem] G0=1.0 F50=500.0 gj=const actual: 2.9s
+[vmem] G0=1.0 F50=500.0 gj=const shuffled: 2.9s
+[vmem] G0=1.0 F50=500.0 gj=const uniform: 2.9s
+[vmem] G0=1.0 F50=500.0 gj=prestress actual: 2.9s
+[vmem] G0=1.0 F50=500.0 gj=prestress shuffled: 2.9s
+[vmem] G0=1.0 F50=500.0 gj=prestress uniform: 2.9s
+[vmem] G0=4.0 F50=300.0 gj=const actual: 2.9s
+[vmem] G0=4.0 F50=300.0 gj=const shuffled: 2.9s
+[vmem] G0=4.0 F50=300.0 gj=const uniform: 2.9s
+[vmem] G0=4.0 F50=300.0 gj=prestress actual: 2.9s
+[vmem] G0=4.0 F50=300.0 gj=prestress shuffled: 2.9s
+[vmem] G0=4.0 F50=300.0 gj=prestress uniform: 2.9s
+[vmem] G0=4.0 F50=400.0 gj=const actual: 2.9s
+[vmem] G0=4.0 F50=400.0 gj=const shuffled: 2.9s
+[vmem] G0=4.0 F50=400.0 gj=const uniform: 2.9s
+[vmem] G0=4.0 F50=400.0 gj=prestress actual: 2.9s
+[vmem] G0=4.0 F50=400.0 gj=prestress shuffled: 2.9s
+[vmem] G0=4.0 F50=400.0 gj=prestress uniform: 2.9s
+[vmem] G0=4.0 F50=500.0 gj=const actual: 2.9s
+[vmem] G0=4.0 F50=500.0 gj=const shuffled: 2.9s
+[vmem] G0=4.0 F50=500.0 gj=const uniform: 2.9s
+[vmem] G0=4.0 F50=500.0 gj=prestress actual: 2.9s
+[vmem] G0=4.0 F50=500.0 gj=prestress shuffled: 2.9s
+[vmem] G0=4.0 F50=500.0 gj=prestress uniform: 2.9s
+raw outputs in /out/gpu; timings {'network': 2253, 'cell': 60, 'vmem': 155}

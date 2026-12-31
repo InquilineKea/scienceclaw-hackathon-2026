@@ -1,0 +1,222 @@
+{
+  "records": [
+    {
+      "dest": "results/bioelectric/gpu/run.log",
+      "bytes": 3040,
+      "sha256": "b272e177f8a887516a83d0c7a1f4c6b778e10715e2d6f4ab79f614e46b2fa7b8",
+      "git": "6bab3dfb2d2262d3c9af395b09d62cb0e2166961"
+    },
+    {
+      "dest": "results/smoke/SUMMARY.md",
+      "bytes": 3975,
+      "sha256": "1b223f7ce4fd128979ce18f552c22ec940c742814d8f3ffd93908502473ad0e6",
+      "git": "5079a9defa010bba309ab4c277b6d6358d22e550"
+    },
+    {
+      "dest": "results/smoke/cell.csv",
+      "bytes": 9890,
+      "sha256": "f91057b3cf50d464e6c231d9752dbc247c5b5737fc12ca96208e408acbde4c3f",
+      "git": "3c379a87d2b4695a1546f7fe1952a0a76922b59d"
+    },
+    {
+      "dest": "results/smoke/failure.csv",
+      "bytes": 3261,
+      "sha256": "8cd2804ef872e827130023c0e97ca0eb57c12ed15728825077081900cd0f745d",
+      "git": "f7d5b98c42de7144cacd587c5e8d5df3b8a2d377"
+    },
+    {
+      "dest": "results/smoke/figures/fig1_branching_rigidity.png",
+      "bytes": 97164,
+      "sha256": "313bee5ea55d4af690814175cc1a3562217610e2baceb31b38f26af8df036cb9",
+      "git": "d11241f898ce5a2eb24df912a18fdaed657fea99"
+    },
+    {
+      "dest": "results/smoke/figures/fig2_strain_stiffening.png",
+      "bytes": 104028,
+      "sha256": "a88f16e3cd5985e6ecc485c1ea4627a31499c707d52de818fadaff3765440957",
+      "git": "86bfedd503cf7f6ebb0152e8bea9026d7c59282d"
+    },
+    {
+      "dest": "results/smoke/figures/fig3_failure_anisotropy.png",
+      "bytes": 253303,
+      "sha256": "9e3282e09bba5f8c2bc45d0db088f8c5baf88f71522d8f2685cedc91560b7e6b",
+      "git": "5b5833974f1c2654d0a8c8c988782410d24caa50"
+    },
+    {
+      "dest": "results/smoke/figures/fig4_cell_mechanotransduction.png",
+      "bytes": 430792,
+      "sha256": "36c1f7cc414d4ca8143aabe3a6e4c6c16cd41f3e58c8104f859d5d7c9fccc6ee",
+      "git": "8a67ad656ea748318e222da4354cdb9ae7a84bdf"
+    },
+    {
+      "dest": "results/smoke/figures/fig5_tissues_organs.png",
+      "bytes": 209719,
+      "sha256": "cf1f2812bb96a75d747a2b8168435d6e3778a42351d99ad4390f6320bb1060fa",
+      "git": "f934a0d4f8bc3502c3d6788bb3c55e5ebb0d7bc3"
+    },
+    {
+      "dest": "results/smoke/heart.csv",
+      "bytes": 262,
+      "sha256": "69b46e0ef3888fd99e5b73f42dd996644989b5e80be2ad6e4425eb09f282089d",
+      "git": "59edfdc7a93be5be3ad623fa53a77c70c6f8a481"
+    },
+    {
+      "dest": "results/smoke/network.csv",
+      "bytes": 4079,
+      "sha256": "477c1997750c5fc9daca78abb0a00c0c39359b22d5364438a782227419469278",
+      "git": "1676b4e8e5a33946a885f4a43bcecb5484765ba4"
+    },
+    {
+      "dest": "results/smoke/organ.csv",
+      "bytes": 2112,
+      "sha256": "67bd883dd2c35c0d050accc5dbc7ac49e79f3427b12e1d40419468501d495eef",
+      "git": "194b322bcbbb57ae74a692efcaabcdee602ebadb"
+    },
+    {
+      "dest": "results/smoke/summary.json",
+      "bytes": 1547,
+      "sha256": "b55aa64cdad0e56c0c289a805e8b510a9466cc14dd50080e81f5b75bb6d7b46b",
+      "git": "256c8cf1cbd6c8c52c0a408f34e36de680022caa"
+    },
+    {
+      "dest": "results/smoke/tissues.csv",
+      "bytes": 5637,
+      "sha256": "a9966868b191bbbbc9abd6a8bf41e2f257782aa0ae13bfe5377b0fb63db31c3a",
+      "git": "7be3b7ccdfd2ddc73ec7758998cbdfa35fb8e975"
+    },
+    {
+      "dest": "results/smoke/transport.csv",
+      "bytes": 12722,
+      "sha256": "3dc137006afc852079e3a5b85180f4cdb6a086331ea6417c6332c3bf0044ce7a",
+      "git": "adfb831a5b3dc227f1e394917796d6f206773234"
+    },
+    {
+      "dest": "results/topo/graded_crosscheck_input_W12.csv",
+      "bytes": 1623,
+      "sha256": "a7e18ad00b58a7170f8120aef4ea0501856961e0e1a70bffe0e842b13765860b",
+      "git": "4211e707b6830b3348677ed1d44267cff49aebe6"
+    },
+    {
+      "dest": "results/topo/graded_crosscheck_input_W16.csv",
+      "bytes": 1243,
+      "sha256": "bd21967c082e6a2fdd92329d06a18d692edccb7d83f5370dde919f805a5fd67d",
+      "git": "41200804f6d2e4d5e5574a0e088ebc99d6f1f343"
+    },
+    {
+      "dest": "results/topo/graded_crosscheck_input_W16a.csv",
+      "bytes": 693,
+      "sha256": "433abcf213465fc039c6e64227dc3933557032e034bfd46f9f0d72775ce21d8e",
+      "git": "15908c3e2df5891bbe78ba8eb331f7b17bad67d6"
+    },
+    {
+      "dest": "results/topo/graded_crosscheck_input_W16b.csv",
+      "bytes": 324,
+      "sha256": "1ac3c61fd86360320d300dcf2459bf8b78ecd51c192659bdb47fb3f5e24d94e0",
+      "git": "abd0623a9529983186b44e9556687532b55e7663"
+    },
+    {
+      "dest": "results/topo/graded_crosscheck_protocol.json",
+      "bytes": 1690,
+      "sha256": "0aad8b2473cd6c7a04634fe23a5b120a864f482ae0a21ef6213a5ab07b138d95",
+      "git": "59c384c372f3514e5f0b80eb20514fabcccce739"
+    },
+    {
+      "dest": "results/topo/graded_crosscheck_summary.json",
+      "bytes": 9703,
+      "sha256": "b29c624b5ba8239828973a0e47b231a4d45a9d50ebb91f0652a7bfefc1bc5e55",
+      "git": "59aa29c29aa5d3d7490bf2ed8af4e59e21fae374"
+    },
+    {
+      "dest": "results/topo/graded_x8_W12_designs.csv",
+      "bytes": 12358,
+      "sha256": "f89fa4807c976a24e33058e396c17a5a32ca3b0525e57e94148a0b5c835fc94b",
+      "git": "c1186b3dc7a41e01120103ba04903e686ce915c9"
+    },
+    {
+      "dest": "results/topo/graded_x8_W12_evals.csv",
+      "bytes": 139817,
+      "sha256": "239ca4eb67c47aa322a0d6690fe734eca6f653227be5cc8e70d7bd087538abdc",
+      "git": "ed584e5a1006257892bfba6bd40c6a39937a423a"
+    },
+    {
+      "dest": "results/topo/graded_x8_W16_designs.csv",
+      "bytes": 6829,
+      "sha256": "2f6cdd77adeecf756351bc3051ef5333a25dbd97b2ceaccafbc072b65c5e8b2a",
+      "git": "8734b62fb9fd797abe4d2203e48f2ba0bd9c86be"
+    },
+    {
+      "dest": "results/topo/graded_x8_W16_evals.csv",
+      "bytes": 78207,
+      "sha256": "85327583cca7c07f9d6dc86d5908a486b681bb905633f039b727586176a6e377",
+      "git": "a6a3c42f17af7fb9812609e46fdf64fd9191606d"
+    },
+    {
+      "dest": "results/topo/graded_x8_W16a_designs.csv",
+      "bytes": 5038,
+      "sha256": "b861ffc99f39fd5a7ade6979eeb63281188fab8e91cc2550e057459c1a887a77",
+      "git": "8737f6306c2bb1701d57113245df75004440bf80"
+    },
+    {
+      "dest": "results/topo/graded_x8_W16a_evals.csv",
+      "bytes": 56047,
+      "sha256": "cc540a2016a0fe47bce72346418ea0360924da3e8467569c0f5f6e713af48ce4",
+      "git": "39cba6468c70745ec774c9b7154387aa7c8d3b68"
+    },
+    {
+      "dest": "results/topo/graded_x8_W16b_designs.csv",
+      "bytes": 2407,
+      "sha256": "f98c364d5483dd6ccff292157d19bec1a5c87ff47b1eb84b682b2d44320e9b2c",
+      "git": "40fad85ebe33f277de56b614a601174d893986a9"
+    },
+    {
+      "dest": "results/topo/graded_x8_W16b_evals.csv",
+      "bytes": 24692,
+      "sha256": "281bdc1e37fee8f54d9b1d33bf80b220125aa7c8e1bcc8819340f1f238864bcb",
+      "git": "51f1f9df51f3b51b6871ff097d62bf15457f0972"
+    },
+    {
+      "dest": "results/topo/yap_calibration.log",
+      "bytes": 2673,
+      "sha256": "3e9cc8673fe14389a12f748739dcecf89b2562d562d10cba1077490e3e488ce6",
+      "git": "1707e8a4f88fb2375d4f87fb6923e6c375ac4da8"
+    },
+    {
+      "dest": "source/run_bioelectric.py",
+      "bytes": 23684,
+      "sha256": "2d767476c6c1084b2a3a1406238be1c48172f03ecdeefc345a8b7fc737ad568d",
+      "git": "b41b792544fa1fbb861fcac7cdb73db60cf2a2d2"
+    },
+    {
+      "dest": "source/topo_opt.py",
+      "bytes": 36791,
+      "sha256": "5da5ba9e2a1ad43928004ca0885eb59fa55a0984109004504d21bbb5f34557e3",
+      "git": "c914e0c46a29d54f31a3937ff9a31f5537408428"
+    },
+    {
+      "dest": "source/crosscheck_graded.py",
+      "bytes": 4975,
+      "sha256": "e61e2248805ee82e248152e5a16f2770bacea61e908062c4b225ecfc3c51bfd0",
+      "git": "8ddc2eaa44b39f6eadabe4dc9ca00f3a04c18ec1"
+    },
+    {
+      "dest": "source/TOPO_OPT.md",
+      "bytes": 27434,
+      "sha256": "e6e0d13d9159d6ba79b68ce4cba2a5ab8ac0c9ddbe86e060fd3d5ea25eb0979c",
+      "git": "d974201d9630b2bc1f4d733ea4f7b1324eb56309"
+    },
+    {
+      "dest": "source/oxt/materials.py",
+      "bytes": 10506,
+      "sha256": "1af29b8c72704f2117fd48068da26730832a02860c31f7e24933d92db6208615",
+      "git": "bfc1ee4444e121954a612e98275f7a5d2075e80d"
+    },
+    {
+      "dest": "source/oxt/gag.py",
+      "bytes": 6111,
+      "sha256": "97ed49101c25e74b3e789c36f5a90a9c4582b0732673c2236ecb783eb991e444",
+      "git": "e7fd12139f6a94bb3f0566224728ec97740625ec"
+    }
+  ],
+  "note": "Exact local saved results missing from the main tree, plus six recovered local source versions. Source snapshots are not independently authenticated as exact remote executed versions. Eight logs excluded for machine path/credential-like markers; unrelated blog critique excluded. No original directory names.",
+  "date": "2026-12-31"
+}
