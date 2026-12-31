@@ -12,6 +12,8 @@ The research question was which material representations support spectral transf
 
 **[Coherence without rigidity](https://inquilinekea.github.io/scienceclaw-hackathon-2026/material-modal-coherence.html)**: Sohl-Dickstein's capability/coherence distinction, conditional modal information I(task;mode), examples distinguishing predictable-but-wrong from useful adaptive recruitment, and actual archived spectral-energy distribution heatmaps. Hypothesis and measurement axes, not a claim of agentic purpose in passive matter.
 
+**[Productive modal diversity versus indiscriminate complexity](https://inquilinekea.github.io/scienceclaw-hackathon-2026/productive-modal-diversity.html)**: 17 matched paired operator contrasts, angle-information vs within-angle spread, cross-geometry W₁ gain, group-count normalization, 16 common spectral-bin sensitivity settings and interactive energy heatmaps. Modular corrugation median ΔI positive for all bin settings; aligned negative for all; no new physical experiment.
+
 ## HPC evidence and transfer learning
 
 [Campaign-by-campaign HPC Transfer Atlas](https://inquilinekea.github.io/scienceclaw-hackathon-2026/hpc-transfer-atlas.html): 51 source-grounded dossiers, actual calibration and transfer attempts, numerical reuse, negative results and proposed matched-budget transfer-learning tests. [Machine-readable campaign inventory](docs/hpc-campaigns/campaigns.json).
