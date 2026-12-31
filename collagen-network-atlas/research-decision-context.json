@@ -118,6 +118,15 @@
       "operational_test": "Test held-out architecture families, loading protocols, size classes and local constitutive laws; use collagen as a stricter downstream application.",
       "observed_outcome_and_limit": "Archived combined X-tension prediction R² 0.802 on held seeds and −0.570 on unseen families. This is a transfer failure motivating new prospective experiments, not a universal predictor.",
       "public_evidence": "research-run-evidence.html#transfer-hypothesis"
+    },
+    {
+      "id": "D14",
+      "date": "2026-12-31",
+      "decision": "Aligned reference graphs are a weakly coupled engineering limit, not representative collagen planes",
+      "original_project_prompt_excerpt": "Why is the connectivity here so bad between planes. Doesn't that make it not representative?",
+      "operational_test": "Reconstruct seed 17, quantify within-row/through-cut edges and compare isotropic counterpart. Propose independent orientation and transverse-connectivity controls without changing frozen results.",
+      "observed_outcome_and_limit": "Aligned seed 17 has 71 within-row/11 between-row struts and three single-edge row cuts; isotropic has 27/55 and no single-edge row cuts. Two-dimensional lattice rows are imposed, not measured collagen planes.",
+      "public_evidence": "network-connectivity-audit.html"
     }
   ]
 }

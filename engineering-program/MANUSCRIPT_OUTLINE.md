@@ -18,7 +18,7 @@ Present the 36-node 82-edge nonlinear fibrous lattice with fixed solid budget, g
 
 ### 3. Results I — architecture and boundary mechanics
 
-Lead with matched-budget anisotropy, X versus Y, and clamped versus free body-force pulse. Show aligned, modular and bottleneck examples avoiding collapse penalty; report censoring of transverse runs. Test graph λ₂, weighted spectra, support-aware mechanical Hessian and orientation; show predictor correlations depend on load. Include failure of universal clustering hypothesis and graph/topology confounds.
+Lead with matched-budget anisotropy, X versus Y, and clamped versus free body-force pulse. Show aligned, modular and bottleneck examples avoiding collapse penalty; report censoring of transverse runs. Test graph λ₂, weighted spectra, support-aware mechanical Hessian and orientation; show predictor correlations depend on load. The new analytic rest-Hessian projection reproduces 252 fixed-perimeter initial secant probes (median relative error 0.07910%) without refitting. Compare affine stiffness and the mode-by-mode nonaffine correction; no independent validation or fracture transfer is implied. Highlight aligned seed 17 as an extreme connectivity construction (71 within-row, 11 between-row; three single-edge row cuts), and distinguish orientation from transverse connectivity. [Mode transfer analysis](https://inquilinekea.github.io/scienceclaw-hackathon-2026/spectral-mode-transfer.html) · [Connectivity audit](https://inquilinekea.github.io/scienceclaw-hackathon-2026/network-connectivity-audit.html). Include failure of universal clustering hypothesis and graph/topology confounds.
 
 ### 4. Results II — constitutive heterogeneity and dynamics
 

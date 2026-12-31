@@ -22,6 +22,14 @@
 
 The WordPress site collects the project's research articles, results, scientific limitations and links to the public interactive applications. This repository holds the corresponding code, data and reproducibility records.
 
+## High-resolution results and controls
+
+- [Spectral mode transfer](https://inquilinekea.github.io/scienceclaw-hackathon-2026/spectral-mode-transfer.html): analytical directional tangents and family-holdout ablations.
+- [Transverse connectivity audit](https://inquilinekea.github.io/scienceclaw-hackathon-2026/network-connectivity-audit.html): exact reference graph cut counts, aligned-bundle limitations, matched-control proposal.
+- [Local mechanical modes](https://inquilinekea.github.io/scienceclaw-hackathon-2026/local-law-transfer-studio.html): normalized energy ellipse, matched coupled/diagonal responses and hydroxyproline pulling.
+- [Recorded response curves](https://inquilinekea.github.io/scienceclaw-hackathon-2026/curve-inspector.html): 24,414 original samples across all 450 runs.
+- [What changed our minds?](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#counterfactuals): four decisive model controls.
+
 ## Molecular mechanics results
 
 [Quantitative molecular results and saved figures](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html#molecular-mechanics-results): 94/96 separate dry profile fits; axial and angular linked/control ratios depend on pose; five admitted dry mixed-coordinate pairs reverse normalized coupling sign under the declared convention; 0/3 hydrated mixed pairs and 0/36 later hydrated stiffness estimates qualify. Hydroxyproline force-field comparisons distinguish population from ring-pucker dynamics. These results identify candidate local-law dimensions, not universal stiffness multipliers or tissue-level effects.
