@@ -1,5 +1,9 @@
 # Architected Flexible Networks & Collagen Mechanics — ScienceClaw
 
+## Original question, reframed: which material enables useful operators?
+
+**[Material architecture and operator design](https://inquilinekea.github.io/scienceclaw-hackathon-2026/operator-substrate.html)**. Spectral transfer, rotating dominance, sparse activation when needed, selective resonance and recovery motivate the project. Collagen is a biological benchmark and first test substrate, not the required material representation. The October 29 Computational Matter Zoo proposed controllable spring/beam, Kagome, tensegrity and resonator candidates. The new angular audit reconstructs signed modal response over 180 directions in 26 configurations. Temporal resonance and autonomous switching have not been established by these static tests.
+
 ## Initialization specification and limits
 
 **[Original methods and corrected initialization contract](collagen-network-atlas/METHODS.md#initialization-audit-and-acceptance-contract-clarification-added-31-december-2026).** The aligned reference graphs are a deliberately sparse-transverse 2D extreme, not measured collagen. All five aligned seeds have at least one single-edge row cut. The contract now requires geometric/cut/junction acceptance before mechanics; the original code and data are unchanged.
