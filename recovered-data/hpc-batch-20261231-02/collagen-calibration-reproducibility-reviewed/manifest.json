@@ -1,0 +1,445 @@
+{
+  "asset": "collagen-calibration-reproducibility-reviewed.zip",
+  "original_archive_sha256": "2afb2e614122a8448177389ca44c6b143cfcd3f3d5dcc77ba8a2976094fe2845",
+  "sha256": "6a0a7ee669a32482b01f12c3f11c4dddc28a191f3ae10f3d046e2de454be67e3",
+  "bytes": 13147852,
+  "source_bytes": 54367889,
+  "records": 42,
+  "counts": {
+    "exact": 42,
+    "held": 21
+  },
+  "held": [
+    {
+      "name": "collagen-matrix-calibration/data/original-rheology.rar",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_0.8_1_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_0.8_1_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_0.8_2_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_0.8_2_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_0.8_3_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_0.8_3_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_0.8_4_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_0.8_4_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_1.5_1_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_1.5_1_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_1.5_2_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_1.5_2_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_1.5_3_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_1.5_3_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_2.3_1_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_2.3_1_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_2.3_2_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_2.3_2_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_2.3_3_frecuencia.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    },
+    {
+      "name": "collagen-matrix-calibration/data/raw/Colageno_bov_2.3_3_tiempo.xlsx",
+      "reason": "third-party raw rheology input kept privately, license not independently verified"
+    }
+  ],
+  "members": [
+    {
+      "path": "collagen-matrix-calibration/EXECUTION.md",
+      "sha256": "d2de0196aedd3edc42b774bfe0964ddaabf50f40a3019a01e6e300618a02a2ab",
+      "bytes": 3064
+    },
+    {
+      "path": "collagen-matrix-calibration/PROTOCOL.md",
+      "sha256": "697ccc953eb97a3a7120baa460597902f9887db1d4e3b3badf615737098258d5",
+      "bytes": 5258
+    },
+    {
+      "path": "collagen-matrix-calibration/README.md",
+      "sha256": "31f236d1f3b7ff8b6ab8d783d084b433d165c23441420f56aa5c105b03fbd048",
+      "bytes": 4070
+    },
+    {
+      "path": "collagen-matrix-calibration/SECURITY_REVIEW.md",
+      "sha256": "678ab15dc86fa600fbb9b1e01035d34d38b25f43da136ddfb212323678659a50",
+      "bytes": 1630
+    },
+    {
+      "path": "collagen-matrix-calibration/collagen-calibration-results.xlsx",
+      "sha256": "d6380ab1afc068ef07188dd65ab9f19f141a75810737e7e85105f1e1e7e9da6f",
+      "bytes": 1506168
+    },
+    {
+      "path": "collagen-matrix-calibration/concentration-calibration.png",
+      "sha256": "eb3d840ace3a53b7ce9268320ce501d9b8af063f8789c6e5f8aa5cfae9e6f55b",
+      "bytes": 90853
+    },
+    {
+      "path": "collagen-matrix-calibration/data/curves.json",
+      "sha256": "9a5664e548715860b0a30a71d3b982917eef6ce682184db7f8ac9ad8c1675ee0",
+      "bytes": 78487
+    },
+    {
+      "path": "collagen-matrix-calibration/data/fit-plan.json",
+      "sha256": "243f7d3b650d789b436cfca3969d017e70d6d3c2b2471c7fab87b8812867dffe",
+      "bytes": 846553
+    },
+    {
+      "path": "collagen-matrix-calibration/data/frequency-measurements.csv",
+      "sha256": "30be252027cfd7671f8cdeea4f4d7c4263c0188085cdd79d2a1d37a1f05e194c",
+      "bytes": 21550
+    },
+    {
+      "path": "collagen-matrix-calibration/data/moments.bin",
+      "sha256": "c1e451d23e6e36bda2ea9dbba4a3939980bd4048c3209f9fca5ccfb71296dbdf",
+      "bytes": 49955328
+    },
+    {
+      "path": "collagen-matrix-calibration/data/provenance.json",
+      "sha256": "79b806b471f1743a803ec9e93f4a1f2598d262c88d0f90c63623702767c52808",
+      "bytes": 1101
+    },
+    {
+      "path": "collagen-matrix-calibration/data/shapes.json",
+      "sha256": "9f3e7e2639cce69533eb1e427808978022d1f66e193f0aa447fa65d64e263579",
+      "bytes": 9948
+    },
+    {
+      "path": "collagen-matrix-calibration/data/source-files.csv",
+      "sha256": "7d30192ba2c3cfb11680718745de14b908de2378297be84e008956d306451fc1",
+      "bytes": 1315
+    },
+    {
+      "path": "collagen-matrix-calibration/data/zenodo-metadata.json",
+      "sha256": "60ef22f166660c84badfbe118aa8500d32bcf374d4dd6a2b57fb72f92388ddc1",
+      "bytes": 6165
+    },
+    {
+      "path": "collagen-matrix-calibration/input-sha256.json",
+      "sha256": "344d8a1ecccdf0a7a3a8143eed79673e2bbdccc17198e29fa5c06f36cb1edffa",
+      "bytes": 3695
+    },
+    {
+      "path": "collagen-matrix-calibration/publication.json",
+      "sha256": "6515f54ba0426e65452ee1b8e2e19a0b4cdaa1b26a73c7252182f599a07765cc",
+      "bytes": 678
+    },
+    {
+      "path": "collagen-matrix-calibration/published-article.html",
+      "sha256": "7b9f9e02ce19b183b028ec73144405aba179f7ad50decc5d33865717cf721fcc",
+      "bytes": 16483
+    },
+    {
+      "path": "collagen-matrix-calibration/published-post.png",
+      "sha256": "2eb0ce092620d9ae0ea9c856b9dea7a3c62bb7c31e4813c498c8e2007447aac5",
+      "bytes": 89243
+    },
+    {
+      "path": "collagen-matrix-calibration/results/bootstrap-parameter-intervals.csv",
+      "sha256": "ba18ffcd34008c6d05e199047d3e1ffc1a63688c0e6b3b48f46fab56ade83f26",
+      "bytes": 1163
+    },
+    {
+      "path": "collagen-matrix-calibration/results/calibration-contract.json",
+      "sha256": "c8f2d66d6988c8c70f9636239dd9f28662b6fe0d280d814d6a9b2ce597acbe15",
+      "bytes": 1751
+    },
+    {
+      "path": "collagen-matrix-calibration/results/concentration-map-1Hz.csv",
+      "sha256": "bbd99021e4389b9cceed064f7b597cdf6134784b7d808526c062ef9d4a16e2c2",
+      "bytes": 13561
+    },
+    {
+      "path": "collagen-matrix-calibration/results/direct-loss-checks.csv",
+      "sha256": "48b990dc536434cfb99602ed9ebeb2b2689450329aac5dfa75df420400259c3b",
+      "bytes": 4000
+    },
+    {
+      "path": "collagen-matrix-calibration/results/execution.json",
+      "sha256": "c12df4459d4ccca4e65acf70025ff3068574f9f06924e3fc53e42d86807ef76c",
+      "bytes": 458
+    },
+    {
+      "path": "collagen-matrix-calibration/results/fits-fine.csv",
+      "sha256": "ab9e4e5600029c37a1e5d2983a27c887166c18e9ee28dfa4a9ad646944b806a5",
+      "bytes": 6482
+    },
+    {
+      "path": "collagen-matrix-calibration/results/fits.csv",
+      "sha256": "78d597074d78daf2d46c418452a1aaf747d2583a007be4427bca1ba208f6287b",
+      "bytes": 1373973
+    },
+    {
+      "path": "collagen-matrix-calibration/results/fitted-frequency-curves.csv",
+      "sha256": "5b8f84ef60a9231d4453f8ff4bb1d87518af19ce155222f09124805bab59b775",
+      "bytes": 31524
+    },
+    {
+      "path": "collagen-matrix-calibration/results/gpu-run.log",
+      "sha256": "9dcc0bb3f24005820329eb539136b7dfb58b26149f664c502b5453e272279695",
+      "bytes": 6524
+    },
+    {
+      "path": "collagen-matrix-calibration/results/grid-refinement.csv",
+      "sha256": "2edc18acd90c21ff3f2746d447c53f966ff722918e9d72ecd65e4d606f1fb97a",
+      "bytes": 3765
+    },
+    {
+      "path": "collagen-matrix-calibration/results/heldout-predictions.csv",
+      "sha256": "aefe756ba4a510c22033451f9373c3a2fb16b2612bf6e9948145e4e207e75c8a",
+      "bytes": 139397
+    },
+    {
+      "path": "collagen-matrix-calibration/results/heldout-scores.csv",
+      "sha256": "9c67decd36593e1bba0371cd3bb9fae6f13510592b569f73d6cd252e9464f26a",
+      "bytes": 22980
+    },
+    {
+      "path": "collagen-matrix-calibration/results/report-diagnostics.json",
+      "sha256": "1f497870ccd16e1c1bc8dddf54d3cc28a7a13b28d6202b8247e62bb72953f9a8",
+      "bytes": 7353
+    },
+    {
+      "path": "collagen-matrix-calibration/results/summary.json",
+      "sha256": "246ea1915760dae361a6ea8ddde538a7dac667b70445362b6e4ce649de089d93",
+      "bytes": 10664
+    },
+    {
+      "path": "collagen-matrix-calibration/results/toolchain.txt",
+      "sha256": "59d630bbe1bed74c9ed4d798f16f42a04fb103dbaf8630d915744c0561582359",
+      "bytes": 1375
+    },
+    {
+      "path": "collagen-matrix-calibration/results/validation-summary.csv",
+      "sha256": "b9d3f00219b88e95b960a9aef72bd875c7f34ea23947856b8bf9a82e434d48fd",
+      "bytes": 1917
+    },
+    {
+      "path": "collagen-matrix-calibration/results-sha256.txt",
+      "sha256": "b0b866bc960ce7995cb8a1198c657d191166631dc126835fbeeec28b09b902f6",
+      "bytes": 1147
+    },
+    {
+      "path": "collagen-matrix-calibration/source/analyze.py",
+      "sha256": "3805ffb43428a3566432407d0bde781ef295fcc912988cde527f20327fa7d085",
+      "bytes": 9210
+    },
+    {
+      "path": "collagen-matrix-calibration/source/fit.cu",
+      "sha256": "6594e97fe8c054df2e2458c6771107bfb16c6aaf9ff6dedd6077a576cb451e88",
+      "bytes": 4762
+    },
+    {
+      "path": "collagen-matrix-calibration/source/prepare.py",
+      "sha256": "d9c4f4ce6c86d59f94264577378dca0a90323ce802bf20da70f64a0159851717",
+      "bytes": 6767
+    },
+    {
+      "path": "collagen-matrix-calibration/source/report-diagnostics.py",
+      "sha256": "f042a1bae9d2aeba8b0e13ca2c58c5f9e4bf9a0a7d7a5759ed52ec2cfe5371d6",
+      "bytes": 2449
+    },
+    {
+      "path": "collagen-matrix-calibration/source/run-h100.sh",
+      "sha256": "85155701f42d377ada0152e60ff0eaaa8fec56fb682e4846248b1dffd1a2fa1a",
+      "bytes": 248
+    },
+    {
+      "path": "collagen-matrix-calibration/validation-comparison.png",
+      "sha256": "df452ded272cd43bd05ea29d775e5570f494c7d9d33286f1fd82227da3f420f9",
+      "bytes": 68473
+    },
+    {
+      "path": "collagen-matrix-calibration/sha256-manifest.json",
+      "sha256": "364e6348cad155f23d756751e0fdcf9ebaa1626babe938132cf66b39ac35633c",
+      "bytes": 6357
+    }
+  ],
+  "parts": [
+    {
+      "i": 0,
+      "bytes": 716800,
+      "sha256": "59f6641e4f9ca91e45f06ba918d057b49ef6814020cd2ee3b4635cb882934dbe",
+      "git": "16de09a45b522f39a83cacbe8bda0521665a91f2",
+      "file": "part-000.bin"
+    },
+    {
+      "i": 1,
+      "bytes": 716800,
+      "sha256": "c0ab06a8b102914f771b1648a1b697f5a60fbb35231451a4ba2da8034e4f00da",
+      "git": "dafd9b9449f3d4030b7785db4d8eb689868a9e91",
+      "file": "part-001.bin"
+    },
+    {
+      "i": 2,
+      "bytes": 716800,
+      "sha256": "d1b51f6534e7b08e33e3ca2ff74547e7a4082f5de018c64e23663fa27ee36af7",
+      "git": "bbadd49bc08dac132aca48437eae6538a6f2d5a9",
+      "file": "part-002.bin"
+    },
+    {
+      "i": 3,
+      "bytes": 716800,
+      "sha256": "07e89438aeafc26dceff642be2644b9856ff1791f56a07c49dc8a8945a623d16",
+      "git": "e1c1b6a7f5071f9bc8a680bfc28e9f573bc3f3c5",
+      "file": "part-003.bin"
+    },
+    {
+      "i": 4,
+      "bytes": 716800,
+      "sha256": "e3567546e15d38cdceb7c7e1ffd874ed11b61936398656c92faeec66ee731b0f",
+      "git": "c7b0d0846e209083c78bf0af5d23a65b13de80d9",
+      "file": "part-004.bin"
+    },
+    {
+      "i": 5,
+      "bytes": 716800,
+      "sha256": "667efe4c2e73a10fe2a77960741c538c3ddcd01c3c69852d04c105f17d65f71c",
+      "git": "ba9ca6f3eb93c57a87ce4eb4c8ed8cee72f9a9ad",
+      "file": "part-005.bin"
+    },
+    {
+      "i": 6,
+      "bytes": 716800,
+      "sha256": "0f5068fb957f2d6d467118b8232d84372a3bb19f752b8404be4a44a75539c825",
+      "git": "1a1f044359d598e13927c3afef4019d28d21c69e",
+      "file": "part-006.bin"
+    },
+    {
+      "i": 7,
+      "bytes": 716800,
+      "sha256": "e84311fc76816bd828b5d1eb1c7f79f605a044747a3f3d394ba54592a8c1de3a",
+      "git": "fe9477688a65388a930ed336750b02f833792696",
+      "file": "part-007.bin"
+    },
+    {
+      "i": 8,
+      "bytes": 716800,
+      "sha256": "5df40301683dc168eb1710abf1da9b17006bc4a8bf683ee0e1dd1b94649798bd",
+      "git": "cc4a810b8bdf58ada2644c17e70dddfd2da7f71d",
+      "file": "part-008.bin"
+    },
+    {
+      "i": 9,
+      "bytes": 716800,
+      "sha256": "3cc7585b781f3470a19cc3f6976dfb9ec7fc34beca6ae89c0ae8d4ebbc074863",
+      "git": "300bf49ba81753c4479d8886161b41af2862d0f6",
+      "file": "part-009.bin"
+    },
+    {
+      "i": 10,
+      "bytes": 716800,
+      "sha256": "22ec0bd6ea1239179fdb9ae484d23c8a0a74dad1563b5d67240c25811c5abdc7",
+      "git": "4249ac685f07294365ac3040cb435dff0f9753c3",
+      "file": "part-010.bin"
+    },
+    {
+      "i": 11,
+      "bytes": 716800,
+      "sha256": "ce37d2bd51221d2f70df8ef895dec59d709a53371a683a956db938e84b2df826",
+      "git": "d4a58f9efa21fe98f236b3e72ec117bf8743a177",
+      "file": "part-011.bin"
+    },
+    {
+      "i": 12,
+      "bytes": 716800,
+      "sha256": "e2fe9699b7c0537432749aafdaaef7ff97cec558c541ce14a163a298c328c27f",
+      "git": "6540c32fbc0b740e8d0fc75bf3aee1aadadc4e78",
+      "file": "part-012.bin"
+    },
+    {
+      "i": 13,
+      "bytes": 716800,
+      "sha256": "9cb25b4ec87c42c5df3e69125357b4439030ee6bce5247b9b881e400b2d3beb3",
+      "git": "01f09e755680ac01e1cbd0cb961c9de51bed11a7",
+      "file": "part-013.bin"
+    },
+    {
+      "i": 14,
+      "bytes": 716800,
+      "sha256": "ecb55e4104438006b981b4ee7856ed377d6d2807dbd40b782de5969bfde49d6b",
+      "git": "d2e83ccc6006e313959b470c4ad51b0d9e18139a",
+      "file": "part-014.bin"
+    },
+    {
+      "i": 15,
+      "bytes": 716800,
+      "sha256": "16d52e6f9d687cc2e6ead7353c4d78acbf7e99b8ea7ecbe5374dd5aee506cd6d",
+      "git": "c073549260f02a727b9d08109618161e5237a7d8",
+      "file": "part-015.bin"
+    },
+    {
+      "i": 16,
+      "bytes": 716800,
+      "sha256": "a0e3b875cea6cc261d369d94634bff9b89f09e55ddbd6ab106cb3d6ed13ef6fc",
+      "git": "68289ea6c519ebdfdb10d746ad73cb7eaccab82d",
+      "file": "part-016.bin"
+    },
+    {
+      "i": 17,
+      "bytes": 716800,
+      "sha256": "b04af90a76d9386f044c96b72606ee6b5999aae0bc8b13cb1f55235809863449",
+      "git": "c9c7dd4a0ec5a15800a90ce56dd57be01a32fe6e",
+      "file": "part-017.bin"
+    },
+    {
+      "i": 18,
+      "bytes": 245452,
+      "sha256": "2bb0ed182e42b633630b80edbb272bd50f09d0a36e277d599f9429fa5b9e015f",
+      "git": "ba0ebae272714f938c4264037797b92b1500eb8a",
+      "file": "part-018.bin"
+    }
+  ]
+}

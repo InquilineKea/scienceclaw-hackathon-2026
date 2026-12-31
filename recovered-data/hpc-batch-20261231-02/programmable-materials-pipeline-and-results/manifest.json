@@ -1,0 +1,1186 @@
+{
+  "asset": "programmable-materials-pipeline-and-results.zip",
+  "original_archive_sha256": "371dbd0e123e41e730b25af9cf3da13181351d5b1a311d827b64e33a38eaf19c",
+  "sha256": "371dbd0e123e41e730b25af9cf3da13181351d5b1a311d827b64e33a38eaf19c",
+  "bytes": 8229832,
+  "source_bytes": 26266766,
+  "records": 217,
+  "counts": {
+    "exact": 217,
+    "held": 0
+  },
+  "held": [],
+  "members": [
+    {
+      "path": "programmable-materials-pipeline/EXECUTION.md",
+      "sha256": "e8be8b0714f79c85804de05a97e2011bf2538d6a452a7b5f195e1af55a9c6512",
+      "bytes": 2881
+    },
+    {
+      "path": "programmable-materials-pipeline/README.md",
+      "sha256": "e34385fb21cc2b11aa824b0db832dc2133aee2cbf033a1ac86d99200e9086e44",
+      "bytes": 7243
+    },
+    {
+      "path": "programmable-materials-pipeline/RESULTS.md",
+      "sha256": "82eb08972eb1b4513fc0e81807dcef36851c271a7c2ae9a35a4429982b55f52d",
+      "bytes": 4754
+    },
+    {
+      "path": "programmable-materials-pipeline/SECURITY_REVIEW.md",
+      "sha256": "7a19ac34a2cd7547958c7ce3b5ecd4c791ee92d3b38ebb2e73d7e930444cfa81",
+      "bytes": 3645
+    },
+    {
+      "path": "programmable-materials-pipeline/aggregate.json",
+      "sha256": "1e2973fea139b5250734994be001c42a539c25e7bcce7bda7df67d23124c9cd9",
+      "bytes": 1125
+    },
+    {
+      "path": "programmable-materials-pipeline/check_model.py",
+      "sha256": "e9232b622e1facce0bc3fa65f46b8db7116d679263c4703dbf89a078a0a86ab7",
+      "bytes": 1279
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/candidates.csv",
+      "sha256": "7daffe5568836f41935f23d61679af867095942ee69acaa845211995bd927db5",
+      "bytes": 76357
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/candidates.json",
+      "sha256": "b5b3e27ccb5ee49cee67470d08547eeed4a06a5599979722f7d055eaeacdf110",
+      "bytes": 145532
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/manifest.json",
+      "sha256": "d2d8469041eb9f006ebe0e98feb453fb80f5722fc4dd190cf2583aa8eddf677a",
+      "bytes": 1309
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/pareto.json",
+      "sha256": "74c950e673d93740026bb74e426f8f255149426bba84ab6353ba934033174104",
+      "bytes": 25765
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/physics-checks.json",
+      "sha256": "da6bbdb43ed48b9b063e99fc9a929a279073b68e57916d6f9f92742b5c626926",
+      "bytes": 225
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/summary.json",
+      "sha256": "533fc1937cf86704298d30b15c42d1c111c3f0e18d349c82a5e10a0f6161e6b7",
+      "bytes": 8522
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/trajectory-architecture_only-17.json",
+      "sha256": "12dc917a912dc525634de2c428d16e29cba702f04d7af45fe17b81e93ffec40b",
+      "bytes": 62450
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/trajectory-architecture_only-7.json",
+      "sha256": "f04b885d6f26c757090dc8b110940380848487f239acd284362b3e1e2546a0c2",
+      "bytes": 62410
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/trajectory-joint-17.json",
+      "sha256": "3330ed7d1a326089bcd32d8904677bf57c0305842381d4f3dafc7bb35504ab47",
+      "bytes": 62571
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/trajectory-joint-7.json",
+      "sha256": "4416eb7fb800efa769d2f9d6dbbb6dda4ad67b724af01da98fc3ddd80ec7df21",
+      "bytes": 62310
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/trajectory-random-17.json",
+      "sha256": "30b35ea78b8476769f518f0a25783929247f56cb092e5027d9385c612d6c64ab",
+      "bytes": 62635
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/trajectory-random-7.json",
+      "sha256": "4416eb7fb800efa769d2f9d6dbbb6dda4ad67b724af01da98fc3ddd80ec7df21",
+      "bytes": 62310
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/trajectory-sequential-17.json",
+      "sha256": "2688f01e51966463c97a1a744a6e79ee2435def63d9456daf5d916430b8a5eb3",
+      "bytes": 62396
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/trajectory-sequential-7.json",
+      "sha256": "f31c5d0cd0483430c681cd52a2eca071a40e431a98b489acbc456c2c5e91df13",
+      "bytes": 62416
+    },
+    {
+      "path": "programmable-materials-pipeline/cpu-pilot/validation.json",
+      "sha256": "79257288d2a0db357d92e4c86448d3b07de935a1a7e56270708012816c5d2647",
+      "bytes": 38084
+    },
+    {
+      "path": "programmable-materials-pipeline/gpu.cu",
+      "sha256": "b8d362ae6cfbc48368cce870fa5b5537941672b0836aa1dd0988e9def2e9593f",
+      "bytes": 2861
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-001.in",
+      "sha256": "dfd111a14017b13f4b5e23ee3c755a0cab2608340172c1abc014fae75be9b11f",
+      "bytes": 1186
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-001.out",
+      "sha256": "cd8fe86217036a3365569636dbcfe5332ba1280c11ab6f05028ced15f896f12b",
+      "bytes": 1130
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-002.in",
+      "sha256": "1535e0f52249a044d6790e7f38ea27f9c664db790d231fb2e548840a12431ddc",
+      "bytes": 81300
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-002.out",
+      "sha256": "aa05a700588610347ffef0b7a90190fe28743e4ac07a739b40513925a86983d9",
+      "bytes": 72403
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-003.in",
+      "sha256": "6cb8eeade1894f149f390554749227b5ad705724eb9f7d2a871e03dfc26dc5ff",
+      "bytes": 78645
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-003.out",
+      "sha256": "3ef5ea51ba30677b780960712323e888cd740534a838697cbd46c4c9f95723f8",
+      "bytes": 72684
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-004.in",
+      "sha256": "0e6ab2cc18b9b2dd70bb26d3bf2dc4f6e623e5e711e2b9dbc8a2c64192187b20",
+      "bytes": 5136
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-004.out",
+      "sha256": "f388d310abcecb81ddebcdf5362d06548e3d5e9c6e49954fb361de2009ef9abd",
+      "bytes": 4532
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-005.in",
+      "sha256": "154d50c495feb6ffacc6a37a173e8facd30061eda1cbece8bae48d0e0fe1e62f",
+      "bytes": 147
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-005.out",
+      "sha256": "15c7421406fa024e0ac0a97a002221371440b8ce21c039931d78251ba564b599",
+      "bytes": 142
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-006.in",
+      "sha256": "e24f98124654d12d41b2201fb5edabe9eff75e5311afae5c3ed8c5ff25240919",
+      "bytes": 65471
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-006.out",
+      "sha256": "c893c21055beb506af958d0c7e27d8e7e6572b16a803a53d6a1103851e44cea4",
+      "bytes": 72115
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-007.in",
+      "sha256": "aa5d16356e65f21998b51dfb692209393af5da7e3a5dd13a388bd82220f2f98c",
+      "bytes": 82905
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-007.out",
+      "sha256": "10dfd74b5d20b26bfc27ac8b66db20574ae4e44af7d8e2565038c3680e55d2d4",
+      "bytes": 72938
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-008.in",
+      "sha256": "2bd68685faba0cb70ecd46b8137f8a411cc2dc4465664b781836cc44ab5ae772",
+      "bytes": 5198
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-008.out",
+      "sha256": "ae49fdd6e5ccfe54918f371fc4d79f1bd3c606f113cdb515c12aa61ab6521f8b",
+      "bytes": 4595
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-009.in",
+      "sha256": "aef0ae7abc0989438449ef0bd7eec2e2b00807f818ce70133aabce01706ecd9d",
+      "bytes": 165
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-009.out",
+      "sha256": "9b037a46a842065b6128f4c037a9425c0b84bd25d772dccfca86d60fd3582acf",
+      "bytes": 145
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-010.in",
+      "sha256": "90514c1d51c8376b8719c92c36e18ad94848b3821fdc1d2c1c53156bb23b1580",
+      "bytes": 37950
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-010.out",
+      "sha256": "75c8ad6ea0c08e16a949b006fdb9a851dd1db8ac2658ecac867dac784c489260",
+      "bytes": 72022
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-011.in",
+      "sha256": "a4a85cc7b1f1bf986b54934cb282e6b6625efc68e781cf598a4d3673bbc690ef",
+      "bytes": 37932
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-011.out",
+      "sha256": "ce0a8b7cf57eb60b45861d715b96ae0d1cf5f286f6c1fccef817c1ae0b68c175",
+      "bytes": 72013
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-012.in",
+      "sha256": "c4857b13608d1347c0ff0410311178a187374aa5ca2c39c49fc219c457afd291",
+      "bytes": 4591
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-012.out",
+      "sha256": "786442cef94688ce0fe981e264ad331afd2a7616deecb006c64b8c294e7fde6c",
+      "bytes": 4586
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-013.in",
+      "sha256": "67aa53059dc36b1f83e2287dd3949acb6ea3ad72ea27f4f59680cc299371e1aa",
+      "bytes": 76
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-013.out",
+      "sha256": "c3f59d8e56ccca412a65134bb823a6dfb8f83ff19dde767e7f6362212fcb1f94",
+      "bytes": 142
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-014.in",
+      "sha256": "1535e0f52249a044d6790e7f38ea27f9c664db790d231fb2e548840a12431ddc",
+      "bytes": 81300
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-014.out",
+      "sha256": "aa05a700588610347ffef0b7a90190fe28743e4ac07a739b40513925a86983d9",
+      "bytes": 72403
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-015.in",
+      "sha256": "f3b7af26426c5f552bfda096560cf9eac99193042f6d7f28c97b12cc1a38a42f",
+      "bytes": 81274
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-015.out",
+      "sha256": "8e96bdc3b800f4ef729e0910e4c0dd766ac34dd9db3cbba154b3dcdaf3884140",
+      "bytes": 72362
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-016.in",
+      "sha256": "ac6dd8834e1549d529367221089762f95cd33382ce09b3356d6478236f87289b",
+      "bytes": 5150
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-016.out",
+      "sha256": "45a3f504a28d55f97fad3d4f99f134aed11dba00e347bec2ebd0e67a133e578a",
+      "bytes": 4530
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-017.in",
+      "sha256": "48acd199888bad681e7cbe06a4f5faaa365063e791e431e3c081059c96033a7c",
+      "bytes": 163
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-017.out",
+      "sha256": "04a20f6564f8226184ec02026863b66f106cb584708769e68f59bdc795aeab13",
+      "bytes": 141
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-018.in",
+      "sha256": "7b0f4c436381819b7146dde0c39342eec44cc841034a6a92ef715da92a7bcd7f",
+      "bytes": 81306
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-018.out",
+      "sha256": "2e60a8cc0696f1ba8e1e694ea527abf23b9ba0f1661df60f9421b6dcb6725b36",
+      "bytes": 72409
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-019.in",
+      "sha256": "a2b722779e832d9231c820797b61e00406126df82b74744afc3baf8b986468cb",
+      "bytes": 79024
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-019.out",
+      "sha256": "921b13812bbaa2523d7c472e6749b56e5443edd0e7e5249af78fad7c6e1c6cf7",
+      "bytes": 72598
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-020.in",
+      "sha256": "9c5f7f81096e45a3a05f803e9688de4d9bf5b811ea7d276f329a4536a86cb545",
+      "bytes": 5097
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-020.out",
+      "sha256": "210ff3b082ffca6a048fb65c9c160c240d69e5e0470784b2e253f1093cabceb7",
+      "bytes": 4525
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-021.in",
+      "sha256": "1a8832f7a2fada90c9c34f36b35a06f63b59010dba6352759751c3550be5aaa9",
+      "bytes": 146
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-021.out",
+      "sha256": "4258ccab6a09863cec3e1895796f6a348b94b9cd4bd5363193df64064c3293a2",
+      "bytes": 142
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-022.in",
+      "sha256": "6927214aca8849e32c82febf767b16d9242534b6010bbe156382439159a7578e",
+      "bytes": 65498
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-022.out",
+      "sha256": "5dc65318dff2df1a364e95cba47ad2965e4a0d191ad328c52cc463bfa5b3a4c3",
+      "bytes": 72030
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-023.in",
+      "sha256": "8fbce3a29541abf8872195472731522273c050ae25ad11cf760458a3029e911a",
+      "bytes": 81860
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-023.out",
+      "sha256": "1cfc0246e110db1d40b80bc1bc796111192c5161b30c5b642c9a69e8e1d4eff5",
+      "bytes": 72043
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-024.in",
+      "sha256": "673d0a295d056290b108fab9678b1c7cf3fde1cf9f3d2c2437c25b3eff21df67",
+      "bytes": 5140
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-024.out",
+      "sha256": "3576d9db1a1660706cf74349b185476538f285fb7cb29ecab6e85e752b48bdfc",
+      "bytes": 4526
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-025.in",
+      "sha256": "e5663f36aa25fcfb6c23021db8d763b4d30c5e7737083baa66085a67c05e3d55",
+      "bytes": 163
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-025.out",
+      "sha256": "d25cbefcb2904a34fdadf09ec6130db6db24f5ae0d505a0a582caed976c6cd92",
+      "bytes": 140
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-026.in",
+      "sha256": "3513c5e4fed45d7466f0f23240b812d72063aa3e6cd10c25f0faec5f31760493",
+      "bytes": 37958
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-026.out",
+      "sha256": "3e48804ce05c9323e784af0b8ec6af94830627fc48879c47bc025d5ceb72e101",
+      "bytes": 72002
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-027.in",
+      "sha256": "886a3f4d1a9ee61b716c27fbbdb680cc2947a12167b5b15d9b85f6085e56fc3a",
+      "bytes": 37951
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-027.out",
+      "sha256": "a4c26e1b68ee95514d2193d055b2e1048c09b819997e6a32c79ae6b432e15eae",
+      "bytes": 71963
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-028.in",
+      "sha256": "b0317ab63e9ebe5a65287612402c7e5240e14c1c3bf3f038d639ca1a0a4848db",
+      "bytes": 4609
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-028.out",
+      "sha256": "99405a209b110ceb8a116967c68b2dc80508847737d6fc018fc58c9eb5723b0e",
+      "bytes": 4578
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-029.in",
+      "sha256": "66a1533ecb5c8b9bba70ecf9a5db5016e4ed1f2c4754fa55b2936516a47d0375",
+      "bytes": 76
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-029.out",
+      "sha256": "0dfbcfa090a1d953090c9e0d0c6d4346303d53e1520eb97e6fab02e860df5cf0",
+      "bytes": 142
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-030.in",
+      "sha256": "7b0f4c436381819b7146dde0c39342eec44cc841034a6a92ef715da92a7bcd7f",
+      "bytes": 81306
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-030.out",
+      "sha256": "2e60a8cc0696f1ba8e1e694ea527abf23b9ba0f1661df60f9421b6dcb6725b36",
+      "bytes": 72409
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-031.in",
+      "sha256": "86bf0853a3851ae10c0d1b4e235a36f9703a619fe0788be9eb7b2c06ada8334c",
+      "bytes": 81348
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-031.out",
+      "sha256": "be20789786951bbe092cd546b3b16b9508278030ea41a053eac16bd80b97e1cc",
+      "bytes": 72407
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-032.in",
+      "sha256": "d12c3604d2c1ec1e9fb75cbe4a6d1332eb583f30005601ddc2f5a1a420ce71a6",
+      "bytes": 5074
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-032.out",
+      "sha256": "fe0921294f55d76adc9df2b3cbf0a77b6ed286e077dfd6f92b63dd9af30e0496",
+      "bytes": 4538
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-033.in",
+      "sha256": "41e837e2bdfee49baa8a35422669b24cc6a1b0faebd62ca5a0c0f9bd56bac81f",
+      "bytes": 161
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-033.out",
+      "sha256": "c6c2852f4a897cd7b0ee5fa0b69a270f0f8f891cc58f38e99ef4fa8748023fa4",
+      "bytes": 143
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-034.in",
+      "sha256": "e147b001b2f7ae94b52003fcbda276a5e4aeb42f926d27b72c780ec85ed546b9",
+      "bytes": 81300
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-034.out",
+      "sha256": "96c6da2dc7fb7ef3b93f32fcc43f5fb87657bd2d917315d0acc087edff362a0a",
+      "bytes": 72393
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-035.in",
+      "sha256": "6fccf71655a8eb329da7d02d85dbca2de96a0b2f6bf24d9993091d8c7b89ba32",
+      "bytes": 78601
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-035.out",
+      "sha256": "997f4948a060dd6412f70498cc377aa044a7a818492824d58c1dd322796b07d6",
+      "bytes": 72735
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-036.in",
+      "sha256": "4edbad9fd5acaec136c9e36ebee93047a455fcf66b6bbd3fd3611314d0c45452",
+      "bytes": 4581
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-036.out",
+      "sha256": "145fea026c276089923ad9a21669e83b174b2ad3b13597cc6589a34ef79e44e1",
+      "bytes": 4539
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-037.in",
+      "sha256": "c997855648125bc8c286a264533c217e3738dd0786bbe314f6f5aefd102a7f96",
+      "bytes": 145
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-037.out",
+      "sha256": "ce1afc202efec5ee4dff49470a57869c67f081f7970489e7d19312e216f43189",
+      "bytes": 142
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-038.in",
+      "sha256": "f85d64d5511367f71699f2e09793a0c43412c1d249d9ce02cb1428b0ca28f3ab",
+      "bytes": 65475
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-038.out",
+      "sha256": "1a1a1812113316fd1b19ac155231aeafd48ab496663b720f3e5a81d19d8fd2e6",
+      "bytes": 72067
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-039.in",
+      "sha256": "362b0ef9013424d727d6eb0f85f0efef9f20a7840afad86b82ffb36ad5ad96cc",
+      "bytes": 81365
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-039.out",
+      "sha256": "4debc67d139f086745e0918473991e718777a34f5f6d858510bbf50ea745b2c5",
+      "bytes": 72456
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-040.in",
+      "sha256": "f80870b340bbbcc8e4dfafb6d5192263a43280192d9b3c0976cb33930a8dac47",
+      "bytes": 5082
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-040.out",
+      "sha256": "81edde6bcdb93ed5a4435da25cb0db2e797edf34bdc0ccc4938b08f0283f9adc",
+      "bytes": 4594
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-041.in",
+      "sha256": "78bde3c2551b427c87d2c322181702024fe763a10b0ebd48d595032d09a03e16",
+      "bytes": 161
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-041.out",
+      "sha256": "36630f44cc8a1810acf7ae75d1add798f3dc46bff63b29cebe2bf7becbc79109",
+      "bytes": 145
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-042.in",
+      "sha256": "3bd1a4b4fa35fc727fc93fe2aeb7376b12f6be6e566dbadcfb949a508b1d21e8",
+      "bytes": 37934
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-042.out",
+      "sha256": "53c6216fc95c82377683067792a78bbd7aa18432933dff7020a960a2969ab495",
+      "bytes": 72052
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-043.in",
+      "sha256": "bc3591ffac041e92f93f3e964b67a1ffb6e34bf2c6a8f83cbfb4a064a9df3285",
+      "bytes": 37946
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-043.out",
+      "sha256": "b7e3969b3a8ff4fc1b50e4ed52b52dc0df04f91718f0927f213b1631d77b65d8",
+      "bytes": 72021
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-044.in",
+      "sha256": "cee398c91a6fbad708edf664ecefd747f75ff00a7b6d665e8d49a2f641f74493",
+      "bytes": 4615
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-044.out",
+      "sha256": "eb7b42a7656a511a9ccb40239497373a618c5d9747b021f79699895809d8546e",
+      "bytes": 4587
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-045.in",
+      "sha256": "c483c2554d9c33c5b50e0a3f4d74cca07d9a80087d307ea104a8fa08f0f7aba5",
+      "bytes": 77
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-045.out",
+      "sha256": "db1cd936f40e73f3997ca89b47f2c3c1228844f6635fe0054ff1d542e7ff5b3b",
+      "bytes": 143
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-046.in",
+      "sha256": "e147b001b2f7ae94b52003fcbda276a5e4aeb42f926d27b72c780ec85ed546b9",
+      "bytes": 81300
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-046.out",
+      "sha256": "96c6da2dc7fb7ef3b93f32fcc43f5fb87657bd2d917315d0acc087edff362a0a",
+      "bytes": 72393
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-047.in",
+      "sha256": "68e32a4ffb10f81227d252298c49763448f13ebe0730aaa1fae2c7116f7dfef2",
+      "bytes": 81294
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-047.out",
+      "sha256": "7efca108a912aa24736a8f96880e117be71ae2a88f5fd8445e4bf69eeab1c708",
+      "bytes": 72408
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-048.in",
+      "sha256": "ecb125b0f961f73c63dff149a50b1597b781a7c070c58f64a927c87f029a2810",
+      "bytes": 5076
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-048.out",
+      "sha256": "d272db717c8cc6e7e90cb9282585718f6da062b11aa3ab876f3d2f727184ef19",
+      "bytes": 4596
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-049.in",
+      "sha256": "080d22084aeb0a3adafd1cbf0181e3651053c1b04f1a3f195beb22e2a3a8e15c",
+      "bytes": 160
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-049.out",
+      "sha256": "2b6a29d7e891bbf28bf7b57dde06cbbcacaab2b4b6c6de2ad2bce7225fc9914e",
+      "bytes": 144
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-050.in",
+      "sha256": "9d753929c1085cf1dc82308f1641eeb5999a89318f5da1bc1f42034915b23644",
+      "bytes": 81311
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-050.out",
+      "sha256": "780e8a551cb344fc6d7e5f7989fd60a05caf042ec610c53bae4ed4d4ca5f3faf",
+      "bytes": 72379
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-051.in",
+      "sha256": "e126a82eac60ad415460e42e6d2c12ab6d7229027b4857aec07b5f8c6ecffe14",
+      "bytes": 78986
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-051.out",
+      "sha256": "48e6a97ad0e00637bd3436ce277a4f79382c34498d69cc3109eb2e3903bc57e0",
+      "bytes": 72703
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-052.in",
+      "sha256": "e53734af0f402007bdd48e4c23af93fbe5d2fa71ba9c392002d07a2c21b51012",
+      "bytes": 5140
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-052.out",
+      "sha256": "f9896727df46ecdd0167bb36ea6b43f8397f18b23a6c715fc4173b36c6429ad1",
+      "bytes": 4583
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-053.in",
+      "sha256": "c7514933dd3e283a3ca6e2e042e76805167cec155154846c1ddf40cedb20778f",
+      "bytes": 163
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-053.out",
+      "sha256": "69c2bc0503c214d264df0d95ab2489289c802107bdfbbd22654893357e0d2123",
+      "bytes": 144
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-054.in",
+      "sha256": "362b8d38bfb62b8ec6376238ddee4d7e03dfadcbbe4c972d2051a9b35d8a4fa8",
+      "bytes": 65491
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-054.out",
+      "sha256": "a2c46987b3e790bc9576ce07635d01d2268f9454ffe86232fabfc71f5d3c1c65",
+      "bytes": 72172
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-055.in",
+      "sha256": "a261b0947cfc186b39fa365d868ab7c21ddad2d5cd0e5232d538ee4cc4e666ad",
+      "bytes": 81360
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-055.out",
+      "sha256": "7e5e0c150557f4f0636aee4a78753a31e459e96b45ed7e6ac13f700699345a63",
+      "bytes": 72711
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-056.in",
+      "sha256": "3dd17c195bab72628ca68556552958fbc511b0bcc9de2ea3ab71580e5a498f37",
+      "bytes": 5092
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-056.out",
+      "sha256": "07f2d9ae587e70be3c98c544ea501dc4dde098d73b81955eca20a82ccbfd2dd2",
+      "bytes": 4605
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-057.in",
+      "sha256": "6638faa5456a06f6b4e3b4854250e8a9e192faa16af241263aec9514d346d925",
+      "bytes": 161
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-057.out",
+      "sha256": "0fe1b66f7ed406a7b2470ffa13d4776d0a631922b37cdd87587f502e97afcde6",
+      "bytes": 145
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-058.in",
+      "sha256": "6fd34f5b44daeaee8543aed4837bb106323d1f1848274c4c41735646578367b7",
+      "bytes": 37947
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-058.out",
+      "sha256": "8df8d9feafaa45a8d86238f72532a83070416e0f7af82a0c995a815f7c151fae",
+      "bytes": 71989
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-059.in",
+      "sha256": "09ee58bd22bcbf30eca3d9d93f4451e15421eaccb394bf87fdd6055892090ac5",
+      "bytes": 37940
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-059.out",
+      "sha256": "53b39711353bc76b8aa8c2dea79e04e9bc5e330da24ca1f59470500b3cd1befc",
+      "bytes": 72016
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-060.in",
+      "sha256": "0db1fda29558e5572c4761531a46b42013c9cecb8c2992a79b917a4fd1123f2c",
+      "bytes": 4616
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-060.out",
+      "sha256": "a9996c4b8c0a9e8750fbf81e850dd0b37ede7fac9ec65e33d0ac01233054bdf5",
+      "bytes": 4597
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-061.in",
+      "sha256": "dcfbd059c0a1019d9e5ed98b2c7e3310ad2c9f8ea25e0b68db41c8cab0238d16",
+      "bytes": 77
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-061.out",
+      "sha256": "60da0d2d88034a0b05f900b9334c22205eb54ba2343d14ab70630ca2d18eeacd",
+      "bytes": 143
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-062.in",
+      "sha256": "9d753929c1085cf1dc82308f1641eeb5999a89318f5da1bc1f42034915b23644",
+      "bytes": 81311
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-062.out",
+      "sha256": "780e8a551cb344fc6d7e5f7989fd60a05caf042ec610c53bae4ed4d4ca5f3faf",
+      "bytes": 72379
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-063.in",
+      "sha256": "665ef1ef752c3c63e3203c683c6142cd3f39d9664001a67d20af13aac7ee5493",
+      "bytes": 81266
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-063.out",
+      "sha256": "ec1f0806fbe50e0efbdc96521c2e836d591c22c6f44bba118d7d35dbd38923f3",
+      "bytes": 72401
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-064.in",
+      "sha256": "b7211c0e016cbd12ab776634c9ee2c942ee1457cf81938ee42bb2e1646c26232",
+      "bytes": 5026
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-064.out",
+      "sha256": "3752f4294bee2efc88668735f146f6f9863b238d44ad196364ee58e9e08c547b",
+      "bytes": 4598
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-065.in",
+      "sha256": "06551ac164718baf660574b4cadd8d68b54dc251a3c91dc41ecb1c27bb0d0f83",
+      "bytes": 159
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-065.out",
+      "sha256": "47e5a5540c35f496da71cdbd3b1339d4666ee070618556097ec5b312ae49a7cd",
+      "bytes": 145
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-066.in",
+      "sha256": "a48b1b0a90a503135470400a39ee13d31ce58b5db9df1bf3903d87cf6440dbf2",
+      "bytes": 81283
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-066.out",
+      "sha256": "2e12c13f3d6f700963012ea54b2359245dbca9a94525ca26762fb9b042a07095",
+      "bytes": 72446
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-067.in",
+      "sha256": "c96c1e52590831fbd9399a2405daea8b866dadb0e21e63bee1943909bc9620fb",
+      "bytes": 77922
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-067.out",
+      "sha256": "0da9a52bb270bc196928664e772e70b4865fa4f4e6e4249ce22101d6b9c0eba9",
+      "bytes": 72737
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-068.in",
+      "sha256": "bf8b5e49e4b77684c26ffffce378278bdacc2b357ec9b0b5fdbe5673c1ad34fc",
+      "bytes": 5124
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-068.out",
+      "sha256": "39d9eef8b50fa5b06a0a092f1e73d88aedac3cc7ae94b53559c97e135aaf7b59",
+      "bytes": 4578
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-069.in",
+      "sha256": "1e145df1c9d2f868bc3f3ee3a5d7b3a84aba312f068817d33b2593068cffadb7",
+      "bytes": 162
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-069.out",
+      "sha256": "c562e67b6912caa53c77076efde2dff03a3c3545b1bad4318639478ecc833d07",
+      "bytes": 145
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-070.in",
+      "sha256": "07c81f52b011441ae0305f91d11c15c337150bedb7dd19e66d472f4f9c5f10ed",
+      "bytes": 65457
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-070.out",
+      "sha256": "c5090c3677bab919f5d20511e47cebfcbeb386a0e5c8e5f6047a91fd65e34eb8",
+      "bytes": 72074
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-071.in",
+      "sha256": "398c75e2189f638f453d711bdc5a539ff15e209f735160678d035658c8b9c290",
+      "bytes": 81366
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-071.out",
+      "sha256": "722ea5781e1abf36f18979e15979867965e5ff94cf84f3ae3ac6056bef81e5ff",
+      "bytes": 71783
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-072.in",
+      "sha256": "d99c2649206c04abec64992524923bbdc722086fb817ad2d827a65f13cd9761d",
+      "bytes": 5072
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-072.out",
+      "sha256": "9010ac6bbf5e6789f41cf0a85876814e2b38d33f2e1483af1e57fcf04673a083",
+      "bytes": 4572
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-073.in",
+      "sha256": "17240bf9ddf4c6f1e39487afaeaa5d9dfd39ef5a8c775014a9952e979a9d5c17",
+      "bytes": 161
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-073.out",
+      "sha256": "3ec19b8ac3d6b7c75788f202a795d95e275e891375fefb690dbfad6039c405fa",
+      "bytes": 143
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-074.in",
+      "sha256": "b12aa5de5a72ebdbf97691424809e283ac45c7891dbc87a6b8ac49b63d2bbe51",
+      "bytes": 37930
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-074.out",
+      "sha256": "c63f3e86609d10f15c80ddc8f7ae9ab251d99a1520a8ddf830e01a65bdf449dd",
+      "bytes": 71984
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-075.in",
+      "sha256": "00270a81097c0d198cfc2ab8ea6cea78ec62bbdf37dbd3b6e2c15c7e2cf55826",
+      "bytes": 37943
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-075.out",
+      "sha256": "5759df9d41b75f94b855237ce8ab93fa1a2d2abf640d0d1e0a93c6e0581e5010",
+      "bytes": 72046
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-076.in",
+      "sha256": "cd816b16f4d928b714cbb0d93ec04cf18bac585828337ea20be04f60e8ba941b",
+      "bytes": 4617
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-076.out",
+      "sha256": "0f5d1571b420a1602fe420c865a796f05ec74b7c8ef9910c81b8e26be4cb475f",
+      "bytes": 4582
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-077.in",
+      "sha256": "4e3ec73351ea82149cc1478c6bf53e7cac5f59907d89c678234879355154540e",
+      "bytes": 77
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-077.out",
+      "sha256": "d2ac6fd5b33aea0e871dd988b9e2444a4101975ac99637ba293db0e884e26324",
+      "bytes": 144
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-078.in",
+      "sha256": "a48b1b0a90a503135470400a39ee13d31ce58b5db9df1bf3903d87cf6440dbf2",
+      "bytes": 81283
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-078.out",
+      "sha256": "2e12c13f3d6f700963012ea54b2359245dbca9a94525ca26762fb9b042a07095",
+      "bytes": 72446
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-079.in",
+      "sha256": "cfba53883480189444a620b8bce040ea92c63df9ae31bfd180e97e1ea1f64c63",
+      "bytes": 81299
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-079.out",
+      "sha256": "d5980609b3d14709675f52ace7cd6583ed71ce60f9c86ab9e5d89442699f1ef3",
+      "bytes": 72385
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-080.in",
+      "sha256": "ddf1fca7a72d67ee4553f4964ea10718b27b5439c7845c482205394210776440",
+      "bytes": 5101
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-080.out",
+      "sha256": "175d81daa0b5b62524ee22ab21aeb0427c0eb544d604758ef1ce7d3579a50422",
+      "bytes": 4566
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-081.in",
+      "sha256": "70444c5c5dfec6f9d6c2df940729249e928411d2423d3faeb69663de4475f49f",
+      "bytes": 161
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/batch-081.out",
+      "sha256": "eda9d9015370d1ccaa899b4a126dda9efbb560d695e171944ccdd036736982ae",
+      "bytes": 141
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/candidates.csv",
+      "sha256": "276e45c91739083448e9bbae3a32b09d987da9b1736c489a4be24a8067d90544",
+      "bytes": 6107822
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/candidates.json",
+      "sha256": "29ca01e399e48360be44cb7326312f091c11cdd28e5bf6fbfd4ae48bfd890927",
+      "bytes": 11657701
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/cpu_gpu_parity.json",
+      "sha256": "a9d8219e4c842fa55b611b8cea2992b3cf050d0e748ddd32878a4e04dbf599ba",
+      "bytes": 95
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/gpu.log",
+      "sha256": "6e964481be9ed1ecf1990d5529213ecf380b85476594b3353151cb90cbf721a2",
+      "bytes": 5122
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/hardware.txt",
+      "sha256": "32fb049a20108e50b15882626f368492ac9fd91a7d4836426b7c51c99ccb0c6c",
+      "bytes": 45
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/manifest.json",
+      "sha256": "b8e38735b9ec1567cea8ba1f1c21fd326b10738c1771fa7d99007653e6c90dc2",
+      "bytes": 1354
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/pareto.json",
+      "sha256": "6b95c8c073fe5bd75beb3afd12d24da59718a43135872d2f80b502fcee6f8915",
+      "bytes": 196134
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/physics-checks.json",
+      "sha256": "40ff8ff188da0a6be48b55690903d49437ab9c7a01ef1323cf02c7f27c72cf83",
+      "bytes": 226
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/summary.json",
+      "sha256": "67990ca4ba724b8c3c48579f9663133bd5b1471324a094d82b77ccdb95c0c42f",
+      "bytes": 21396
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-architecture_only-17.json",
+      "sha256": "707f656fda6fcaff64afb1faae1d4deefee3ea90f1a5cb6339dcff5f489990bc",
+      "bytes": 62387
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-architecture_only-29.json",
+      "sha256": "ba36cda940787c4cfc1ca33762da2b0e585be8fd3f9e976ebad48ca09f38b693",
+      "bytes": 62419
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-architecture_only-43.json",
+      "sha256": "cda82638a1c70b0135a80a9a4aabdbf3a5b9c6c101e32c88b1cf85962a1dc39a",
+      "bytes": 62390
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-architecture_only-7.json",
+      "sha256": "1ee7b2547684aff6e8f74f40cf736b9fbe77593230ae099a1a0c56e3fa3bd434",
+      "bytes": 62410
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-architecture_only-71.json",
+      "sha256": "4a32e84bccbeaf3c897246f3502957f39bebf8c4efde0853dd0b6f49c45fa856",
+      "bytes": 62362
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-joint-17.json",
+      "sha256": "3358db7811957090097dde4e4f825b085697a239c0dfad226b0180a4ed710eb7",
+      "bytes": 62448
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-joint-29.json",
+      "sha256": "c9576a30fc3b4214b8f180faa18d96bf9e7f947aeaa03249ed0201e2e9e8ba7e",
+      "bytes": 62494
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-joint-43.json",
+      "sha256": "3f9c25d016e8c139cf43889422d7283d86c3bc76c4ab7bb1be0164bb3b436e0e",
+      "bytes": 62444
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-joint-7.json",
+      "sha256": "f1692410f0a292bd11ec2bce477cdcfd8e878ce99991b3a4f70064c3df01780f",
+      "bytes": 62576
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-joint-71.json",
+      "sha256": "87a639989e94dffb59f5f298a1e5274db0693de2a312aaa8853cbcf6baf2f756",
+      "bytes": 62383
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-random-17.json",
+      "sha256": "26d4f1f2dd7b570f897e9651c8b1faf2f47d821515e7baa59b8f4d214725dc4a",
+      "bytes": 62481
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-random-29.json",
+      "sha256": "048062d9c6e0f15400e7ecf3fce8fb38c65b5cbe490747e0ee8b3b68c3d66add",
+      "bytes": 62472
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-random-43.json",
+      "sha256": "523aad4bd16174ec09a142febb44f0d54500a4cb03f9d8e77023239edf334eda",
+      "bytes": 62483
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-random-7.json",
+      "sha256": "e4e4ceb74466d1cf57241a374b33d21bd707edcbd7f1f99e1215399019103e3d",
+      "bytes": 62550
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-random-71.json",
+      "sha256": "2a66681af133e37b5c4acff5dbfc53a65af90b6c204ea5ee8d72e9224c7de11d",
+      "bytes": 62443
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-sequential-17.json",
+      "sha256": "b8a302294b41623f929329598542bd5e757d91fd8645f874b86c3bdd39d675d7",
+      "bytes": 62505
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-sequential-29.json",
+      "sha256": "bc719b96bf1ebf60f95729d5a14d9d5a04d14fb86cc193da75e916c0ac236caf",
+      "bytes": 62425
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-sequential-43.json",
+      "sha256": "e90e533df7c957fe31bf6c567fa41a05cd67f0a9b91129fc6e298d2129027893",
+      "bytes": 62511
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-sequential-7.json",
+      "sha256": "0b1bed1b2af9a50a202947442f0476d9183526238998f2f7fc6d3b2cda5c7d80",
+      "bytes": 62438
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/trajectory-sequential-71.json",
+      "sha256": "22fec71e96dde250d2b93937805735e6ab649dc527686d6978e1c052908d2c02",
+      "bytes": 62421
+    },
+    {
+      "path": "programmable-materials-pipeline/h100-experiment/validation.json",
+      "sha256": "ea4491e93f27a50df2a24609597e9800d27713513ffe98db98918844e4fb414a",
+      "bytes": 357887
+    },
+    {
+      "path": "programmable-materials-pipeline/model.py",
+      "sha256": "8c2228f64040d4e89fc62dd59e947ab32c856373a168eb2d119deb4bb5f9b43a",
+      "bytes": 2269
+    },
+    {
+      "path": "programmable-materials-pipeline/run.py",
+      "sha256": "4493c2b74253e0aca7fc9fb632bc6bb09e19f59e9f353292f36696c63ce1e13e",
+      "bytes": 7439
+    },
+    {
+      "path": "programmable-materials-pipeline/SHA256SUMS.json",
+      "sha256": "5fe15c11d74ec0c63fb2064ab272c95fd45f44b5ebcec05556c430c7607abac1",
+      "bytes": 22357
+    }
+  ],
+  "parts": [
+    {
+      "i": 0,
+      "bytes": 716800,
+      "sha256": "598adb50e146f401d9808de71d481c75d1260779d32e03ff50575cda694f178b",
+      "git": "fac7fe54c25dddd9f77f1ab2f4de648a89f630e9",
+      "file": "part-000.bin"
+    },
+    {
+      "i": 1,
+      "bytes": 716800,
+      "sha256": "69eabe759dac43840c20aabd56678ce160d464be5b8fe33676bd4a641c4a5ecd",
+      "git": "c38b6e301e345dc2f59f332b3cf5bdf40322317e",
+      "file": "part-001.bin"
+    },
+    {
+      "i": 2,
+      "bytes": 716800,
+      "sha256": "887abec28eb3bed7ffbd705095309dc4fb095a34ec418e26e87bd729413a8db7",
+      "git": "02d966a2253b21bd8b7458f4e25cdad69408dd41",
+      "file": "part-002.bin"
+    },
+    {
+      "i": 3,
+      "bytes": 716800,
+      "sha256": "ba9a4082a043f20e51f1ea8242e72f56dd3f444898b2f3a37ccecb5984104e7e",
+      "git": "238f979a889ba9d6410ea44fcd9205ad89e49efc",
+      "file": "part-003.bin"
+    },
+    {
+      "i": 4,
+      "bytes": 716800,
+      "sha256": "90e6f778b2135672d4014de59875594b4466644b9e9e154f7359fea47229c260",
+      "git": "acfe7ed0b49aa944df91d13e1ee117aa0cf6627c",
+      "file": "part-004.bin"
+    },
+    {
+      "i": 5,
+      "bytes": 716800,
+      "sha256": "9f2dd8f02dca0b1a292b64397e8a32d745193bda86ff46485ee643421be3605b",
+      "git": "991e3e1271b6662de801f7f032815e494c7b16d0",
+      "file": "part-005.bin"
+    },
+    {
+      "i": 6,
+      "bytes": 716800,
+      "sha256": "7b35e4c2e3b88774a4d5c71b7f9c00351266f3f0bd1bdb1edde24697c39e970a",
+      "git": "1706bf7bf21c8763b0dde8cda8f4ae7486de6027",
+      "file": "part-006.bin"
+    },
+    {
+      "i": 7,
+      "bytes": 716800,
+      "sha256": "68fe9570ce0ce8b297fd61e3ba3c9351b337ed4e478bb609bd4e277502d8e8b2",
+      "git": "6632f113f99a503ce4afb7de8d86156f5875d782",
+      "file": "part-007.bin"
+    },
+    {
+      "i": 8,
+      "bytes": 716800,
+      "sha256": "b0b7514721c4307243ba9ebcdea9c6e8a26787cd0ead5ea01b4079a7c3e698f8",
+      "git": "f8090c56c7bff60f2335e89d1c5b29633bb4e977",
+      "file": "part-008.bin"
+    },
+    {
+      "i": 9,
+      "bytes": 716800,
+      "sha256": "901ece0b52435a8290efd7c4006bea4468adf07e5377424a8f97e113adffc9ab",
+      "git": "27b1e63dfb92cca05228602dd413efe36c2ea78f",
+      "file": "part-009.bin"
+    },
+    {
+      "i": 10,
+      "bytes": 716800,
+      "sha256": "49806885b80503a09c4e443afe0158a8b02452800eed0dda5cc79086cf8684ed",
+      "git": "d696960a7eb660387087b764609565bf5f775cf1",
+      "file": "part-010.bin"
+    },
+    {
+      "i": 11,
+      "bytes": 345032,
+      "sha256": "7656f75cd6394c6587a76a041a5fab644016f712cae06235d00162527321b455",
+      "git": "e55fa948434ba1ac90284623ca157732dddf7003",
+      "file": "part-011.bin"
+    }
+  ]
+}
