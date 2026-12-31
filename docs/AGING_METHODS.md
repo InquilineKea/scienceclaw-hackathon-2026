@@ -18,6 +18,25 @@ The reference is a recruited axial-fiber stiffness scale, not the original toe-r
 
 The original fiber law and collagen rupture thresholds do not change when connectors are added. Consequently, reduced extensibility is an outcome to test rather than a rule imposed by an 'old tissue' preset. Added connectors are effective constraints between network junctions: they do not resolve molecular sliding, amino-acid attachment sites or intra-/interfibrillar chemistry. Connectors remain until their own rupture criterion, even when nearby collagen fibers break.
 
+## Initialization audit: center–perimeter bias (2026-12-31)
+
+The original model builds a finite, open, jittered 6 × 6 planar grid. All 36 positions and 82 original edges are generated algorithmically; the edges are selected by a family-dependent score dominated by length and random jitter, with a spanning tree first. Short-edge preference and the absence of neighboring nodes beyond the boundary favor more interior neighbors; some synthetic family scores explicitly favor hubs, trunk paths, modules or particular orientations. No biological radial density profile was inferred or imposed. All 20 perimeter nodes are prescribed during the directional loading, and the 16 interior nodes relax. The network’s finite open edge and overconstrained boundary are inseparable from its mechanical response.
+
+Distributed connectors are **uniform over the seeded ordering of the eligible pair pool**, not per junction or area. Candidates are nonexisting original node pairs of Euclidean reference distance ≤0.46; missing outer neighbors and different original degrees produce unequal candidate counts. The central-cluster ranking is precisely midpoint distance to (0.5,0.5) + 0.04 × seeded random number. It deliberately concentrates edge midpoints near the center. Lines that cross on screen are not new graph junctions, and ghost overlay or force-width rendering can visually increase apparent density without changing adjacency.
+
+Enumerating the exact generator for seven families and seeds 17,29,43 (21 distinct skeletons) gives the following medians of the per-skeleton mean unweighted incidence degrees:
+
+| Quantity (degree/node) | 16 interior | 20 perimeter |
+|---|---:|---:|
+| Original | 5.6875 | 3.65 |
+| Eligible nonexisting local pairs | 9.9375 | 5.90 |
+| Total with 12 distributed connectors | 6.625 | 4.10 |
+| Total with 12 clustered connectors | 7.1875 | 3.65 |
+
+All 21 original skeletons have larger interior mean degree than perimeter mean degree. Every central-cluster selection places all 12 added connectors interior–interior (21/21); distributed selections have median five interior–interior pairs, range 2–8. For example, aligned seed 17 gives original means 5.25 versus 4.00; with distributed additions 6.125 versus 4.50; clustered 6.75 versus 4.00. Counts are unweighted endpoint incidences per node, not stiffness, force, local physical mass density, an unrestricted min-cut, or independent evidence from biological tissue. The live audit in aging.html regenerates these quantities for the selected family/seed/count before loading, including the alternative placement of both patterns. No mechanical result was rerun or altered by this audit.
+
+These biases are important confounds for every stiffness, directional, work, failure and density plot. Central clustering and clamping interact, and the comparison does not match radial distribution independently of orientation, length, per-node connector opportunity, local rigidity, or total elastic budget. An increased connector count is a nested model intervention, not a tissue AGE dose. Transfer needs periodic or larger open networks, controls for fixed/free attachment and interior gauge regions, degree/length/orientation and material-budget matches, varied radial density, realistic load boundary conditions, and independent 3D measured geometry or constitutive calibration. Numerical convergence is not evidence of those controls having been performed.
+
 ## Loading, measurements and censoring
 
 Use the directional experiment's constant boundary-node set: u = ε n[n · (X − c)], n = (cos θ, sin θ), c = (0.5, 0.5), on all 20 perimeter nodes. Both coordinates are prescribed, so transverse perimeter strain is zero. The 16 interior nodes relax by minimizing collagen plus connector energy. This is not the earlier free-lateral grip test. Angles θ and θ+180° impose the same strain.
