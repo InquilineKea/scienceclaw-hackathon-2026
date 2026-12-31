@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "status": "Proposed protocols; no transfer-learning train/adapt run is claimed.",
+  "status": "Five first bounded experiments executed; the remaining 15-test research agenda is not fully executed. See separate execution registry.",
   "common": {
     "source_group_id": "physical graph, conformer, specimen or optimization task; all correlated records stay grouped",
     "target_group_id": "untouched domain group, with prespecified adaptation and test partitions",
@@ -630,6 +630,54 @@
         "cavity-damage",
         "operator-pilot"
       ]
+    }
+  ],
+  "execution_registry": "../transfer-pilots/results-registry.json",
+  "executed_first_pilots": [
+    {
+      "key": "molecular",
+      "program": "molecular-to-coarse",
+      "sha": "aabb35ffd71bb2f6e4978407587ce9a2a02b596c",
+      "result": "12 real projected 20 ps windows; source-adapted scaled W1 .5986/.5955 versus target-only .7508/.6654 at 1/2 windows. Frozen source-only .5559 beats both adapted estimates.",
+      "classification": "Structural regularization; adaptation not superior to frozen source",
+      "caveat": "No independent starting conformers or independent mechanical target. Hydrated law remains blocked.",
+      "report": "../transfer-pilots/molecular/index.html"
+    },
+    {
+      "key": "spectral",
+      "program": "spectral-geometry",
+      "sha": "fd61b20b208cd09e0d0558a8b8c080fc83d79184",
+      "result": "18 new beam cases; 1,728 held responses. State B rank16: reflected-local 63.7% median error vs target-low 95.8% and analytic local 73.5%; source p90 worse, 118.7% vs 88.3%, and hybrid holdout fails. Rank30 analytic local 40.8% beats reflected 43.8%; query-adaptive oracle 8.3%.",
+      "classification": "Conditional localized-basis advantage; no robust practical transfer",
+      "caveat": "All on same logical beam topology; exact target K available. Added strong comparator after initial run; distinguish storage & label costs.",
+      "report": "../transfer-pilots/spectral/index.html"
+    },
+    {
+      "key": "measured",
+      "program": "measured-fields",
+      "sha": "43a4155dd7c0348936d72797782250a1be96d60d",
+      "result": "Actual A/B source and C target aggregate curves. Four low-strain points per curve: target-only 26.47% → source-adapted 14.35% macro held high-strain NRMSE; raw linear 18.51%. One-point fit negative; source prior helps most at C2.4.",
+      "classification": "Limited retrospective parameter transfer; baseline-sensitive",
+      "caveat": "Only one of three concentrations beats linear at four points; regularization and other batches reverse advantage. Curves already examined historically and not independent new specimens.",
+      "report": "../transfer-pilots/measured/index.html"
+    },
+    {
+      "key": "design",
+      "program": "design-search",
+      "sha": "26bc4324f08b138f8cbcf0eeb51a012bfc0eeb2c",
+      "result": "20 actual H100 source champions seed otherwise identical target-adaptive search; 128 target evaluations per task/seed, 10,240 total for 4 methods × 4 tasks × 5 seeds. Weighted scores warm vs cold .03434/.05102, .04616/.06761, .03599/.05587, .03744/.06593. Warm wins 15/15 unambiguous original tasks and 5/5 corrected two-island task.",
+      "classification": "Positive search-initialization transfer within synthetic model family",
+      "caveat": "Not trained neural policy, not new material physics. Chorded cold has lower pure shape error. Original π/8 ambiguity and corrected π/10 run retained; corrected task is not independent confirmation.",
+      "report": "../transfer-pilots/design/index.html"
+    },
+    {
+      "key": "bioelectric",
+      "program": "bioelectric-patterns",
+      "sha": "911a84df19e5085401c13c0d2b0e739358fc15ee",
+      "result": "Original H100 arrays unavailable; separate dimensionless 12×12 surrogate. 16 source, 8 target calibration, 16 held sheets. Strong prior improves weak zero-centered fit, but weak-ridge m=1 .020135 target vs .020365 source, m=8 .006993 vs .006713. Known physical prior near ties learned; actual/shuffled net repair 2.517/2.431 pp.",
+      "classification": "Original archive transfer blocked; no distinct learned advantage in surrogate",
+      "caveat": "Synthetic truth shares feature family; stronger controls added after seeing initial result. No actual H100 voltage data or evidence about biological autonomy.",
+      "report": "../transfer-pilots/bioelectric/index.html"
     }
   ]
 }
