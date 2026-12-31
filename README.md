@@ -10,6 +10,8 @@ The research question was which material representations support spectral transf
 
 **Original project, November 1:** “How do crosslinks change how collagen tears?” (Alex K. Chen and Joshua Guo). [Original presentation and downloads](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/2026/11/01/multiscale-collagen-scienceclaw-hackathon-presentation/) · [Original operator motivation (October 29)](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/2026/10/29/computational-matter-zoo-modal-biodiversity/) · [Original honest audit](https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/2026/11/01/hackathon-models-honest-audit-question-map/).
 
+**[Coherence without rigidity](https://inquilinekea.github.io/scienceclaw-hackathon-2026/material-modal-coherence.html)**: Sohl-Dickstein's capability/coherence distinction, conditional modal information I(task;mode), examples distinguishing predictable-but-wrong from useful adaptive recruitment, and actual archived spectral-energy distribution heatmaps. Hypothesis and measurement axes, not a claim of agentic purpose in passive matter.
+
 ## HPC evidence and transfer learning
 
 [Campaign-by-campaign HPC Transfer Atlas](https://inquilinekea.github.io/scienceclaw-hackathon-2026/hpc-transfer-atlas.html): 51 source-grounded dossiers, actual calibration and transfer attempts, numerical reuse, negative results and proposed matched-budget transfer-learning tests. [Machine-readable campaign inventory](docs/hpc-campaigns/campaigns.json).
