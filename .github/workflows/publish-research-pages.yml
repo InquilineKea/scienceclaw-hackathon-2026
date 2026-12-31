@@ -20,7 +20,7 @@ jobs:
       pages: write
       id-token: write
     environment:
-      name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Read this repository
@@ -43,7 +43,7 @@ jobs:
       - name: Upload static artifact
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: github-pages
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/artifact.tar
           retention-days: 1
           if-no-files-found: error
