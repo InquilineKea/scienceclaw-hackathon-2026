@@ -263,7 +263,7 @@ $('rightFamily').value = M.families.includes(shared.get('right'))
 if (Object.hasOwn(protocol, shared.get('mode')))
   $('mode').value = shared.get('mode');
 const controls = [
-  ['phi', 'Nominal collagen volume fraction', 0.02, 0.15, 0.01],
+  ['phi', 'Nominal strut-material volume fraction', 0.02, 0.15, 0.01],
   ['diameter', 'Fibril diameter / L₀', 0.01, 0.06, 0.005],
   ['crimp', 'Crimp recruitment strain', 0, 0.12, 0.01],
   ['bend', 'Bending multiplier', 0, 80, 2],
@@ -320,7 +320,7 @@ function setPair(a, b) {
         ? 'CRITERION NOT REACHED'
         : 'CRITERION REACHED';
     $(side + 'Metrics').innerHTML =
-      `<div><b>${fmt(m.work * 1000)}</b><small>${r.mode === 'free' || r.mode === 'pulse' ? 'Internalized work' : 'Protocol work'} × 10⁻³ E₀</small></div><div><b>${fmt(m.strength * 1000)}</b><small>Peak reaction × 10⁻³</small></div><div><b>${m.failureStrain === null ? (m.failureTime ? fmt(m.failureTime) : '—') : (100 * m.failureStrain).toFixed(1) + '%'}</b><small>${m.failureTime ? 'Time to criterion' : 'Strain to criterion'}</small></div><div><b>${(100 * m.finalDamage).toFixed(1)}%</b><small>End collagen damage</small></div>`;
+      `<div><b>${fmt(m.work * 1000)}</b><small>${r.mode === 'free' || r.mode === 'pulse' ? 'Internalized work' : 'Protocol work'} × 10⁻³ E₀</small></div><div><b>${fmt(m.strength * 1000)}</b><small>Peak reaction × 10⁻³</small></div><div><b>${m.failureStrain === null ? (m.failureTime ? fmt(m.failureTime) : '—') : (100 * m.failureStrain).toFixed(1) + '%'}</b><small>${m.failureTime ? 'Time to criterion' : 'Strain to criterion'}</small></div><div><b>${(100 * m.finalDamage).toFixed(1)}%</b><small>End original-strut damage</small></div>`;
   }
   $('protocolText').textContent =
     customized && ['pulse', 'free'].includes($('mode').value)

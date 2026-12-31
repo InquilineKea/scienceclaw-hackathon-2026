@@ -1,4 +1,4 @@
-# Collagen ScienceClaw · Architected flexible networks and collagen validation
+# Architected Flexible Networks & Collagen Mechanics — ScienceClaw
 
 ## Shared research outline
 
@@ -22,53 +22,31 @@
 
 The WordPress site collects the project's research articles, results, scientific limitations and links to the public interactive applications. This repository holds the corresponding code, data and reproducibility records.
 
-## Why this could matter (the two-minute version)
+## Why study architected flexible networks?
 
-Collagen is the scaffolding protein that holds your body together — skin, tendons, arteries, heart
-wall, the membranes under every organ. Your body maintains it with deliberate, enzyme-placed
-crosslinks that give each tissue its tuned stiffness and strength. But collagen is also one of the
-longest-lived proteins you own: some of it persists for decades. Over those decades, a second,
-unwanted kind of crosslink accumulates — oxidative and sugar-driven damage (AGEs, in the
-literature) that glues fibers together in the wrong places. Arteries stiffen. Heart walls stop
-relaxing between beats. Wounds heal slowly. Age-related mechanics also depend on architecture, hydration, elastin and other processes.
-This project does not determine how much each process contributes to an aging artery.
+How much of a material's ability to carry a load comes from its constituents, and how much from the arrangement and freedom of those constituents to slide, rotate, rupture and recover? The initial research question asked which collagen network connectivity and spectral statistics confer toughness under extreme acceleration and pressure. The tractable first experiment instead fixes material and edge count in idealized fibrous lattices and compares geometry, force laws, loading and supports. The pulse is a modeled body force, not a validated g-load or hydraulic pressure.
 
-The hard part is that the damage lives at every scale at once. It starts as a single chemical
-bond, changes how a fiber network carries load, changes what a cell feels and how it responds,
-and ends as an organ that works less well. No experiment can watch all of that happen — you can't
-wait thirty years, and you can't instrument a molecule and a heart at the same time.
+The project follows a two-way research strategy: inexpensive mechanical network sensitivity tests identify which local interactions are worth investigating at the molecular scale, and only qualified molecular force laws should transfer back to the network. Collagen is a demanding biological validation target, not the identity of each modeled strut. The measured-gel field comparisons are conditional; the hydrated molecular-to-network transfer failed its admissibility gates.
 
-This repository is a working attempt to follow one question across those scales in a computer:
-**what happens when oxidative crosslinks pile up on a healthy collagen matrix?** It places small
-molecular calculations alongside a fiber-network model, a mechanosensing cell, and simplified tissue and
-organ models. Quantitative molecular-to-network parameter transfer remains an open validation task. Every result is labeled as a
-model output with explicit limits, several of the project's own early claims were tested and
-*withdrawn* when better checks contradicted them, and every run is archived with checksums so
-anyone can verify that the published numbers match the code that made them. Nothing here is a
-medical claim. What's on offer is something rarer: a multiscale hypothesis machine whose failure
-modes are documented as carefully as its findings.
+The recovered archives, scripts, run contracts and negative tests document what the computations did, where they failed and what remains unresolved. Checksums establish file identity, not physical correctness. No quantitative tissue-aging or health claim follows.
 
-Everything below is the technical record — what was built, what it showed, and exactly where it
-stops being trustworthy.
 
 ---
 
-**[Open the interactive Fracture Atlas](https://inquilinekea.github.io/scienceclaw-hackathon-2026/)** — seven architectures, eight loading protocols, explicit support/load diagrams, orientation readouts, animation replay, and custom browser computations. [Hosting and loading details](PAGES.md).
+**[Open the interactive nonlinear flexible-network atlas](https://inquilinekea.github.io/scienceclaw-hackathon-2026/)** — seven architectures, eight loading protocols, explicit support/load diagrams, orientation readouts, animation replay, and custom browser computations. [Hosting and loading details](PAGES.md).
 
-**New: [crosslink-density sweep](https://inquilinekea.github.io/scienceclaw-hackathon-2026/aging.html#density)** — stiffness, work to failure and work before first damage for all seven networks, comparing distributed and clustered connectors at 12 loading directions. The 6,300 configurations have paired 480/960-step checks and complete [raw-curve recovery](collagen-network-atlas/density-runs/20261031-density-v1/_release/).
+**[Added-connector density sweep](https://inquilinekea.github.io/scienceclaw-hackathon-2026/aging.html#density)** — stiffness, work to failure and work before first damage for all seven networks, comparing distributed and clustered connectors at 12 loading directions. The 6,300 configurations have paired 480/960-step checks and complete [raw-curve recovery](collagen-network-atlas/density-runs/20261031-density-v1/_release/).
 
 **[Beaver–human molecular pilot](https://inquilinekea.github.io/scienceclaw-hackathon-2026/species.html)** — 18 matched CDSM type-I collagen backbones with interactive coordinate views, [sequences, PDBs and provenance](collagen-species-pilot/). This is backbone construction, without AGE chemistry, molecular dynamics or a species toughness ranking. The molecular-to-network calibration fields remain explicitly unset.
 
-Work from the MIT Media Lab ScienceClaw hackathon (30 Oct – 1 Nov 2026). One question, followed from chemical bonds
-to the heart: **what happens to tissue when oxidative crosslinks pile up on a healthy, enzymatically crosslinked
-collagen matrix?**
+Work from the ScienceClaw hackathon (30 Oct – 1 Nov 2026). The original biological motivation asked about crosslinks in collagen; the engineering simulation core examines flexible network response, and transfer to tissue or molecular aging mechanisms remains a separate validation problem.
 
 - **Animated explainer:** https://claude.ai/artifact/XRqknQjNYtbutcWtrwpX31 (the self-contained page is also in
   `oxidative-tensegrity/viz/oxidative-tensegrity.html`)
 - **AI peer review of the project blog:** https://humanavianaisymbiosis.wordpress.com/2026/10/31/agent-critiques-five-ai-reviewers-read-every-post-on-this-blog/
 - **Blog:** https://humanavianaisymbiosis.wordpress.com/
 
-## Complete collagen archives and separate run storage
+## Recovered simulation archives and run provenance
 
 The [archive index](ARCHIVE_INDEX.md) links the frozen 450-run network atlas, corrected diagrams and animations, completed H100 molecular results, MACE-OFF/MACE-MP comparison, failed/successful job logs, and the recovered GROMACS trajectories. Each frozen folder carries its own run-level SHA-256 manifest.
 
@@ -95,7 +73,7 @@ See [audit remediation and validation gates](validation/piper-audit-20261031/REM
 
 **[Evidence and transfer audit](COLLAGEN_EVIDENCE_AND_TRANSFER.md)** — recalculated measured-field comparisons, numerical qualification, what transfers to experiment, and unresolved validation gates.
 
-## Main findings (model outputs, not measurements)
+## Historical simulation findings — conditional proxy outputs
 
 **Comparison qualification:** The historical ~51× local and ~259× cpu32 branching ratios use
 different lattice sizes, seed counts and target-connectivity endpoints. They are not independent
@@ -109,20 +87,10 @@ Molecular proxy calculations and species backbone construction do not yet supply
 chemistry/sequence-to-network constitutive law. Algebraic convergence, mesh acceptance and
 biological validation are separate gates.
 
-- Branching factor dominates network stiffness (~260× from z = 2.8 to 5). Oxidative crosslinks stiffen sparse,
-  sub-isostatic networks most (~14×) and erase strain-stiffening (6–15× → ~3×).
-- Anisotropic crosslinks make tissue directionally stiff (Cx/Cy up to 3.6); collagen I keeps its strength but fails at
-  less than half the strain; collagen VII gets stronger and tougher but less extensible.
-- A tensegrity cell on healthy collagen VII cannot hold its prestress (14%) and YAP stays cytoplasmic; recovery of
-  the YAP–myosin loop slows at the mechanosensing threshold.
-- With sliding GAGs, crosslinks raise stiffness ~6× while cutting dissipated energy per cycle from ~0.55 to 0.02–0.10;
-  this qualitative direction motivates comparison with tendon GAG-removal data; it is not a held-out quantitative fit.
-- ALCHEMI + AIMNet2: methylglyoxal-glycated arginine (MG-H1) loses contact with dermatan sulfate; CML-lysine does not.
-- ALCHEMI crosslink stretch scans, converged on a Brev L4 with two potentials (MACE-OFF, MACE-MP), then checked with
-  semi-empirical PM7 (MOPAC) over three starting conformers: the three methods agree from a shared starting conformer,
-  but changing the conformer reorders the ranking (rank correlation 0.48), so the scan mostly measures fragment
-  slack. Robust: dityrosine is stiff; disulfide and TG2 isopeptide are soft. Glucosepane vs pyridinoline is
-  undetermined (earlier claims withdrawn).
+- In archived normalized network sweeps, changing target coordination changed effective stiffness; added bridging or angular-locking constraints and assumed failure laws affected anisotropy, work to declared stops and retention. The preset names referring to collagen types or oxidative chemistries are model labels, not calibrated chemical parameters.
+- The motor-clutch, tensegrity and GAG branches apply imposed contact, relaxation and feedback laws. Their outputs are hypotheses about mechanical coupling, not measurements of YAP, enzyme action or tissue recovery.
+- The local fragment contact results are restricted to their modeled geometry and energy. Conformer changes reordered the fragment stiffness ranking (rank correlation 0.48); no validated hydrated crosslink constitutive ranking was established. Glucosepane versus pyridinoline remains unresolved.
+- The verified engineering comparisons and conditional measured-field result are in the [research report](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html) and [saved-results studio](https://inquilinekea.github.io/scienceclaw-hackathon-2026/mechanical-results-studio.html).
 
 Limits: 2D, small networks; parameters are literature-informed assumptions; atomistic numbers are rigid-fragment
 contact energies; agent-swarm syntheses are leads, not evidence. Details in `oxidative-tensegrity/README.md`.
@@ -139,7 +107,7 @@ python3 make_figures.py --results results/smoke
 Dependencies: numpy, scipy, pandas, matplotlib, torch (CPU is fine). GPU, ALCHEMI and ScienceClaw steps run only in
 isolated containers or disposable VMs; see `SECURITY-REVIEW.md` before running any of them.
 
-## Compute used
+## Historical computational resources
 
 MacBook (Python/SciPy/PyTorch), Google Cloud 32-vCPU VM, NVIDIA Brev L4 with ALCHEMI, Docker sandboxes, Gemini via
 Google AI Studio (ScienceClaw swarms and critic swarms). Built with Claude Code, coordinated with Codex.

@@ -291,7 +291,7 @@
         ),
       ],
       [
-        'Collagen volume ruptured',
+        'Original strut volume ruptured',
         fmt(a.finalDamage * 100) + '%',
         fmt(b.finalDamage * 100) + '%',
         '—',

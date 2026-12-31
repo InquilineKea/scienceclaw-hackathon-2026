@@ -23,7 +23,7 @@
     work: 'Work to failure criterion W',
     failureStrain: 'Strain at failure criterion',
     workBeforeDamage: 'Work before first bond damage',
-    workBeforeCollagenDamage: 'Work before first collagen damage',
+    workBeforeCollagenDamage: 'Work before first original-strut rupture',
   };
   const fmt = (v) =>
     Number.isFinite(v)

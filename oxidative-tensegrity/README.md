@@ -1,4 +1,6 @@
-# Oxidative tensegrity — how oxidative crosslinks break tissue mechanotransduction, from bonds to organs
+# Historical oxidative-tensegrity hypothesis models
+
+> Historical hackathon model record. This branch uses reduced mechanical networks and assigned tissue/crosslink parameter presets. Its YAP, transport and organ outputs are explicitly hypothetical model readouts, not measured biological responses. Native chemistry-to-network transfer remains unqualified. See the [engineering-first research report](https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html) for the current evidence hierarchy.
 
 A runnable multiscale model for the MIT ScienceClaw hackathon (2026-10-30 → 11-01). One question at every scale:
 **what happens when oxidative crosslinks (AGEs such as glucosepane/pentosidine, dityrosine, disulfide

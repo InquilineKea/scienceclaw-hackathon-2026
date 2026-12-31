@@ -125,7 +125,7 @@
     {
       "id": "D3",
       "stage": "Biological transfer",
-      "title": "Agerelated matrix hypothesis and cell response",
+      "title": "Age-related matrix hypothesis and cell response",
       "state": "generic organoid contact simulations only; biological test proposed",
       "question": "Do validated network changes predict an independent mechanical cell or tissue observation?",
       "design": "After C1 and D2 qualify, separately vary native vs AGE-like chemically calibrated matrix with measured contact and traction; validate on tissue-specific specimens with measured attachment, pore and signaling outcomes.",

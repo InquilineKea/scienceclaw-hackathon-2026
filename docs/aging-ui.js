@@ -49,7 +49,7 @@
     mountAfter: document.querySelector('#experiment .age-legend'),
     panels: [
       { id: 'ageReference', title: 'A · Reference skeleton' },
-      { id: 'ageModified', title: 'B · Added-crosslink hypothesis' },
+      { id: 'ageModified', title: 'B · Hypothetical added connectors' },
     ],
     onSelect: () => render(),
   });
@@ -255,7 +255,7 @@
     c.fillText('Y ↑', 12, 18);
     if (ageProbe) {
       ageProbe.updateScene(id, c, {
-        title: id === 'ageReference' ? 'A · Reference skeleton' : 'B · Added-crosslink hypothesis',
+        title: id === 'ageReference' ? 'A · Reference skeleton' : 'B · Hypothetical added connectors',
         items: globalThis.AtlasCanvasProbe.buildMechanicalItems({
           net,
           frame,
@@ -320,7 +320,7 @@
         ),
       ],
       [
-        'Collagen volume ruptured',
+        'Original strut volume ruptured',
         fmt(a.finalDamage * 100) + '%',
         fmt(b.finalDamage * 100) + '%',
         '—',

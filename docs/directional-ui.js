@@ -338,7 +338,7 @@
         m.criterion +
         '.' +
         (!m.valid ? ' Invalid equilibrium; do not interpret work.' : '') +
-        (m.censored ? ' † Capped work; failure toughness unresolved.' : '');
+        (m.censored ? ' † Work through strain cap; work-to-failure unresolved.' : '');
       drawNetwork();
     };
     worker.onerror = () => {

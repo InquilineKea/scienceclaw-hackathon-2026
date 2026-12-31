@@ -146,7 +146,7 @@ function selectedCurves() {
 function renderCharts() {
   let curves = selectedCurves();
   for (let [id, key, ylabel, yscale] of [
-    ['stressChart', 'stress', 'Observed shear stress (Pa)', false],
+    ['stressChart', 'stress', 'Model shear stress, bulk-baseline-scaled (Pa)', false],
     ['damageChart', 'damage', 'Broken original segments (fraction)', true]
   ]) {
     let series = curves.map(c => ({
@@ -437,7 +437,7 @@ function updateBovineReadout(paneState) {
 function renderPairs() {
   if (!DATA.summary) return;
   const names = {
-    maximum_observed_stress_Pa: 'Maximum observed stress (Pa)',
+    maximum_observed_stress_Pa: 'Maximum sampled model stress (Pa)',
     work_through_cap_J_m3: 'Work through cap (J/m³)',
     work_to_resolved_peak_J_m3: 'Work to resolved peak (J/m³)',
     resolved_peak_stress_Pa: 'Resolved peak stress (Pa)',

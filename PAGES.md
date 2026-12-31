@@ -1,6 +1,6 @@
-# Public Fracture Atlas
+# Public architected flexible-network atlas
 
-The interactive application is served at https://inquilinekea.github.io/scienceclaw-hackathon-2026/ from `main:/docs`. GitHub Pages serves the original static HTML, CSS, JavaScript, and frozen data directly; `.nojekyll` disables Jekyll processing. No external package, custom Action, login, backend, or remote computation is required.
+The interactive application is served at https://inquilinekea.github.io/scienceclaw-hackathon-2026/ from `main:/docs`. GitHub Pages serves the original static HTML, CSS, JavaScript, and frozen data directly; `.nojekyll` disables Jekyll processing. No package installation, login, backend, or remote computation is required for visitors. GitHub Actions deploys the checked-in static public build.
 
 Visitors can choose seven architectures and eight loading protocols, scrub or play recorded deformation, inspect force/damage and predictor plots, change hypothetical assumptions and calculate a new pair in browser workers, export that pair, and copy a link to a benchmark comparison. Custom values are not stored on a server. A shared benchmark link preserves protocol and architecture choices; export JSON to preserve a custom calculation.
 
