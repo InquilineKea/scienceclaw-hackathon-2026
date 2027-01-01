@@ -1,0 +1,1 @@
+const {dump,M,params}=require('./gen.js'),fs=require('fs');for(const n of [6,14]){let o='';for(let s=4001;s<=4010;s++)for(const f of M.families){const net=M.build(f,s,params(n));for(let q=0;q<5;q++){const r=M.rng(9e6+s*10+q);net.edges.forEach(e=>e.threshold=net.p.rupture*(1+net.p.disorder*(2*r()-1)));o+=dump(net,`thr_n${n}_${f}_${s}_${q}`);}}fs.writeFileSync(`thr_n${n}.txt`,o);}

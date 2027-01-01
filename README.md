@@ -2,6 +2,8 @@
 
 ## Graph spectra, stiffness, resonance and connectivity transfer
 
+**[A network’s layout, read while it is whole, forecasts how it will break](https://inquilinekea.github.io/scienceclaw-hackathon-2026/graph-spectrum-3d.html#answer)**: 1,900 fresh simulated networks up to 400 nodes, eighteen fibre laws, the cases where it fails, and a headline that did not survive its own check. [Code, protocols and data](collagen-network-atlas/failure-followup/).
+
 [Exact 64-network 3D graph and mechanical response atlas](https://inquilinekea.github.io/scienceclaw-hackathon-2026/graph-spectrum-3d.html) · [Planar graph spectrum](https://inquilinekea.github.io/scienceclaw-hackathon-2026/planar-graph-spectrum-atlas.html) · [Beam graph resonance](https://inquilinekea.github.io/scienceclaw-hackathon-2026/beam-graph-resonance-atlas.html) · [229 additional recovered graphs](https://inquilinekea.github.io/scienceclaw-hackathon-2026/recovered-graph-topologies.html). The [degree-preserving connectivity rewire experiment](https://inquilinekea.github.io/scienceclaw-hackathon-2026/connectivity-spectral-transfer.html) controls exact coordinates, degree, port and support identity, length and fabric tolerances while comparing frozen frequency responses and modal subspaces. Source raw complex response matrices and exact edge lists provided. No new accelerator runs.
 
 ## Geometry of contrasts: relative rotation and trajectory history
